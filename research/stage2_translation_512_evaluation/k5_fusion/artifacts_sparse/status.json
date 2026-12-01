@@ -1,0 +1,110 @@
+{
+  "status": "complete",
+  "scope": "local cached predictions and GT-only oracle; no neural inference fuel, no TEST/server",
+  "checkpoint_sha256": "69ffceb359c933d353aa9f888e16e0ae1b90bf87fdcb2d6007a6f85678181cce",
+  "pred_sha256": "c1b7ea2355b97075c857406c8a8720d867b80b0cec00ee249aa3db4ba92625f5",
+  "cal_pred_sha256": "c675d5821796f73fc026233010f40b4a3bb085056b7b71109d895a5f589ab601",
+  "reference_pred_sha256": "62d22244846ed19befecdf290821cc19733e9757bc54d406997bb1e7e69c1c11",
+  "exact_pair_input_hash_parity": 11448,
+  "parity_mismatches": 0,
+  "cal24": {
+    "flights": 24,
+    "pairs": 5736,
+    "isotropic_uncentered_residual_rms_sigma_m": 0.06858536044372686,
+    "bias_pred_minus_gt_m": [
+      0.007453864830361326,
+      0.0008885225360929726,
+      -0.008606645269417585
+    ],
+    "adjacent_nonoverlap_residual_component_correlation": [
+      0.5865647455921847,
+      0.6307381113896927,
+      0.5445413703046331
+    ],
+    "lag_pairs": 5712
+  },
+  "predeclared": "clone every 5, max 8; every 10 frame thinned exact K5 factors; same covariance and schedule in model and oracle, no bias correction; no tuning on panel",
+  "arms": {
+    "s3v3va-fo-9300553/same_policy_no_measurement": {
+      "class": "forest",
+      "ate_full_m": 0.4482881201841895,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "63368290a0f02a118f917ad18eabab415ab8b99aa27c0cda61bd706a1a7e996b",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-fo-9300553_same_policy_no_measurement-63368290/scores.json"
+    },
+    "s3v3va-fo-9300553/cached_translation": {
+      "class": "forest",
+      "ate_full_m": 0.5870344751407267,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "336af7f86834b80b3ed9a4694b8cd65f7a164c392c1ebfa9994d4f5cb8b7c9b6",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-fo-9300553_cached_translation-336af7f8/scores.json"
+    },
+    "s3v3va-fo-9300553/oracle_translation": {
+      "class": "forest",
+      "ate_full_m": 0.3998992772489855,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "fa46d8757b5e132c61c0db1cae865fb096d000b554c473f4a83b3692d10fb0e7",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-fo-9300553_oracle_translation-fa46d875/scores.json"
+    },
+    "s3v3va-ro-9300205/same_policy_no_measurement": {
+      "class": "room",
+      "ate_full_m": 1.1095375592764076,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "63368290a0f02a118f917ad18eabab415ab8b99aa27c0cda61bd706a1a7e996b",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-ro-9300205_same_policy_no_measurement-63368290/scores.json"
+    },
+    "s3v3va-ro-9300205/cached_translation": {
+      "class": "room",
+      "ate_full_m": 0.3470479179250854,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "8f36e11dd873db0694876eaed0ba3c3063a909c76fb582f1fbbfa998ba9f7d9d",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-ro-9300205_cached_translation-8f36e11d/scores.json"
+    },
+    "s3v3va-ro-9300205/oracle_translation": {
+      "class": "room",
+      "ate_full_m": 0.22017291227977834,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "5d19701e5e207869ad1db327e006ccf914a0038ed8c0dd3fe85d16970afb2867",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-ro-9300205_oracle_translation-5d19701e/scores.json"
+    },
+    "s3v3va-wa-h9500095/same_policy_no_measurement": {
+      "class": "warehouse",
+      "ate_full_m": 0.5759392990597865,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "63368290a0f02a118f917ad18eabab415ab8b99aa27c0cda61bd706a1a7e996b",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-wa-h9500095_same_policy_no_measurement-63368290/scores.json"
+    },
+    "s3v3va-wa-h9500095/cached_translation": {
+      "class": "warehouse",
+      "ate_full_m": 0.6915590516389717,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "3996be03ec4df70158cb72215130995dbdf011df4503c085d504b9af8c6db747",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-wa-h9500095_cached_translation-3996be03/scores.json"
+    },
+    "s3v3va-wa-h9500095/oracle_translation": {
+      "class": "warehouse",
+      "ate_full_m": 0.5150980199611636,
+      "pairs": 119,
+      "skips": 0,
+      "event_pair_sha256": "ebffd0df2ce78176a3059432e30c28dd55186c5bd08a5747c2f957af4a7d6a7c",
+      "wasm_sha256": "80fbea4d3cb4cafc6e1dbc4ee800a3ab6f4fdef0c3b3b5fd5c74e2cd0b01bba1",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts_sparse/runs/s3v3va-wa-h9500095_oracle_translation-80fbea4d/scores.json"
+    }
+  }
+}

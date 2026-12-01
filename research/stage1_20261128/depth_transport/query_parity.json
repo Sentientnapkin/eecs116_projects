@@ -1,0 +1,30 @@
+{
+  "status": "native_C_matches_Python_dense_query",
+  "episode": "s3v3va-wa-9300300",
+  "random_queries": 10000,
+  "baseline_trace_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/track_depth_trace.txt",
+  "changed_trajectory_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/finite10-07af9f54/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt",
+  "counts": {
+    "random": {
+      "hit": 6648,
+      "bounds": 81,
+      "invalid": 0,
+      "discontinuity": 3271
+    },
+    "baseline_trace": {
+      "hit": 5715,
+      "bounds": 0,
+      "invalid": 0,
+      "discontinuity": 3096
+    },
+    "changed_trajectory": {
+      "hit": 6043,
+      "bounds": 0,
+      "invalid": 0,
+      "discontinuity": 3336
+    }
+  },
+  "max_abs_value_error_m": 0.0,
+  "max_relative_value_error": 0.0,
+  "wasm_query_source_equivalence": "same half decode, coordinate transform, all-four-corner validity, discontinuity gate, and bilinear expression as run_pilot.py"
+}

@@ -1,0 +1,23 @@
+{
+  "thread_id": "01a2197d-c8aa-7710-bd9b-079b6dedd0b0",
+  "created_utc": "2026-11-28T07:18:09.640201+00:00",
+  "request": "Restart daemon and test more than three simultaneously active Luna subagents",
+  "config": "/data/backups/rganapa/Sebastian/.codex/config.toml",
+  "configured_subagents": 6,
+  "best_artifact_unchanged": true,
+  "submissions": "User reports 3 available; no submission authorized in this restart task",
+  "resume_command": "codex resume 01a2197d-c8aa-7710-bd9b-079b6dedd0b0",
+  "pending_checks": [
+    "depth_validation pipeline_status.json/status.json",
+    "delay_validation status.json",
+    "After restart test four simultaneously active Luna agents, then stop test agents"
+  ],
+  "key_results": {
+    "translation_screen_baseline": 0.45003024876880987,
+    "translation_confirmation_baseline": 0.6364327620882414,
+    "translation_confirmation_perfect": 0.16983790812770105,
+    "translation_confirmation_white05": 0.3173288844232625,
+    "translation_confirmation_white10": 0.36640609780611316,
+    "learned_translation_pilot_val_displacement_error": 0.44162003012994927
+  }
+}

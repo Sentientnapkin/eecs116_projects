@@ -1,0 +1,831 @@
+{
+  "status": "complete",
+  "started_unix": 1795909190.2419174,
+  "pid": 3160522,
+  "scope": "48 existing public VAL only; local GT oracle diagnostic; no GT position injected",
+  "protocol": {
+    "clone_policy": "AN_ACE=0 CLONE_EVERY=10 MAX_CLONES=8 for every arm",
+    "translation": "exact GT body-relative displacement at (k-10,k), k=10..1190, 20Hz; sigma 0.002 m, no added noise",
+    "tilt": "GT gravity vector every 10 frames k=0..1190; sigma 0.02 in gravity measurement units; no added noise",
+    "rotation": "GT relative rotation at same pairs; sigma 0.002 rad; no added noise",
+    "scoring": "unaligned camera position RMSE, per-flight; world z vertical; equal-flight aggregation",
+    "workers": 4
+  },
+  "cohorts": {
+    "screen": {
+      "ids": [
+        "s3v3va-fo-9300457",
+        "s3v3va-fo-9300460",
+        "s3v3va-fo-9300463",
+        "s3v3va-fo-9300467",
+        "s3v3va-fo-9300477",
+        "s3v3va-fo-9300497",
+        "s3v3va-fo-9300514",
+        "s3v3va-fo-9300522",
+        "s3v3va-ro-9300005",
+        "s3v3va-ro-9300014",
+        "s3v3va-ro-9300017",
+        "s3v3va-ro-9300021",
+        "s3v3va-ro-9300032",
+        "s3v3va-ro-9300047",
+        "s3v3va-ro-9300060",
+        "s3v3va-ro-9300067",
+        "s3v3va-wa-9300305",
+        "s3v3va-wa-9300314",
+        "s3v3va-wa-9300324",
+        "s3v3va-wa-9300329",
+        "s3v3va-wa-9300337",
+        "s3v3va-wa-9300338",
+        "s3v3va-wa-9300342",
+        "s3v3va-wa-9300347"
+      ],
+      "arms": {
+        "control": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/screen/control/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.5784146899949439,
+            "horizontal_rmse_m": 0.526102389182881,
+            "vertical_rmse_m": 0.20707434305274838
+          },
+          "per_scene": {
+            "102816852": {
+              "n": 2,
+              "ate_full": 0.34545371578296336,
+              "horizontal_rmse_m": 0.3406037751438685,
+              "vertical_rmse_m": 0.055616663367653744
+            },
+            "106366248_174226527": {
+              "n": 1,
+              "ate_full": 0.3127494204303315,
+              "horizontal_rmse_m": 0.2999188760167915,
+              "vertical_rmse_m": 0.08866153499873952
+            },
+            "Forest": {
+              "n": 3,
+              "ate_full": 0.6303018542408622,
+              "horizontal_rmse_m": 0.6104311169859268,
+              "vertical_rmse_m": 0.1520489711119978
+            },
+            "ProcTHOR-Train-106": {
+              "n": 1,
+              "ate_full": 0.37648147268799914,
+              "horizontal_rmse_m": 0.34231088700739176,
+              "vertical_rmse_m": 0.1567212682233566
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 1.54037819929446,
+              "horizontal_rmse_m": 1.4940408960558116,
+              "vertical_rmse_m": 0.3749757295804512
+            },
+            "ProcTHOR-Train-137": {
+              "n": 1,
+              "ate_full": 0.7948155911191489,
+              "horizontal_rmse_m": 0.6593297987129948,
+              "vertical_rmse_m": 0.443864889820274
+            },
+            "ProcTHOR-Train-29": {
+              "n": 1,
+              "ate_full": 0.5060713450282129,
+              "horizontal_rmse_m": 0.4955574094890221,
+              "vertical_rmse_m": 0.10262095380181563
+            },
+            "ProcTHOR-Train-49": {
+              "n": 1,
+              "ate_full": 0.3989597619425187,
+              "horizontal_rmse_m": 0.3319279562732248,
+              "vertical_rmse_m": 0.22134299964876092
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.42416527483217953,
+              "horizontal_rmse_m": 0.3991463220789696,
+              "vertical_rmse_m": 0.13464470111359947
+            },
+            "forest-021": {
+              "n": 2,
+              "ate_full": 0.7328551130535181,
+              "horizontal_rmse_m": 0.6541656979317113,
+              "vertical_rmse_m": 0.2912936349483743
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.8362124301091326,
+              "horizontal_rmse_m": 0.6816381884588846,
+              "vertical_rmse_m": 0.41310172411583257
+            },
+            "warehouse-021": {
+              "n": 3,
+              "ate_full": 0.38720583954432697,
+              "horizontal_rmse_m": 0.33896210115859887,
+              "vertical_rmse_m": 0.17740505378115126
+            },
+            "warehouse-022": {
+              "n": 1,
+              "ate_full": 0.5380576406913379,
+              "horizontal_rmse_m": 0.5241530625566388,
+              "vertical_rmse_m": 0.12153020907916388
+            }
+          }
+        },
+        "translation": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/screen/translation/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.19003950357328347,
+            "horizontal_rmse_m": 0.16011405972371384,
+            "vertical_rmse_m": 0.07068849748517418
+          },
+          "per_scene": {
+            "102816852": {
+              "n": 2,
+              "ate_full": 0.08017862276312773,
+              "horizontal_rmse_m": 0.03856425536006085,
+              "vertical_rmse_m": 0.06580283252323815
+            },
+            "106366248_174226527": {
+              "n": 1,
+              "ate_full": 0.07211977111845347,
+              "horizontal_rmse_m": 0.06591770573423503,
+              "vertical_rmse_m": 0.029259484905119534
+            },
+            "Forest": {
+              "n": 3,
+              "ate_full": 0.1630027298752537,
+              "horizontal_rmse_m": 0.15664371188469886,
+              "vertical_rmse_m": 0.03531315250587024
+            },
+            "ProcTHOR-Train-106": {
+              "n": 1,
+              "ate_full": 0.13819286886059973,
+              "horizontal_rmse_m": 0.1305067455934204,
+              "vertical_rmse_m": 0.045445113692641884
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.1483822122872999,
+              "horizontal_rmse_m": 0.030306638052709247,
+              "vertical_rmse_m": 0.14525422063821555
+            },
+            "ProcTHOR-Train-137": {
+              "n": 1,
+              "ate_full": 0.17540728323092616,
+              "horizontal_rmse_m": 0.1511450423698024,
+              "vertical_rmse_m": 0.08901062395851965
+            },
+            "ProcTHOR-Train-29": {
+              "n": 1,
+              "ate_full": 0.1474446019243357,
+              "horizontal_rmse_m": 0.12411233794630994,
+              "vertical_rmse_m": 0.07959923495943153
+            },
+            "ProcTHOR-Train-49": {
+              "n": 1,
+              "ate_full": 0.332450414141951,
+              "horizontal_rmse_m": 0.1123468175509171,
+              "vertical_rmse_m": 0.312892106722646
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.08638636933287971,
+              "horizontal_rmse_m": 0.07032230181478162,
+              "vertical_rmse_m": 0.038263170615147404
+            },
+            "forest-021": {
+              "n": 2,
+              "ate_full": 0.11868845119692614,
+              "horizontal_rmse_m": 0.10632852748882214,
+              "vertical_rmse_m": 0.05249838774589104
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.4964089643988711,
+              "horizontal_rmse_m": 0.48521053944641906,
+              "vertical_rmse_m": 0.06406976777726235
+            },
+            "warehouse-021": {
+              "n": 3,
+              "ate_full": 0.2316462143899871,
+              "horizontal_rmse_m": 0.20091002008620396,
+              "vertical_rmse_m": 0.09592444445576
+            },
+            "warehouse-022": {
+              "n": 1,
+              "ate_full": 0.13049758295127564,
+              "horizontal_rmse_m": 0.12903455891288,
+              "vertical_rmse_m": 0.019485937552080525
+            }
+          }
+        },
+        "translation_tilt": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/screen/translation_tilt/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.1393413765893901,
+            "horizontal_rmse_m": 0.13242922164976992,
+            "vertical_rmse_m": 0.03274970798838645
+          },
+          "per_scene": {
+            "102816852": {
+              "n": 2,
+              "ate_full": 0.05067940702278291,
+              "horizontal_rmse_m": 0.03954251775418462,
+              "vertical_rmse_m": 0.0316968432951074
+            },
+            "106366248_174226527": {
+              "n": 1,
+              "ate_full": 0.06610443254021006,
+              "horizontal_rmse_m": 0.05571112161658116,
+              "vertical_rmse_m": 0.03558183426533387
+            },
+            "Forest": {
+              "n": 3,
+              "ate_full": 0.09794130661948597,
+              "horizontal_rmse_m": 0.09166412234744187,
+              "vertical_rmse_m": 0.03219573673704435
+            },
+            "ProcTHOR-Train-106": {
+              "n": 1,
+              "ate_full": 0.11509969687184343,
+              "horizontal_rmse_m": 0.10558590355698187,
+              "vertical_rmse_m": 0.045820925242141985
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.03538929520116576,
+              "horizontal_rmse_m": 0.03268814845485014,
+              "vertical_rmse_m": 0.013560500190956556
+            },
+            "ProcTHOR-Train-137": {
+              "n": 1,
+              "ate_full": 0.09293518432145619,
+              "horizontal_rmse_m": 0.09052219935444905,
+              "vertical_rmse_m": 0.021039959812138884
+            },
+            "ProcTHOR-Train-29": {
+              "n": 1,
+              "ate_full": 0.09983380466115126,
+              "horizontal_rmse_m": 0.09560766424587329,
+              "vertical_rmse_m": 0.028739573597554895
+            },
+            "ProcTHOR-Train-49": {
+              "n": 1,
+              "ate_full": 0.03918898042191827,
+              "horizontal_rmse_m": 0.02485359376311397,
+              "vertical_rmse_m": 0.03029975352321527
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.10744412310336693,
+              "horizontal_rmse_m": 0.10028720979477175,
+              "vertical_rmse_m": 0.029041911719052207
+            },
+            "forest-021": {
+              "n": 2,
+              "ate_full": 0.1423843997588455,
+              "horizontal_rmse_m": 0.13168374636377433,
+              "vertical_rmse_m": 0.044506732858584724
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.4016689094742522,
+              "horizontal_rmse_m": 0.4000974985343532,
+              "vertical_rmse_m": 0.03372484049001168
+            },
+            "warehouse-021": {
+              "n": 3,
+              "ate_full": 0.107047159209487,
+              "horizontal_rmse_m": 0.0986402676070585,
+              "vertical_rmse_m": 0.03975508364338591
+            },
+            "warehouse-022": {
+              "n": 1,
+              "ate_full": 0.25976541224121735,
+              "horizontal_rmse_m": 0.258525655721063,
+              "vertical_rmse_m": 0.025348663295014458
+            }
+          }
+        },
+        "translation_tilt_rotation": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/screen/translation_tilt_rotation/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.06192978322187359,
+            "horizontal_rmse_m": 0.05590648634118511,
+            "vertical_rmse_m": 0.02005070549661882
+          },
+          "per_scene": {
+            "102816852": {
+              "n": 2,
+              "ate_full": 0.025796840075354297,
+              "horizontal_rmse_m": 0.017362400137888968,
+              "vertical_rmse_m": 0.018907430647027566
+            },
+            "106366248_174226527": {
+              "n": 1,
+              "ate_full": 0.02690969690749589,
+              "horizontal_rmse_m": 0.021779072867513825,
+              "vertical_rmse_m": 0.015805181830172575
+            },
+            "Forest": {
+              "n": 3,
+              "ate_full": 0.07610101978503452,
+              "horizontal_rmse_m": 0.07337727366879516,
+              "vertical_rmse_m": 0.018469013733400468
+            },
+            "ProcTHOR-Train-106": {
+              "n": 1,
+              "ate_full": 0.028943642931218573,
+              "horizontal_rmse_m": 0.010284710826936732,
+              "vertical_rmse_m": 0.027054744303655308
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.021774554205723367,
+              "horizontal_rmse_m": 0.01643902254227,
+              "vertical_rmse_m": 0.014278996768426136
+            },
+            "ProcTHOR-Train-137": {
+              "n": 1,
+              "ate_full": 0.05881119176254854,
+              "horizontal_rmse_m": 0.05758882134514194,
+              "vertical_rmse_m": 0.011928282886005892
+            },
+            "ProcTHOR-Train-29": {
+              "n": 1,
+              "ate_full": 0.02947655604846011,
+              "horizontal_rmse_m": 0.026420244541749884,
+              "vertical_rmse_m": 0.013070502470530584
+            },
+            "ProcTHOR-Train-49": {
+              "n": 1,
+              "ate_full": 0.030563657160380193,
+              "horizontal_rmse_m": 0.021786979478091058,
+              "vertical_rmse_m": 0.02143512687712621
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.055309823685209855,
+              "horizontal_rmse_m": 0.04676200907248867,
+              "vertical_rmse_m": 0.02349828861344839
+            },
+            "forest-021": {
+              "n": 2,
+              "ate_full": 0.054012034554862476,
+              "horizontal_rmse_m": 0.04538433108338084,
+              "vertical_rmse_m": 0.02928109512370703
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.1350029369114314,
+              "horizontal_rmse_m": 0.13178842411090202,
+              "vertical_rmse_m": 0.01689729032138181
+            },
+            "warehouse-021": {
+              "n": 3,
+              "ate_full": 0.07687241012690947,
+              "horizontal_rmse_m": 0.0717125052820893,
+              "vertical_rmse_m": 0.02429622622701272
+            },
+            "warehouse-022": {
+              "n": 1,
+              "ate_full": 0.04504935383774042,
+              "horizontal_rmse_m": 0.04428071266888545,
+              "vertical_rmse_m": 0.008286299942287231
+            }
+          }
+        }
+      }
+    },
+    "confirm": {
+      "ids": [
+        "s3v3va-fo-9300526",
+        "s3v3va-fo-9300530",
+        "s3v3va-fo-9300535",
+        "s3v3va-fo-9300536",
+        "s3v3va-fo-9300541",
+        "s3v3va-fo-9300542",
+        "s3v3va-fo-9300546",
+        "s3v3va-fo-9300547",
+        "s3v3va-ro-9300084",
+        "s3v3va-ro-9300090",
+        "s3v3va-ro-9300094",
+        "s3v3va-ro-9300098",
+        "s3v3va-ro-9300104",
+        "s3v3va-ro-9300105",
+        "s3v3va-ro-9300110",
+        "s3v3va-ro-9300118",
+        "s3v3va-wa-9300350",
+        "s3v3va-wa-9300351",
+        "s3v3va-wa-9300360",
+        "s3v3va-wa-9300364",
+        "s3v3va-wa-9300379",
+        "s3v3va-wa-9300387",
+        "s3v3va-wa-9300394",
+        "s3v3va-wa-9300397"
+      ],
+      "arms": {
+        "control": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/confirm/control/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.6846890420477995,
+            "horizontal_rmse_m": 0.6290380354788563,
+            "vertical_rmse_m": 0.23990044787608863
+          },
+          "per_scene": {
+            "102816627": {
+              "n": 1,
+              "ate_full": 0.45274400027242995,
+              "horizontal_rmse_m": 0.43294941690107647,
+              "vertical_rmse_m": 0.13240820287165023
+            },
+            "108294897_176710602": {
+              "n": 1,
+              "ate_full": 0.2623697405180257,
+              "horizontal_rmse_m": 0.2481404808955702,
+              "vertical_rmse_m": 0.08523017353268346
+            },
+            "Forest": {
+              "n": 5,
+              "ate_full": 0.7976666090914453,
+              "horizontal_rmse_m": 0.736648932991126,
+              "vertical_rmse_m": 0.26938490293002626
+            },
+            "ProcTHOR-Train-118": {
+              "n": 1,
+              "ate_full": 0.28879204818037846,
+              "horizontal_rmse_m": 0.28228733356723174,
+              "vertical_rmse_m": 0.06094840768814625
+            },
+            "ProcTHOR-Train-132": {
+              "n": 1,
+              "ate_full": 0.6212564859114287,
+              "horizontal_rmse_m": 0.6005656531955988,
+              "vertical_rmse_m": 0.15899848266181946
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.599094684161073,
+              "horizontal_rmse_m": 0.5801028077803249,
+              "vertical_rmse_m": 0.14965016871169734
+            },
+            "ProcTHOR-Train-25": {
+              "n": 1,
+              "ate_full": 0.9656972084602412,
+              "horizontal_rmse_m": 0.7703087676271987,
+              "vertical_rmse_m": 0.5824049286746884
+            },
+            "ProcTHOR-Train-72": {
+              "n": 1,
+              "ate_full": 2.3099816261830113,
+              "horizontal_rmse_m": 2.2762937048066574,
+              "vertical_rmse_m": 0.3930675295171182
+            },
+            "ProcTHOR-Train-81": {
+              "n": 1,
+              "ate_full": 0.7796126024946954,
+              "horizontal_rmse_m": 0.67037747685096,
+              "vertical_rmse_m": 0.3979822213359443
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.5220157587123115,
+              "horizontal_rmse_m": 0.4858288276298516,
+              "vertical_rmse_m": 0.17317464661418752
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.8197108884792597,
+              "horizontal_rmse_m": 0.6956000650945301,
+              "vertical_rmse_m": 0.4076438505490876
+            },
+            "warehouse-021": {
+              "n": 1,
+              "ate_full": 0.5068801793730895,
+              "horizontal_rmse_m": 0.49013006023014477,
+              "vertical_rmse_m": 0.12922863575883634
+            },
+            "warehouse-022": {
+              "n": 3,
+              "ate_full": 0.370193229282854,
+              "horizontal_rmse_m": 0.34413232629305385,
+              "vertical_rmse_m": 0.13504578183979957
+            }
+          }
+        },
+        "translation": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/confirm/translation/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.21551756531183627,
+            "horizontal_rmse_m": 0.15641775539601993,
+            "vertical_rmse_m": 0.1221100175174868
+          },
+          "per_scene": {
+            "102816627": {
+              "n": 1,
+              "ate_full": 0.17225082949040754,
+              "horizontal_rmse_m": 0.041344197375444744,
+              "vertical_rmse_m": 0.1672154466654135
+            },
+            "108294897_176710602": {
+              "n": 1,
+              "ate_full": 0.18891422058798252,
+              "horizontal_rmse_m": 0.12148775124079049,
+              "vertical_rmse_m": 0.14466965486521613
+            },
+            "Forest": {
+              "n": 5,
+              "ate_full": 0.17279097753348988,
+              "horizontal_rmse_m": 0.15033682944302948,
+              "vertical_rmse_m": 0.07077094072762707
+            },
+            "ProcTHOR-Train-118": {
+              "n": 1,
+              "ate_full": 0.07567891754612276,
+              "horizontal_rmse_m": 0.049296409290540744,
+              "vertical_rmse_m": 0.057420924687890014
+            },
+            "ProcTHOR-Train-132": {
+              "n": 1,
+              "ate_full": 0.033201718974237036,
+              "horizontal_rmse_m": 0.03036319608773824,
+              "vertical_rmse_m": 0.013432440812516887
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.12774546701197356,
+              "horizontal_rmse_m": 0.06598344015897471,
+              "vertical_rmse_m": 0.1093850536723104
+            },
+            "ProcTHOR-Train-25": {
+              "n": 1,
+              "ate_full": 0.4331433491969938,
+              "horizontal_rmse_m": 0.264995167418613,
+              "vertical_rmse_m": 0.3426232948857538
+            },
+            "ProcTHOR-Train-72": {
+              "n": 1,
+              "ate_full": 0.06909641022085715,
+              "horizontal_rmse_m": 0.06699128653866174,
+              "vertical_rmse_m": 0.016925762414257466
+            },
+            "ProcTHOR-Train-81": {
+              "n": 1,
+              "ate_full": 0.3134205738179868,
+              "horizontal_rmse_m": 0.08133161382329793,
+              "vertical_rmse_m": 0.30268403440765435
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.21075333629543638,
+              "horizontal_rmse_m": 0.19119313180751546,
+              "vertical_rmse_m": 0.05410841861007812
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.23287176721230107,
+              "horizontal_rmse_m": 0.20540055423420375,
+              "vertical_rmse_m": 0.09951560894548388
+            },
+            "warehouse-021": {
+              "n": 1,
+              "ate_full": 0.07823141276174853,
+              "horizontal_rmse_m": 0.06457115057861318,
+              "vertical_rmse_m": 0.04416696113219846
+            },
+            "warehouse-022": {
+              "n": 3,
+              "ate_full": 0.42505171112988743,
+              "horizontal_rmse_m": 0.27833452661466107,
+              "vertical_rmse_m": 0.2877605473205243
+            }
+          }
+        },
+        "translation_tilt": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/confirm/translation_tilt/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.09769984536695214,
+            "horizontal_rmse_m": 0.0898679240617783,
+            "vertical_rmse_m": 0.030691596084361433
+          },
+          "per_scene": {
+            "102816627": {
+              "n": 1,
+              "ate_full": 0.0313980026211626,
+              "horizontal_rmse_m": 0.019872386896807318,
+              "vertical_rmse_m": 0.02430890387537322
+            },
+            "108294897_176710602": {
+              "n": 1,
+              "ate_full": 0.04535252569197849,
+              "horizontal_rmse_m": 0.03157783042601173,
+              "vertical_rmse_m": 0.03255291403588345
+            },
+            "Forest": {
+              "n": 5,
+              "ate_full": 0.11162508980090462,
+              "horizontal_rmse_m": 0.10222357172543997,
+              "vertical_rmse_m": 0.0382976447038056
+            },
+            "ProcTHOR-Train-118": {
+              "n": 1,
+              "ate_full": 0.05456394772523307,
+              "horizontal_rmse_m": 0.03491308079001792,
+              "vertical_rmse_m": 0.04193210203545311
+            },
+            "ProcTHOR-Train-132": {
+              "n": 1,
+              "ate_full": 0.03394592828671515,
+              "horizontal_rmse_m": 0.03160760811040603,
+              "vertical_rmse_m": 0.012380838290915672
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.07421405113868594,
+              "horizontal_rmse_m": 0.046899522578198106,
+              "vertical_rmse_m": 0.05751660776117259
+            },
+            "ProcTHOR-Train-25": {
+              "n": 1,
+              "ate_full": 0.0982174301735426,
+              "horizontal_rmse_m": 0.09610543954587099,
+              "vertical_rmse_m": 0.020258531032373805
+            },
+            "ProcTHOR-Train-72": {
+              "n": 1,
+              "ate_full": 0.065280574276166,
+              "horizontal_rmse_m": 0.06314425795752189,
+              "vertical_rmse_m": 0.016563697196579054
+            },
+            "ProcTHOR-Train-81": {
+              "n": 1,
+              "ate_full": 0.06922496787568493,
+              "horizontal_rmse_m": 0.055185013477436984,
+              "vertical_rmse_m": 0.04179366536790844
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.1216386761832198,
+              "horizontal_rmse_m": 0.11681673671651834,
+              "vertical_rmse_m": 0.031208191960343298
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.19160984267362946,
+              "horizontal_rmse_m": 0.1892066409998623,
+              "vertical_rmse_m": 0.024373555393164673
+            },
+            "warehouse-021": {
+              "n": 1,
+              "ate_full": 0.07630450109909306,
+              "horizontal_rmse_m": 0.06728029313360079,
+              "vertical_rmse_m": 0.035996375426398816
+            },
+            "warehouse-022": {
+              "n": 3,
+              "ate_full": 0.058928226053432904,
+              "horizontal_rmse_m": 0.05474667202464915,
+              "vertical_rmse_m": 0.021284337820907
+            }
+          }
+        },
+        "translation_tilt_rotation": {
+          "completed": 24,
+          "errors": [],
+          "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/runs/confirm/translation_tilt_rotation/scores.json",
+          "summary": {
+            "n": 24,
+            "ate_full": 0.054008675685113194,
+            "horizontal_rmse_m": 0.048479101792289155,
+            "vertical_rmse_m": 0.019106612648637663
+          },
+          "per_scene": {
+            "102816627": {
+              "n": 1,
+              "ate_full": 0.01687922021370078,
+              "horizontal_rmse_m": 0.015355582810577063,
+              "vertical_rmse_m": 0.007008148940349066
+            },
+            "108294897_176710602": {
+              "n": 1,
+              "ate_full": 0.04068498492654991,
+              "horizontal_rmse_m": 0.025643005053070565,
+              "vertical_rmse_m": 0.031586457387965984
+            },
+            "Forest": {
+              "n": 5,
+              "ate_full": 0.0854832691686258,
+              "horizontal_rmse_m": 0.08026108457400952,
+              "vertical_rmse_m": 0.023479177392492372
+            },
+            "ProcTHOR-Train-118": {
+              "n": 1,
+              "ate_full": 0.030172986330661948,
+              "horizontal_rmse_m": 0.025280875684593945,
+              "vertical_rmse_m": 0.01647077498876174
+            },
+            "ProcTHOR-Train-132": {
+              "n": 1,
+              "ate_full": 0.011754980646106156,
+              "horizontal_rmse_m": 0.009166999690109439,
+              "vertical_rmse_m": 0.007358375273921807
+            },
+            "ProcTHOR-Train-136": {
+              "n": 1,
+              "ate_full": 0.043982187003739126,
+              "horizontal_rmse_m": 0.027081950459107478,
+              "vertical_rmse_m": 0.034655457477319886
+            },
+            "ProcTHOR-Train-25": {
+              "n": 1,
+              "ate_full": 0.027045473976800075,
+              "horizontal_rmse_m": 0.024738477176902803,
+              "vertical_rmse_m": 0.01093002331185204
+            },
+            "ProcTHOR-Train-72": {
+              "n": 1,
+              "ate_full": 0.022583907380836887,
+              "horizontal_rmse_m": 0.021723693493825896,
+              "vertical_rmse_m": 0.006173654798620148
+            },
+            "ProcTHOR-Train-81": {
+              "n": 1,
+              "ate_full": 0.04362681744025819,
+              "horizontal_rmse_m": 0.03007568521193275,
+              "vertical_rmse_m": 0.031603043508471554
+            },
+            "Warehouse": {
+              "n": 4,
+              "ate_full": 0.044859971689320856,
+              "horizontal_rmse_m": 0.039212771215875825,
+              "vertical_rmse_m": 0.020842124174300748
+            },
+            "forest-022": {
+              "n": 3,
+              "ate_full": 0.10399135062611403,
+              "horizontal_rmse_m": 0.10236944141028027,
+              "vertical_rmse_m": 0.016271460597227453
+            },
+            "warehouse-021": {
+              "n": 1,
+              "ate_full": 0.03131416749708398,
+              "horizontal_rmse_m": 0.025442447253099246,
+              "vertical_rmse_m": 0.018255381776580086
+            },
+            "warehouse-022": {
+              "n": 3,
+              "ate_full": 0.03644440218274168,
+              "horizontal_rmse_m": 0.03124163140577633,
+              "vertical_rmse_m": 0.014979540217371455
+            }
+          }
+        }
+      }
+    }
+  },
+  "capacity_gate": "OK: occupied=333383860224 reserved=124100000000 cap=600000000000 safety_headroom=20000000000",
+  "builds": {
+    "control": {
+      "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/high_compute_audit/relative_translation_oracle/fixed_schedule/builds/fixed_control/solution.wasm",
+      "sha256": "b7d3017496f30d76c59f3c27621db04c280c92a97543ef79ee07cc3c869554ce"
+    },
+    "translation": {
+      "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/high_compute_audit/relative_translation_oracle/fixed_schedule/builds/fixed_perfect_rt/solution.wasm",
+      "sha256": "947c88e9c9f0b3faa16f040c2bdab6d1ff7a30fd4b3842ad1df877eec9f1727d"
+    },
+    "translation_tilt": {
+      "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/high_compute_audit/relative_translation_oracle/fixed_schedule/builds/fixed_tilt_perfect_rt/solution.wasm",
+      "sha256": "0a1259dc3da0c39b1d70e134ad53f811f505a07f61e19fcb1b732bc9a0cdb43d"
+    },
+    "translation_tilt_rotation": {
+      "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/builds/relative_rotation/solution.wasm",
+      "sha256": "b83dd2e0d163c6b17aa679b4849f13620d172a5499875bdff59a567d1e6b46ce"
+    }
+  },
+  "rotation_build": {
+    "name": "relative_rotation",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 EDGE=1 EDGE_MYTH=10.0 AN_ACE=0 CLONE_EVERY=10 MAX_CLONES=8 OR=1 OR_RT_ON=1 OR_RT=0 OR_NK=0 OR_RT_EV=10 OR_RT_SPAN=10 OR_RT_ABS=0.002 OR_RT_EXACT_AGE=1 OR_GRAV_ON=1 OR_GRAV=0.02 OR_GRAV_EV=10 OR_GRAV_T1=100000 OR_NK=0 OR_ROT_ON=1 OR_ROT_MODE=1 OR_ROT_AGE=10 OR_ROT_EV=10 OR_ROT_T0=10 OR_ROT=0.002 OR_ROT_NK=0",
+    "source_sha256": "bb6124a8de79fc261f14646c14e8ffbf79664f84fcd715746980f1d328502ff4",
+    "wasm_sha256": "b83dd2e0d163c6b17aa679b4849f13620d172a5499875bdff59a567d1e6b46ce",
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/high_accuracy_oracle_bundle/builds/relative_rotation/solution.wasm"
+  },
+  "finished_unix": 1795909728.3823094
+}

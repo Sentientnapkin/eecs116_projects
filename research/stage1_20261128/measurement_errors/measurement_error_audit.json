@@ -1,0 +1,1377 @@
+{
+  "status": "complete",
+  "source": "existing seed6-wide ctx5 cached validation predictions; existing screen/confirm learned-table binaries",
+  "prediction_cache_sha256": "cdacfd35ef0cd99324a19d5c4f94d5b0ea0b42eef3036f5b9705a0ae61022f09",
+  "label_policy": "cached y and existing diagnostic table used only as error labels; neither is an input to inference or this analysis; no GT future compensation",
+  "timing": "pos indexes context window; target b=pos+1 is inserted at raw frame 5*b (0.05s raw cadence), giving 0.25s between predictions; model context spans five 0.25s-separated images (~1s); target timestamp defines nominal error delay; exact wall-clock inference latency is unavailable",
+  "frame_policy": "body errors are prediction minus label; world errors rotate body residual by ground-truth orientation at target frame for diagnostic decomposition only; world z treated as gravity vertical (z-up convention)",
+  "cohorts": {
+    "screen": {
+      "pooled": {
+        "n_predictions": 5664,
+        "mean_body_error_norm_mps": 0.23398365438008187,
+        "body_signed_mean_residual_xyz_mps": [
+          0.00987416297449904,
+          0.0080219482066436,
+          0.007301241412001141
+        ],
+        "body_signed_bias_norm_mps": 0.014668294844096931,
+        "world_signed_mean_residual_xyz_mps": [
+          0.005299518768248497,
+          0.0036906353638813476,
+          0.013718282142858047
+        ],
+        "world_signed_bias_norm_mps": 0.015162353165495376,
+        "mean_per_flight_world_bias_norm_mps": 0.0648157330819514,
+        "world_horizontal_error_rmse_mps": 0.24180260106787083,
+        "world_vertical_signed_bias_rmps": 0.01371828214285807,
+        "world_vertical_error_rmse_mps": 0.14299023297499727,
+        "mean_predicted_sigma_xyz_mps": [
+          0.15637295556246084,
+          0.13655305969126674,
+          0.12471682071231982
+        ],
+        "per_axis_normalized_residual_rms": [
+          1.0505572222099298,
+          1.0493856356037914,
+          1.0314357015816635
+        ],
+        "mean_within_flight_lag1_world_error_correlation": 0.5401339584935113,
+        "flights_with_autocorrelation": 24,
+        "window_overlap_fraction": 0.8,
+        "mean_flight_bias_norm_dispersion_mps": 0.03121731267057659
+      },
+      "per_flight": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.09342635073709878,
+          "body_bias_xyz_mps": [
+            0.014547170218774828,
+            -0.020529426255468594,
+            -0.011210772950770491
+          ],
+          "body_bias_norm_mps": 0.027545579208040984,
+          "world_bias_xyz_mps": [
+            -0.0031732317431422655,
+            0.018502885643970544,
+            -0.007731708478689243
+          ],
+          "world_bias_norm_mps": 0.020302844452169063,
+          "per_axis_normalized_residual_rms": [
+            1.0183496842097002,
+            1.1534535747140997,
+            1.0906096140297485
+          ],
+          "world_error_lag1_correlation": 0.4887539914536205,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300460",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.017372154563228433,
+          "body_bias_xyz_mps": [
+            -0.011365777355129435,
+            0.005932061854055372,
+            0.08663694611040212
+          ],
+          "body_bias_norm_mps": 0.08758042409159386,
+          "world_bias_xyz_mps": [
+            0.008243239796677801,
+            -0.006816895085212441,
+            0.08941473369831775
+          ],
+          "world_bias_norm_mps": 0.09005229404789979,
+          "per_axis_normalized_residual_rms": [
+            0.9974926825003957,
+            0.7307581261659968,
+            1.0546149168244308
+          ],
+          "world_error_lag1_correlation": 0.49630124274926796,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300463",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.050886808797364194,
+          "body_bias_xyz_mps": [
+            0.0409615807614084,
+            0.010821590989322985,
+            -0.007495508103047387
+          ],
+          "body_bias_norm_mps": 0.043024883169352456,
+          "world_bias_xyz_mps": [
+            0.01457282655628838,
+            -0.03213631383342428,
+            -0.00585720416367589
+          ],
+          "world_bias_norm_mps": 0.03576893598158859,
+          "per_axis_normalized_residual_rms": [
+            1.0293763408427574,
+            0.9836359603741099,
+            0.9270879167247129
+          ],
+          "world_error_lag1_correlation": 0.6795841803226489,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300467",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.05820956586618579,
+          "body_bias_xyz_mps": [
+            0.034099966792737024,
+            0.017311936717922406,
+            -0.0063482401734691555
+          ],
+          "body_bias_norm_mps": 0.03876610686529104,
+          "world_bias_xyz_mps": [
+            -0.03950894456962155,
+            -0.0312429504697889,
+            -0.005488191997309448
+          ],
+          "world_bias_norm_mps": 0.05066753306075244,
+          "per_axis_normalized_residual_rms": [
+            1.1229290977371273,
+            1.0876573893553745,
+            0.8513040655033891
+          ],
+          "world_error_lag1_correlation": 0.6043937668246272,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300477",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.0441495929267531,
+          "body_bias_xyz_mps": [
+            0.041457761647337575,
+            0.011565695374698962,
+            -0.13518118454238115
+          ],
+          "body_bias_norm_mps": 0.14186776929447045,
+          "world_bias_xyz_mps": [
+            0.011958870991159894,
+            0.030341300333793134,
+            -0.13593913939833083
+          ],
+          "world_bias_norm_mps": 0.13979649037685982,
+          "per_axis_normalized_residual_rms": [
+            1.0061146205204037,
+            0.7071261140707644,
+            1.4766716622758338
+          ],
+          "world_error_lag1_correlation": 0.6060460084316053,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300497",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.12160582214614682,
+          "body_bias_xyz_mps": [
+            -0.008169824794187383,
+            -0.05298620159343138,
+            -0.014942169189453125
+          ],
+          "body_bias_norm_mps": 0.05565565574632744,
+          "world_bias_xyz_mps": [
+            -0.034278322813492954,
+            0.046858806102199085,
+            -0.018081588981296585
+          ],
+          "world_bias_norm_mps": 0.060808675238966256,
+          "per_axis_normalized_residual_rms": [
+            0.9579739610977579,
+            1.356669883108412,
+            1.0990928559893012
+          ],
+          "world_error_lag1_correlation": 0.5183307827965379,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300514",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.054955569709619734,
+          "body_bias_xyz_mps": [
+            -0.032408552654718946,
+            -0.025913582009784247,
+            0.10948927523726124
+          ],
+          "body_bias_norm_mps": 0.11708855370928556,
+          "world_bias_xyz_mps": [
+            0.01676965894032279,
+            0.03883562234168481,
+            0.11340432276279801
+          ],
+          "world_bias_norm_mps": 0.121037049885271,
+          "per_axis_normalized_residual_rms": [
+            1.0967610073653196,
+            1.0099978386238269,
+            1.1996612076147894
+          ],
+          "world_error_lag1_correlation": 0.602031246715924,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300522",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.016347810403840337,
+          "body_bias_xyz_mps": [
+            0.01180113523693408,
+            0.07299932685949034,
+            -0.042653586904881365
+          ],
+          "body_bias_norm_mps": 0.08536683776895676,
+          "world_bias_xyz_mps": [
+            -0.054820622736083506,
+            -0.03685554602331222,
+            -0.039263917358582125
+          ],
+          "world_bias_norm_mps": 0.07684586622707852,
+          "per_axis_normalized_residual_rms": [
+            1.0731227005192192,
+            1.0010795838845539,
+            0.998341341665696
+          ],
+          "world_error_lag1_correlation": 0.5109213812720543,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.07913295626077148,
+          "body_bias_xyz_mps": [
+            -0.025080248460931293,
+            -0.0084818823862884,
+            -0.05113216375900527
+          ],
+          "body_bias_norm_mps": 0.05758002572380988,
+          "world_bias_xyz_mps": [
+            0.012566937544622925,
+            -0.01038398657331975,
+            -0.03557036504812465
+          ],
+          "world_bias_norm_mps": 0.03912807133072349,
+          "per_axis_normalized_residual_rms": [
+            1.1364469418583065,
+            1.0339637776509083,
+            1.0731010318180108
+          ],
+          "world_error_lag1_correlation": 0.3407761232039771,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300014",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.069520789805585,
+          "body_bias_xyz_mps": [
+            0.018679053096447962,
+            0.03340456041239076,
+            -0.0017311254800376245
+          ],
+          "body_bias_norm_mps": 0.038311466643194715,
+          "world_bias_xyz_mps": [
+            0.03970836336374035,
+            0.02379792397450639,
+            0.009429548399665727
+          ],
+          "world_bias_norm_mps": 0.04724417095838238,
+          "per_axis_normalized_residual_rms": [
+            0.9848229256026733,
+            1.0046378832853216,
+            0.8413749694531243
+          ],
+          "world_error_lag1_correlation": 0.4426659496421358,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300017",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.03237067998908474,
+          "body_bias_xyz_mps": [
+            0.02442744828886905,
+            -0.022713499806695066,
+            0.030411128017861964
+          ],
+          "body_bias_norm_mps": 0.04513801070819246,
+          "world_bias_xyz_mps": [
+            0.0024309542234999698,
+            -0.0004369398036907799,
+            0.03275864228545743
+          ],
+          "world_bias_norm_mps": 0.03285162247462614,
+          "per_axis_normalized_residual_rms": [
+            0.8863675263927214,
+            0.9619984708069107,
+            0.9232368892502332
+          ],
+          "world_error_lag1_correlation": 0.4042556663100304,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300021",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.04704929379650966,
+          "body_bias_xyz_mps": [
+            0.01391832858829175,
+            0.008933734085600255,
+            -0.009285047397775165
+          ],
+          "body_bias_norm_mps": 0.018966907512370238,
+          "world_bias_xyz_mps": [
+            0.013034596507257397,
+            0.004581003249919023,
+            0.01524881847673254
+          ],
+          "world_bias_norm_mps": 0.020576995937675525,
+          "per_axis_normalized_residual_rms": [
+            0.9979736444206732,
+            0.9477383547604574,
+            0.821474964475569
+          ],
+          "world_error_lag1_correlation": 0.4070793202148328,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300032",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.07706933978151999,
+          "body_bias_xyz_mps": [
+            0.018084687701726363,
+            0.05071731644161677,
+            0.024577136767112602
+          ],
+          "body_bias_norm_mps": 0.059189000396842495,
+          "world_bias_xyz_mps": [
+            0.03117160960370209,
+            0.03475712082847104,
+            0.032573024871001575
+          ],
+          "world_bias_norm_mps": 0.0569273979979538,
+          "per_axis_normalized_residual_rms": [
+            0.9030255840112279,
+            1.06213612387424,
+            0.9326287907910426
+          ],
+          "world_error_lag1_correlation": 0.450315471944774,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300047",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.16844211905668185,
+          "body_bias_xyz_mps": [
+            0.011574745178222656,
+            0.004311795962058892,
+            0.008869397438178628
+          ],
+          "body_bias_norm_mps": 0.01520633161796709,
+          "world_bias_xyz_mps": [
+            0.023135069678147074,
+            0.0015936641888004784,
+            0.026346587133684884
+          ],
+          "world_bias_norm_mps": 0.03509863057374511,
+          "per_axis_normalized_residual_rms": [
+            1.1287394425253212,
+            1.0281608279541785,
+            0.8244676383169336
+          ],
+          "world_error_lag1_correlation": 0.5593659890969014,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300060",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.06482803594071453,
+          "body_bias_xyz_mps": [
+            0.0740151243694758,
+            0.0128459632396698,
+            0.0227748304605484
+          ],
+          "body_bias_norm_mps": 0.07849809112004344,
+          "world_bias_xyz_mps": [
+            0.044011624377615244,
+            -0.009681677680991315,
+            0.04428532300871234
+          ],
+          "world_bias_norm_mps": 0.06318186288058376,
+          "per_axis_normalized_residual_rms": [
+            1.015529202369476,
+            0.8086619410145295,
+            0.886260869029016
+          ],
+          "world_error_lag1_correlation": 0.36722777358944547,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300067",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.011121659919134753,
+          "body_bias_xyz_mps": [
+            -0.005406226141978119,
+            -0.035486445588580634,
+            0.04513030941203489
+          ],
+          "body_bias_norm_mps": 0.05766506680162182,
+          "world_bias_xyz_mps": [
+            0.018618922849146714,
+            -0.00784034885523006,
+            0.055004495421894596
+          ],
+          "world_bias_norm_mps": 0.05859718316481952,
+          "per_axis_normalized_residual_rms": [
+            0.923311700690296,
+            0.9863153238738843,
+            0.9821036100167095
+          ],
+          "world_error_lag1_correlation": 0.49836899710824417,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.051324309322890914,
+          "body_bias_xyz_mps": [
+            -0.01887079820794574,
+            -0.06009326546879138,
+            -0.04095237537965936
+          ],
+          "body_bias_norm_mps": 0.07512925281768862,
+          "world_bias_xyz_mps": [
+            0.04179486673610162,
+            0.046995243133222314,
+            -0.03676966957113936
+          ],
+          "world_bias_norm_mps": 0.07285171489409116,
+          "per_axis_normalized_residual_rms": [
+            1.0095115441082463,
+            1.3157719706729776,
+            1.1354966737525696
+          ],
+          "world_error_lag1_correlation": 0.6113728999164199,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300314",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.06973380043618842,
+          "body_bias_xyz_mps": [
+            0.031768899852946654,
+            0.03654608484041893,
+            -0.01652604644581423
+          ],
+          "body_bias_norm_mps": 0.05116629287097963,
+          "world_bias_xyz_mps": [
+            0.025212398361866797,
+            -0.04045052845264622,
+            -0.012643965117430956
+          ],
+          "world_bias_norm_mps": 0.04931308281933523,
+          "per_axis_normalized_residual_rms": [
+            1.0751928455952073,
+            1.1483578668473697,
+            0.920140537469216
+          ],
+          "world_error_lag1_correlation": 0.6398711530894359,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300324",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.05411188361106155,
+          "body_bias_xyz_mps": [
+            -0.048248670868954416,
+            0.07757202649520616,
+            0.03586494518538653
+          ],
+          "body_bias_norm_mps": 0.0981409589740412,
+          "world_bias_xyz_mps": [
+            0.06782577629615984,
+            -0.043805392063724816,
+            0.043979693301748696
+          ],
+          "world_bias_norm_mps": 0.09194270893849735,
+          "per_axis_normalized_residual_rms": [
+            1.131816186273396,
+            1.259087335888815,
+            0.920389513068227
+          ],
+          "world_error_lag1_correlation": 0.6168845416823051,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300329",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.0018633198286542015,
+          "body_bias_xyz_mps": [
+            0.006242590435480667,
+            0.07723460359088445,
+            0.07392306246999968
+          ],
+          "body_bias_norm_mps": 0.10709235776716139,
+          "world_bias_xyz_mps": [
+            -0.07536051889246384,
+            0.010759864513620114,
+            0.0763036763934588
+          ],
+          "world_bias_norm_mps": 0.10778327107325394,
+          "per_axis_normalized_residual_rms": [
+            1.330747747859275,
+            1.2188459996504077,
+            1.2588006536570484
+          ],
+          "world_error_lag1_correlation": 0.721391278886257,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300337",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.005980470861704956,
+          "body_bias_xyz_mps": [
+            0.013838598283670716,
+            -0.035811529321185614,
+            -0.0769380043118687
+          ],
+          "body_bias_norm_mps": 0.08598505069064086,
+          "world_bias_xyz_mps": [
+            0.02449212546090706,
+            0.026680653863187083,
+            -0.0750234286486775
+          ],
+          "world_bias_norm_mps": 0.0833080809187393,
+          "per_axis_normalized_residual_rms": [
+            1.1511836153896373,
+            1.028314601574335,
+            1.1485658440209987
+          ],
+          "world_error_lag1_correlation": 0.6654862057089104,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300338",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.03728770741590155,
+          "body_bias_xyz_mps": [
+            0.05088844945875265,
+            0.003312385688393803,
+            0.03939741950924114
+          ],
+          "body_bias_norm_mps": 0.06444193395027677,
+          "world_bias_xyz_mps": [
+            -0.03724847015845852,
+            0.049152251406443345,
+            0.04274323934734055
+          ],
+          "world_bias_norm_mps": 0.07503583715380158,
+          "per_axis_normalized_residual_rms": [
+            1.1380290829211264,
+            1.1401135701522436,
+            1.1254692028600948
+          ],
+          "world_error_lag1_correlation": 0.6821101279210531,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300342",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.005894540003451796,
+          "body_bias_xyz_mps": [
+            0.014880358162572828,
+            0.018490706459950594,
+            0.03343150171182924
+          ],
+          "body_bias_norm_mps": 0.040999958428546576,
+          "world_bias_xyz_mps": [
+            -0.000698656445774666,
+            -0.0007765175081921137,
+            0.035504346833804955
+          ],
+          "world_bias_norm_mps": 0.03551970923818025,
+          "per_axis_normalized_residual_rms": [
+            0.8410511274107312,
+            0.8402359090913336,
+            0.873993582978988
+          ],
+          "world_error_lag1_correlation": 0.45004652248061006,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300347",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.08090896131706828,
+          "body_bias_xyz_mps": [
+            -0.03465588820182671,
+            0.01254280037799124,
+            0.079120066206334
+          ],
+          "body_bias_norm_mps": 0.08728308716397652,
+          "world_bias_xyz_mps": [
+            -0.023270623490215223,
+            -0.023853994497132335,
+            0.0846114982572325
+          ],
+          "world_bias_norm_mps": 0.09093756434183971,
+          "per_axis_normalized_residual_rms": [
+            1.131357741104164,
+            1.073790485630925,
+            1.1039522038824536
+          ],
+          "world_error_lag1_correlation": 0.5996343824826537,
+          "actual_window_gap_positions": [
+            1
+          ]
+        }
+      ],
+      "calibration_comparison": {
+        "pooled_per_axis_normalized_rms": [
+          1.0505572222099298,
+          1.0493856356037914,
+          1.0314357015816635
+        ],
+        "median_per_flight_per_axis_normalized_rms": [
+          1.023863012526229,
+          1.0282377147642567,
+          0.9902224758412028
+        ],
+        "note": "RMS 1 is nominal variance calibration if lv is log variance and residual samples are independent; overlap correlation makes uncertainty of pooled averages larger."
+      }
+    },
+    "confirm": {
+      "pooled": {
+        "n_predictions": 5664,
+        "mean_body_error_norm_mps": 0.22963670768384797,
+        "body_signed_mean_residual_xyz_mps": [
+          -0.007285009354016202,
+          0.0036242094922200436,
+          0.0006062423252621613
+        ],
+        "body_signed_bias_norm_mps": 0.008159276039486634,
+        "world_signed_mean_residual_xyz_mps": [
+          0.0006153933837035255,
+          -0.0075617395522889035,
+          0.006069589336454893
+        ],
+        "world_signed_bias_norm_mps": 0.009715890529774581,
+        "mean_per_flight_world_bias_norm_mps": 0.05607898985427077,
+        "world_horizontal_error_rmse_mps": 0.24020405653219998,
+        "world_vertical_signed_bias_rmps": 0.00606958933645489,
+        "world_vertical_error_rmse_mps": 0.1322353708724062,
+        "mean_predicted_sigma_xyz_mps": [
+          0.1608192096644215,
+          0.13677989143646535,
+          0.1277431769516531
+        ],
+        "per_axis_normalized_residual_rms": [
+          1.0378068735954895,
+          1.012884097147693,
+          1.0037170494066212
+        ],
+        "mean_within_flight_lag1_world_error_correlation": 0.5496334598734655,
+        "flights_with_autocorrelation": 24,
+        "window_overlap_fraction": 0.8,
+        "mean_flight_bias_norm_dispersion_mps": 0.022863252370348995
+      },
+      "per_flight": [
+        {
+          "episode": "s3v3va-fo-9300526",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.07040344253573967,
+          "body_bias_xyz_mps": [
+            0.0001371997897907839,
+            0.06575283155602923,
+            -0.08175108266078819
+          ],
+          "body_bias_norm_mps": 0.10491278853232763,
+          "world_bias_xyz_mps": [
+            0.0016795043885812083,
+            -0.021704242283026157,
+            -0.07085970999490686
+          ],
+          "world_bias_norm_mps": 0.07412822248397614,
+          "per_axis_normalized_residual_rms": [
+            1.0281874349083742,
+            1.1365055209438901,
+            1.0058070659006377
+          ],
+          "world_error_lag1_correlation": 0.6047377752442855,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300530",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.01894534472714203,
+          "body_bias_xyz_mps": [
+            -0.026102987891536648,
+            -0.03743647973416215,
+            0.04438268128087965
+          ],
+          "body_bias_norm_mps": 0.06366065024355459,
+          "world_bias_xyz_mps": [
+            -0.017292637228097662,
+            0.04107111234049638,
+            0.04593801735700058
+          ],
+          "world_bias_norm_mps": 0.06400135162541765,
+          "per_axis_normalized_residual_rms": [
+            0.9145260888741458,
+            0.9125366169854887,
+            1.0690867618801374
+          ],
+          "world_error_lag1_correlation": 0.6734442269070956,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300535",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.018804709682015554,
+          "body_bias_xyz_mps": [
+            -0.026085149433653233,
+            -0.010631270832934622,
+            0.045560067993099404
+          ],
+          "body_bias_norm_mps": 0.053564715401419494,
+          "world_bias_xyz_mps": [
+            -0.02629269253727085,
+            -0.006732971096669287,
+            0.048770422203782214
+          ],
+          "world_bias_norm_mps": 0.05581391101314452,
+          "per_axis_normalized_residual_rms": [
+            1.022585791767803,
+            0.6318483742833173,
+            0.8049810659413354
+          ],
+          "world_error_lag1_correlation": 0.5575154952999453,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300536",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.008658730493828495,
+          "body_bias_xyz_mps": [
+            -0.012892391722081072,
+            0.045463382187536205,
+            -0.06271804389307055
+          ],
+          "body_bias_norm_mps": 0.07852824914652493,
+          "world_bias_xyz_mps": [
+            0.02550274557101307,
+            -0.016088563296237063,
+            -0.06139782509610141
+          ],
+          "world_bias_norm_mps": 0.06840266681298554,
+          "per_axis_normalized_residual_rms": [
+            0.9984715746745687,
+            1.1972435614049353,
+            1.0204541705836492
+          ],
+          "world_error_lag1_correlation": 0.6371908342097996,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300541",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.00521213249991504,
+          "body_bias_xyz_mps": [
+            0.012674097287452828,
+            -0.013980655346886587,
+            -0.06610518794948772
+          ],
+          "body_bias_norm_mps": 0.06874581688959223,
+          "world_bias_xyz_mps": [
+            0.018970219027897087,
+            -0.01934357492865044,
+            -0.062246455476977276
+          ],
+          "world_bias_norm_mps": 0.06788714399968537,
+          "per_axis_normalized_residual_rms": [
+            1.0401717409790607,
+            1.1173659284528483,
+            0.9097223957804924
+          ],
+          "world_error_lag1_correlation": 0.5042668622771501,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300542",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.012756357138936433,
+          "body_bias_xyz_mps": [
+            -0.007788769269393662,
+            -0.03109354892019498,
+            -0.011597063581822283
+          ],
+          "body_bias_norm_mps": 0.0340876164450558,
+          "world_bias_xyz_mps": [
+            -0.013265321475440389,
+            -0.028634218784688716,
+            -0.006575716437968702
+          ],
+          "world_bias_norm_mps": 0.03223549729612949,
+          "per_axis_normalized_residual_rms": [
+            0.9932916997712361,
+            1.1794639637504045,
+            1.0605364098269476
+          ],
+          "world_error_lag1_correlation": 0.6471352908799376,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300546",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.10558706455017076,
+          "body_bias_xyz_mps": [
+            0.0076198873378462715,
+            -0.040958847029734465,
+            -0.006428031598107289
+          ],
+          "body_bias_norm_mps": 0.04215458958729077,
+          "world_bias_xyz_mps": [
+            -0.02780616976221918,
+            0.0038382093093220116,
+            -0.004852524608286042
+          ],
+          "world_bias_norm_mps": 0.028486170725837125,
+          "per_axis_normalized_residual_rms": [
+            1.1524327067972917,
+            1.1576274767142845,
+            1.0066894932680854
+          ],
+          "world_error_lag1_correlation": 0.5712144054232888,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-fo-9300547",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.025900353814831387,
+          "body_bias_xyz_mps": [
+            -0.01723811484999576,
+            -0.04348035586082329,
+            0.08390203370886334
+          ],
+          "body_bias_norm_mps": 0.0960585509460179,
+          "world_bias_xyz_mps": [
+            0.03368748880370853,
+            -0.023064014375787763,
+            0.08831993324146944
+          ],
+          "world_bias_norm_mps": 0.09729956972568866,
+          "per_axis_normalized_residual_rms": [
+            1.1132006558305483,
+            1.1311120267371777,
+            1.0264576890704233
+          ],
+          "world_error_lag1_correlation": 0.5268884821036229,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300084",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.0110481191047693,
+          "body_bias_xyz_mps": [
+            0.005090098764936803,
+            -0.02178449448892626,
+            0.006485506639642231
+          ],
+          "body_bias_norm_mps": 0.023292382916904684,
+          "world_bias_xyz_mps": [
+            0.019168255001921073,
+            -0.02532982552757046,
+            0.02486904541067087
+          ],
+          "world_bias_norm_mps": 0.04034217992020067,
+          "per_axis_normalized_residual_rms": [
+            1.0418793337939187,
+            1.0828297209904847,
+            0.8431908762767586
+          ],
+          "world_error_lag1_correlation": 0.47376212620112124,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300090",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.14127314935303728,
+          "body_bias_xyz_mps": [
+            -0.14568976628578315,
+            0.005956481573945385,
+            0.01600115026457835
+          ],
+          "body_bias_norm_mps": 0.1466868245035541,
+          "world_bias_xyz_mps": [
+            0.010578371274243754,
+            -0.011688741152222166,
+            0.01158234299227607
+          ],
+          "world_bias_norm_mps": 0.019562190003425586,
+          "per_axis_normalized_residual_rms": [
+            1.1187759194124918,
+            0.9170309177278161,
+            0.8389168957048155
+          ],
+          "world_error_lag1_correlation": 0.6897172668261832,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300094",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.009962351996327666,
+          "body_bias_xyz_mps": [
+            0.020504695126565838,
+            -0.05320503752110368,
+            0.043050281072067
+          ],
+          "body_bias_norm_mps": 0.07144610024514587,
+          "world_bias_xyz_mps": [
+            0.035435298107622526,
+            0.04555361102171745,
+            0.05434257689702212
+          ],
+          "world_bias_norm_mps": 0.07927110124694103,
+          "per_axis_normalized_residual_rms": [
+            0.9553753334671193,
+            1.1059964454927607,
+            0.8040266078230448
+          ],
+          "world_error_lag1_correlation": 0.42117038954575653,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300098",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.04008375170627522,
+          "body_bias_xyz_mps": [
+            0.01918054637262377,
+            -0.011361293873544467,
+            0.006226788132877673
+          ],
+          "body_bias_norm_mps": 0.023146171348306314,
+          "world_bias_xyz_mps": [
+            0.024019008260350576,
+            0.0097900166949,
+            0.02088393859624708
+          ],
+          "world_bias_norm_mps": 0.03330009123094152,
+          "per_axis_normalized_residual_rms": [
+            1.0170432966362364,
+            0.956620216807972,
+            0.9162940071375693
+          ],
+          "world_error_lag1_correlation": 0.4311151481472025,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300104",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.0336114742906095,
+          "body_bias_xyz_mps": [
+            -0.012463808059692383,
+            0.04234542811321,
+            0.014586660821559065
+          ],
+          "body_bias_norm_mps": 0.046489272605226846,
+          "world_bias_xyz_mps": [
+            0.022035524935438273,
+            0.020024151428450293,
+            0.021842804214520756
+          ],
+          "world_bias_norm_mps": 0.0369274842842525,
+          "per_axis_normalized_residual_rms": [
+            1.0093621755939919,
+            1.1243215322400628,
+            0.9888760037635168
+          ],
+          "world_error_lag1_correlation": 0.5099463090391,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300105",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.029074103725080062,
+          "body_bias_xyz_mps": [
+            0.001747478873042737,
+            0.024413760435783256,
+            -0.06671562184721737
+          ],
+          "body_bias_norm_mps": 0.07106377121634098,
+          "world_bias_xyz_mps": [
+            -0.0016178791183376335,
+            -0.02893755600727856,
+            -0.0576292142374673
+          ],
+          "world_bias_norm_mps": 0.0645067904498731,
+          "per_axis_normalized_residual_rms": [
+            1.1685730724623884,
+            1.1745702482455733,
+            1.173323135988664
+          ],
+          "world_error_lag1_correlation": 0.5619018530599611,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300110",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.01846725715435171,
+          "body_bias_xyz_mps": [
+            0.003840994026701329,
+            0.026989758014678955,
+            -0.032918252177157645
+          ],
+          "body_bias_norm_mps": 0.042741216632227796,
+          "world_bias_xyz_mps": [
+            0.005608937257429467,
+            -0.021518887654321976,
+            -0.021390148362680078
+          ],
+          "world_bias_norm_mps": 0.030855488166849285,
+          "per_axis_normalized_residual_rms": [
+            0.9779848831345399,
+            1.102425533241739,
+            0.982736570046321
+          ],
+          "world_error_lag1_correlation": 0.35817822151177087,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-ro-9300118",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.020549055628628257,
+          "body_bias_xyz_mps": [
+            -0.03569386369090969,
+            -0.014157642752437269,
+            0.039924120498915854
+          ],
+          "body_bias_norm_mps": 0.05539337641905243,
+          "world_bias_xyz_mps": [
+            0.012436019626971792,
+            0.023639825604273773,
+            0.0515624858184426
+          ],
+          "world_bias_norm_mps": 0.05807052507546319,
+          "per_axis_normalized_residual_rms": [
+            1.0832579543387384,
+            0.993387150898689,
+            1.0712819153495354
+          ],
+          "world_error_lag1_correlation": 0.33840346285317074,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300350",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.04404512650944591,
+          "body_bias_xyz_mps": [
+            0.04573975175114001,
+            -0.014187325865535413,
+            0.027951745663659048
+          ],
+          "body_bias_norm_mps": 0.05545002426615058,
+          "world_bias_xyz_mps": [
+            0.009889364768133718,
+            0.004154238235704961,
+            0.029095804911332776
+          ],
+          "world_bias_norm_mps": 0.031010048279139037,
+          "per_axis_normalized_residual_rms": [
+            1.0575645821992894,
+            0.7756401064387144,
+            0.9539257587706155
+          ],
+          "world_error_lag1_correlation": 0.5443231788764052,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300351",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.015608285719058167,
+          "body_bias_xyz_mps": [
+            0.01779250775353383,
+            0.016859583177808987,
+            -0.0959984932915639
+          ],
+          "body_bias_norm_mps": 0.09907840123528165,
+          "world_bias_xyz_mps": [
+            0.010078288971090171,
+            -0.007323878598778167,
+            -0.09269318258270691
+          ],
+          "world_bias_norm_mps": 0.09352666573563648,
+          "per_axis_normalized_residual_rms": [
+            1.0284132203725915,
+            0.986267728857027,
+            1.4166869917626204
+          ],
+          "world_error_lag1_correlation": 0.6010333958245789,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300360",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.05313231637836377,
+          "body_bias_xyz_mps": [
+            0.022207078287156963,
+            0.026348522659075464,
+            0.02356428008968547
+          ],
+          "body_bias_norm_mps": 0.04174535026218942,
+          "world_bias_xyz_mps": [
+            -0.02394304832415041,
+            -0.024806738229733314,
+            0.02514198732889063
+          ],
+          "world_bias_norm_mps": 0.04267040369503447,
+          "per_axis_normalized_residual_rms": [
+            0.9332695169846955,
+            0.8499477214602205,
+            0.9235445278513499
+          ],
+          "world_error_lag1_correlation": 0.574007849573998,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300364",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.011594350215302838,
+          "body_bias_xyz_mps": [
+            -0.002406556727522511,
+            -0.03546305834236792,
+            -0.018479331065032443
+          ],
+          "body_bias_norm_mps": 0.04006127430434593,
+          "world_bias_xyz_mps": [
+            -0.003229017668060573,
+            -0.031240210369423933,
+            -0.01797837261775695
+          ],
+          "world_bias_norm_mps": 0.03618838461453375,
+          "per_axis_normalized_residual_rms": [
+            1.1409094093201038,
+            0.9663168772543989,
+            0.8845463397059015
+          ],
+          "world_error_lag1_correlation": 0.666029357003431,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300379",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.0018351730818894508,
+          "body_bias_xyz_mps": [
+            -0.007557513350147312,
+            0.07367410498150324,
+            -0.0551202216390836
+          ],
+          "body_bias_norm_mps": 0.09232133332228752,
+          "world_bias_xyz_mps": [
+            -0.01662457988621087,
+            -0.0715490502748153,
+            -0.05216605361364801
+          ],
+          "world_bias_norm_mps": 0.09009406418429047,
+          "per_axis_normalized_residual_rms": [
+            0.9959138006717696,
+            1.099979358632556,
+            1.1766766152833115
+          ],
+          "world_error_lag1_correlation": 0.6295557060042863,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300387",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.031689971301123596,
+          "body_bias_xyz_mps": [
+            -0.027049695031117586,
+            0.044208134129896,
+            0.07287480871556169
+          ],
+          "body_bias_norm_mps": 0.08942473298731761,
+          "world_bias_xyz_mps": [
+            -0.03887361112128813,
+            0.006713536745846902,
+            0.0749694854680032
+          ],
+          "world_bias_norm_mps": 0.08471512833363422,
+          "per_axis_normalized_residual_rms": [
+            1.1252581598954827,
+            0.879898465794688,
+            1.0992606243799214
+          ],
+          "world_error_lag1_correlation": 0.643482376583112,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300394",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": 0.00706883643939147,
+          "body_bias_xyz_mps": [
+            0.01925015146449461,
+            0.011480674905292058,
+            0.0453441653211238
+          ],
+          "body_bias_norm_mps": 0.05058129650727028,
+          "world_bias_xyz_mps": [
+            -0.020526600223479106,
+            -0.02303280497729915,
+            0.04762846679474381
+          ],
+          "world_bias_norm_mps": 0.056747883406122225,
+          "per_axis_normalized_residual_rms": [
+            0.8695013191207087,
+            0.6771363522133161,
+            0.905218231172289
+          ],
+          "world_error_lag1_correlation": 0.5251206240034217,
+          "actual_window_gap_positions": [
+            1
+          ]
+        },
+        {
+          "episode": "s3v3va-wa-9300397",
+          "prediction_count": 236,
+          "mean_signed_speed_error_mps": -0.025019467786718902,
+          "body_bias_xyz_mps": [
+            -0.029656095019841597,
+            0.03122837664717335,
+            0.042526855307110284
+          ],
+          "body_bias_norm_mps": 0.06052461401905418,
+          "world_bias_xyz_mps": [
+            -0.0248480274409623,
+            0.024728826920857466,
+            0.04851203586901444
+          ],
+          "world_bias_norm_mps": 0.0598527941932963,
+          "per_axis_normalized_residual_rms": [
+            1.0562118267734109,
+            0.8575368727289683,
+            0.990950585605844
+          ],
+          "world_error_lag1_correlation": 0.5010623995645463,
+          "actual_window_gap_positions": [
+            1
+          ]
+        }
+      ],
+      "calibration_comparison": {
+        "pooled_per_axis_normalized_rms": [
+          1.0378068735954895,
+          1.012884097147693,
+          1.0037170494066212
+        ],
+        "median_per_flight_per_axis_normalized_rms": [
+          1.028300327640483,
+          1.038108435944587,
+          0.9899132946846805
+        ],
+        "note": "RMS 1 is nominal variance calibration if lv is log variance and residual samples are independent; overlap correlation makes uncertainty of pooled averages larger."
+      }
+    }
+  },
+  "model_comparison": {
+    "A2_L2": "not available in inspected cached predictions",
+    "A2_kd": "not available in inspected cached predictions",
+    "claim": "not compared; no inference or new data run"
+  },
+  "correlation_and_frequency": {
+    "adjacent_prediction_gap_seconds": 0.25,
+    "five_image_context_span_seconds_approx": 1.0,
+    "overlap_fraction_for_adjacent_windows": 0.8,
+    "interpretation": "Adjacent windows share 4 of 5 images. Reported lag-one correlation is empirical world-frame error correlation, not an independence assumption. For an average of repeated errors, estimated variance inflation is 1+2*sum(rho_k) over available positive lags; this audit reports lag one only and does not assert an effective sample size or tune a confidence multiplier from three flights.",
+    "three_flight_warning": "No calibration or efficacy claim is based on a three-flight pilot."
+  },
+  "accuracy_delay_causal_analysis": {
+    "observed": "Errors are indexed against the target frame b=pos+1; fixed image context and 0.25s output cadence are known. No cached outputs at multiple artificial delays or wall-clock latency measurements were available.",
+    "causal_limit": "Cannot estimate accuracy change caused by delay from one target alignment. Future-label compensation would be leakage and was not used.",
+    "theoretical_distinction": "A model bias persists in body/world residual means as a function of target motion or context. Process-noise growth with delay instead reflects uncertainty in propagating the state between measurement timestamp and use time; delayed-measurement replay with timestamp-correct propagation would be needed to separate them."
+  }
+}

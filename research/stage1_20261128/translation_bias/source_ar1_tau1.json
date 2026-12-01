@@ -1,0 +1,16 @@
+{
+  "arm": "ar1_tau1",
+  "input_source_sha256": "8e946e63bf7c9e008bf3e3e68d43978bbada3041c24c3f02d067074e43df8537",
+  "measurement": "screened current-hook body-relative translation, R_clone.T @ (p_current-p_clone)",
+  "event_schedule": "existing OR_RT_EV=10 and OR_RT_SPAN=10; original current baseline scheduler",
+  "fixed_metric_scale": 0.0,
+  "noise_mode": "zero-mean 5% relative per-axis AR(1)",
+  "noise_sd_actual": "0.05*true_displacement_norm + 0.002 m",
+  "filter_assumed_covariance": "diagonal independent axes and events, sd=0.05*true_displacement_norm+0.002 m in every arm",
+  "ar_tau_seconds": 1.0,
+  "ar_process": "unit stationary Gaussian AR(1), rho=exp(-delta_t_seconds/tau), multiplied by current event sd; axis-specific history",
+  "timebase": "GT event timestamps in seconds, raw frame period 0.05 s; no frame-count tau",
+  "deterministic_model_input": true,
+  "training_or_model_input_noise": false,
+  "source_sha256": "046cd777c8484ca94d1f3832b5167ac53dbab2cd980cb38d2fefc44a14a1ddfb"
+}

@@ -1,0 +1,81 @@
+{
+ "guest": {
+  "name": "pilot_A160ft_period10",
+  "wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/large_velocity/builds/a160ft_p10/solution.wasm",
+  "sha256": "27555776e74ba96ac750e0771a67fca8e28f6fa18022da52d6102ed65a955d2b",
+  "archives": [
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/large_velocity/pools/pilot_A160ft_period10/s3v3va-fo-9300457.zip",
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/large_velocity/pools/pilot_A160ft_period10/s3v3va-ro-9300005.zip",
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/large_velocity/pools/pilot_A160ft_period10/s3v3va-wa-9300305.zip"
+  ],
+  "evaluator_src": "/dev/shm/sebastian-vio/viobench",
+  "shared_cache": "/dev/shm/sebastian-vio/guard-cache/27555776e74ba96ac750e0771a67fca8e28f6fa18022da52d6102ed65a955d2b",
+  "compile_lock": "/dev/shm/sebastian-vio/guard-cache/27555776e74ba96ac750e0771a67fca8e28f6fa18022da52d6102ed65a955d2b/compile.lock",
+  "video": false
+ },
+ "rows": [
+  {
+   "episode": "s3v3va-fo-9300457",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 12214592,
+   "median_fuel_per_frame": 1995315.0,
+   "p95_fuel_per_frame": 10553918.05,
+   "scene": "forest-021",
+   "duration_s": 59.949999999999996,
+   "ate_30s": 0.29163050356880854,
+   "filled_30s": 0,
+   "ate_60s": 0.31696153712332575,
+   "filled_60s": 0,
+   "ate_full": 0.31696153712332575,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.3169615367448694
+  },
+  {
+   "episode": "s3v3va-ro-9300005",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 12001793,
+   "median_fuel_per_frame": 2294410.5,
+   "p95_fuel_per_frame": 10945155.049999997,
+   "scene": "ProcTHOR-Train-49",
+   "duration_s": 59.949999999999996,
+   "ate_30s": 0.20107376037714803,
+   "filled_30s": 0,
+   "ate_60s": 0.21414106981433537,
+   "filled_60s": 0,
+   "ate_full": 0.21414106981433537,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.21414106981206152
+  },
+  {
+   "episode": "s3v3va-wa-9300305",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 12020401,
+   "median_fuel_per_frame": 2769539.0,
+   "p95_fuel_per_frame": 11491597.5,
+   "scene": "warehouse-021",
+   "duration_s": 59.949999999999996,
+   "ate_30s": 0.36055267475778924,
+   "filled_30s": 0,
+   "ate_60s": 0.6129101734084063,
+   "filled_60s": 0,
+   "ate_full": 0.6129101734084063,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.6129101734294553
+  }
+ ]
+}

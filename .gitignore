@@ -28,3 +28,31 @@ research/results/single_model/
 *.so
 # Per-frame evaluator dumps; root JSON summaries are retained.
 /gen3/evals/*/
+# Research snapshots: source/reports only; new model binaries stay local or on HF.
+/gen3/**/*.pt
+/gen3/**/*.pth
+/gen3/**/*.wasm
+/research/round4_20261127/**/builds/
+/research/round4_20261127/**/evals/
+/research/round4_20261127/**/pools/
+
+# 2026-12-01: research build outputs and bulk data (keep sources, reports, summaries, best/ candidates)
+**/builds/
+**/build/
+*.obj
+*.part
+*.sqlite
+*.tar.gz
+*.tum
+**/cache/
+**/.dependencies/
+research/snace_residual_motion/dataset/post_a2_staging/
+**/logs/
+*.log
+*.pt
+research/**/res/
+research/**/runs/
+research/**/data/
+research/**/out/
+research/**/venv/
+research/**/pools/

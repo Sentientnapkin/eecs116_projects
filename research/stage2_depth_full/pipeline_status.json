@@ -1,0 +1,152 @@
+{
+  "child_pid": null,
+  "completed_utc": "2026-11-29T21:21:28.210667+00:00",
+  "config_sha256": "50ba62d808eac2f519c8c6dd9cdc785e262442495c77cede5cb040a520cbc339",
+  "expected_records": 10431,
+  "final_stage": "full",
+  "gpu5_probe": {
+    "index": 5,
+    "ready": true,
+    "total_mib": 81559,
+    "used_mib": 0,
+    "utilization_percent": 0
+  },
+  "gpu_lock_owned": false,
+  "phase": "complete",
+  "phase_attempt": 1,
+  "phases": {
+    "data_bootstrap": {
+      "completed_utc": "2026-11-28T18:40:16.386319+00:00",
+      "status": "complete"
+    },
+    "data_bootstrap_gate": {
+      "completed_utc": "2026-11-28T18:40:16.420946+00:00",
+      "manifest": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/dataset_manifest_bootstrap.json",
+      "manifest_sha256": "6ddb411213b96407d468a22ecb2809d627945e7d7da4360597c7e86fa11602f2",
+      "stage": "bootstrap",
+      "status": "passed",
+      "test745_opened": false,
+      "train_count": 32,
+      "val_count": 8
+    },
+    "data_expanded": {
+      "completed_utc": "2026-11-28T19:34:41.869173+00:00",
+      "status": "complete"
+    },
+    "data_expanded_gate": {
+      "completed_utc": "2026-11-28T19:34:42.197486+00:00",
+      "manifest": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/dataset_manifest_expanded.json",
+      "manifest_sha256": "fd9fa50eebb55509477c4e5e6a8fbe7174f7420872a0a569ff021d24baf377ca",
+      "stage": "expanded",
+      "status": "passed",
+      "test745_opened": false,
+      "train_count": 512,
+      "val_count": 8
+    },
+    "data_full": {
+      "completed_utc": "2026-11-29T12:20:25.867731+00:00",
+      "status": "complete"
+    },
+    "data_full_gate": {
+      "completed_utc": "2026-11-29T12:20:31.300108+00:00",
+      "manifest": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/dataset_manifest_full.json",
+      "manifest_sha256": "264cc263be5d72eefa571ef1cbb409b249fda59519ca27d5dfb12a4358ffca0c",
+      "stage": "full",
+      "status": "passed",
+      "test745_opened": false,
+      "train_count": 9682,
+      "val_count": 8
+    },
+    "dependencies": {
+      "completed_utc": "2026-11-28T18:37:46.364203+00:00",
+      "status": "complete"
+    },
+    "geometry_smoke": {
+      "checks": {
+        "depth_quantization_error": true,
+        "depth_shape_20": true,
+        "focal_error": true,
+        "image_shape_20": true,
+        "test745_not_opened": true,
+        "valid_fraction": true
+      },
+      "completed_utc": "2026-11-28T18:37:46.368800+00:00",
+      "evidence": {
+        "asset_key": "edc4844529111a92755b95b3d845d61bb1faa04c",
+        "max_float16_abs_error_m": 0.030975341796875,
+        "renderer_focal_check_px": 41.89699935913086,
+        "valid_fraction": 0.9247965494791667
+      },
+      "flight_id": "s3v3tr-fo-9308700",
+      "source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/status.json",
+      "status": "passed"
+    },
+    "train_bootstrap": {
+      "completed_utc": "2026-11-28T18:42:46.656744+00:00",
+      "status": "complete"
+    },
+    "train_bootstrap_gate": {
+      "best_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/bootstrap/checkpoint_best.pt",
+      "best_checkpoint_sha256": "63adb2b2eb79a538687d597a3a6f1d61f8351a260dfe864cbaaacd9dd378fd27",
+      "completed_utc": "2026-11-28T18:42:46.700339+00:00",
+      "epochs_completed": 200,
+      "last_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/bootstrap/checkpoint_last.pt",
+      "last_checkpoint_sha256": "eb87973fc99d6ded50925303cb058fae2f240984f605553890402db3f814d804",
+      "stage": "bootstrap",
+      "status": "passed",
+      "training_status": "complete"
+    },
+    "train_expanded": {
+      "completed_utc": "2026-11-28T20:02:02.472765+00:00",
+      "status": "complete"
+    },
+    "train_expanded_gate": {
+      "best_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/expanded/checkpoint_best.pt",
+      "best_checkpoint_sha256": "42bff6997a2ae3cc4320b699e8f42b782f80661c43b0ac6fa17a68b47565259f",
+      "completed_utc": "2026-11-28T20:02:02.539071+00:00",
+      "epochs_completed": 200,
+      "last_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/expanded/checkpoint_last.pt",
+      "last_checkpoint_sha256": "f47db4b70e88ef0af56b157bc2a59165bb025d913a0a1421bff1ec2eed2a32cc",
+      "stage": "expanded",
+      "status": "passed",
+      "training_status": "complete"
+    },
+    "train_full": {
+      "completed_utc": "2026-11-29T21:21:27.800067+00:00",
+      "status": "complete"
+    },
+    "train_full_gate": {
+      "best_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/full/checkpoint_best.pt",
+      "best_checkpoint_sha256": "5ba1d551cbabf7a8fa38eaeab8520cce28e36aa68f8762ae48ee1ccb34a845fc",
+      "completed_utc": "2026-11-29T21:21:28.011186+00:00",
+      "epochs_completed": 200,
+      "last_checkpoint": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/artifacts/full/checkpoint_last.pt",
+      "last_checkpoint_sha256": "dd394440099e62e764e2ac913bcebfbd11aa53076cfd01e68fb81209fa74eec4",
+      "stage": "full",
+      "status": "passed",
+      "training_status": "complete"
+    },
+    "training_smoke_cpu": {
+      "completed_utc": "2026-11-28T18:40:26.434422+00:00",
+      "status": "complete"
+    },
+    "wait_translation_data_ready": {
+      "completed_utc": "2026-11-29T12:17:30.752167+00:00",
+      "status": "complete",
+      "translation_manifest_sha256": "4f82b7e482cd8c6d43c3406b05acf878344c038260000c581fc1e887f8f70646",
+      "translation_receipt_records": 10431,
+      "translation_split_counts": {
+        "train": 9682,
+        "val": 749
+      }
+    }
+  },
+  "pid": 2849632,
+  "reservation_policy": "40 GB retained while data/checkpoints persist; release only after inventory accounts for outputs",
+  "started_utc": "2026-11-28T18:37:41.317480+00:00",
+  "status": "complete",
+  "translation_data_status": "data_ready",
+  "translation_records": 10431,
+  "translation_status": "building",
+  "updated_utc": "2026-11-29T21:21:28.210683+00:00"
+}

@@ -1,0 +1,268 @@
+{
+  "status": "blocked_missing_ground_truth_trajectory_and_timestamps",
+  "split_identity": "existing net/cache/train vs net/cache/val; flight IDs checked exactly",
+  "train_val_id_overlap": [],
+  "protected_test745_accessed": false,
+  "velocity_times_dt_labels_used": false,
+  "finite_horizons_s": [
+    0.25,
+    0.5
+  ],
+  "label_definition": "R_world_body(t0).T @ (p_world(t1)-p_world(t0)); camera variant requires calibrated Tbc lever arm at both endpoints",
+  "time_alignment": "exposure-midpoint image timestamps and IMU timestamps required; choose nearest GT poses at t0/t1 with explicit tolerance",
+  "causal_inputs": "image pair ending at t1; IMU samples only in [t0,t1], with endpoint timestamps/masks; no future measurements",
+  "required_fields": [
+    "timestamp_s",
+    "position_world_m",
+    "rotation_world_body"
+  ],
+  "optional_input_fields": [
+    "exposure_s",
+    "imu_timestamp_s",
+    "imu_accel_body",
+    "imu_gyro_body"
+  ],
+  "splits": {
+    "train": {
+      "files": 9682,
+      "representative_files": 3,
+      "keys_per_file": {
+        "gmean2": 3,
+        "gmean0": 3,
+        "vb0": 3,
+        "frames2": 3,
+        "fmean2": 3,
+        "Rcum0": 3,
+        "fmean0": 3,
+        "vb2": 3,
+        "fx320": 3,
+        "frames0": 3,
+        "K": 3,
+        "Rcum2": 3,
+        "Tbc": 3,
+        "Vint2": 3,
+        "Vint0": 3
+      },
+      "missing_required_sample_counts": {
+        "timestamp_s": 3,
+        "position_world_m": 3,
+        "rotation_world_body": 3
+      },
+      "potential_examples_if_schema_supported": 0,
+      "files_receipts": [
+        {
+          "id": "s3tr-fo-9007521",
+          "sha256": "3158b78811f81c2f84bfe9f04707d7866b2669217a4d58c79af7c17834f13eff",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        },
+        {
+          "id": "s3v3tr-ro-9303604",
+          "sha256": "c425256b20bf9fdf22b988a71bd902956df53275bab95218a250af8c54c63345",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        },
+        {
+          "id": "s3v3tr-wa-9308699",
+          "sha256": "25d92efce7226b6925b7f820e71de0df183f01f8fc3dbcd59653dbb44b1b1d8e",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        }
+      ]
+    },
+    "val": {
+      "files": 749,
+      "representative_files": 3,
+      "keys_per_file": {
+        "gmean2": 3,
+        "gmean0": 3,
+        "vb0": 3,
+        "frames2": 3,
+        "fmean2": 3,
+        "Rcum0": 3,
+        "fmean0": 3,
+        "vb2": 3,
+        "fx320": 3,
+        "frames0": 3,
+        "K": 3,
+        "Rcum2": 3,
+        "Tbc": 3,
+        "Vint2": 3,
+        "Vint0": 3
+      },
+      "missing_required_sample_counts": {
+        "timestamp_s": 3,
+        "position_world_m": 3,
+        "rotation_world_body": 3
+      },
+      "potential_examples_if_schema_supported": 0,
+      "files_receipts": [
+        {
+          "id": "s3v3va-fo-9300450",
+          "sha256": "d3a8b90a6d7666d127406cc5e9571423e7241f507d8e28663e59d666300c2611",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        },
+        {
+          "id": "s3v3va-ro-9300175",
+          "sha256": "b4db95118c835a5bfd123f82a6cc157e0368987dab2095bf20fdfaf882c9a3d5",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        },
+        {
+          "id": "s3v3va-wa-h9500099",
+          "sha256": "22da9296062cb39c57f5d8eb0c6ef3734b6a180fab18a98cfa7f891f5b220ce4",
+          "keys": [
+            "K",
+            "Rcum0",
+            "Rcum2",
+            "Tbc",
+            "Vint0",
+            "Vint2",
+            "fmean0",
+            "fmean2",
+            "frames0",
+            "frames2",
+            "fx320",
+            "gmean0",
+            "gmean2",
+            "vb0",
+            "vb2"
+          ],
+          "missing_required": [
+            "timestamp_s",
+            "position_world_m",
+            "rotation_world_body"
+          ]
+        }
+      ]
+    }
+  },
+  "actual_examples_written": 0,
+  "shard": "none: exact finite labels cannot be formed from current cache schema",
+  "cache_root": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache",
+  "cache_key_receipt": "representative archive SHA256 and key inventories in this JSON; all filenames counted for split identity",
+  "builder_sha256": "9972bd63b39797d0077ea351030438ae2b02ced337c8443a7eff1207fadc6ade",
+  "train_val_id_overlap_count": 0,
+  "model_smoke": {
+    "status": "passed_synthetic_forward_backward_only",
+    "input_shapes": [
+      [
+        4,
+        2,
+        96,
+        128
+      ],
+      [
+        4,
+        12
+      ]
+    ],
+    "output_shape": [
+      4,
+      3
+    ],
+    "loss_finite": true,
+    "actual_data_or_training_used": false
+  }
+}

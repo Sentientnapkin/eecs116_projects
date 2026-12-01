@@ -1,0 +1,125 @@
+{
+  "episode": "s3v3va-wa-9300300",
+  "source_image_size": [
+    640,
+    480
+  ],
+  "guest_resolution": [
+    320,
+    240
+  ],
+  "guest_frame_width_export": 320,
+  "source_intrinsics_fx_fy_cx_cy": [
+    357.815085988609,
+    357.815085988609,
+    319.5,
+    239.5
+  ],
+  "independently_scaled_guest_intrinsics_fx_fy_cx_cy": [
+    178.9075429943045,
+    178.9075429943045,
+    159.5,
+    119.5
+  ],
+  "renderer_depth_K": [
+    [
+      178.9075429943045,
+      0,
+      159.5
+    ],
+    [
+      0,
+      178.9075429943045,
+      119.5
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "transformation": {
+    "loader_source": "viobench/tools/datasets/episode.py guest_config(resolution) scales intrinsics and pixel centers before init",
+    "runtime_source": "feature_rows emits u=fx*o.x+cx; o.x=(pixel-cx)/fx; frame_width()=320; IMG_W=320",
+    "depth_map": "320x240 at renderer K"
+  },
+  "query_counts": {
+    "baseline": {
+      "native_hit": 4536,
+      "native_miss": 4275,
+      "half_hit": 5715,
+      "half_miss": 3096
+    },
+    "changed": {
+      "native_hit": 4733,
+      "native_miss": 4646,
+      "half_hit": 6043,
+      "half_miss": 3336
+    }
+  },
+  "trace_observations": {
+    "baseline": 8811,
+    "changed": 9379
+  },
+  "shared_hit_depth_diff_abs_median": {
+    "baseline": 1.9898577209415742,
+    "changed": 2.0780707233427727
+  },
+  "pre_update_native_query_minus_filter_triangulated_Z_m": {
+    "baseline": {
+      "count": 4536,
+      "median": 0.12824870468223493,
+      "median_abs": 0.5352109473281708,
+      "p90_abs": 2.999747472191883
+    },
+    "changed": {
+      "count": 4733,
+      "median": 0.1515146556153084,
+      "median_abs": 0.6228366556875002,
+      "p90_abs": 3.767920600526561
+    }
+  },
+  "first_native_coordinates_sample": [
+    [
+      308.182679465,
+      59.706903066
+    ],
+    [
+      308.649705555,
+      70.35324522
+    ],
+    [
+      311.701776536,
+      74.650570024
+    ],
+    [
+      300.992511865,
+      95.353466475
+    ],
+    [
+      303.144645566,
+      105.713581568
+    ],
+    [
+      307.31007066,
+      110.405212917
+    ],
+    [
+      300.784479903,
+      153.029245344
+    ],
+    [
+      305.665634664,
+      159.665190494
+    ],
+    [
+      310.985758749,
+      159.819383611
+    ],
+    [
+      272.720782888,
+      12.086931257
+    ]
+  ],
+  "conclusion": "u=fx*o.x+cx is already in guest-native 320x240 pixels; applying the pixel-center 640-to-320 transform again halves an already resized coordinate."
+}

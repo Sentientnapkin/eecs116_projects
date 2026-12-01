@@ -1,0 +1,37 @@
+{
+ "guest": {
+  "name": "instrumented",
+  "wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/frequency/builds/s1freq_instrumented/solution.wasm",
+  "sha256": "7af65a319e5f8d6fb9c66ccec1b918deae88d55e26a76f7b42b3d2b93eeda54e",
+  "archives": [
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/frequency/diagnostic/instrumented/pool/s3v3va-fo-9300457.zip"
+  ],
+  "evaluator_src": "/dev/shm/sebastian-vio/viobench",
+  "shared_cache": "/dev/shm/sebastian-vio/guard-cache/7af65a319e5f8d6fb9c66ccec1b918deae88d55e26a76f7b42b3d2b93eeda54e",
+  "compile_lock": "/dev/shm/sebastian-vio/guard-cache/7af65a319e5f8d6fb9c66ccec1b918deae88d55e26a76f7b42b3d2b93eeda54e/compile.lock",
+  "video": false
+ },
+ "rows": [
+  {
+   "episode": "s3v3va-fo-9300457",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 3444627,
+   "median_fuel_per_frame": 1897769.5,
+   "p95_fuel_per_frame": 3063130.5,
+   "scene": "forest-021",
+   "duration_s": 59.949999999999996,
+   "ate_30s": 0.2792913394648148,
+   "filled_30s": 0,
+   "ate_60s": 0.31793105061083277,
+   "filled_60s": 0,
+   "ate_full": 0.31793105061083277,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.31793105051598586
+  }
+ ]
+}

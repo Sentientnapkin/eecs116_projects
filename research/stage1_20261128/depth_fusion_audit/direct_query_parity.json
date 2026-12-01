@@ -1,0 +1,32 @@
+{
+  "status": "direct_native_320_C_query_matches_python",
+  "random_queries": 10000,
+  "trace_observations": {
+    "baseline": 8811,
+    "changed": 9379
+  },
+  "counts": {
+    "random": {
+      "hit": 6625,
+      "bounds": 79,
+      "invalid": 0,
+      "discontinuity": 3296
+    },
+    "baseline": {
+      "hit": 4536,
+      "bounds": 0,
+      "invalid": 0,
+      "discontinuity": 4275
+    },
+    "changed": {
+      "hit": 4733,
+      "bounds": 0,
+      "invalid": 0,
+      "discontinuity": 4646
+    }
+  },
+  "max_absolute_value_error_m": 0,
+  "C_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_fusion_audit/query_direct_check.c",
+  "map": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+  "note": "C and independent Python query both use direct native 320x240 coordinates and the exact middle-two median continuity gate; estimator source uses same query."
+}

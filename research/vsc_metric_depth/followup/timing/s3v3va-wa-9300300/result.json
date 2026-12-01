@@ -1,0 +1,53 @@
+{
+  "episode": "s3v3va-wa-9300300",
+  "cache_sha256": "f58ea8200d529fa85af15b3cbc0f34ddf31e326669ad0d83ddc98b08feb453ad",
+  "wasm_sha256": {
+    "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+    "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+    "seed": "b417676922657085f53c6b76c9d0aee4f762b45018dd1fb4805bc319b3a6efde"
+  },
+  "scores": {
+    "off": {
+      "ate_m": 0.8019441046234596,
+      "mean_fuel": 2350003.2708333335,
+      "p95_fuel": 2935383.0,
+      "peak_fuel": 3485217
+    },
+    "cnn_seed_first2s": {
+      "ate_m": 0.7224233230101471,
+      "mean_fuel": 2330251.3116666665,
+      "p95_fuel": 2924105.75,
+      "peak_fuel": 3423099
+    },
+    "cnn_seed_after2s": {
+      "ate_m": 0.5651158433448589,
+      "mean_fuel": 2344438.3916666666,
+      "p95_fuel": 2995595.85,
+      "peak_fuel": 3398217
+    },
+    "cnn_row30_first2s": {
+      "ate_m": 0.3005583694657,
+      "mean_fuel": 2334049.921666667,
+      "p95_fuel": 2941157.9499999997,
+      "peak_fuel": 3379046,
+      "depth_residual": {
+        "attempted_rows": 98,
+        "mean_log_error": 0.047250128914576486,
+        "rms_log_error": 0.10144671564038361,
+        "fraction_beyond_3sigma": 0.0
+      }
+    },
+    "cnn_row30_after2s": {
+      "ate_m": 0.6262955001983501,
+      "mean_fuel": 2422847.1333333333,
+      "p95_fuel": 3082451.3,
+      "peak_fuel": 3616682,
+      "depth_residual": {
+        "attempted_rows": 1533,
+        "mean_log_error": 0.028310695308871623,
+        "rms_log_error": 0.16181526226451903,
+        "fraction_beyond_3sigma": 0.0032615786040443573
+      }
+    }
+  }
+}

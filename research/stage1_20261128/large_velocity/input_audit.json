@@ -1,0 +1,125 @@
+{
+  "episode_id": "s3v3va-fo-9300457",
+  "archive": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300457.zip",
+  "archive_sha256": "32af12d2bccf56fa832ec889df5b82855e7995bd51599f2b67422c533cb8db42",
+  "original_camera_resolution": {
+    "channels": 3,
+    "dtype": "uint8",
+    "height": 480,
+    "layout": "HWC",
+    "width": 640
+  },
+  "camera_rate_hz": 20.0,
+  "evaluator_input_resolution": "320x240 RGB (the pinned host frame_width/frame_height)",
+  "first_window": {
+    "source_index": 0,
+    "endpoint_index": 5,
+    "K": 5,
+    "source_timestamp_s": 0.045,
+    "endpoint_timestamp_s": 0.295,
+    "frames": [
+      {
+        "index": 0,
+        "timestamp_ns": 45000000,
+        "timestamp_s": 0.045,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/45000000.png",
+        "png_sha256": "9545e823f425dc329bfd3c3d3edab6b65ebae1c681919e3b6b72c074ef532ed6"
+      },
+      {
+        "index": 1,
+        "timestamp_ns": 95000000,
+        "timestamp_s": 0.095,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/95000000.png",
+        "png_sha256": "0e71aae21cebb91fe757aeb0645c13dd92515063796c36c3cf4d6b948967a330"
+      },
+      {
+        "index": 2,
+        "timestamp_ns": 145000000,
+        "timestamp_s": 0.145,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/145000000.png",
+        "png_sha256": "3cbe164dfc3db8645a82eb2bc41af7bdf9edfcbed9f15cee3941654ca9bb57f1"
+      },
+      {
+        "index": 3,
+        "timestamp_ns": 195000000,
+        "timestamp_s": 0.195,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/195000000.png",
+        "png_sha256": "29d36bb26d99457ee2b811e29bbaf9094eab1c443d84a7aa0befe3f84e987bd0"
+      },
+      {
+        "index": 4,
+        "timestamp_ns": 245000000,
+        "timestamp_s": 0.245,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/245000000.png",
+        "png_sha256": "886bf09a34f120edcd7a4ba947355bb94b01f3b9f5d39f9f60235d37c645be02"
+      },
+      {
+        "index": 5,
+        "timestamp_ns": 295000000,
+        "timestamp_s": 0.295,
+        "archive_path": "s3v3va-fo-9300457/mav0/cam0/data/295000000.png",
+        "png_sha256": "2212eb62033219c0e5ff9c6f48f485a7e6ec1aa5848748c5bbb6cb05b29a1a97"
+      }
+    ],
+    "trace_launch": "LARGE event=launch id=1 window_start_s=0.045000 endpoint_arrival_s=0.295000 target_s=0.295000 endpoint=5",
+    "trace_complete": "LARGE event=complete id=1 completion_arrival_s=0.295000 measurement_target_s=0.295000 endpoint=5 updates=1 mu=-0.003387,-0.014016,0.026919",
+    "imu_sample_span_s": [
+      0.045,
+      0.295
+    ]
+  },
+  "calibration": {
+    "T_imu_cam_camera_to_imu_body": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "T_cam_imu_inverse": [
+      -0.0,
+      -1.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -1.0,
+      -0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "camera": {
+      "cx": 319.5,
+      "cy": 239.5,
+      "distortion": [],
+      "fx": 351.1373865568835,
+      "fy": 351.1373865568835,
+      "horizontal_fov_degrees": 84.6873398,
+      "model": "pinhole"
+    }
+  },
+  "model": {
+    "run": "/data/backups/rganapa/Sebastian/gen3/agents/netv2/runs/A160ft",
+    "checkpoint_sha256": "b620023743d9b42d08232bc7962c9fb26ef4339ef3a3d5dbf50d117caea9c866",
+    "generated_source": "/data/backups/rganapa/Sebastian/gen3/agents/netv2/src/A160ft.c",
+    "generated_source_sha256": "4d6bb61816f21af9710722f66e91b6a4c573196ac84b4679baecfa48ec537d5e"
+  },
+  "inference_integrity": "endpoint only; trace confirms pair 0\u21925 and completion equals endpoint target timestamp; ground truth is not available to C predictor"
+}

@@ -1,0 +1,3123 @@
+{
+  "schema": "snace-residual-train384-v3",
+  "seed": "snace-v3-train384-11603",
+  "selection": "sha256(seed:id) order within each environment; first 128",
+  "source": "manifest.json train subset with existing shards_v2/train and matching metadata_join_receipt",
+  "excluded_assets": [
+    "hssd-train:102816627",
+    "hssd-train:102816729",
+    "hssd-train:102816852",
+    "hssd-train:103997562_171030642",
+    "hssd-train:103997970_171031287",
+    "hssd-train:104862681_172226874",
+    "hssd-train:105515505_173104584",
+    "hssd-train:106366248_174226527",
+    "hssd-train:106366302_174226617",
+    "hssd-train:108294897_176710602",
+    "hssd-train:108736656_177263304",
+    "hssd-val:107734056_175999839",
+    "orig:official",
+    "procthor-train:ProcTHOR-Train-106",
+    "procthor-train:ProcTHOR-Train-118",
+    "procthor-train:ProcTHOR-Train-132",
+    "procthor-train:ProcTHOR-Train-136",
+    "procthor-train:ProcTHOR-Train-137",
+    "procthor-train:ProcTHOR-Train-149",
+    "procthor-train:ProcTHOR-Train-160",
+    "procthor-train:ProcTHOR-Train-25",
+    "procthor-train:ProcTHOR-Train-29",
+    "procthor-train:ProcTHOR-Train-36",
+    "procthor-train:ProcTHOR-Train-49",
+    "procthor-train:ProcTHOR-Train-50",
+    "procthor-train:ProcTHOR-Train-63",
+    "procthor-train:ProcTHOR-Train-70",
+    "procthor-train:ProcTHOR-Train-72",
+    "procthor-train:ProcTHOR-Train-77",
+    "procthor-train:ProcTHOR-Train-81",
+    "procthor-train:ProcTHOR-Train-84",
+    "variant:forest-021",
+    "variant:forest-022",
+    "variant:warehouse-021",
+    "variant:warehouse-022"
+  ],
+  "counts": {
+    "room": 128,
+    "forest": 128,
+    "warehouse": 128
+  },
+  "archive_bytes_sum": 135466869678,
+  "train": [
+    {
+      "id": "s3v3tr-ro-9305571",
+      "asset": "procthor-train:ProcTHOR-Train-74",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305571.zip",
+      "sha256": "42043b114de0335276049e7f83ee2907ec67725deed4f4f11b73a2d4ad3a50fa",
+      "archive_bytes": 83742552
+    },
+    {
+      "id": "s3v3tr-ro-9303482",
+      "asset": "procthor-train:ProcTHOR-Train-48",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303482.zip",
+      "sha256": "169138990530699f70e5c7bcbd0ea6730a4718db608692e0ceeabc949879fd37",
+      "archive_bytes": 93695816
+    },
+    {
+      "id": "s3v3tr-ro-9304710",
+      "asset": "hssd-train:103997445_171030492",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304710.zip",
+      "sha256": "24b2b3ff126d6af9b2ce9910c33d8a3acffecc05f587a205aeb1da90acb19d60",
+      "archive_bytes": 148032506
+    },
+    {
+      "id": "s3v3tr-ro-9304342",
+      "asset": "procthor-train:ProcTHOR-Train-113",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304342.zip",
+      "sha256": "65fd41ef22db8b219c49afb83cbca42e22663c95a9f17d6a66e46de43e45611d",
+      "archive_bytes": 48205540
+    },
+    {
+      "id": "s3v3tr-ro-9303102",
+      "asset": "hssd-train:102344469",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303102.zip",
+      "sha256": "29b1c6500f918784e7dd3a8c2a706b9ffb1150cb778340303d1d31645f6b5cdd",
+      "archive_bytes": 281219013
+    },
+    {
+      "id": "s3v3tr-ro-9303464",
+      "asset": "hssd-train:105515286_173104287",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303464.zip",
+      "sha256": "2be43b9792b5921678a62a1d43de568b8c53687d54a00b43474034ca7d38b754",
+      "archive_bytes": 392161785
+    },
+    {
+      "id": "s3v3tr-ro-9305877",
+      "asset": "procthor-train:ProcTHOR-Train-51",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305877.zip",
+      "sha256": "03236815dd4fdeecabae13ee6ee2212dd020e86711ac25aa0f39c473a2eca4fa",
+      "archive_bytes": 50531610
+    },
+    {
+      "id": "s3v3tr-ro-9301974",
+      "asset": "procthor-train:ProcTHOR-Train-171",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301974.zip",
+      "sha256": "7cb7edab1f11605bd8a33effda2bdaedd3bf9041f888f16d0e05a51458b299c3",
+      "archive_bytes": 107944675
+    },
+    {
+      "id": "s3v3tr-ro-9305107",
+      "asset": "procthor-train:ProcTHOR-Train-59",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305107.zip",
+      "sha256": "cfca2563bc7676c3bea22df18d6e9fad654e79230f4d8aa9e6a4090f9e5e5762",
+      "archive_bytes": 444225241
+    },
+    {
+      "id": "s3v3tr-ro-9304504",
+      "asset": "hssd-train:102344115",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304504.zip",
+      "sha256": "0630d79151fcd5be4ba2c6fc9dd3ee0ce79067e9cdfabd293a8428cc41596c42",
+      "archive_bytes": 254885143
+    },
+    {
+      "id": "s3v3tr-ro-9306076",
+      "asset": "hssd-val:108736689_177263340",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306076.zip",
+      "sha256": "056c1b109abb1f00b42c0f328e21ccf6e146568b1cb1efb1cca054cfc2e925e7",
+      "archive_bytes": 432035056
+    },
+    {
+      "id": "s3v3tr-ro-9305558",
+      "asset": "procthor-train:ProcTHOR-Train-16",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305558.zip",
+      "sha256": "40931c62877e659ba66af4b3c40ccda315647cdf834b53236ac826573c3b6a28",
+      "archive_bytes": 249524956
+    },
+    {
+      "id": "s3v3tr-ro-9302407",
+      "asset": "hssd-train:108294765_176710386",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302407.zip",
+      "sha256": "d9f055d8c2237edd203641e6df9f3f3491300c32ef6a2d92c0053c021959aa6d",
+      "archive_bytes": 199382083
+    },
+    {
+      "id": "s3v3tr-ro-9303353",
+      "asset": "hssd-train:107734119_175999938",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303353.zip",
+      "sha256": "341574fcae5ee969b2230b7005cf57cfa6eba102b176a0526e0f7be8b50424fd",
+      "archive_bytes": 219860467
+    },
+    {
+      "id": "s3v3tr-ro-9301525",
+      "asset": "procthor-train:ProcTHOR-Train-35",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301525.zip",
+      "sha256": "d39c2c771636a06104e24cdfd8098eb678198fc4d7a3f0e9b6d41eb5820a11af",
+      "archive_bytes": 63619811
+    },
+    {
+      "id": "s3v3tr-ro-9302139",
+      "asset": "procthor-train:ProcTHOR-Train-64",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302139.zip",
+      "sha256": "7ff677ee245ab3535ac67cf8bcb5e289a51a07fad7970bce93c949cf11a9deea",
+      "archive_bytes": 102462254
+    },
+    {
+      "id": "s3v3tr-ro-9301560",
+      "asset": "procthor-train:ProcTHOR-Train-187",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301560.zip",
+      "sha256": "f0f81ebd68dc3d3ffbf28479899942f7b74319cb84981da54f6b8db19c43d89e",
+      "archive_bytes": 216265868
+    },
+    {
+      "id": "s3v3tr-ro-9304525",
+      "asset": "procthor-train:ProcTHOR-Train-142",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304525.zip",
+      "sha256": "47b1910ed5615b7fd948188c75fbba5388c44fe645ba1db3845713a21fd6f469",
+      "archive_bytes": 164442311
+    },
+    {
+      "id": "s3v3tr-ro-9304584",
+      "asset": "procthor-train:ProcTHOR-Train-3",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304584.zip",
+      "sha256": "7e660c2899a7c7f5013dc63499cf280b5ba202daa6bd5955edff204172cc4549",
+      "archive_bytes": 82169867
+    },
+    {
+      "id": "s3v3tr-ro-9305918",
+      "asset": "hssd-train:107734119_175999932",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305918.zip",
+      "sha256": "d1544caf02adfa5b59b3cddb2a02beab95e2d83dea3e04a904bd300824f6a22d",
+      "archive_bytes": 278176466
+    },
+    {
+      "id": "s3v3tr-ro-9306075",
+      "asset": "hssd-train:104862558_172226664",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306075.zip",
+      "sha256": "3fe4f9120f13b47747c567131c40b9aab082985b96edcfced8fc10a06b69a9c9",
+      "archive_bytes": 234800921
+    },
+    {
+      "id": "s3v3tr-ro-9301970",
+      "asset": "procthor-train:ProcTHOR-Train-107",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301970.zip",
+      "sha256": "305f3f3f480628ca995de30c58d98f2829981504f3a85e6d90ad639a7f2053ed",
+      "archive_bytes": 411794272
+    },
+    {
+      "id": "s3v3tr-ro-9304321",
+      "asset": "procthor-train:ProcTHOR-Train-96",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304321.zip",
+      "sha256": "04cf33e530e4e5ab9bdf88d21b2a7a594655791a9c10724f2c5fcf7ae2de68a8",
+      "archive_bytes": 125518575
+    },
+    {
+      "id": "s3v3tr-ro-9305823",
+      "asset": "procthor-train:ProcTHOR-Train-56",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305823.zip",
+      "sha256": "7d7be3bdb6a03513622aa1a643a477560d1e6951c93b037bdddcb86f24890339",
+      "archive_bytes": 350044477
+    },
+    {
+      "id": "s3v3tr-ro-9303425",
+      "asset": "hssd-train:103997424_171030444",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303425.zip",
+      "sha256": "37b584e75c9c340789a939d90ecb74a76c79d44ea359fa9994ea47ab2ddb6950",
+      "archive_bytes": 242882221
+    },
+    {
+      "id": "s3v3tr-ro-9302892",
+      "asset": "procthor-train:ProcTHOR-Train-54",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302892.zip",
+      "sha256": "b932880eb331f3a29a821c4184fbf8cb4bd683a42f9c82f70be05ee0a3cce155",
+      "archive_bytes": 75817338
+    },
+    {
+      "id": "s3v3tr-ro-9302607",
+      "asset": "procthor-train:ProcTHOR-Train-171",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302607.zip",
+      "sha256": "3cc6f38ab17da34ffdb778e77800530651e4360c5e7770f4512486a3688600f3",
+      "archive_bytes": 120542275
+    },
+    {
+      "id": "s3v3tr-ro-9303753",
+      "asset": "hssd-val:106366410_174226806",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303753.zip",
+      "sha256": "e53bbaddf86771e683cf85a7c4d1d62fdb8389623584c58cd52e3b06f7a6e85e",
+      "archive_bytes": 199923169
+    },
+    {
+      "id": "s3v3tr-ro-9301837",
+      "asset": "procthor-train:ProcTHOR-Train-187",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301837.zip",
+      "sha256": "310feb0536d15fbb75ae4319b5de391b8050fde3f0bf44babdc81a35e932d9c4",
+      "archive_bytes": 159499485
+    },
+    {
+      "id": "s3v3tr-ro-9302118",
+      "asset": "hssd-train:103997424_171030444",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302118.zip",
+      "sha256": "556852eeafafc6a723eba649432965625ddca898ba9e44117f110b458ae6bd28",
+      "archive_bytes": 284879776
+    },
+    {
+      "id": "s3v3tr-ro-9301282",
+      "asset": "procthor-train:ProcTHOR-Train-123",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301282.zip",
+      "sha256": "59a01d6155d12c82c7d68e66d91d4d3e5a2324f4060ff67ce4da075081d46166",
+      "archive_bytes": 249620752
+    },
+    {
+      "id": "s3v3tr-ro-9304288",
+      "asset": "hssd-train:103997424_171030444",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304288.zip",
+      "sha256": "d8f1f92da1fb6703270f3caa267bff3be997f35dfb59b27667c02754d9359777",
+      "archive_bytes": 229137742
+    },
+    {
+      "id": "s3v3tr-ro-9303292",
+      "asset": "procthor-train:ProcTHOR-Train-96",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303292.zip",
+      "sha256": "5e12f0c9cf24d7b70a14b4e43a0253630edfd427308726d746296516de3ac901",
+      "archive_bytes": 90227476
+    },
+    {
+      "id": "s3v3tr-ro-9304071",
+      "asset": "hssd-train:102344469",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304071.zip",
+      "sha256": "1ab8b55507e98135c0b28f4c8b529e9067bf8ea41f65ae7f678972bcde18f22f",
+      "archive_bytes": 254622561
+    },
+    {
+      "id": "s3v3tr-ro-9301222",
+      "asset": "procthor-train:ProcTHOR-Train-34",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301222.zip",
+      "sha256": "01162f412d49608c98ebec0a66e3aff65c072c1c5e59ef1838aca26d505621f2",
+      "archive_bytes": 117139491
+    },
+    {
+      "id": "s3v3tr-ro-9303610",
+      "asset": "procthor-train:ProcTHOR-Train-94",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303610.zip",
+      "sha256": "077036fc4795815bb38c92103a9da2ed9fcb2d24efe1c94e277443649875afb5",
+      "archive_bytes": 109339272
+    },
+    {
+      "id": "s3v3tr-ro-9301898",
+      "asset": "hssd-train:108294816_176710461",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301898.zip",
+      "sha256": "feb304312b7da7da99e19e457b5417923533e7d71813d2de3f2f3b9b1e16a46d",
+      "archive_bytes": 370599984
+    },
+    {
+      "id": "s3v3tr-ro-9301529",
+      "asset": "procthor-train:ProcTHOR-Train-82",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301529.zip",
+      "sha256": "35ef6d886e033f3fc0b07da5a275a8a6860fa2b9c44f46d3c61afe9e99c51ad1",
+      "archive_bytes": 493610902
+    },
+    {
+      "id": "s3v3tr-ro-9301646",
+      "asset": "hssd-train:103997613_171030702",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301646.zip",
+      "sha256": "0be9d608ebee7c6a09023455189f55c2099791620b18e781d67b95186985e257",
+      "archive_bytes": 316251864
+    },
+    {
+      "id": "s3v3tr-ro-9303417",
+      "asset": "procthor-train:ProcTHOR-Train-111",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303417.zip",
+      "sha256": "ed86aeb4ae44290b726cd2f0f1789249dd1a2bb0c191e06fd2fafa092eb36ddc",
+      "archive_bytes": 396451107
+    },
+    {
+      "id": "s3v3tr-ro-9304905",
+      "asset": "procthor-train:ProcTHOR-Train-104",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304905.zip",
+      "sha256": "3aa7350bb7c408922a50a3888a558e6a9c7ba843f7d87c14272128fbee4cc5ab",
+      "archive_bytes": 70883701
+    },
+    {
+      "id": "s3v3tr-ro-9301363",
+      "asset": "hssd-train:104348160_171513093",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301363.zip",
+      "sha256": "7a5bee621eb4de37c6e6005d1e3ec3c1d9bd31faaf6437f8bedaabb26eb2f6fc",
+      "archive_bytes": 242343808
+    },
+    {
+      "id": "s3v3tr-ro-9304272",
+      "asset": "hssd-train:108294417_176709879",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304272.zip",
+      "sha256": "12a8a2d80ee67fc18602ab1a743497f6ba4a51fdfd26c890c776fb9a2eb110b4",
+      "archive_bytes": 268868595
+    },
+    {
+      "id": "s3v3tr-ro-9302192",
+      "asset": "procthor-train:ProcTHOR-Train-65",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302192.zip",
+      "sha256": "d13fa198eaf8a209ae7877f27b8699997aeb66a37620cee872c1f2cdd3c43e10",
+      "archive_bytes": 111914701
+    },
+    {
+      "id": "s3v3tr-ro-9306016",
+      "asset": "procthor-train:ProcTHOR-Train-75",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306016.zip",
+      "sha256": "9043d928baf1fc266caef978838282687b89980a3a54c64050f904b4ffaf61ad",
+      "archive_bytes": 117655568
+    },
+    {
+      "id": "s3v3tr-ro-9305287",
+      "asset": "procthor-train:ProcTHOR-Train-111",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305287.zip",
+      "sha256": "f3766505309db2fd688156e7e95b75d20d1837607d57ab08635c2e5911640ff5",
+      "archive_bytes": 436321269
+    },
+    {
+      "id": "s3v3tr-ro-9301358",
+      "asset": "procthor-train:ProcTHOR-Train-189",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301358.zip",
+      "sha256": "828fdc1a81870b8489d54b911868981fcdb45a40a261190a9895085da9b7d213",
+      "archive_bytes": 462484108
+    },
+    {
+      "id": "s3v3tr-ro-9302786",
+      "asset": "hssd-train:107734017_175999794",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302786.zip",
+      "sha256": "8fc4b1e60136e949fa462c0964565b44a14a0fbb024bdea567c159f619b92fea",
+      "archive_bytes": 315807136
+    },
+    {
+      "id": "s3v3tr-ro-9305114",
+      "asset": "procthor-train:ProcTHOR-Train-144",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305114.zip",
+      "sha256": "dc7127c62af1d9c8432341233a0f86ef58b6f81df8e0418bdc4782037e478e84",
+      "archive_bytes": 113025375
+    },
+    {
+      "id": "s3v3tr-ro-9306089",
+      "asset": "hssd-train:107734146_175999971",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306089.zip",
+      "sha256": "25bfd13a28c06a4835de2b7b05785666d329652f6e4fd688970b955b7d5c0437",
+      "archive_bytes": 280969771
+    },
+    {
+      "id": "s3v3tr-ro-9303459",
+      "asset": "procthor-train:ProcTHOR-Train-11",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303459.zip",
+      "sha256": "0597e1c2e0eedeadd56d4164e9e8b19531c2d206602d5dc4162166d6371e95bc",
+      "archive_bytes": 85129332
+    },
+    {
+      "id": "s3v3tr-ro-9302417",
+      "asset": "hssd-train:103997460_171030507",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302417.zip",
+      "sha256": "47cc587dbb636a7727767ef92ca3636230a8b375898e4b201fad978ef5973095",
+      "archive_bytes": 271911094
+    },
+    {
+      "id": "s3v3tr-ro-9304448",
+      "asset": "procthor-train:ProcTHOR-Train-16",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304448.zip",
+      "sha256": "c00630f9c843d6dc15ade9edf3b3e8f9638c151cbf19872f74b3aa80ff3169fb",
+      "archive_bytes": 51876246
+    },
+    {
+      "id": "s3v3tr-ro-9305929",
+      "asset": "hssd-train:107734479_176000442",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305929.zip",
+      "sha256": "c627e3fe5b8f804baa33d56cfb1fac0d7aab59ebff1410405ac9fba3cb86403a",
+      "archive_bytes": 419874565
+    },
+    {
+      "id": "s3v3tr-ro-9303958",
+      "asset": "hssd-train:103997919_171031233",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303958.zip",
+      "sha256": "8b0f887dedeb246e31d6ecfe40df7a6b959c41976c7456eb00f815670aa9b184",
+      "archive_bytes": 225677210
+    },
+    {
+      "id": "s3v3tr-ro-9305708",
+      "asset": "hssd-train:108294558_176710095",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305708.zip",
+      "sha256": "8f65cd27a330cc4b09d407dac46ee3fc4697b455b88d3d0322be2d2cbc338625",
+      "archive_bytes": 237679481
+    },
+    {
+      "id": "s3v3tr-ro-9304813",
+      "asset": "procthor-train:ProcTHOR-Train-62",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304813.zip",
+      "sha256": "7f42ce9a25c0ddff03063c44287a425bd33927be20bdcc3ec4a5b9b84c03826c",
+      "archive_bytes": 23144396
+    },
+    {
+      "id": "s3v3tr-ro-9302614",
+      "asset": "procthor-train:ProcTHOR-Train-44",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302614.zip",
+      "sha256": "851f93eb0ffb1076b59371933c4188fb2872fdd22eea0061ace93df2e18e2f71",
+      "archive_bytes": 101850834
+    },
+    {
+      "id": "s3v3tr-ro-9301906",
+      "asset": "hssd-train:104348394_171513453",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301906.zip",
+      "sha256": "4d8cf69fcef7b56104d877efa79328fd020313b8864c9fdd322df2eaccd7284b",
+      "archive_bytes": 255934945
+    },
+    {
+      "id": "s3v3tr-ro-9303342",
+      "asset": "procthor-train:ProcTHOR-Train-14",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303342.zip",
+      "sha256": "d9f12212eaa419d90ddfd05741c82aee2b228a7051c7d9ad5228aa21f0476d9d",
+      "archive_bytes": 160270005
+    },
+    {
+      "id": "s3v3tr-ro-9304789",
+      "asset": "procthor-train:ProcTHOR-Train-169",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304789.zip",
+      "sha256": "bd69d84c173ea08bad52638a1a2ddd67c47a3d75de92e532a8dc056b0e959937",
+      "archive_bytes": 106115200
+    },
+    {
+      "id": "s3v3tr-ro-9303371",
+      "asset": "procthor-train:ProcTHOR-Train-34",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303371.zip",
+      "sha256": "905453d66a85d636b356b3b42e776a3f751598217e1b90a1d16dbdce39fb84c8",
+      "archive_bytes": 85703978
+    },
+    {
+      "id": "s3v3tr-ro-9304018",
+      "asset": "hssd-train:108294624_176710203",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304018.zip",
+      "sha256": "82247c708dc2d4da87ca71c941d1cffde97cd32df648b4cfa3a4d06dc76c64f3",
+      "archive_bytes": 215536610
+    },
+    {
+      "id": "s3v3tr-ro-9303779",
+      "asset": "procthor-train:ProcTHOR-Train-27",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303779.zip",
+      "sha256": "b285c887da2a2943ea834bab1ff19941331c95025d93eaedc315b84345b50b94",
+      "archive_bytes": 97292318
+    },
+    {
+      "id": "s3v3tr-ro-9304845",
+      "asset": "procthor-train:ProcTHOR-Train-3",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304845.zip",
+      "sha256": "b3b17943c00e312c16a86d010d6e3e75758673d4196575a75086358cffb6b2d6",
+      "archive_bytes": 119240651
+    },
+    {
+      "id": "s3v3tr-ro-9303056",
+      "asset": "procthor-train:ProcTHOR-Train-130",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303056.zip",
+      "sha256": "b994d21cff7231bca1907396550e2fd4263ab751b92f36a5c3ab5d2e9d10a0e4",
+      "archive_bytes": 214439189
+    },
+    {
+      "id": "s3v3tr-ro-9301784",
+      "asset": "procthor-train:ProcTHOR-Train-166",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301784.zip",
+      "sha256": "d41b49ffe22435527b32d61956472003bb4a5b24aeba9a0f2438887f44002be7",
+      "archive_bytes": 10371573
+    },
+    {
+      "id": "s3v3tr-ro-9302245",
+      "asset": "procthor-train:ProcTHOR-Train-47",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302245.zip",
+      "sha256": "3fa64c7f2a567341b6d2aa503095a471d2dcad78eebb5e6d9ceb2c05b4ad7ba9",
+      "archive_bytes": 462065182
+    },
+    {
+      "id": "s3v3tr-ro-9304399",
+      "asset": "procthor-train:ProcTHOR-Train-3",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304399.zip",
+      "sha256": "95128401cc39508de104bde25febe7ba2d683a043bb8bc13b61bc9eefae9836d",
+      "archive_bytes": 117288069
+    },
+    {
+      "id": "s3v3tr-ro-9304027",
+      "asset": "procthor-train:ProcTHOR-Train-39",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304027.zip",
+      "sha256": "f569f45f7c97da60c9c535fe200378a140eb9c245a10b3c661d763964470d12b",
+      "archive_bytes": 133829768
+    },
+    {
+      "id": "s3v3tr-ro-9304723",
+      "asset": "procthor-train:ProcTHOR-Train-3",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304723.zip",
+      "sha256": "a95f1c269b387a8751faf141596391b0705c847a4b824994850a57d805ae0e97",
+      "archive_bytes": 66616736
+    },
+    {
+      "id": "s3v3tr-ro-9303005",
+      "asset": "procthor-train:ProcTHOR-Train-100",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303005.zip",
+      "sha256": "9c3f459c890a7931d60d781b7d09b36a662b14f4547e0454bfab4ad36254ad9c",
+      "archive_bytes": 91319706
+    },
+    {
+      "id": "s3v3tr-ro-9304160",
+      "asset": "hssd-train:106366263_174226557",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304160.zip",
+      "sha256": "f6a044091bc295891930cc32a61ba3dba9e572e3457fe69c4edffcd956cac82c",
+      "archive_bytes": 420439524
+    },
+    {
+      "id": "s3v3tr-ro-9305447",
+      "asset": "procthor-train:ProcTHOR-Train-10",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305447.zip",
+      "sha256": "a1eac5cecce81a8126cf8cb9369de5a558860e1175aa96364a66e887355bd45b",
+      "archive_bytes": 60199426
+    },
+    {
+      "id": "s3v3tr-ro-9304438",
+      "asset": "procthor-train:ProcTHOR-Train-5",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304438.zip",
+      "sha256": "7c17a88104454871fb1bb57475ffaf1dce8410e058f103320e521f1bd4c4929c",
+      "archive_bytes": 142043224
+    },
+    {
+      "id": "s3v3tr-ro-9303251",
+      "asset": "procthor-train:ProcTHOR-Train-187",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303251.zip",
+      "sha256": "a1699532b84b21bd2c35aade2cdab37b15d111823a6710f5cba06f1e52ab01b2",
+      "archive_bytes": 251713806
+    },
+    {
+      "id": "s3v3tr-ro-9304687",
+      "asset": "hssd-train:105515301_173104305",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304687.zip",
+      "sha256": "ec31832a3ee396310184b7b41d82b2bc595372de1e00143b31747c9a872a22d5",
+      "archive_bytes": 688300413
+    },
+    {
+      "id": "s3v3tr-ro-9303181",
+      "asset": "hssd-val:108736689_177263340",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303181.zip",
+      "sha256": "3eb39715266bd813a61e8758eb2a478aae2ca2a7dbacc863d5b047a55f140dd9",
+      "archive_bytes": 403413066
+    },
+    {
+      "id": "s3v3tr-ro-9304842",
+      "asset": "hssd-train:105515541_173104641",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304842.zip",
+      "sha256": "ca1192f6be78e6ce8939b79d9e3c45358933d91cebae6f020ac8a43039d69baf",
+      "archive_bytes": 278078294
+    },
+    {
+      "id": "s3v3tr-ro-9304666",
+      "asset": "hssd-train:104862669_172226853",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304666.zip",
+      "sha256": "e6025a72eec4330ac99288ad17d10ed4a19fe08be608f4f5f909cb502538b5af",
+      "archive_bytes": 157765376
+    },
+    {
+      "id": "s3v3tr-ro-9306130",
+      "asset": "procthor-train:ProcTHOR-Train-168",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306130.zip",
+      "sha256": "9833ddadce45ed4dfa68399af0741b3319ce920311b6a32579000db449d7b486",
+      "archive_bytes": 37702600
+    },
+    {
+      "id": "s3v3tr-ro-9302734",
+      "asset": "hssd-train:108294765_176710386",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302734.zip",
+      "sha256": "a4379eeeaf1fc3d64d7a24ba7ef6a6522bcf1ae83728426d15749afbcfd577a8",
+      "archive_bytes": 192467501
+    },
+    {
+      "id": "s3v3tr-ro-9303250",
+      "asset": "procthor-train:ProcTHOR-Train-130",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303250.zip",
+      "sha256": "94dd15135b65fd7340a052159efd86cd520cc0cbdf9978f47bca776775a448cb",
+      "archive_bytes": 197656453
+    },
+    {
+      "id": "s3v3tr-ro-9303851",
+      "asset": "hssd-train:103997424_171030444",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303851.zip",
+      "sha256": "b08dd620299d6ed9a9cb322c29d268d5cc2296c82f43cc276902e23b94e2f42c",
+      "archive_bytes": 280120069
+    },
+    {
+      "id": "s3v3tr-ro-9302610",
+      "asset": "procthor-train:ProcTHOR-Train-181",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302610.zip",
+      "sha256": "aa5c2cb467c937ab888dcdc2ec807fe9d9ce900607e73e1bcbea7e152cd78eb5",
+      "archive_bytes": 132062215
+    },
+    {
+      "id": "s3v3tr-ro-9304032",
+      "asset": "hssd-train:102815859",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304032.zip",
+      "sha256": "01291814b40f0d3c058bf3835d11b8a5aacfd043c0e83765ed3b756b8163258d",
+      "archive_bytes": 181769168
+    },
+    {
+      "id": "s3v3tr-ro-9305391",
+      "asset": "procthor-train:ProcTHOR-Train-104",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305391.zip",
+      "sha256": "700249a1e3ed57de320f88c94e88ed767e8457d5b1b55b03ceb8425d68af423d",
+      "archive_bytes": 115084814
+    },
+    {
+      "id": "s3v3tr-ro-9301766",
+      "asset": "hssd-train:106366371_174226743",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301766.zip",
+      "sha256": "a53697d2fd9e4bf962ddbd42b72506ab4b586dff231ec6c7a1b4a245a66d7ff0",
+      "archive_bytes": 299207607
+    },
+    {
+      "id": "s3v3tr-ro-9302011",
+      "asset": "hssd-train:105515307_173104317",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302011.zip",
+      "sha256": "666e321d44b3b4d96b6666301139330ba135d1ed3e9baf9debacaa2a02e6b0b9",
+      "archive_bytes": 192918552
+    },
+    {
+      "id": "s3v3tr-ro-9303766",
+      "asset": "procthor-train:ProcTHOR-Train-110",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303766.zip",
+      "sha256": "863d59db995796bf7ed6413ef0ef7413674962d72ab48036f8ea0d3481c577c6",
+      "archive_bytes": 460642508
+    },
+    {
+      "id": "s3v3tr-ro-9303469",
+      "asset": "procthor-train:ProcTHOR-Train-94",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303469.zip",
+      "sha256": "03c59778885119fa73b1d717313abf4f7aa237b89da406847bd301693c9b073e",
+      "archive_bytes": 102955293
+    },
+    {
+      "id": "s3v3tr-ro-9301431",
+      "asset": "procthor-train:ProcTHOR-Train-51",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301431.zip",
+      "sha256": "21bb046e9c4b575ec53a72e7a647c75045156ab30d03302621481ad98947ace9",
+      "archive_bytes": 82529396
+    },
+    {
+      "id": "s3v3tr-ro-9305442",
+      "asset": "hssd-train:102344280",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305442.zip",
+      "sha256": "2e5254373b81b09e15caa91529912f3e9a02f500dcdc94d35f72da8499a3c8d3",
+      "archive_bytes": 281378137
+    },
+    {
+      "id": "s3v3tr-ro-9303320",
+      "asset": "procthor-train:ProcTHOR-Train-21",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303320.zip",
+      "sha256": "0965209b95ff68add7168311fc3ff88923856b148866cba93de4e84b2691c0db",
+      "archive_bytes": 191227315
+    },
+    {
+      "id": "s3v3tr-ro-9304219",
+      "asset": "hssd-train:103997424_171030444",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304219.zip",
+      "sha256": "a53b31de7d9d5b5946092e0f1aa632267fb83ea0b057a47d057ead66ae03a2e0",
+      "archive_bytes": 294750362
+    },
+    {
+      "id": "s3v3tr-ro-9304699",
+      "asset": "hssd-train:103997643_171030747",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304699.zip",
+      "sha256": "32eec6b4eb2aeac4eb243038aab17d37c14f7372bf2fff849baaa8120fb53794",
+      "archive_bytes": 195540758
+    },
+    {
+      "id": "s3v3tr-ro-9302878",
+      "asset": "procthor-train:ProcTHOR-Train-48",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302878.zip",
+      "sha256": "32f23327e077e8b784df3ee2edce1ad1cd478b83bac49219da2c1b73f9609617",
+      "archive_bytes": 104514616
+    },
+    {
+      "id": "s3v3tr-ro-9303795",
+      "asset": "procthor-train:ProcTHOR-Train-48",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303795.zip",
+      "sha256": "e5f04ee8a52e5a588098904cf54f7a0ed238bc3e474f1c6bba1968c828b48e4f",
+      "archive_bytes": 99663011
+    },
+    {
+      "id": "s3v3tr-ro-9305001",
+      "asset": "hssd-train:108736824_177263559",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305001.zip",
+      "sha256": "2f462f91a298997eddde59b37c0dbfe04e6e26b7fd34202a1ef20f871010290f",
+      "archive_bytes": 164734593
+    },
+    {
+      "id": "s3v3tr-ro-9303195",
+      "asset": "hssd-train:105515286_173104287",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303195.zip",
+      "sha256": "696ee3d14925b3e2ada1265dc81ff7e78d4fcd8d7ede1b205cb1c3e169b3b636",
+      "archive_bytes": 344287984
+    },
+    {
+      "id": "s3v3tr-ro-9305861",
+      "asset": "procthor-train:ProcTHOR-Train-2",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305861.zip",
+      "sha256": "2e146fc1d657da76e28a43b5ff7aabe6f73b21f6730e7fca7d33b7d8e7f3e96e",
+      "archive_bytes": 501439000
+    },
+    {
+      "id": "s3v3tr-ro-9303243",
+      "asset": "hssd-train:103997445_171030492",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303243.zip",
+      "sha256": "f759c8aa06329865cf295e62bc7228621f37d9184b5b416c31eddeb50f3c6d9b",
+      "archive_bytes": 137366530
+    },
+    {
+      "id": "s3v3tr-ro-9302305",
+      "asset": "procthor-train:ProcTHOR-Train-94",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302305.zip",
+      "sha256": "82a594f5c7a0a2f21f9a7888d16a2047431a8fc67095bd319a80ea797f277750",
+      "archive_bytes": 107051512
+    },
+    {
+      "id": "s3v3tr-ro-9303759",
+      "asset": "procthor-train:ProcTHOR-Train-51",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303759.zip",
+      "sha256": "9cb1cddfcb3f9cbc3443453b03f96372352650b5035ee1eafb67eb0e710a5a20",
+      "archive_bytes": 54768418
+    },
+    {
+      "id": "s3v3tr-ro-9302828",
+      "asset": "procthor-train:ProcTHOR-Train-51",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302828.zip",
+      "sha256": "fe7223abea00f33be9c83e04771c87e1760de16a5a1784db862b4444bc018803",
+      "archive_bytes": 58962104
+    },
+    {
+      "id": "s3v3tr-ro-9304678",
+      "asset": "procthor-train:ProcTHOR-Train-78",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304678.zip",
+      "sha256": "9e52c08a9dc6738626f02423c751fddbb2bcdd64c114991dc8648919c0c87ab3",
+      "archive_bytes": 310709744
+    },
+    {
+      "id": "s3v3tr-ro-9302725",
+      "asset": "procthor-train:ProcTHOR-Train-38",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302725.zip",
+      "sha256": "64f11e7ab8d7f010074418674e211ad0afeb6444dceafe0f3fe2846ea5530c78",
+      "archive_bytes": 103657634
+    },
+    {
+      "id": "s3v3tr-ro-9304106",
+      "asset": "procthor-train:ProcTHOR-Train-181",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304106.zip",
+      "sha256": "99777e4de58a4b8638263f347ebf2bc0f6f3739dc005e11efd76bb0f556887b7",
+      "archive_bytes": 82322214
+    },
+    {
+      "id": "s3v3tr-ro-9301374",
+      "asset": "procthor-train:ProcTHOR-Train-193",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301374.zip",
+      "sha256": "93f1a0e1e4eef8b85efebae4afa9efada3f2bd0c6fd1773c27d4772ce853e2f5",
+      "archive_bytes": 212393186
+    },
+    {
+      "id": "s3v3tr-ro-9302067",
+      "asset": "procthor-train:ProcTHOR-Train-55",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9302067.zip",
+      "sha256": "888d78c862916ca9c7e9bb3af74743912f2b9952f302d819f3cb00dbe06a2ce8",
+      "archive_bytes": 94624606
+    },
+    {
+      "id": "s3v3tr-ro-9304341",
+      "asset": "hssd-train:102344457",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9304341.zip",
+      "sha256": "ea7b34b130f9ede375587ad656b06f90e11a727c706dc6194cb6c20e9f1c806d",
+      "archive_bytes": 262581043
+    },
+    {
+      "id": "s3v3tr-ro-9305668",
+      "asset": "procthor-train:ProcTHOR-Train-166",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305668.zip",
+      "sha256": "2613b5b5739b6223b9655c0ba14197f66b8ecbac5eeb96eba53d569fb64b7414",
+      "archive_bytes": 17319502
+    },
+    {
+      "id": "s3v3tr-ro-9306178",
+      "asset": "procthor-train:ProcTHOR-Train-11",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306178.zip",
+      "sha256": "61c120efdcf25aed11955564f877971f31039ebc3778ffe8e8db376d2cc26e0a",
+      "archive_bytes": 95846761
+    },
+    {
+      "id": "s3v3tr-ro-9303587",
+      "asset": "procthor-train:ProcTHOR-Train-181",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303587.zip",
+      "sha256": "d2c11731d6e57e698b779a05e58e21d00dcd9eea5cd332c4147ff5ee7e1c7cff",
+      "archive_bytes": 83783576
+    },
+    {
+      "id": "s3v3tr-ro-9305780",
+      "asset": "procthor-train:ProcTHOR-Train-123",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305780.zip",
+      "sha256": "bcb86b4789bc0290e871167e7036dbff1d21e806f0adda4ce5cd7c536241e658",
+      "archive_bytes": 235726040
+    },
+    {
+      "id": "s3v3tr-ro-9305014",
+      "asset": "procthor-train:ProcTHOR-Train-53",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305014.zip",
+      "sha256": "c46ff486390ec10b55f2af2780ce6844a1a2ed0ec1dcd00c63e9ea2738d41b3e",
+      "archive_bytes": 120815158
+    },
+    {
+      "id": "s3v3tr-ro-9301246",
+      "asset": "hssd-train:102816216",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301246.zip",
+      "sha256": "ec0dddd7639b99ef4be9c3b8d3a7116449f0f755a3188e055bc7553ff3f6299e",
+      "archive_bytes": 385166185
+    },
+    {
+      "id": "s3v3tr-ro-9301229",
+      "asset": "procthor-train:ProcTHOR-Train-10",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9301229.zip",
+      "sha256": "512c953b852306770463b66085b000f167ce1f2cadfb42575aaaca53d7b36d57",
+      "archive_bytes": 51558209
+    },
+    {
+      "id": "s3v3tr-ro-9303605",
+      "asset": "procthor-train:ProcTHOR-Train-126",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303605.zip",
+      "sha256": "199b967b77db6ee4e3bf2522f4ce6838b9b53f7d798a68692c043f1d5f068d5e",
+      "archive_bytes": 115405594
+    },
+    {
+      "id": "s3v3tr-ro-9305540",
+      "asset": "procthor-train:ProcTHOR-Train-100",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305540.zip",
+      "sha256": "0fc905634da5e88df963ec595b2025524a950f36a50ede713424602280f95c8e",
+      "archive_bytes": 134505359
+    },
+    {
+      "id": "s3v3tr-ro-9305913",
+      "asset": "procthor-train:ProcTHOR-Train-190",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305913.zip",
+      "sha256": "079ac082ac043f3bc52d1e543ea4ef2c0dd556dfb43c0b0f04f5525de521fd27",
+      "archive_bytes": 274250463
+    },
+    {
+      "id": "s3v3tr-ro-9305079",
+      "asset": "hssd-train:102816615",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305079.zip",
+      "sha256": "ce5452860b8157f773b5bfff9429173f13c088cade43f42b2bab9132c9ecc85d",
+      "archive_bytes": 360702293
+    },
+    {
+      "id": "s3v3tr-ro-9305090",
+      "asset": "hssd-train:102815859",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305090.zip",
+      "sha256": "e00d41b25892f877fd14a5a397bae23b510f4cf2a0caf8cb183facc6e7aadd7b",
+      "archive_bytes": 219727151
+    },
+    {
+      "id": "s3v3tr-ro-9306007",
+      "asset": "procthor-train:ProcTHOR-Train-34",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9306007.zip",
+      "sha256": "3b1bfbe6a3306c24304f204c4e0813fb4775444b0d3a00899693fae7d8843e26",
+      "archive_bytes": 142814853
+    },
+    {
+      "id": "s3v3tr-ro-9303984",
+      "asset": "hssd-train:108294465_176709960",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303984.zip",
+      "sha256": "50fd2abc5e7ff665586befb61eb448d53c3e3fc9ac8dd53a7c45fe763c44f88e",
+      "archive_bytes": 304785544
+    },
+    {
+      "id": "s3v3tr-ro-9305531",
+      "asset": "procthor-train:ProcTHOR-Train-12",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305531.zip",
+      "sha256": "cee9973672f58d095348206aa7bf920b4fcc2bfe0322667db28b3fd63e23533e",
+      "archive_bytes": 178661981
+    },
+    {
+      "id": "s3v3tr-ro-9303177",
+      "asset": "procthor-train:ProcTHOR-Train-150",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9303177.zip",
+      "sha256": "be7886286af93185e012b7307b3e2d831a5974d9e4dcc7b59e02d2d4645efa19",
+      "archive_bytes": 191342417
+    },
+    {
+      "id": "s3v3tr-ro-9305535",
+      "asset": "procthor-train:ProcTHOR-Train-48",
+      "environment": "room",
+      "path": "raw/train/room/s3v3tr-ro-9305535.zip",
+      "sha256": "5705a421ae0c29c895cff02e98c47c63df798e71c0ad3687d635450863e0752b",
+      "archive_bytes": 63882163
+    },
+    {
+      "id": "s3v3tr-fo-9310299",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310299.zip",
+      "sha256": "af057fb5266f53f21224ff193f43179b976cefce946188b010286046dcbeca5d",
+      "archive_bytes": 602023881
+    },
+    {
+      "id": "s3v3tr-fo-9309571",
+      "asset": "variant:forest-014",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309571.zip",
+      "sha256": "a397a34eecb95303aee09895a4254e76b5fbe3dc5d376ca453b447f44d66216f",
+      "archive_bytes": 646207269
+    },
+    {
+      "id": "s3v3tr-fo-9309003",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309003.zip",
+      "sha256": "36a549a5d17abb5083317791f7c9c3c27d7c7082ad002139d2166645d3b43d81",
+      "archive_bytes": 592416261
+    },
+    {
+      "id": "s3v3tr-fo-9309423",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309423.zip",
+      "sha256": "5cdcd1720405ad570b1f149ba5b7527d485f28043fc4fc2e299d160991a3cfe8",
+      "archive_bytes": 519603761
+    },
+    {
+      "id": "s3v3tr-fo-9310275",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310275.zip",
+      "sha256": "7ef0bfa9c75011629fd7965687a7a33be9ee945c4d7975b7b1a0f8e07e7af5d2",
+      "archive_bytes": 650167080
+    },
+    {
+      "id": "s3v3tr-fo-9309853",
+      "asset": "variant:forest-018",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309853.zip",
+      "sha256": "37fa308d4270b60fb177e7fe0bbd7449ec0a3617dbb9f56262a4e63647eea0e7",
+      "archive_bytes": 577364414
+    },
+    {
+      "id": "s3v3tr-fo-9310751",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310751.zip",
+      "sha256": "86dfb0135013e95dd3bcd2e434e4e600b4096d0d2740ac78e3ef04f9ee64ca46",
+      "archive_bytes": 521678467
+    },
+    {
+      "id": "s3v3tr-fo-9309897",
+      "asset": "variant:forest-007",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309897.zip",
+      "sha256": "9df28f9a91f6505bf524688bae33c5fde39ab6f0216942be51ecc3352f3e3665",
+      "archive_bytes": 621631650
+    },
+    {
+      "id": "s3v3tr-fo-9309441",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309441.zip",
+      "sha256": "596a4c11d40a4dc5896f47ab1a1ba75f50c3e36d516dc1046e3cd83ad5fc5fa3",
+      "archive_bytes": 581881624
+    },
+    {
+      "id": "s3v3tr-fo-9310803",
+      "asset": "variant:forest-004",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310803.zip",
+      "sha256": "8e2761cfbd6a4f3fb5bbf2801656819e8dd5dd845d68918efb0449e437137fda",
+      "archive_bytes": 582283238
+    },
+    {
+      "id": "s3v3tr-fo-9309833",
+      "asset": "variant:forest-017",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309833.zip",
+      "sha256": "b23274afee5414e194e7458e8bf3ab4ecaaf2da0ff975d263dfb1b2f6c58bf60",
+      "archive_bytes": 521808369
+    },
+    {
+      "id": "s3v3tr-fo-9310097",
+      "asset": "variant:forest-020",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310097.zip",
+      "sha256": "1d3f4a82ddc831ad6e20de6822cca389df54d0c593274ac4b9b4bb42d72e1988",
+      "archive_bytes": 605342198
+    },
+    {
+      "id": "s3v3tr-fo-9309187",
+      "asset": "variant:forest-004",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309187.zip",
+      "sha256": "f8c6d8f3b564113f62d80c821b74e4b993c32f501777674ae36e29a39af30d0b",
+      "archive_bytes": 657913896
+    },
+    {
+      "id": "s3v3tr-fo-9310017",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310017.zip",
+      "sha256": "73cd6cd8141cd0789b349464c488e90e8aeab9d0452581f8553b4c7f0f5ae9ee",
+      "archive_bytes": 616867619
+    },
+    {
+      "id": "s3v3tr-fo-9308877",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308877.zip",
+      "sha256": "54e001930e2b4cd29f45124cef9ecbd1e81d076832a0c43fad90f9c8512acd13",
+      "archive_bytes": 544205140
+    },
+    {
+      "id": "s3v3tr-fo-9310013",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310013.zip",
+      "sha256": "7a847f6a0cb9d0f7de9a483f5508289d07a18f99a355a94922b4df48f6f1841c",
+      "archive_bytes": 577539688
+    },
+    {
+      "id": "s3v3tr-fo-9310471",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310471.zip",
+      "sha256": "a7903877310cc0c2e38559cce2f4598d407b772c77148670e86a8ba6e8a38b9a",
+      "archive_bytes": 645722385
+    },
+    {
+      "id": "s3v3tr-fo-9308843",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308843.zip",
+      "sha256": "3152ddf2beb2b59f6d364d0b1568aba179a17d6659ed06d3f85e931848f67b07",
+      "archive_bytes": 599754020
+    },
+    {
+      "id": "s3v3tr-fo-9308765",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308765.zip",
+      "sha256": "45068a43766c7101e2eb0b70f7d08e8435b18a5abbc10637ac77b87af3cb64b3",
+      "archive_bytes": 612519616
+    },
+    {
+      "id": "s3v3tr-fo-9310539",
+      "asset": "variant:forest-015",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310539.zip",
+      "sha256": "14a3f73cb77b474ac761c0a06c4d9f8f99756b5d1b4c6ebb0c542c77738a5b33",
+      "archive_bytes": 602126958
+    },
+    {
+      "id": "s3v3tr-fo-9311137",
+      "asset": "variant:forest-020",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311137.zip",
+      "sha256": "9836c5c70af393bf8d859e971ead54520a8cc4d1eda26367a010a4f757ee7cdb",
+      "archive_bytes": 586854696
+    },
+    {
+      "id": "s3v3tr-fo-9310397",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310397.zip",
+      "sha256": "3b50329088b33787b8a5449e7f6b2735150a8468c52fd727a7a9245515ca687e",
+      "archive_bytes": 597663671
+    },
+    {
+      "id": "s3v3tr-fo-9308995",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308995.zip",
+      "sha256": "3a799540cdd8659a106a4c37ed73ede5bb5fe40171742f925d081508a9b58f97",
+      "archive_bytes": 589202985
+    },
+    {
+      "id": "s3v3tr-fo-9311029",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311029.zip",
+      "sha256": "5421f4dc850e660619c5144ecbdde08e492e683f559df8a109fcac6cdd56e3bd",
+      "archive_bytes": 544103422
+    },
+    {
+      "id": "s3v3tr-fo-9309061",
+      "asset": "variant:forest-017",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309061.zip",
+      "sha256": "99f12df35c1c4d4868e31f72963d65277d43e2de46d34e0c7a4359a69d532c66",
+      "archive_bytes": 595705819
+    },
+    {
+      "id": "s3tr-fo-9008203",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3tr-fo-9008203.zip",
+      "sha256": "f442c79151cbbfb572e73a0b81e830da21bbd0fbaff7635dcc7616a8cf0578c6",
+      "archive_bytes": 599845711
+    },
+    {
+      "id": "s3v3tr-fo-9311055",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311055.zip",
+      "sha256": "b0306363680ed7de52c1ba1e2ff66e233ffd8c450a52c0f2f6055b956cbe38b8",
+      "archive_bytes": 638117624
+    },
+    {
+      "id": "s3v3tr-fo-9309705",
+      "asset": "variant:forest-007",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309705.zip",
+      "sha256": "e181af23b9f97b1b2ec9becbf382f3462661b21ac93520814d17ddb056ff5a43",
+      "archive_bytes": 574843708
+    },
+    {
+      "id": "s3v3tr-fo-9310259",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310259.zip",
+      "sha256": "627862ca5c18995376e5b0848a17ff85abdf2c05015ec0b3a3c7ee326666896f",
+      "archive_bytes": 594708077
+    },
+    {
+      "id": "s3v3tr-fo-9310505",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310505.zip",
+      "sha256": "27f8a8111f1e7ddc2175c05d89f7fad75d454ca9f6b65e13c34aae92061b4348",
+      "archive_bytes": 658492423
+    },
+    {
+      "id": "s3tr-fo-9009839",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3tr-fo-9009839.zip",
+      "sha256": "e942a3813e96bb5d636a65f651501a0b4414e44008fd14b03e975775971a0a30",
+      "archive_bytes": 590487615
+    },
+    {
+      "id": "s3v3tr-fo-9309913",
+      "asset": "variant:forest-005",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309913.zip",
+      "sha256": "4919958e5156dc2cd0643910aff5d74da3ce856bd66d4b9413a19cadaa7ec944",
+      "archive_bytes": 558717410
+    },
+    {
+      "id": "s3v3tr-fo-9310497",
+      "asset": "variant:forest-018",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310497.zip",
+      "sha256": "10303c27c8a2161821c1d66c0d0b0e431ba4e9b27bf0ec319fe8ed3975329429",
+      "archive_bytes": 625512196
+    },
+    {
+      "id": "s3v3tr-fo-9310607",
+      "asset": "variant:forest-014",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310607.zip",
+      "sha256": "483c05bd8e1532f4b7d4b72a5311a9199f82a7fbbfdbcb7ae0fee2899d8bd44a",
+      "archive_bytes": 642436578
+    },
+    {
+      "id": "s3v3tr-fo-9309805",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309805.zip",
+      "sha256": "9380748a8aa5855c455660302cbfe0de13f30650cd427ba296a493309884d528",
+      "archive_bytes": 614640841
+    },
+    {
+      "id": "s3v3tr-fo-9311011",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311011.zip",
+      "sha256": "9609d88aa138e60798b2e09be00fe6296563eedf042da6e6396cf2271bc77577",
+      "archive_bytes": 612854869
+    },
+    {
+      "id": "s3v3tr-fo-9309847",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309847.zip",
+      "sha256": "552ec24a2d399042ebacee0dbf806fdd2182dce732ea125db6353732096c2e39",
+      "archive_bytes": 657349282
+    },
+    {
+      "id": "s3v3tr-fo-9311121",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311121.zip",
+      "sha256": "a6465f83bc51c0329132e89dec7040ea5705793ad490c8ed9234b5e2cd2b401a",
+      "archive_bytes": 634538585
+    },
+    {
+      "id": "s3v3tr-fo-9310405",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310405.zip",
+      "sha256": "e06d97d3513ff90d4d08bb9f38a3fa8d04051fa947a7e80af14b9508d2f7c2cb",
+      "archive_bytes": 551743526
+    },
+    {
+      "id": "s3v3tr-fo-9309637",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309637.zip",
+      "sha256": "2fd1de789a33f4e04314fec932e8c402a1e3d5cb55b57c2a24d69c5e27dc5e6e",
+      "archive_bytes": 637892390
+    },
+    {
+      "id": "s3v3tr-fo-9309217",
+      "asset": "variant:forest-007",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309217.zip",
+      "sha256": "dd3229734e6788f899597702f691547427943c21259e4b9cc539b5707d625d19",
+      "archive_bytes": 611931161
+    },
+    {
+      "id": "s3v3tr-fo-9310353",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310353.zip",
+      "sha256": "9318ce66e38dffeeacbc9ef99fdc62dd0e663e73f4f0394ac28d166f1cc51f6e",
+      "archive_bytes": 577837357
+    },
+    {
+      "id": "s3v3tr-fo-9310243",
+      "asset": "variant:forest-004",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310243.zip",
+      "sha256": "b34ba8ca14996241923180f6965904c0f003c57b9a303707ead2b79c79be1c2b",
+      "archive_bytes": 674208931
+    },
+    {
+      "id": "s3v3tr-fo-9310379",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310379.zip",
+      "sha256": "975952be0ba9f581f529104f7c3d73bf33c66d47d519bab0812be0ed78eeaff0",
+      "archive_bytes": 532960660
+    },
+    {
+      "id": "s3v3tr-fo-9309509",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309509.zip",
+      "sha256": "e789566d87def2eb8b16e0fd5c5938a2aaf913b7f98f05a23624b935ebc86b28",
+      "archive_bytes": 553617916
+    },
+    {
+      "id": "s3v3tr-fo-9309977",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309977.zip",
+      "sha256": "719ac10362f7a9a3cf0b3e12fbfb6f8a727adb70b3d28f164eea73d3ea4aedc6",
+      "archive_bytes": 694910369
+    },
+    {
+      "id": "s3v3tr-fo-9309767",
+      "asset": "variant:forest-005",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309767.zip",
+      "sha256": "f843e4fce326cee60047f77da318ef47c529c52279d6f9164335e1e3a933e163",
+      "archive_bytes": 592012118
+    },
+    {
+      "id": "s3v3tr-fo-9309485",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309485.zip",
+      "sha256": "0b0b1a0f2bf6ba9a6c588a39812c9dbe49d673b581215a2bf6b5a7aa4bd6c5aa",
+      "archive_bytes": 632253845
+    },
+    {
+      "id": "s3v3tr-fo-9309143",
+      "asset": "variant:forest-018",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309143.zip",
+      "sha256": "a3833438a10fab10cac5a8dfb34e04245618d2d2054e99d2768e30ddd1306627",
+      "archive_bytes": 551775482
+    },
+    {
+      "id": "s3v3tr-fo-9309501",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309501.zip",
+      "sha256": "8e81eb1e6bbf93e8b50fa89fff1857f3ccdd4ee2876a0894f79ce7140f8e2279",
+      "archive_bytes": 506207953
+    },
+    {
+      "id": "s3v3tr-fo-9309585",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309585.zip",
+      "sha256": "494f0b0d9a27e185173fbb298ad32b4b7ae31fd5b6d919919db09f88e42a7f0d",
+      "archive_bytes": 619835114
+    },
+    {
+      "id": "s3v3tr-fo-9310633",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310633.zip",
+      "sha256": "7d46a8d4653035569441d71eb66295279e335c5cb8ad4c58f2d0abf4758c4d85",
+      "archive_bytes": 589424945
+    },
+    {
+      "id": "s3v3tr-fo-9311109",
+      "asset": "variant:forest-015",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311109.zip",
+      "sha256": "fb7340f007102461c4ecf7eface783e553097b0e36a869229e18ee82c619b863",
+      "archive_bytes": 572385628
+    },
+    {
+      "id": "s3v3tr-fo-9309963",
+      "asset": "variant:forest-007",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309963.zip",
+      "sha256": "f3dee2016042e936e1ac7d648b5431e99683834e121862bb74fad12f022cc356",
+      "archive_bytes": 649117635
+    },
+    {
+      "id": "s3v3tr-fo-9310491",
+      "asset": "variant:forest-017",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310491.zip",
+      "sha256": "bbe72f9e87b655c84d9ad636eb6830b798326384a480c5cef56eac5067b7eb1f",
+      "archive_bytes": 634037164
+    },
+    {
+      "id": "s3v3tr-fo-9309059",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309059.zip",
+      "sha256": "ed1d6345b50bb84bb816e4167bd1a5af69e2e8b7aeb93c621530a5b9e36fefbe",
+      "archive_bytes": 541379918
+    },
+    {
+      "id": "s3v3tr-fo-9310719",
+      "asset": "variant:forest-018",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310719.zip",
+      "sha256": "49e54d1d96425ae13ba2df575c9a354f35c88e1807c04d652344188b72647521",
+      "archive_bytes": 635978184
+    },
+    {
+      "id": "s3v3tr-fo-9310037",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310037.zip",
+      "sha256": "e4c65dfdda85417fa870ce91e8b2451e48c10eccad143a2ca0c081ceefcf8eaf",
+      "archive_bytes": 606186286
+    },
+    {
+      "id": "s3v3tr-fo-9309717",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309717.zip",
+      "sha256": "8b828ced89fa50535cbef2b9323b3318c593e11852d3645c902b51b41fd58d9b",
+      "archive_bytes": 602033536
+    },
+    {
+      "id": "s3v3tr-fo-9310031",
+      "asset": "variant:forest-015",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310031.zip",
+      "sha256": "a4749a09be63d945928c4f02418ba4b3b65e73f22e1fd11db10e40e5b9b7fa82",
+      "archive_bytes": 631299810
+    },
+    {
+      "id": "s3tr-fo-9009281",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3tr-fo-9009281.zip",
+      "sha256": "26e3ece2f4234a6fdfb65b975be625ef297aeb5e2cb5ea3e40d950e14086fed7",
+      "archive_bytes": 578400410
+    },
+    {
+      "id": "s3v3tr-fo-9309801",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309801.zip",
+      "sha256": "161052934a652a25945063ae95f7d8df6e5e007d58f7f91c8b58bc61893a0e05",
+      "archive_bytes": 604960678
+    },
+    {
+      "id": "s3v3tr-fo-9308933",
+      "asset": "variant:forest-002",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308933.zip",
+      "sha256": "d1fe4e882d43003d7b503993b1d113d7dee86b3d2fd456fc4e53b367f7d2d293",
+      "archive_bytes": 703274341
+    },
+    {
+      "id": "s3v3tr-fo-9310893",
+      "asset": "variant:forest-007",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310893.zip",
+      "sha256": "ec3c84b981d9d17ddc7e7ce024ae52621c7140e3fcbc0fa824c58beb013e3d0d",
+      "archive_bytes": 655009087
+    },
+    {
+      "id": "s3v3tr-fo-9311189",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311189.zip",
+      "sha256": "89b7ccbff45554e653f06c5cd6d3a3bd05485d6a7f67208b29e60eb22481f081",
+      "archive_bytes": 612551480
+    },
+    {
+      "id": "s3v3tr-fo-9309195",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309195.zip",
+      "sha256": "3bdcd6739ca0ce067c751cba22ecc0d5308c1a66d723a8b07762043a20283c68",
+      "archive_bytes": 532499741
+    },
+    {
+      "id": "s3v3tr-fo-9310877",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310877.zip",
+      "sha256": "839eb6f70c6cc12c9d710afd802c71c164af966bef22268cdeb190ae6a22b339",
+      "archive_bytes": 570590425
+    },
+    {
+      "id": "s3v3tr-fo-9308817",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308817.zip",
+      "sha256": "e8217f5c60388c1d8cfdeda52300497981885b1585cc2909b47bba69a010ce50",
+      "archive_bytes": 600241403
+    },
+    {
+      "id": "s3v3tr-fo-9309921",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309921.zip",
+      "sha256": "a61f671fff8b4529b43d0ef2a4bd29d9203e6a088ca2904802bb40c6f3d0c93f",
+      "archive_bytes": 582348969
+    },
+    {
+      "id": "s3v3tr-fo-9309979",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309979.zip",
+      "sha256": "221cd9c79bb98a491f96700760382e63332159aa13ed7c3ddd99d9bd5f6862ad",
+      "archive_bytes": 593720437
+    },
+    {
+      "id": "s3v3tr-fo-9309869",
+      "asset": "variant:forest-014",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309869.zip",
+      "sha256": "aff6dde482a0e51e7154721cd9e5fc52a959bd23e4484f299cbd8fbf75e64fb0",
+      "archive_bytes": 683326969
+    },
+    {
+      "id": "s3tr-fo-9009893",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3tr-fo-9009893.zip",
+      "sha256": "486263d37295c2f4bc7bf2b3ee571bd2b15660df9b32a346a5b58127607f51c0",
+      "archive_bytes": 499159150
+    },
+    {
+      "id": "s3v3tr-fo-9309837",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309837.zip",
+      "sha256": "e87c1b0397d291409f3be673bdd2fdcfd73e671340eb2fe531aa083402851d9f",
+      "archive_bytes": 522754301
+    },
+    {
+      "id": "s3v3tr-fo-9310935",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310935.zip",
+      "sha256": "834f595db6419f9c8e348f5d08f87f6b264c97a105d12c1109bc7b3548201380",
+      "archive_bytes": 596489440
+    },
+    {
+      "id": "s3v3tr-fo-9310811",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310811.zip",
+      "sha256": "a1efe2eacf82fd300604a40c199b14f042e02ea0663fb5485d3cfaf7522151ab",
+      "archive_bytes": 597465970
+    },
+    {
+      "id": "s3v3tr-fo-9310835",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310835.zip",
+      "sha256": "53a6e57e1570c6ef4e0043efbfef11d039d9939e2d9b28211a9b72edb09721aa",
+      "archive_bytes": 568573264
+    },
+    {
+      "id": "s3v3tr-fo-9309015",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309015.zip",
+      "sha256": "a066b48a5e9e758d37c4655d27b22117ba99606fa8aa841584309800840ace59",
+      "archive_bytes": 615930387
+    },
+    {
+      "id": "s3v3tr-fo-9310535",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310535.zip",
+      "sha256": "2c97e5352a4c6639f1bea08bd3bca5cf5665234edca953646f42a55b95497eee",
+      "archive_bytes": 660348132
+    },
+    {
+      "id": "s3v3tr-fo-9309667",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309667.zip",
+      "sha256": "66aba645bea42605c9f6517882a98529c0f60ea04458c30f763473bffb1b5733",
+      "archive_bytes": 597351026
+    },
+    {
+      "id": "s3v3tr-fo-9309391",
+      "asset": "variant:forest-015",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309391.zip",
+      "sha256": "70cb84df7bf3f221e4ba95e864b1aa57f8eff35a2c29e3f01c84c7c52a7ef10c",
+      "archive_bytes": 650524894
+    },
+    {
+      "id": "s3v3tr-fo-9309515",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309515.zip",
+      "sha256": "2cde48f39cf334c68fa89b20cdb9177cfad3f986ec2fbb959c95019ea7781923",
+      "archive_bytes": 569406782
+    },
+    {
+      "id": "s3v3tr-fo-9309593",
+      "asset": "variant:forest-020",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309593.zip",
+      "sha256": "3ab32390db6ade0918011ef6c7d49518de719e5301bff5a48516d2c3d96e850e",
+      "archive_bytes": 547286766
+    },
+    {
+      "id": "s3v3tr-fo-9311001",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311001.zip",
+      "sha256": "f6432797bd3ee0105c21253e92c23efbc96b262f194cd2c05a8462e3dc140fe3",
+      "archive_bytes": 595994060
+    },
+    {
+      "id": "s3v3tr-fo-9310113",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310113.zip",
+      "sha256": "758faacde160c694bcbe9e80383b27283d4b2904d5f49b79065d9bec9d652935",
+      "archive_bytes": 633387022
+    },
+    {
+      "id": "s3v3tr-fo-9310961",
+      "asset": "variant:forest-013",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310961.zip",
+      "sha256": "cd38c2fe107c6c1b1917b0d0a0f68b3e2fb96075b22f35aa5e56838b70def065",
+      "archive_bytes": 631882237
+    },
+    {
+      "id": "s3v3tr-fo-9310313",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310313.zip",
+      "sha256": "ca0275e93a60b031eb1e4e10948f7265d02a47e62ed9313bb57227021c6f7ccb",
+      "archive_bytes": 613353516
+    },
+    {
+      "id": "s3v3tr-fo-9309121",
+      "asset": "variant:forest-020",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309121.zip",
+      "sha256": "88529840c9d034e015551875f9340c060201a18e4d9556769fa45c8451e45c6e",
+      "archive_bytes": 579901433
+    },
+    {
+      "id": "s3v3tr-fo-9310727",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310727.zip",
+      "sha256": "f2895884b1a7372b8ac4cff94497e4e5e5c1895d2e77aa4162284794faf7c4e8",
+      "archive_bytes": 545970592
+    },
+    {
+      "id": "s3v3tr-fo-9310479",
+      "asset": "variant:forest-014",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310479.zip",
+      "sha256": "5ee567453916601b3886e26c8c9c06e1d2a9ae0f17e604bbbe0b9793a8a6b628",
+      "archive_bytes": 631068877
+    },
+    {
+      "id": "s3v3tr-fo-9311037",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311037.zip",
+      "sha256": "4731b84236aadaa29d2517c160a9f848e52bba291c0833fc70f4b4c0bbdede37",
+      "archive_bytes": 579826652
+    },
+    {
+      "id": "s3v3tr-fo-9310541",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310541.zip",
+      "sha256": "6c24c04716e8fb02f8a2233e30a62b0134370eaf76c8b014b1c1e91aa6b5920f",
+      "archive_bytes": 590324054
+    },
+    {
+      "id": "s3v3tr-fo-9309885",
+      "asset": "variant:forest-012",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309885.zip",
+      "sha256": "c27122531313c4fe9b7d18c6318348f6756d96d2b92e64d47ab23ea7a3dd68d6",
+      "archive_bytes": 576646915
+    },
+    {
+      "id": "s3v3tr-fo-9309205",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309205.zip",
+      "sha256": "168cb196997a4d7c41eba7c3f809809e3133215ce165b835ccac5d7debe25feb",
+      "archive_bytes": 511271895
+    },
+    {
+      "id": "s3v3tr-fo-9311003",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311003.zip",
+      "sha256": "139ef8f9337206975c6eadb8f35e778eda3d2c85a98375d8acb3b7dbe2423051",
+      "archive_bytes": 588684182
+    },
+    {
+      "id": "s3v3tr-fo-9310963",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310963.zip",
+      "sha256": "be84a172eaf4942ffce24d8570c6d07c5ec71918147286216bb9deb41a788d81",
+      "archive_bytes": 601830918
+    },
+    {
+      "id": "s3v3tr-fo-9309615",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309615.zip",
+      "sha256": "56cf08ed077b6365e83c707a624b8cd2de9e47d9042c8bcf9739d149e22b3408",
+      "archive_bytes": 585319984
+    },
+    {
+      "id": "s3v3tr-fo-9310367",
+      "asset": "variant:forest-002",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310367.zip",
+      "sha256": "2adbe9f1fa56cb137c02947eeca4d471c01e1dc1499f78eaa278e6c710c65917",
+      "archive_bytes": 615272154
+    },
+    {
+      "id": "s3v3tr-fo-9309233",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309233.zip",
+      "sha256": "fcd87c5650aaae798615fe423f95d6867965c69f657a080ba00c1b0d8eada11d",
+      "archive_bytes": 618701085
+    },
+    {
+      "id": "s3v3tr-fo-9308701",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308701.zip",
+      "sha256": "d6edea516f465c869cca58832f69d4d197751e9cd7138855032782e0af6094ea",
+      "archive_bytes": 626151042
+    },
+    {
+      "id": "s3v3tr-fo-9308721",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308721.zip",
+      "sha256": "4bca4ebbc3f8275dd007b69043bdf1b81f07777272a8f7aa284f589b9395a53a",
+      "archive_bytes": 602112409
+    },
+    {
+      "id": "s3v3tr-fo-9310595",
+      "asset": "variant:forest-019",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310595.zip",
+      "sha256": "eb0ac67712cbbdf188aad87021b5db064ccbc3e19a4a3600d1b6464201ae6469",
+      "archive_bytes": 623926511
+    },
+    {
+      "id": "s3v3tr-fo-9309013",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309013.zip",
+      "sha256": "4616d856810a0bfbe40b354d9b9a49e34b2a6e12b793a15dc3be22f9c483603f",
+      "archive_bytes": 576895803
+    },
+    {
+      "id": "s3v3tr-fo-9309435",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309435.zip",
+      "sha256": "10f35fde0d9d575965e620d1460e8d082cf1613ea8f19cb9c1c52289cc2baade",
+      "archive_bytes": 635812877
+    },
+    {
+      "id": "s3v3tr-fo-9310667",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310667.zip",
+      "sha256": "1100fde720b7f463a628b14a4d32ba728bc17674aeb3bc9a3a24fbca172ba53d",
+      "archive_bytes": 631560887
+    },
+    {
+      "id": "s3v3tr-fo-9310079",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310079.zip",
+      "sha256": "212315cb2c838b8d7caa9d2bb682dda35c7a6559aae8874b232fa82d58e06cc3",
+      "archive_bytes": 620065722
+    },
+    {
+      "id": "s3v3tr-fo-9308943",
+      "asset": "variant:forest-014",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308943.zip",
+      "sha256": "6952642b0e220abe40710d7e1d1c3551a612bd5794e7b74e8e783383c6f5761d",
+      "archive_bytes": 532634248
+    },
+    {
+      "id": "s3v3tr-fo-9308863",
+      "asset": "variant:forest-020",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308863.zip",
+      "sha256": "336258a67c26b1a56fa16f8d46ce6ba6d0bb5e08d7357b401b2d36572972310b",
+      "archive_bytes": 580068388
+    },
+    {
+      "id": "s3v3tr-fo-9308963",
+      "asset": "variant:forest-009",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308963.zip",
+      "sha256": "48b3bff672326e2505a4fc665c3191cd601077c1776367b06b280761f94d699f",
+      "archive_bytes": 585558218
+    },
+    {
+      "id": "s3v3tr-fo-9311185",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311185.zip",
+      "sha256": "aad7e88027ab587eb87dbe01db3fab03e6e8a6ed297131a496b06c88d80e93e1",
+      "archive_bytes": 598111212
+    },
+    {
+      "id": "s3v3tr-fo-9309385",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309385.zip",
+      "sha256": "fde5aa1ee35ed5f4e8ab84b94a0fb1e5fc4d968faee5d2779a5f71a06c3c8e88",
+      "archive_bytes": 596907752
+    },
+    {
+      "id": "s3v3tr-fo-9308833",
+      "asset": "variant:forest-010",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308833.zip",
+      "sha256": "823db6239d9a7848288ef5b6e60168b4bee31b37c738a12eb728f40bb8c0aa45",
+      "archive_bytes": 587678020
+    },
+    {
+      "id": "s3v3tr-fo-9309307",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309307.zip",
+      "sha256": "9e8de81b62bc99051e21d03bfc2fdc61664833474fc870fb8438bf146cd91be3",
+      "archive_bytes": 503847786
+    },
+    {
+      "id": "s3v3tr-fo-9309603",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309603.zip",
+      "sha256": "1cc4f7abb24603fcc59e164ad039993b34dce472616a9d15d9e23096775bbe48",
+      "archive_bytes": 533239185
+    },
+    {
+      "id": "s3v3tr-fo-9311097",
+      "asset": "variant:forest-011",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9311097.zip",
+      "sha256": "5357f23807f64138012175fd2bd31b2715b5b1deb48102cd1844c9142727ac8e",
+      "archive_bytes": 573926999
+    },
+    {
+      "id": "s3v3tr-fo-9308835",
+      "asset": "variant:forest-002",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9308835.zip",
+      "sha256": "894b6d5e6db272b9d3611be5e30ea13999bb88d9b311b45b6102d22a1ac90b70",
+      "archive_bytes": 620882959
+    },
+    {
+      "id": "s3v3tr-fo-9310127",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310127.zip",
+      "sha256": "6cac749f959a82b0c92857b91189326a3fe91ad7b646c4666c518bab97ab7ef9",
+      "archive_bytes": 547046422
+    },
+    {
+      "id": "s3v3tr-fo-9310145",
+      "asset": "variant:forest-003",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310145.zip",
+      "sha256": "9434b27b767b5b0fa89f79b5f3bb16173baaceb1798a631d2bfa4246d756bee1",
+      "archive_bytes": 617458520
+    },
+    {
+      "id": "s3v3tr-fo-9309221",
+      "asset": "variant:forest-005",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309221.zip",
+      "sha256": "5661e0945cfbb51167f212e431c129b4fd9b4f8ab922aebd02fe49550575d840",
+      "archive_bytes": 602762078
+    },
+    {
+      "id": "s3v3tr-fo-9310063",
+      "asset": "variant:forest-004",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310063.zip",
+      "sha256": "2bd7768cdd893401c8f176a994648585b6666632398f27ec8fc401a0ef3acca2",
+      "archive_bytes": 630387426
+    },
+    {
+      "id": "s3v3tr-fo-9310507",
+      "asset": "variant:forest-002",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310507.zip",
+      "sha256": "05df6df4a2aa337beda90aef995092e4bc0e0e78dd09fbfb9e1f2cef757994e8",
+      "archive_bytes": 560669188
+    },
+    {
+      "id": "s3v3tr-fo-9309693",
+      "asset": "variant:forest-016",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309693.zip",
+      "sha256": "c2ae1453592fa7a21c8ff6a8a77003c5eb1286990b539316bf850e963a0cba52",
+      "archive_bytes": 596655424
+    },
+    {
+      "id": "s3v3tr-fo-9309361",
+      "asset": "variant:forest-002",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309361.zip",
+      "sha256": "d84670fdc6975c07fd1a5308b32cfffdb7aebe22d82532f00a180991a301597f",
+      "archive_bytes": 661640397
+    },
+    {
+      "id": "s3v3tr-fo-9309067",
+      "asset": "variant:forest-018",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309067.zip",
+      "sha256": "2f0a49c9f1044cb24de8d60d20927439154e0690d3c917a6c08aca760b94ccc9",
+      "archive_bytes": 554212299
+    },
+    {
+      "id": "s3v3tr-fo-9309011",
+      "asset": "variant:forest-001",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9309011.zip",
+      "sha256": "401b00354bec10046e31fe7b43f95cb4f0ba89dc40a3cc681f77c5c9c845a277",
+      "archive_bytes": 604653973
+    },
+    {
+      "id": "s3v3tr-fo-9310399",
+      "asset": "variant:forest-008",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310399.zip",
+      "sha256": "ab3a0c2ba5b6ed644513c8bc09fee49742e58d12a502dcc001487309cb72ddd5",
+      "archive_bytes": 614068183
+    },
+    {
+      "id": "s3v3tr-fo-9310303",
+      "asset": "variant:forest-005",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310303.zip",
+      "sha256": "bfa6226d4e72c92bf5d005aee972b1c61e71a125d054f3cee6f0f7cd45b30832",
+      "archive_bytes": 562737920
+    },
+    {
+      "id": "s3v3tr-fo-9310091",
+      "asset": "variant:forest-015",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310091.zip",
+      "sha256": "b6167e8d377178dc5a996362d90fe4cc82a2b31899015f4b7e669f22c04443f6",
+      "archive_bytes": 568158084
+    },
+    {
+      "id": "s3v3tr-fo-9310087",
+      "asset": "variant:forest-006",
+      "environment": "forest",
+      "path": "raw/train/forest/s3v3tr-fo-9310087.zip",
+      "sha256": "c98e50bcfca8260be32f876bddd6f269a8bfcc203372b1978f3c0281fd28fe50",
+      "archive_bytes": 541020293
+    },
+    {
+      "id": "s3v3tr-wa-9306943",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306943.zip",
+      "sha256": "b53eb6a5113abf80bd2e390f0d829b6bfd024548a3c5206a0075c7ce2f02f232",
+      "archive_bytes": 298651031
+    },
+    {
+      "id": "s3v3tr-wa-9306831",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306831.zip",
+      "sha256": "8a4b9d6748da8f80dd23928b834996dcf972b73f8067b66a44963d66fe26fa41",
+      "archive_bytes": 252078317
+    },
+    {
+      "id": "s3v3tr-wa-9306321",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306321.zip",
+      "sha256": "c34572a201f700437df42478001c039b2e4eb5492624283221875eaa6a5a007f",
+      "archive_bytes": 275178326
+    },
+    {
+      "id": "s3v3tr-wa-9306723",
+      "asset": "variant:warehouse-001",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306723.zip",
+      "sha256": "e04470d42dfdb55b1e4d4467b087962b74dab9a12ccf9384a4582cc5a6c7235d",
+      "archive_bytes": 220774658
+    },
+    {
+      "id": "s3v3tr-wa-9306607",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306607.zip",
+      "sha256": "b58a423cb0831891d58d3bef63e2b6cfbe3dd41b5bb1a9fd02c5af284c032d63",
+      "archive_bytes": 265639376
+    },
+    {
+      "id": "s3v3tr-wa-9308181",
+      "asset": "variant:warehouse-001",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308181.zip",
+      "sha256": "88ca87f6b291097262ee47d2b5645eb80a0867795f461f52e5df1408d2bc8d78",
+      "archive_bytes": 293056478
+    },
+    {
+      "id": "s3v3tr-wa-9307385",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307385.zip",
+      "sha256": "71af5405d3eb8ba4812b3796ef6a8679ff1a99a7868e417c229c098a4c6c9749",
+      "archive_bytes": 301020973
+    },
+    {
+      "id": "s3v3tr-wa-9308539",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308539.zip",
+      "sha256": "1795e3a3126bbe864f3afff2fe9267307f0527a00bd593f142955b43dba88a32",
+      "archive_bytes": 288379133
+    },
+    {
+      "id": "s3v3tr-wa-9307433",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307433.zip",
+      "sha256": "762ab90f9d5048fda41c1abdddeb4934d7c0560db1b238dcefdbe227a8084a86",
+      "archive_bytes": 206130657
+    },
+    {
+      "id": "s3v3tr-wa-9307653",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307653.zip",
+      "sha256": "ee2ccdc726ca193cb3dd192a0a785013870b979c144ab87e7f8fef4b79349999",
+      "archive_bytes": 141956960
+    },
+    {
+      "id": "s3v3tr-wa-9307419",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307419.zip",
+      "sha256": "5807ff0e48ad6f7d8802397bd936de6bad7cc45112d05b2a21505312517c4e3b",
+      "archive_bytes": 248698219
+    },
+    {
+      "id": "s3v3tr-wa-9306335",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306335.zip",
+      "sha256": "d5304ffa8226a32e7cd48a4c1b0be31fd9f847b4143f4ebfbf5671858516ae09",
+      "archive_bytes": 327827649
+    },
+    {
+      "id": "s3v3tr-wa-9307739",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307739.zip",
+      "sha256": "4400c723a4c5babb79f3f3953b7b7611f02df582298076bc8e46e1361976cf4c",
+      "archive_bytes": 242075772
+    },
+    {
+      "id": "s3v3tr-wa-9306773",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306773.zip",
+      "sha256": "8a367235f29086d5fd14ca05bd7342600e743c083a08472ee087ba3eb4eee991",
+      "archive_bytes": 237054426
+    },
+    {
+      "id": "s3v3tr-wa-9307479",
+      "asset": "variant:warehouse-013",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307479.zip",
+      "sha256": "0631199c6476ca8ae5fe0805fed239a5dfc9717497d7fa34a47dc47068b9af45",
+      "archive_bytes": 227297405
+    },
+    {
+      "id": "s3v3tr-wa-9308139",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308139.zip",
+      "sha256": "89bd694cdcdf4b13cb681614633ffb6d1ddd09e49c7111f17afc420345530010",
+      "archive_bytes": 268027275
+    },
+    {
+      "id": "s3v3tr-wa-9307039",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307039.zip",
+      "sha256": "9990d1704a09416a7bbf45e86f17aeb52bdfb42df72d4aab6594a82064f94550",
+      "archive_bytes": 267542202
+    },
+    {
+      "id": "s3v3tr-wa-9306891",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306891.zip",
+      "sha256": "c1abbcf00664830b96c8e9cad3c874a9d458bd48a6ca624a9b00c409c013c605",
+      "archive_bytes": 268341241
+    },
+    {
+      "id": "s3v3tr-wa-9307389",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307389.zip",
+      "sha256": "a0d527803c8545b24fb1f6a73500a2d77da9f1d82eaa2d0bd1bc660c295c1cb4",
+      "archive_bytes": 293902400
+    },
+    {
+      "id": "s3v3tr-wa-9308421",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308421.zip",
+      "sha256": "212d41ea09996ef907a43e19a280d986c2d6cf6bd04701a91000e0416cb1af53",
+      "archive_bytes": 319026637
+    },
+    {
+      "id": "s3v3tr-wa-9308051",
+      "asset": "variant:warehouse-014",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308051.zip",
+      "sha256": "b11e463f8d02d8e92d15248d1a9173bd8417d208b8483b8c72cc30f1bf0a2545",
+      "archive_bytes": 284921939
+    },
+    {
+      "id": "s3v3tr-wa-9308155",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308155.zip",
+      "sha256": "6b78ee4aa7b937ffe52b1bb1cfc9b01bd84ba890e67aff2e2d08102bfbc30f3d",
+      "archive_bytes": 295614451
+    },
+    {
+      "id": "s3v3tr-wa-9306483",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306483.zip",
+      "sha256": "5563bc6d598224c22c9e2c730d4dddb78c39cf7db8f9a0c48232be46c5119824",
+      "archive_bytes": 227128702
+    },
+    {
+      "id": "s3v3tr-wa-9307817",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307817.zip",
+      "sha256": "7e652169026f557cbb8923a00af2f7b8d11157911fa2ed920bd25de49411abde",
+      "archive_bytes": 215198598
+    },
+    {
+      "id": "s3v3tr-wa-9307459",
+      "asset": "variant:warehouse-001",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307459.zip",
+      "sha256": "d8ec1e3dcd88019c881b188a08aa97c1327151cf33b0eb4ebc0275ab303ba1c7",
+      "archive_bytes": 217906435
+    },
+    {
+      "id": "s3v3tr-wa-9308611",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308611.zip",
+      "sha256": "fea868e5e36bf6505e4b14e931d27e0a734da37502e8291572876fb6d6bc73c9",
+      "archive_bytes": 218380439
+    },
+    {
+      "id": "s3v3tr-wa-9307555",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307555.zip",
+      "sha256": "e960f069bfef451b44ef4e17a067d385b2bfd00f6fb64e24980f8f7744e2edac",
+      "archive_bytes": 231545437
+    },
+    {
+      "id": "s3v3tr-wa-9306601",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306601.zip",
+      "sha256": "f509c504a624a58e730b321632864a3bf4deb36fea940e09c731634368effb59",
+      "archive_bytes": 314768670
+    },
+    {
+      "id": "s3v3tr-wa-9307151",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307151.zip",
+      "sha256": "dfc80e90404242d32c6dfc18c026cc5775d2eab4daf597a7ad4f3e1459aa5dc4",
+      "archive_bytes": 300281415
+    },
+    {
+      "id": "s3v3tr-wa-9306485",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306485.zip",
+      "sha256": "ba59b27d1bbe8adb45d375e7a4ab8918c40ce4f680be809e04b3e70fd3d53b6e",
+      "archive_bytes": 232124252
+    },
+    {
+      "id": "s3v3tr-wa-9307491",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307491.zip",
+      "sha256": "bf70ebf152ff5d27f915552adcc23ce682e4871ed17bc25cd895fd7d6ffbb2ac",
+      "archive_bytes": 291813450
+    },
+    {
+      "id": "s3v3tr-wa-9307345",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307345.zip",
+      "sha256": "62ec46b03b3f35359188deb8652b0acdaeca81e94b62102de54b6c52e42000c6",
+      "archive_bytes": 309001575
+    },
+    {
+      "id": "s3v3tr-wa-9306985",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306985.zip",
+      "sha256": "3a8bae24806d889d5a6a4de1244bae9f016e999be65c36c05b3035366b1b3ff1",
+      "archive_bytes": 309668542
+    },
+    {
+      "id": "s3v3tr-wa-9308623",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308623.zip",
+      "sha256": "e221275c7d1036ece22e1bcc53bc3dbd2c23d116d536c77a663ac2396ea83da0",
+      "archive_bytes": 279174618
+    },
+    {
+      "id": "s3v3tr-wa-9306805",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306805.zip",
+      "sha256": "9a129e15f3bff260245d6f3baf27013d2603a05eb2d5f0d386a9753ff0dd4b8e",
+      "archive_bytes": 271278343
+    },
+    {
+      "id": "s3v3tr-wa-9307217",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307217.zip",
+      "sha256": "7f3e355f592bb61bb16181e0d601efc407df80bf9f53e4f517db040ed2e27086",
+      "archive_bytes": 286011528
+    },
+    {
+      "id": "s3v3tr-wa-9306963",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306963.zip",
+      "sha256": "134e4ce9d826afbeb30aa466349145844fe75e206e603ef8218a28f3ae5a2d1f",
+      "archive_bytes": 229405055
+    },
+    {
+      "id": "s3v3tr-wa-9308461",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308461.zip",
+      "sha256": "088a28fc7e4452cff4165e11601972a3ef0e57a2d218a1da86390d5c4f21871e",
+      "archive_bytes": 266385226
+    },
+    {
+      "id": "s3v3tr-wa-9308555",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308555.zip",
+      "sha256": "2e156a9aadd9a84e534e2d9edaa8bb41df30e18685c5f65b5caef687445480c6",
+      "archive_bytes": 200830536
+    },
+    {
+      "id": "s3v3tr-wa-9307833",
+      "asset": "variant:warehouse-015",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307833.zip",
+      "sha256": "adbb938e06e344fb915e4750a85da155bc5230a714a76ea86ca00dca458b2d1a",
+      "archive_bytes": 289887602
+    },
+    {
+      "id": "s3v3tr-wa-9307347",
+      "asset": "variant:warehouse-017",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307347.zip",
+      "sha256": "d7b7d437c78f6f5d00ed7987f24aa7bd42787b98e6e339bd83edd3d0873188d3",
+      "archive_bytes": 235645934
+    },
+    {
+      "id": "s3v3tr-wa-9307269",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307269.zip",
+      "sha256": "4caccd512b754f6ba325f9405365ec29c631524a4d6488058ac4b07846d70a66",
+      "archive_bytes": 237192455
+    },
+    {
+      "id": "s3v3tr-wa-9307175",
+      "asset": "variant:warehouse-013",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307175.zip",
+      "sha256": "3eebcf1081acab03e9796c013407f934d21bc19a1ac00fd894a9327fe4a31955",
+      "archive_bytes": 295005215
+    },
+    {
+      "id": "s3v3tr-wa-9308047",
+      "asset": "variant:warehouse-013",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308047.zip",
+      "sha256": "e788747cdd552bf034ec50150b5113cb0655ad5cb33796e42200fd40eb8270db",
+      "archive_bytes": 272950471
+    },
+    {
+      "id": "s3v3tr-wa-9306447",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306447.zip",
+      "sha256": "91d544e4bca6fb3aba45b07363a046b0f84b05fb66dcf4033a3300c1b2a4d290",
+      "archive_bytes": 266632257
+    },
+    {
+      "id": "s3v3tr-wa-9306341",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306341.zip",
+      "sha256": "b314bc63ffafc0fca53fca49038f10a24a525188f06c71d3ffd2bc23043923ff",
+      "archive_bytes": 214542596
+    },
+    {
+      "id": "s3v3tr-wa-9307135",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307135.zip",
+      "sha256": "e597fe7fb69c7de04a1749c81c1c06c4f030c6a2a3375bf00e63411730b926a9",
+      "archive_bytes": 240902976
+    },
+    {
+      "id": "s3v3tr-wa-9308497",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308497.zip",
+      "sha256": "8599fdf62bddc53aa60d2d132a3ec660c541caa0170f09bf632624b7ba32cbe2",
+      "archive_bytes": 219485178
+    },
+    {
+      "id": "s3v3tr-wa-9307487",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307487.zip",
+      "sha256": "dc57a3aa4e3266ece444672e71ba85d24e55b9bd61bc585c5c5a851c83929b8d",
+      "archive_bytes": 179009191
+    },
+    {
+      "id": "s3v3tr-wa-9307483",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307483.zip",
+      "sha256": "86817d33b7cca3f7ec01d947a92381d13bb6699a8b7fa9385f364019171be1a8",
+      "archive_bytes": 253165680
+    },
+    {
+      "id": "s3v3tr-wa-9306413",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306413.zip",
+      "sha256": "4685b4c4d32ebafe19353a7fc2f69797e25c331516694f763d39924b931faafa",
+      "archive_bytes": 207820173
+    },
+    {
+      "id": "s3v3tr-wa-9306695",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306695.zip",
+      "sha256": "35d837eff6402b1d136cd2d35509bf2424d53a385f3a7ff0b949ad2a220017ef",
+      "archive_bytes": 278516396
+    },
+    {
+      "id": "s3v3tr-wa-9307363",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307363.zip",
+      "sha256": "226da3d0d09cc9370dcacaf41e33f5b65a711dd8a7ae2a2250c4841889c7be11",
+      "archive_bytes": 257001610
+    },
+    {
+      "id": "s3v3tr-wa-9308565",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308565.zip",
+      "sha256": "b842f7a77984a7e664ae62178e18a6632cc256e803fb9dbd1e764d21ba840f5a",
+      "archive_bytes": 179961557
+    },
+    {
+      "id": "s3v3tr-wa-9306733",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306733.zip",
+      "sha256": "b688d3a658ebaaac26a41698958f38400ae055418d31d7faa9f7f08806dce0e5",
+      "archive_bytes": 282425755
+    },
+    {
+      "id": "s3v3tr-wa-9306501",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306501.zip",
+      "sha256": "a1adbe3820de585f8c4775436d41f6b69dc19c2d0056078a4c36b1132d896c16",
+      "archive_bytes": 316387287
+    },
+    {
+      "id": "s3v3tr-wa-9307519",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307519.zip",
+      "sha256": "7ff9dd412586adf545be98a521a7301df319e798548490733e6f51db0d9bbb5a",
+      "archive_bytes": 272036074
+    },
+    {
+      "id": "s3v3tr-wa-9306261",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306261.zip",
+      "sha256": "f9f1380deb46aeb911dfe4141f0c930ac571bc71073ee18406773ebb92ba9137",
+      "archive_bytes": 260968543
+    },
+    {
+      "id": "s3v3tr-wa-9307699",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307699.zip",
+      "sha256": "1d166267cdeab7126c4ae9f7b40ad29760c47f35a54e74a58fab6f3b8674282b",
+      "archive_bytes": 266464852
+    },
+    {
+      "id": "s3v3tr-wa-9307903",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307903.zip",
+      "sha256": "946bf058fec0c1e2fbba2a784ddff1ca7fbd5f8ca64ffb5fcfbd680c5798b325",
+      "archive_bytes": 251199190
+    },
+    {
+      "id": "s3v3tr-wa-9308149",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308149.zip",
+      "sha256": "204441d54d1d6b99d65d6ef5212d406b88203e46eac52867ba1e8c71820e3fe4",
+      "archive_bytes": 251265015
+    },
+    {
+      "id": "s3v3tr-wa-9308399",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308399.zip",
+      "sha256": "7377d73cc1064aaa2a609f52afa4369dccd9d7c605df78c15300198252844c16",
+      "archive_bytes": 277888156
+    },
+    {
+      "id": "s3v3tr-wa-9308221",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308221.zip",
+      "sha256": "60cd27df34a0e93086d49bd66709933ba191664033610ab9cb3438c638b96d2e",
+      "archive_bytes": 284257920
+    },
+    {
+      "id": "s3v3tr-wa-9307999",
+      "asset": "variant:warehouse-001",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307999.zip",
+      "sha256": "16e1259bfa56cc425ab5b2e18d51cb6566113358cf53774ee394d2c762e17d6c",
+      "archive_bytes": 295076409
+    },
+    {
+      "id": "s3v3tr-wa-9306937",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306937.zip",
+      "sha256": "0a8c99590b29726baeb2261eafa123aa9a2e122b8ca0b22eb127db0d2e995775",
+      "archive_bytes": 245178506
+    },
+    {
+      "id": "s3v3tr-wa-9307087",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307087.zip",
+      "sha256": "dcd66dcbd4542a5bd2d546441927837e99b07f5f477f08518c508d9b21d7c20f",
+      "archive_bytes": 323910646
+    },
+    {
+      "id": "s3v3tr-wa-9307125",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307125.zip",
+      "sha256": "b9a2e4b0134147ea58239e7d86eed03854962a78db10585e19f4a14d59f376ec",
+      "archive_bytes": 248164938
+    },
+    {
+      "id": "s3v3tr-wa-9308171",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308171.zip",
+      "sha256": "e1b494bd272a27ebcf857ba4358885f53d80590381ade337e495559d1579838a",
+      "archive_bytes": 211636212
+    },
+    {
+      "id": "s3v3tr-wa-9307471",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307471.zip",
+      "sha256": "a721d274193c5cbb3e8039c20ee6152c94c7540065d232856e3782397f215d9b",
+      "archive_bytes": 259086455
+    },
+    {
+      "id": "s3v3tr-wa-9307695",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307695.zip",
+      "sha256": "27f74cadbb137e85989fd48c97146c949045513189cd89ab432eaab0d49de995",
+      "archive_bytes": 317885564
+    },
+    {
+      "id": "s3v3tr-wa-9307655",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307655.zip",
+      "sha256": "8a128dac10eca1bc19d317d2e205db20210d4e08b63ea82958d5b5322629f380",
+      "archive_bytes": 235397628
+    },
+    {
+      "id": "s3v3tr-wa-9308503",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308503.zip",
+      "sha256": "04f50f137ed2ec5d25cf0fdd00085167fdd345943193d1cd5b99697f568cc3bf",
+      "archive_bytes": 184851209
+    },
+    {
+      "id": "s3v3tr-wa-9306511",
+      "asset": "variant:warehouse-015",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306511.zip",
+      "sha256": "76366130e86a6b138a91eb4192678462ca82060026e97d9a835579e3d2e680cd",
+      "archive_bytes": 280541732
+    },
+    {
+      "id": "s3v3tr-wa-9307973",
+      "asset": "variant:warehouse-014",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307973.zip",
+      "sha256": "fccc141305f5b30b250c800dc358c3d28568dc303f6938c9102ad1db45c714dc",
+      "archive_bytes": 182913525
+    },
+    {
+      "id": "s3v3tr-wa-9308693",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308693.zip",
+      "sha256": "e58a9d8bdfc7439818016e2c3886ec09c51fe2d94d4ce96a20fee17475384c97",
+      "archive_bytes": 253433692
+    },
+    {
+      "id": "s3v3tr-wa-9307997",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307997.zip",
+      "sha256": "4083d15f07b007b8c467c623a77a482eb824c218579f8a1878174fe42933b18d",
+      "archive_bytes": 224583646
+    },
+    {
+      "id": "s3v3tr-wa-9306629",
+      "asset": "variant:warehouse-017",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306629.zip",
+      "sha256": "28fc233f5f7b275966e800eaaeba5235358bac694b0d950edc19047e39cbf6c5",
+      "archive_bytes": 256973744
+    },
+    {
+      "id": "s3v3tr-wa-9306487",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306487.zip",
+      "sha256": "a4c5f9b54d5a71435f3e66694d162fc52725d80ee5018ab9d2b37f41a0306ded",
+      "archive_bytes": 266609032
+    },
+    {
+      "id": "s3v3tr-wa-9308599",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308599.zip",
+      "sha256": "7355431d81158c9eb4ad86de423d032e2488cb340d88d277fb5d05f4022141ea",
+      "archive_bytes": 235367325
+    },
+    {
+      "id": "s3v3tr-wa-9306247",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306247.zip",
+      "sha256": "9d9b2e8d175ad32207d237f247865b86aa79b30b2c6b3bba459116e8f030a448",
+      "archive_bytes": 254005453
+    },
+    {
+      "id": "s3v3tr-wa-9307533",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307533.zip",
+      "sha256": "952aa81c515d8280c852695055893cf140cc32a8e4df00e01f8c3ae23c12a2a2",
+      "archive_bytes": 260790766
+    },
+    {
+      "id": "s3v3tr-wa-9307113",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307113.zip",
+      "sha256": "3fd4e9e0292ccd95df86060c018c4edd9fd062ce669336fe48e25f17f5f20bdd",
+      "archive_bytes": 299994031
+    },
+    {
+      "id": "s3v3tr-wa-9306879",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306879.zip",
+      "sha256": "47a0e5ce439f7e9758ea1a5e3c9d252bd4ed9c22101c992c5fd655018c3b194e",
+      "archive_bytes": 277178445
+    },
+    {
+      "id": "s3v3tr-wa-9306293",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306293.zip",
+      "sha256": "4a4994555d44ecde91c05c3676801f397ad20927355b7f14d782d5d4c9afdf86",
+      "archive_bytes": 218752327
+    },
+    {
+      "id": "s3v3tr-wa-9308207",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308207.zip",
+      "sha256": "9b68f8bd0061e3514cdfc7c57a6cc6561b3eb9133def90de7aac36f6ba305e67",
+      "archive_bytes": 280827399
+    },
+    {
+      "id": "s3v3tr-wa-9308563",
+      "asset": "variant:warehouse-013",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308563.zip",
+      "sha256": "e030d74a4f1601160f3f2051a58d6711318e46f685398b5cc6169d4439f6f231",
+      "archive_bytes": 229891527
+    },
+    {
+      "id": "s3v3tr-wa-9308311",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308311.zip",
+      "sha256": "735fb27ac43765d7d9d13e220502072c19742b4c6dbf81ac58e1a8bbd1c4af91",
+      "archive_bytes": 334606413
+    },
+    {
+      "id": "s3v3tr-wa-9306453",
+      "asset": "variant:warehouse-017",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306453.zip",
+      "sha256": "694c4205618f47622eaafce87418c4778ca37d08dfffb50a6fef613253c47aed",
+      "archive_bytes": 242714119
+    },
+    {
+      "id": "s3v3tr-wa-9308073",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308073.zip",
+      "sha256": "170730f5876a605bec12e699574f110bd40ec63af9ae6b494c436c26edf6ba31",
+      "archive_bytes": 203158677
+    },
+    {
+      "id": "s3v3tr-wa-9307753",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307753.zip",
+      "sha256": "89083d579e4959b1cdd105acfb0ed5f2e2573539aa940b9c47f2161843a0ec73",
+      "archive_bytes": 209842173
+    },
+    {
+      "id": "s3v3tr-wa-9308639",
+      "asset": "variant:warehouse-007",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308639.zip",
+      "sha256": "c5c694992e577fe9d9bd580156ecac1bd4d5f918f7a1bc8579815e8017a88d0f",
+      "archive_bytes": 256500321
+    },
+    {
+      "id": "s3v3tr-wa-9307611",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307611.zip",
+      "sha256": "183dc6bbade43559f1933e38fbfc0b67fc5bac7308a6b1b36c9122674b45200c",
+      "archive_bytes": 291675142
+    },
+    {
+      "id": "s3v3tr-wa-9306417",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306417.zip",
+      "sha256": "ee47d2888c398fd24f59886c8717f5e5003acb553bb4ccccdec24fbfd3c73eb6",
+      "archive_bytes": 249511751
+    },
+    {
+      "id": "s3v3tr-wa-9307073",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307073.zip",
+      "sha256": "c6b76c6775a1305d4731f8f3e007bf0aefc51de72916fa706250bc632aeb478d",
+      "archive_bytes": 223066305
+    },
+    {
+      "id": "s3v3tr-wa-9307941",
+      "asset": "variant:warehouse-015",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307941.zip",
+      "sha256": "cee8d2b54a0e7048385f91dffe76a5608a65d20386cd001555eb6c4b04c495e7",
+      "archive_bytes": 293936686
+    },
+    {
+      "id": "s3v3tr-wa-9306433",
+      "asset": "variant:warehouse-015",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306433.zip",
+      "sha256": "d127c7d8c4ea2109371968a42221326f50283cc967e6c7ddd3c0bd283c6a2101",
+      "archive_bytes": 278311937
+    },
+    {
+      "id": "s3v3tr-wa-9306367",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306367.zip",
+      "sha256": "eab88914fd4d1f16c398f7bdf5c64bc8821e979fc71665bac8877d18a5f7e05b",
+      "archive_bytes": 257540199
+    },
+    {
+      "id": "s3v3tr-wa-9308113",
+      "asset": "variant:warehouse-018",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308113.zip",
+      "sha256": "326c8a7a8e5792f2a5ccbde6c0cd0dcf6f34ef95e1b5cf76d9fc4d189abc4419",
+      "archive_bytes": 267240912
+    },
+    {
+      "id": "s3v3tr-wa-9306953",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306953.zip",
+      "sha256": "a9e158fddacc6cf01c583075cb70a11d1cbaec1ed4dc562358d9e1b0105c2cf0",
+      "archive_bytes": 259773461
+    },
+    {
+      "id": "s3v3tr-wa-9306625",
+      "asset": "variant:warehouse-014",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306625.zip",
+      "sha256": "0420d750fb24cbb0a5f2e3a0bd76f69d7d8ceef7f0bf133f223db877e86e8732",
+      "archive_bytes": 269479568
+    },
+    {
+      "id": "s3v3tr-wa-9306403",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306403.zip",
+      "sha256": "07b604d98b5628ede3ddc2246a662c12223ff83b164a6e39d2198ee8869dd75f",
+      "archive_bytes": 296906287
+    },
+    {
+      "id": "s3v3tr-wa-9307841",
+      "asset": "variant:warehouse-017",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307841.zip",
+      "sha256": "4803d539670bb9c9dc6b1e24d2023fa3159db1f77ad82db6496445a21a820dd3",
+      "archive_bytes": 278260705
+    },
+    {
+      "id": "s3v3tr-wa-9307925",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307925.zip",
+      "sha256": "c8bc6dfeba5d7ea83be6921d112fd50d9fffa5058c9dfbe5a0d2618bec005835",
+      "archive_bytes": 211071704
+    },
+    {
+      "id": "s3v3tr-wa-9306267",
+      "asset": "variant:warehouse-006",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306267.zip",
+      "sha256": "078adc62c5e8523ce6461c5e409265fbebe3c7e61cea795b2a702ffe65f2ae17",
+      "archive_bytes": 252808928
+    },
+    {
+      "id": "s3v3tr-wa-9307901",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307901.zip",
+      "sha256": "cd85e1e07e510cce07e7ecd2db88f45e5181718013438d9d0da56b3a94bbff9c",
+      "archive_bytes": 224211358
+    },
+    {
+      "id": "s3v3tr-wa-9306425",
+      "asset": "variant:warehouse-004",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306425.zip",
+      "sha256": "31fdccf1a03ef789337351bef280312e6d823b6f957b56240e7ca7767240fb94",
+      "archive_bytes": 237743474
+    },
+    {
+      "id": "s3v3tr-wa-9308641",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308641.zip",
+      "sha256": "f17b614dec1f0d20a754df523229d6102d23b31ebeaf69067dd53a6bd8ee2871",
+      "archive_bytes": 212190341
+    },
+    {
+      "id": "s3v3tr-wa-9307503",
+      "asset": "variant:warehouse-011",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307503.zip",
+      "sha256": "77a8d2a68816555b47eddb832cd618a0dbcf3463d00d341fea99c801a35aae76",
+      "archive_bytes": 251781782
+    },
+    {
+      "id": "s3v3tr-wa-9306757",
+      "asset": "variant:warehouse-013",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306757.zip",
+      "sha256": "9dad229ce37592f4b0ac895efae56c5d04bdcc30faee2e89b6157350ef8f71d1",
+      "archive_bytes": 259701634
+    },
+    {
+      "id": "s3v3tr-wa-9307387",
+      "asset": "variant:warehouse-019",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307387.zip",
+      "sha256": "c4801a11f36c1a79053654c5fca50b500fcc36bff1a9845ff4373ae988fc79b7",
+      "archive_bytes": 267836922
+    },
+    {
+      "id": "s3v3tr-wa-9307447",
+      "asset": "variant:warehouse-015",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307447.zip",
+      "sha256": "21595ac0ab0f45a7d91558f02750ca6fc167377246708d05530733b8bc37b26e",
+      "archive_bytes": 266172121
+    },
+    {
+      "id": "s3v3tr-wa-9308637",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308637.zip",
+      "sha256": "bd3e64a11b6ba97153e24590e6f6a53276c1fa5f7932bf5f679c00e66a9aa03e",
+      "archive_bytes": 204805113
+    },
+    {
+      "id": "s3v3tr-wa-9307457",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307457.zip",
+      "sha256": "918a3352f5009160582985d1c09785f7b35c1c24b60ae47c8623eeba4d9777f3",
+      "archive_bytes": 274715507
+    },
+    {
+      "id": "s3v3tr-wa-9308251",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308251.zip",
+      "sha256": "550346054e03090c3b95e08fe179891c629a57f5695225164ca9d7eed454133f",
+      "archive_bytes": 304963172
+    },
+    {
+      "id": "s3v3tr-wa-9306751",
+      "asset": "variant:warehouse-003",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306751.zip",
+      "sha256": "fc6591081a929e7607950852429ee739f4e14814e3590dead1a2db6a19126b5a",
+      "archive_bytes": 258709650
+    },
+    {
+      "id": "s3v3tr-wa-9306735",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306735.zip",
+      "sha256": "20f5e105fa61bd38c97de27827029ceb1830a0e9c776f4f9a250d6c71750ab33",
+      "archive_bytes": 242295983
+    },
+    {
+      "id": "s3v3tr-wa-9306397",
+      "asset": "variant:warehouse-018",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306397.zip",
+      "sha256": "abb681954c8f5414bcb7e51a09ee2d65a2e72b0403f91f26ba4635006162099b",
+      "archive_bytes": 202581258
+    },
+    {
+      "id": "s3v3tr-wa-9307133",
+      "asset": "variant:warehouse-008",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307133.zip",
+      "sha256": "ec0ecefada16a86bf22e10a39431a32b4d0647419ac7f3e5aa021cd946ef3168",
+      "archive_bytes": 274741181
+    },
+    {
+      "id": "s3v3tr-wa-9307537",
+      "asset": "variant:warehouse-020",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307537.zip",
+      "sha256": "f6094309f3929a650d93646eb145cb0056a5053690ddc1b4533c0f3dc8f6abce",
+      "archive_bytes": 301001096
+    },
+    {
+      "id": "s3v3tr-wa-9307313",
+      "asset": "variant:warehouse-012",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307313.zip",
+      "sha256": "416a6b1232579d9be8a0d21175e11fe240be4d3ce3288abac88fe7071e7df5e1",
+      "archive_bytes": 288115445
+    },
+    {
+      "id": "s3v3tr-wa-9307591",
+      "asset": "variant:warehouse-009",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307591.zip",
+      "sha256": "640b940cd5a488f61ba234daaa84f6d2c6dd87e0b361ac344e2c246b79b8a103",
+      "archive_bytes": 311916035
+    },
+    {
+      "id": "s3v3tr-wa-9306209",
+      "asset": "variant:warehouse-010",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306209.zip",
+      "sha256": "a81baeb8bd34a6ddd9b3417f93fb6d622d5cfd79f0eb85b21c836dfd4ad97cae",
+      "archive_bytes": 250657487
+    },
+    {
+      "id": "s3v3tr-wa-9306875",
+      "asset": "variant:warehouse-016",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306875.zip",
+      "sha256": "a9ac56af557d3cfc5e6864d76f2cb666b3dbdb98c8e27aeaf12b60df8968b02d",
+      "archive_bytes": 325291965
+    },
+    {
+      "id": "s3v3tr-wa-9307513",
+      "asset": "variant:warehouse-001",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9307513.zip",
+      "sha256": "2b6af7a3a17e92ac00b594edebe1c9272733c71e8dd105430e8fe6c7b8a824d9",
+      "archive_bytes": 196190705
+    },
+    {
+      "id": "s3v3tr-wa-9306637",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306637.zip",
+      "sha256": "94e4b144ab65c2e216c03a2ffaca23c2e5b942c67ab357d6c61494091fd3b66e",
+      "archive_bytes": 303080350
+    },
+    {
+      "id": "s3v3tr-wa-9306643",
+      "asset": "variant:warehouse-002",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306643.zip",
+      "sha256": "578872894614c0d74ebdbd392ce5fdc987bf270a1b23352e0ef72676500f8f8c",
+      "archive_bytes": 274770668
+    },
+    {
+      "id": "s3v3tr-wa-9308315",
+      "asset": "variant:warehouse-014",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308315.zip",
+      "sha256": "509d2829906591ff8aee060bf9ac0f5000edad6ef0e36ce2a36f3cc525112cfb",
+      "archive_bytes": 298010165
+    },
+    {
+      "id": "s3v3tr-wa-9308041",
+      "asset": "variant:warehouse-005",
+      "environment": "warehouse",
+      "path": "raw/train/warehouse/s3v3tr-wa-9308041.zip",
+      "sha256": "ccd6abfc7df59e121c2f0db7020cdd1a51734c4c1ed9106fd1285a9190091d23",
+      "archive_bytes": 300494390
+    }
+  ]
+}

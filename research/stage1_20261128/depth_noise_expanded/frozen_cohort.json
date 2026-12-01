@@ -1,0 +1,261 @@
+{
+  "episodes": {
+    "s3v3va-fo-9300452": {
+      "anchor_ate_m": null,
+      "baseline_status": "complete",
+      "class": "forest",
+      "class_code": "fo",
+      "corrected_depth24_active_wasm_sha256": "9295dc651a961f5373a01d63b19e379a23e77d41a100d187b003d63977ee61a6",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300452_depth320.npz",
+      "depth_npz_sha256": "07594305c2432909835673cbfe944feb23b17073e023f0c97ca8eba14177d534",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300452.zip",
+      "evaluator_zip_sha256": "9d2cff31fcba1141021994bbb67e1ccc80f91a3b195711bd3145f44e310393ba",
+      "no_depth": {
+        "ate_full_m": 0.5850178771267159,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2690895.5,
+          "p95_fuel_per_frame": 3111455.3499999996,
+          "peak_fuel_per_frame": 3553272
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300452-f8131669/scores.json",
+        "score_sha256": "905e3e3a898cc31f39a2ff35283934d031389e829aa9365435c93058cb65f34f"
+      },
+      "no_depth_anchor_match": null,
+      "perfect_depth": {
+        "ate_full_m": 0.5938415417368964,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2699614.0,
+          "p95_fuel_per_frame": 3127185.65,
+          "peak_fuel_per_frame": 3723163
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300452-9295dc65/scores.json",
+        "score_sha256": "ad5c3ca121e179122c30a282514dba049264c12343070285c05521f58739b962"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    },
+    "s3v3va-fo-9300457": {
+      "anchor_ate_m": 0.31793105061083277,
+      "baseline_status": "complete",
+      "class": "forest",
+      "class_code": "fo",
+      "corrected_depth24_active_wasm_sha256": "0b9073cab511b1f7950ec93ad29c19d92e6f9b7d903c4c814b08a20057c4a8c0",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300457_depth320.npz",
+      "depth_npz_sha256": "19586c933b1573bfab5627243a238e4c4e7008326f194bc58d6ca110dbb89543",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300457.zip",
+      "evaluator_zip_sha256": "32af12d2bccf56fa832ec889df5b82855e7995bd51599f2b67422c533cb8db42",
+      "no_depth": {
+        "ate_full_m": 0.31793105061083277,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 1890185.0,
+          "p95_fuel_per_frame": 3059541.95,
+          "peak_fuel_per_frame": 3441339
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300457-f8131669/scores.json",
+        "score_sha256": "55985f371e1a251b5a5331ba515d1f8b8a7dc902295164c60495ce60df987273"
+      },
+      "no_depth_anchor_match": true,
+      "perfect_depth": {
+        "ate_full_m": 0.3396524429769103,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 1881289.5,
+          "p95_fuel_per_frame": 3064559.5,
+          "peak_fuel_per_frame": 3526233
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300457-0b9073ca/scores.json",
+        "score_sha256": "9a4846f27bc13aef2e03fc8130c2cbc9f4e6cd68611c613908c1179f65963c4f"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    },
+    "s3v3va-ro-9300005": {
+      "anchor_ate_m": 0.25119342545661555,
+      "baseline_status": "complete",
+      "class": "room",
+      "class_code": "ro",
+      "corrected_depth24_active_wasm_sha256": "0595bb7ebaf20572daaa57f9489c1fc2a11d1eb5e599070fa5e482ad1da85fb9",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300005_depth320.npz",
+      "depth_npz_sha256": "0c38565a67f95ac9f76339be2ea799265c95cf5a43ca44cff836c77c6578ede9",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300005.zip",
+      "evaluator_zip_sha256": "4ed1e336bf0ef1f17967bf0be3a32152f1a0d867a6c94dcd770051012676bef8",
+      "no_depth": {
+        "ate_full_m": 0.25119342545661555,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2172874.5,
+          "p95_fuel_per_frame": 3072025.8499999996,
+          "peak_fuel_per_frame": 3651265
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300005-f8131669/scores.json",
+        "score_sha256": "5a6cd9f49a815a3d9953b69c2e1c5f54f5b4bd68a73adc65426d58c429059155"
+      },
+      "no_depth_anchor_match": true,
+      "perfect_depth": {
+        "ate_full_m": 0.22502079822382431,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2128977.5,
+          "p95_fuel_per_frame": 3164176.8,
+          "peak_fuel_per_frame": 3895905
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300005-0595bb7e/scores.json",
+        "score_sha256": "522f9c69b1b24ac56de73f143b06906c5a932c7ccb37d4230818699a44667969"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    },
+    "s3v3va-ro-9300009": {
+      "anchor_ate_m": null,
+      "baseline_status": "complete",
+      "class": "room",
+      "class_code": "ro",
+      "corrected_depth24_active_wasm_sha256": "b37178c60eaf47400fd636663c65591a1ab202708a36d462d5fba937f45de5d6",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300009_depth320.npz",
+      "depth_npz_sha256": "c772d078fb25f7ed87fecc87eb45fb5a8e2bbb9ab6a736e7506001d247c8ee92",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300009.zip",
+      "evaluator_zip_sha256": "4b2bf41a2d3401c7c74b738bf983f674dc51d81581adf73dbca9ca0a595282c7",
+      "no_depth": {
+        "ate_full_m": 0.24592568697990974,
+        "duration_s": 59.95,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 1311381.0,
+          "p95_fuel_per_frame": 2925578.75,
+          "peak_fuel_per_frame": 3668922
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300009-f8131669/scores.json",
+        "score_sha256": "02f9d9572c8738b0806952ebab22a8e4d30bbd755c5d5dcb132cc6e4d7886830"
+      },
+      "no_depth_anchor_match": null,
+      "perfect_depth": {
+        "ate_full_m": 0.41434479512819056,
+        "duration_s": 59.95,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 1309525.0,
+          "p95_fuel_per_frame": 3084252.05,
+          "peak_fuel_per_frame": 3789577
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300009-b37178c6/scores.json",
+        "score_sha256": "67fc97ee9bbddbc73152beef2e23c0bcc37258d5810ccfb557f728f75935d885"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    },
+    "s3v3va-wa-9300300": {
+      "anchor_ate_m": 0.8866927699066314,
+      "baseline_status": "complete",
+      "class": "warehouse",
+      "class_code": "wa",
+      "corrected_depth24_active_wasm_sha256": "45802acc1263a98c90ddfa086ef4edf564b8abab2e407bff0cfe76df17db971d",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+      "depth_npz_sha256": "803631e7137cf8c6df3d06609bb6e51d93910e8b6d75b3198fad14036938c754",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300300.zip",
+      "evaluator_zip_sha256": "95e734764e5dc260cf0cbf51e1de689476ffe6a7cd5a66450016bc514a535980",
+      "no_depth": {
+        "ate_full_m": 0.8866927699066314,
+        "duration_s": 59.95,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2408354.0,
+          "p95_fuel_per_frame": 2903232.75,
+          "peak_fuel_per_frame": 3416879
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300300-f8131669/scores.json",
+        "score_sha256": "a8cb6312beb565b80a9a1322d4d3ff2a73cbf4b6676bb8beded51cbbb658b861"
+      },
+      "no_depth_anchor_match": true,
+      "perfect_depth": {
+        "ate_full_m": 0.41072327030321637,
+        "duration_s": 59.95,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2450782.0,
+          "p95_fuel_per_frame": 3010153.3499999996,
+          "peak_fuel_per_frame": 3543268
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300300-45802acc/scores.json",
+        "score_sha256": "409a1008fb96b9bec2d747cbacb1bf52eccd093d9e3dbfdd520054f11aba1f26"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    },
+    "s3v3va-wa-9300305": {
+      "anchor_ate_m": 0.3862578264722624,
+      "baseline_status": "complete",
+      "class": "warehouse",
+      "class_code": "wa",
+      "corrected_depth24_active_wasm_sha256": "287176d2c279f9cfdee19ed4d911f4a7eaa9f761970fc91da122a9cb32ebdcd5",
+      "depth_npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300305_depth320.npz",
+      "depth_npz_sha256": "bc23368e4d89b6814929ceada6647f6f6f1ff9be07e3d61775b7e2ff56632d15",
+      "evaluator_zip": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300305.zip",
+      "evaluator_zip_sha256": "544bfeae14149a06465101f2e83055fc93953e9cfc458bba8616444b2f29a5c1",
+      "no_depth": {
+        "ate_full_m": 0.3862578264722624,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2503816.0,
+          "p95_fuel_per_frame": 3019866.4499999997,
+          "peak_fuel_per_frame": 3464156
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300305-f8131669/scores.json",
+        "score_sha256": "6d7cabc07cca19f2bb1b2d3cdb4f242f8e9b3d0795f30f4ac72a7f7b67f60d56"
+      },
+      "no_depth_anchor_match": true,
+      "perfect_depth": {
+        "ate_full_m": 0.3557361824287469,
+        "duration_s": 59.949999999999996,
+        "filled_full": 0,
+        "frames": 1200,
+        "fuel": {
+          "median_fuel_per_frame": 2540702.5,
+          "p95_fuel_per_frame": 3050587.75,
+          "peak_fuel_per_frame": 3526807
+        },
+        "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300305-287176d2/scores.json",
+        "score_sha256": "1f16a36230544849c401878568788ff220040b4f6d85f4f69d5e7bcd23d19dc3"
+      },
+      "protocol_flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1"
+    }
+  },
+  "frozen_utc": "2026-11-28T18:08:22Z",
+  "gate": {
+    "all_passed": true,
+    "anchor_match_count": 4,
+    "anchor_unavailable_count": 2,
+    "class_count": 3,
+    "criterion": "all six episodes have completed paired no-depth/perfect-depth results; every available frozen-anchor comparison is exact",
+    "flight_count": 6,
+    "paired_no_depth_to_perfect_depth_delta_m": {
+      "s3v3va-fo-9300452": 0.00882366461018047,
+      "s3v3va-fo-9300457": 0.021721392366077508,
+      "s3v3va-ro-9300005": -0.026172627232791235,
+      "s3v3va-ro-9300009": 0.16841910814828082,
+      "s3v3va-wa-9300300": -0.475969499603415,
+      "s3v3va-wa-9300305": -0.03052164404351554
+    }
+  },
+  "no_test745_or_submission": true,
+  "selection": "fixed 2 development flights/class: ro 9300005,9300009; wa 9300305,9300300; fo 9300457,9300452",
+  "source_metadata": "completed corrected depth24 screen; immutable control values reused only when source/protocol hash matches; some older anchors were not retained",
+  "source_status_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/status.json",
+  "source_status_sha256": "b53ebaf48b3b8d796a194e3e3df05e3aae6859192c15c2976c296c35de46b959",
+  "status": "frozen_before_noise"
+}

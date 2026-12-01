@@ -1,0 +1,122 @@
+{
+  "asset_split_disjoint": true,
+  "capacity_reservation_bytes": 512000000,
+  "capacity_reservation_released": true,
+  "dtype": "float16",
+  "gpu": "5",
+  "gpu7_used": false,
+  "manifest": "manifest_v2.json",
+  "max_float16_abs_error_m": 0.030975341796875,
+  "max_renderer_focal_abs_error_px": 5.984246335799526e-06,
+  "model_training": false,
+  "new_train_metadata_ranges_bytes": 12501944,
+  "per_flight": [
+    {
+      "class": "forest",
+      "float16_quant_max_m": 0.030975341796875,
+      "id": "s3v3tr-fo-9308700",
+      "renderer_focal_abs_error_px": 1.3861208714160966e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 0.9247965494791667
+    },
+    {
+      "class": "forest",
+      "float16_quant_max_m": 0.015621185302734375,
+      "id": "s3v3tr-fo-9308707",
+      "renderer_focal_abs_error_px": 3.369116981843945e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 0.9274373372395833
+    },
+    {
+      "class": "room",
+      "float16_quant_max_m": 0.0038824081420898438,
+      "id": "s3v3tr-ro-9301230",
+      "renderer_focal_abs_error_px": 9.458442917775756e-09,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 1.0
+    },
+    {
+      "class": "room",
+      "float16_quant_max_m": 0.001953125,
+      "id": "s3v3tr-ro-9301288",
+      "renderer_focal_abs_error_px": 5.984246335799526e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 1.0
+    },
+    {
+      "class": "warehouse",
+      "float16_quant_max_m": 0.0078125,
+      "id": "s3v3tr-wa-9306200",
+      "renderer_focal_abs_error_px": 1.376627231763905e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 1.0
+    },
+    {
+      "class": "warehouse",
+      "float16_quant_max_m": 0.015567779541015625,
+      "id": "s3v3tr-wa-9306205",
+      "renderer_focal_abs_error_px": 3.950509366745791e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "train",
+      "valid_fraction": 1.0
+    },
+    {
+      "class": "forest",
+      "float16_quant_max_m": 0.015625,
+      "id": "s3v3va-fo-9300479",
+      "renderer_focal_abs_error_px": 5.462256808641541e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "val",
+      "valid_fraction": 0.97608642578125
+    },
+    {
+      "class": "room",
+      "float16_quant_max_m": 0.0019526481628417969,
+      "id": "s3v3va-ro-9300009",
+      "renderer_focal_abs_error_px": 4.726693049406094e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "val",
+      "valid_fraction": 1.0
+    },
+    {
+      "class": "warehouse",
+      "float16_quant_max_m": 0.013698577880859375,
+      "id": "s3v3va-wa-9300313",
+      "renderer_focal_abs_error_px": 2.7540203859643952e-06,
+      "rgb_source": "cached grayscale from blurred RGB",
+      "split": "val",
+      "valid_fraction": 1.0
+    }
+  ],
+  "shape": [
+    20,
+    96,
+    128
+  ],
+  "status": "complete",
+  "test745_opened": false,
+  "train_count": 6,
+  "train_flights": [
+    "s3v3tr-fo-9308700",
+    "s3v3tr-fo-9308707",
+    "s3v3tr-ro-9301230",
+    "s3v3tr-ro-9301288",
+    "s3v3tr-wa-9306200",
+    "s3v3tr-wa-9306205"
+  ],
+  "unique_train_metadata_ranges_bytes": 15006587,
+  "val_count": 3,
+  "val_flights": [
+    "s3v3va-fo-9300479",
+    "s3v3va-ro-9300009",
+    "s3v3va-wa-9300313"
+  ],
+  "val_metadata_hf_range_bytes": 0,
+  "valid_fraction_max": 1.0,
+  "valid_fraction_min": 0.9247965494791667
+}

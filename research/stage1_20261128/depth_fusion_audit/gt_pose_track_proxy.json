@@ -1,0 +1,71 @@
+{
+  "episode": "s3v3va-wa-9300300",
+  "renderer_K": [
+    [
+      178.9075429943045,
+      0.0,
+      159.5
+    ],
+    [
+      0.0,
+      178.9075429943045,
+      119.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_wc_frame": "renderer world-camera extrinsics",
+  "tracks": {
+    "baseline": {
+      "input_observations": 8811,
+      "group_count": 1222,
+      "tracks_median_reprojection_le_3px": 284,
+      "triangulated_association_reprojection_px": {
+        "median": 0.2500464224793288,
+        "p90": 53.94645213234632
+      },
+      "depth_minus_GTpose_triangulated_point_anchor_Z_abs": {
+        "native_guest_pixel_lookup": {
+          "count": 284,
+          "median_abs_m": 0.1740594347348967,
+          "p90_abs_m": 1.4736257618474369,
+          "mean_abs_m": 0.6964882405673217
+        },
+        "extra_half_scale_lookup": {
+          "count": 284,
+          "median_abs_m": 1.8279657949063917,
+          "p90_abs_m": 10.89892697673497,
+          "mean_abs_m": 3.588846758137212
+        }
+      },
+      "proxy_definition": "Track KLT coordinates grouped by evaluator update and track id, triangulated with renderer GT camera poses (T_wc); compare anchor optical-Z with renderer depth lookup at observed pixel. This is not renderer exact-correspondence GT; track association, timing, blur, and triangulation error remain."
+    },
+    "finite10_changed": {
+      "input_observations": 9379,
+      "group_count": 1207,
+      "tracks_median_reprojection_le_3px": 283,
+      "triangulated_association_reprojection_px": {
+        "median": 0.2582599111599026,
+        "p90": 75.75708117139533
+      },
+      "depth_minus_GTpose_triangulated_point_anchor_Z_abs": {
+        "native_guest_pixel_lookup": {
+          "count": 283,
+          "median_abs_m": 0.23900700706679778,
+          "p90_abs_m": 1.422668111481143,
+          "mean_abs_m": 0.5734747922136681
+        },
+        "extra_half_scale_lookup": {
+          "count": 283,
+          "median_abs_m": 1.7686016379373477,
+          "p90_abs_m": 10.194350724255285,
+          "mean_abs_m": 3.4409175146856645
+        }
+      },
+      "proxy_definition": "Track KLT coordinates grouped by evaluator update and track id, triangulated with renderer GT camera poses (T_wc); compare anchor optical-Z with renderer depth lookup at observed pixel. This is not renderer exact-correspondence GT; track association, timing, blur, and triangulation error remain."
+    }
+  }
+}

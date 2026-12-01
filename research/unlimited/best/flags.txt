@@ -1,0 +1,1 @@
+-mllvm -disable-lsr -mllvm -unroll-threshold=3000 -mllvm -unroll-max-count=16 -mllvm -inline-threshold=1000 VVP_DEFER=1 VVP_DEFER2=1 GOV_B=1e9 GOV_UMAX=1000 NS_GEN=1 LV_PERIOD=30 TC_GAP=5

@@ -1,0 +1,20 @@
+{
+  "schema": "snace-residual-v2",
+  "status": "ready",
+  "manifest": "manifest.json",
+  "feature_schema": "features.json",
+  "train_shards": "shards_v2/train",
+  "val_shards": "shards_v2/val",
+  "train_tracks": "track_shards_v2/train",
+  "val_tracks": "track_shards_v2/val",
+  "reference": "fixed initialization estimate R0, captured once before any filter corrections, composed with initial camera extrinsic; all row rotations share this reference",
+  "capture_wasm_sha256": "c507e6b3c6665c26021afa4b91fdd021cdd832f04bbe552dceb05fc63f574977",
+  "parity_flight": "s3v3va-ro-9300179",
+  "parity": "production and instrumented estimate.tum byte-identical",
+  "val_flights": 16,
+  "val_rows_per_flight": 239,
+  "gt_cached_body_max_abs_m": "<3e-8",
+  "track_companions": "reused only after exact snapshot, mask, and endpoint equality on one independently replayed approved flight; all 16 val endpoint arrays checked",
+  "old_shards": "removed after identifying time-varying reference",
+  "excluded_assets": "manifest.json"
+}

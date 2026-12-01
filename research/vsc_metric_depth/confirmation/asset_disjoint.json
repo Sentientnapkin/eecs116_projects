@@ -1,0 +1,1073 @@
+{
+  "completed": 16,
+  "expected": 16,
+  "summary": {
+    "off": {
+      "mean_ate_m": 0.32478869681494066,
+      "median_ate_m": 0.24598968628077272,
+      "worst_ate_m": 1.2440728821522051,
+      "hard_top6_baseline_mean_ate_m": 0.5539222959486642,
+      "mean_delta_m": 0.0,
+      "paired_95_ci_m": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "degraded": 0,
+      "mean_fuel": 2026609.4089062498,
+      "peak_fuel": 3835450,
+      "by_scene": {
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32478869681494066,
+          "mean_delta_m": 0.0
+        }
+      }
+    },
+    "cnn_startup": {
+      "mean_ate_m": 0.32456988031601314,
+      "median_ate_m": 0.25655125725528183,
+      "worst_ate_m": 1.0517676456000353,
+      "hard_top6_baseline_mean_ate_m": 0.489852225186932,
+      "mean_delta_m": -0.0002188164989275045,
+      "paired_95_ci_m": [
+        -0.040486325813271655,
+        0.037335036569590974
+      ],
+      "improved": 8,
+      "degraded": 8,
+      "mean_fuel": 2034949.25546875,
+      "peak_fuel": 3786489,
+      "by_scene": {
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32456988031601314,
+          "mean_delta_m": -0.0002188164989275045
+        }
+      }
+    },
+    "exact_startup": {
+      "mean_ate_m": 0.3212970068999234,
+      "median_ate_m": 0.2655191776885272,
+      "worst_ate_m": 1.1693756378421323,
+      "hard_top6_baseline_mean_ate_m": 0.5399784780099827,
+      "mean_delta_m": -0.003491689915017233,
+      "paired_95_ci_m": [
+        -0.021730429693210384,
+        0.014006413564785086
+      ],
+      "improved": 9,
+      "degraded": 7,
+      "mean_fuel": 2034838.7064062501,
+      "peak_fuel": 3884324,
+      "by_scene": {
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.3212970068999234,
+          "mean_delta_m": -0.003491689915017233
+        }
+      }
+    },
+    "cnn_coarse_startup": {
+      "mean_ate_m": 0.3259320398408664,
+      "median_ate_m": 0.22750165853618182,
+      "worst_ate_m": 0.8630563671674559,
+      "hard_top6_baseline_mean_ate_m": 0.532909262279121,
+      "mean_delta_m": 0.0011433430259257284,
+      "paired_95_ci_m": [
+        -0.06404503278002734,
+        0.05325865712032459
+      ],
+      "improved": 5,
+      "degraded": 11,
+      "mean_fuel": 2035223.4034895832,
+      "peak_fuel": 3909046,
+      "by_scene": {
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.3259320398408664,
+          "mean_delta_m": 0.0011433430259257284
+        }
+      }
+    }
+  },
+  "flights": [
+    {
+      "episode": "s3v3va-ro-9300068",
+      "cache_sha256": "dc2be43d0c13e17902f9d2ac8ec8c2de28e81a996afc173d97b636b11631a746",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.2060890401515789,
+          "mean_fuel": 2191233.175,
+          "p95_fuel": 3100800.9,
+          "peak_fuel": 3616180
+        },
+        "cnn_startup": {
+          "ate_m": 0.2552401334623805,
+          "mean_fuel": 2204738.1375,
+          "p95_fuel": 3128697.8,
+          "peak_fuel": 3735719,
+          "depth_residual": {
+            "attempted_rows": 36,
+            "mean_log_error": -0.2161077983656173,
+            "rms_log_error": 0.31528977503550226,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.19150640701393842,
+          "mean_fuel": 2202061.191666667,
+          "p95_fuel": 3099330.85,
+          "peak_fuel": 3610502,
+          "depth_residual": {
+            "attempted_rows": 36,
+            "mean_log_error": 0.019860277126073148,
+            "rms_log_error": 0.10863064381919685,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.198675799743226,
+          "mean_fuel": 2191412.9366666665,
+          "p95_fuel": 3097431.9499999997,
+          "peak_fuel": 3640705,
+          "depth_residual": {
+            "attempted_rows": 36,
+            "mean_log_error": -0.2790791238400227,
+            "rms_log_error": 0.3919672111119477,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300068",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300068.zip",
+        "asset_key": "sha256:ac8519c937f2890c36abc315c5817a2e67a6e263b7e683877d60da1acddd6966",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300298",
+      "cache_sha256": "fe30b2c16b955679ba8d585073910694046c4ea0aa065de5917a5007163f5e84",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3069217257943457,
+          "mean_fuel": 2206719.9691666667,
+          "p95_fuel": 3029185.55,
+          "peak_fuel": 3777103
+        },
+        "cnn_startup": {
+          "ate_m": 0.28503481970979067,
+          "mean_fuel": 2210903.9766666666,
+          "p95_fuel": 3016617.1,
+          "peak_fuel": 3403968,
+          "depth_residual": {
+            "attempted_rows": 15,
+            "mean_log_error": -0.006089550390155381,
+            "rms_log_error": 0.5375367616817732,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.26644511045250496,
+          "mean_fuel": 2224265.7133333334,
+          "p95_fuel": 3034822.4,
+          "peak_fuel": 3488463,
+          "depth_residual": {
+            "attempted_rows": 15,
+            "mean_log_error": 0.3187552415054951,
+            "rms_log_error": 0.4899929410417875,
+            "fraction_beyond_3sigma": 0.06666666666666667
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.22075457210790222,
+          "mean_fuel": 2211439.7,
+          "p95_fuel": 3044358.5,
+          "peak_fuel": 3551715,
+          "depth_residual": {
+            "attempted_rows": 15,
+            "mean_log_error": -0.1048453358904293,
+            "rms_log_error": 0.5638160099159968,
+            "fraction_beyond_3sigma": 0.13333333333333333
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300298",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300298.zip",
+        "asset_key": "sha256:be795eb390576168af2c735bce8b809d21abd688e78788b3ef5283ce5b0260c7",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300191",
+      "cache_sha256": "c3952a864babbda9abb7fd6e4fb79fea65d8ffa0ea2320594e4909d466c7fdff",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.34545811786328445,
+          "mean_fuel": 2450550.5075,
+          "p95_fuel": 3158266.65,
+          "peak_fuel": 3551729
+        },
+        "cnn_startup": {
+          "ate_m": 0.34185970562998613,
+          "mean_fuel": 2464547.2241666666,
+          "p95_fuel": 3167652.85,
+          "peak_fuel": 3656518,
+          "depth_residual": {
+            "attempted_rows": 73,
+            "mean_log_error": -0.2617022580461168,
+            "rms_log_error": 0.4942022348282319,
+            "fraction_beyond_3sigma": 0.0821917808219178
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.3113695433695242,
+          "mean_fuel": 2487672.881666667,
+          "p95_fuel": 3215442.5999999996,
+          "peak_fuel": 3657835,
+          "depth_residual": {
+            "attempted_rows": 73,
+            "mean_log_error": 0.21467873151423217,
+            "rms_log_error": 0.3399144064048237,
+            "fraction_beyond_3sigma": 0.0136986301369863
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.4401822332340644,
+          "mean_fuel": 2453742.63,
+          "p95_fuel": 3177049.4,
+          "peak_fuel": 3659978,
+          "depth_residual": {
+            "attempted_rows": 68,
+            "mean_log_error": -0.16771576672565694,
+            "rms_log_error": 0.5711657701179463,
+            "fraction_beyond_3sigma": 0.1323529411764706
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300191",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300191.zip",
+        "asset_key": "sha256:9c5208f3a5ae98bfb5996e25b54c26fd05fdead30dce88330855800368b617b8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300268",
+      "cache_sha256": "7edb6823e478ab81e7b743489e2e2b3ad2c8170760e52ac31ff185f9fed417da",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.32603523663131245,
+          "mean_fuel": 1538000.3216666668,
+          "p95_fuel": 2893660.05,
+          "peak_fuel": 3523278
+        },
+        "cnn_startup": {
+          "ate_m": 0.25786238104818315,
+          "mean_fuel": 1566309.7758333334,
+          "p95_fuel": 2863872.75,
+          "peak_fuel": 3698733,
+          "depth_residual": {
+            "attempted_rows": 33,
+            "mean_log_error": -0.28325767409307506,
+            "rms_log_error": 0.5522567711607447,
+            "fraction_beyond_3sigma": 0.09090909090909091
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.3241652712169046,
+          "mean_fuel": 1554450.2675,
+          "p95_fuel": 2887753.8499999996,
+          "peak_fuel": 3720816,
+          "depth_residual": {
+            "attempted_rows": 37,
+            "mean_log_error": -0.12180587091280706,
+            "rms_log_error": 0.5736160730441061,
+            "fraction_beyond_3sigma": 0.16216216216216217
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.5225719892639022,
+          "mean_fuel": 1542516.7891666666,
+          "p95_fuel": 2861050.1,
+          "peak_fuel": 3735551,
+          "depth_residual": {
+            "attempted_rows": 34,
+            "mean_log_error": -0.2525431054080243,
+            "rms_log_error": 0.591542090333949,
+            "fraction_beyond_3sigma": 0.11764705882352941
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300268",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300268.zip",
+        "asset_key": "sha256:022a8af155b8c67fd4efd54b1ca8334f79b53d315176e7e84ce9b47d66cd002d",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300168",
+      "cache_sha256": "5f38eb6b4df96c84f04d464657eb9c80c3bdada5d893ab267b42c0ba5f525b21",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.27844623740145424,
+          "mean_fuel": 2560635.933333333,
+          "p95_fuel": 3291585.9499999997,
+          "peak_fuel": 3606406
+        },
+        "cnn_startup": {
+          "ate_m": 0.4189680055718288,
+          "mean_fuel": 2574651.9558333335,
+          "p95_fuel": 3307648.05,
+          "peak_fuel": 3654725,
+          "depth_residual": {
+            "attempted_rows": 84,
+            "mean_log_error": 0.07751584459811799,
+            "rms_log_error": 0.37629997773757135,
+            "fraction_beyond_3sigma": 0.023809523809523808
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.2645932449245494,
+          "mean_fuel": 2576255.0116666667,
+          "p95_fuel": 3286722.75,
+          "peak_fuel": 3685710,
+          "depth_residual": {
+            "attempted_rows": 83,
+            "mean_log_error": 0.11200899798807136,
+            "rms_log_error": 0.42107565122884155,
+            "fraction_beyond_3sigma": 0.04819277108433735
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.20945276242466468,
+          "mean_fuel": 2580883.2516666665,
+          "p95_fuel": 3328581.75,
+          "peak_fuel": 3645824,
+          "depth_residual": {
+            "attempted_rows": 86,
+            "mean_log_error": 0.05685570835312838,
+            "rms_log_error": 0.4061174959397057,
+            "fraction_beyond_3sigma": 0.03488372093023256
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300168",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300168.zip",
+        "asset_key": "sha256:d365321a7d938facf85e3a22ec0c9bec89a2a5274c09ef6a0507b56c4b2bc296",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300243",
+      "cache_sha256": "3ffb9c77bbf429727a068f6e41626cf409301c71cac0dda610e957765ff01081",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.16774682143863465,
+          "mean_fuel": 2105792.7975,
+          "p95_fuel": 3085345.9,
+          "peak_fuel": 3708738
+        },
+        "cnn_startup": {
+          "ate_m": 0.24080218205194473,
+          "mean_fuel": 2103211.5308333333,
+          "p95_fuel": 3084251.0999999996,
+          "peak_fuel": 3494106,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.006531898626953242,
+            "rms_log_error": 0.4087813878164466,
+            "fraction_beyond_3sigma": 0.0375
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.1450623687661231,
+          "mean_fuel": 2103151.6616666666,
+          "p95_fuel": 3087437.25,
+          "peak_fuel": 3556982,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.09640798251743805,
+            "rms_log_error": 0.2787717594773746,
+            "fraction_beyond_3sigma": 0.05
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.2669467217737383,
+          "mean_fuel": 2095912.3758333332,
+          "p95_fuel": 3092245.9,
+          "peak_fuel": 3681095,
+          "depth_residual": {
+            "attempted_rows": 82,
+            "mean_log_error": -0.05395669423116118,
+            "rms_log_error": 0.4178861043102553,
+            "fraction_beyond_3sigma": 0.04878048780487805
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300243",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300243.zip",
+        "asset_key": "sha256:849eb17f34a7a1145c5353a9157b9b3c984b250c546513dc2d832c1e78216e9c",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300086",
+      "cache_sha256": "bc5fccda95d1e86fbbf7489a00b5479475b66cc46d2bbb211a2bb60324453937",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3892548508119723,
+          "mean_fuel": 1613680.8833333333,
+          "p95_fuel": 2895417.3,
+          "peak_fuel": 3436336
+        },
+        "cnn_startup": {
+          "ate_m": 0.33589797878193894,
+          "mean_fuel": 1606043.3683333334,
+          "p95_fuel": 2879848.3999999994,
+          "peak_fuel": 3269964,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.03120054123109561,
+            "rms_log_error": 0.6387628622897169,
+            "fraction_beyond_3sigma": 0.14285714285714285
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.4138404335609786,
+          "mean_fuel": 1602467.3208333333,
+          "p95_fuel": 2876735.2499999995,
+          "peak_fuel": 3322868,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.011447208905407683,
+            "rms_log_error": 0.27412098693713693,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.3500091284283067,
+          "mean_fuel": 1620150.3991666667,
+          "p95_fuel": 2900596.9,
+          "peak_fuel": 3594750,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.05779402582036286,
+            "rms_log_error": 0.6176107816544818,
+            "fraction_beyond_3sigma": 0.14285714285714285
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300086",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300086.zip",
+        "asset_key": "sha256:4863b0b2dc65e45987266d9b8a2045cba084796babd3aedbc7b420fa227da0a8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300184",
+      "cache_sha256": "013696e7a575c99aee6406f4d9e8c17f09c4f0d66257b43a1e5059d1287912c9",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.21353313516009123,
+          "mean_fuel": 2155820.4633333334,
+          "p95_fuel": 3099165.9,
+          "peak_fuel": 3653137
+        },
+        "cnn_startup": {
+          "ate_m": 0.18196113832238214,
+          "mean_fuel": 2167726.595,
+          "p95_fuel": 3095858.65,
+          "peak_fuel": 3730857,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": 0.5015416847447595,
+            "rms_log_error": 0.6897061349969184,
+            "fraction_beyond_3sigma": 0.1935483870967742
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.2671124244702251,
+          "mean_fuel": 2168705.31,
+          "p95_fuel": 3079282.4,
+          "peak_fuel": 3884324,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": 0.05229662210063138,
+            "rms_log_error": 0.2642472133465183,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.22927828199679368,
+          "mean_fuel": 2183990.545,
+          "p95_fuel": 3087037.9,
+          "peak_fuel": 3719622,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": 0.38386515823209,
+            "rms_log_error": 0.6080538916302619,
+            "fraction_beyond_3sigma": 0.16129032258064516
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300184",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300184.zip",
+        "asset_key": "sha256:0bcf1b3c43d81b7ce3902e6b9f6662057b21bbe702064655e9e390cda5ac9cca",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300169",
+      "cache_sha256": "e09d2d77573d7609739798348a10d832d6d6db9e516101518dd80258ed0f73df",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.1527703250049665,
+          "mean_fuel": 1858618.0591666666,
+          "p95_fuel": 2978229.05,
+          "peak_fuel": 3708132
+        },
+        "cnn_startup": {
+          "ate_m": 0.17907211032132173,
+          "mean_fuel": 1878774.015,
+          "p95_fuel": 2953713.8,
+          "peak_fuel": 3586299,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": 0.12401335955682412,
+            "rms_log_error": 0.24761013561477896,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.16243842268494776,
+          "mean_fuel": 1876948.4016666666,
+          "p95_fuel": 2966597.4499999997,
+          "peak_fuel": 3772856,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": 0.03297854450337672,
+            "rms_log_error": 0.07283262323107013,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.18383480217113218,
+          "mean_fuel": 1871331.2766666666,
+          "p95_fuel": 2989436.9999999995,
+          "peak_fuel": 3846248,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": 0.05805462562975345,
+            "rms_log_error": 0.26624161456541856,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300169",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300169.zip",
+        "asset_key": "sha256:38d35c898b1cd62b80cfff2379ecb6a745b8cf5b3f0adf8d4e866c5ed2479c79",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300095",
+      "cache_sha256": "51c974a4cde87d1112e84bda42cdcd3b22c1792d0726a14be66b951372f0b1a8",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.12363846239886861,
+          "mean_fuel": 2634980.715,
+          "p95_fuel": 3282822.4,
+          "peak_fuel": 3835450
+        },
+        "cnn_startup": {
+          "ate_m": 0.14124194816681962,
+          "mean_fuel": 2642393.129166667,
+          "p95_fuel": 3290676.3,
+          "peak_fuel": 3786489,
+          "depth_residual": {
+            "attempted_rows": 82,
+            "mean_log_error": 0.14265259204897257,
+            "rms_log_error": 0.4381473427224074,
+            "fraction_beyond_3sigma": 0.07317073170731707
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.18748517819795835,
+          "mean_fuel": 2637067.2258333336,
+          "p95_fuel": 3291344.4499999997,
+          "peak_fuel": 3711119,
+          "depth_residual": {
+            "attempted_rows": 83,
+            "mean_log_error": 0.10588150490852738,
+            "rms_log_error": 0.3330131287005075,
+            "fraction_beyond_3sigma": 0.060240963855421686
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.22572503507556996,
+          "mean_fuel": 2646945.9208333334,
+          "p95_fuel": 3321152.15,
+          "peak_fuel": 3690884,
+          "depth_residual": {
+            "attempted_rows": 88,
+            "mean_log_error": 0.007472371994382443,
+            "rms_log_error": 0.5004972891855489,
+            "fraction_beyond_3sigma": 0.03409090909090909
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300095",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300095.zip",
+        "asset_key": "sha256:7d8741adca7dbfc05663ad419fb1c9eaca8a932d5c9d5fb317e5987854b3d06f",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300129",
+      "cache_sha256": "10178e5bdc3c17c8cbb51205afda9ddd04a4037ed1611d0052e6348cef9118b8",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.15389588740685936,
+          "mean_fuel": 1810601.355,
+          "p95_fuel": 2871315.9499999997,
+          "peak_fuel": 3467045
+        },
+        "cnn_startup": {
+          "ate_m": 0.176361628565239,
+          "mean_fuel": 1811681.1808333334,
+          "p95_fuel": 2889574.15,
+          "peak_fuel": 3462550,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": 0.19557524871904575,
+            "rms_log_error": 0.29081328276808355,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.16171269133446434,
+          "mean_fuel": 1799424.6266666667,
+          "p95_fuel": 2871489.8,
+          "peak_fuel": 3503098,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": -0.1090763034252975,
+            "rms_log_error": 0.20502833315849717,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.1672128768850315,
+          "mean_fuel": 1789858.1733333333,
+          "p95_fuel": 2898232.15,
+          "peak_fuel": 3854232,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": 0.06801973139794805,
+            "rms_log_error": 0.35212372385352547,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300129",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300129.zip",
+        "asset_key": "sha256:701ae4acdfa779662affb80ac61a42f1dacb31daf59af1b2bd908c63fcfb511f",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300262",
+      "cache_sha256": "4774ec40ad1f34e0c7c3761e8fd30787f7c6ce011647a7120fab2ad4ff36eba4",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.49026981622119237,
+          "mean_fuel": 1577793.8675,
+          "p95_fuel": 2934880.0499999993,
+          "peak_fuel": 3382869
+        },
+        "cnn_startup": {
+          "ate_m": 0.39392556944671153,
+          "mean_fuel": 1560136.2133333334,
+          "p95_fuel": 2938159.1999999997,
+          "peak_fuel": 3687207,
+          "depth_residual": {
+            "attempted_rows": 1,
+            "mean_log_error": -0.5608625055432789,
+            "rms_log_error": 0.5608625055432789,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.46810032288472636,
+          "mean_fuel": 1565114.1566666667,
+          "p95_fuel": 2932299.75,
+          "peak_fuel": 3606601,
+          "depth_residual": {
+            "attempted_rows": 1,
+            "mean_log_error": -0.8500813398310978,
+            "rms_log_error": 0.8500813398310978,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.4924784389598747,
+          "mean_fuel": 1587137.3316666668,
+          "p95_fuel": 2960814.5499999993,
+          "peak_fuel": 3648561,
+          "depth_residual": {
+            "attempted_rows": 1,
+            "mean_log_error": -0.589842812900998,
+            "rms_log_error": 0.589842812900998,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300262",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300262.zip",
+        "asset_key": "sha256:09249443c820bf777ab9fdc52282b7ae7e19b77dc0609bd3147d3867d64ccbf0",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300088",
+      "cache_sha256": "2c4aedaf232a335802cb20e9aa3b544b26e2f12c6938efac6dbf5e37422d5b20",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.15268087224286342,
+          "mean_fuel": 2475591.5633333335,
+          "p95_fuel": 3266951.5,
+          "peak_fuel": 3657744
+        },
+        "cnn_startup": {
+          "ate_m": 0.14382845973861116,
+          "mean_fuel": 2491400.4766666666,
+          "p95_fuel": 3257122.9,
+          "peak_fuel": 3676507,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": -0.07718021702351778,
+            "rms_log_error": 0.4940683164913136,
+            "fraction_beyond_3sigma": 0.08
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.10935799462007058,
+          "mean_fuel": 2498220.5641666665,
+          "p95_fuel": 3266653.65,
+          "peak_fuel": 3616381,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.032764569589339626,
+            "rms_log_error": 0.21711503291817527,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.172355169729649,
+          "mean_fuel": 2498935.3233333332,
+          "p95_fuel": 3234202.9,
+          "peak_fuel": 3909046,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": -0.27110918285603286,
+            "rms_log_error": 0.5715046408075912,
+            "fraction_beyond_3sigma": 0.09333333333333334
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300088",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300088.zip",
+        "asset_key": "sha256:2b12bc828ae3ecee41d5135862e5ea2bddf29edbbeddfd8859fd2fc0a6364ae8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300259",
+      "cache_sha256": "7e701a355e628486fb3497f8abd0ae0554c02b22ed1cfdcf0c2a3958247ce221",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 1.2440728821522051,
+          "mean_fuel": 1128372.9533333334,
+          "p95_fuel": 2267720.8,
+          "peak_fuel": 3360849
+        },
+        "cnn_startup": {
+          "ate_m": 1.0517676456000353,
+          "mean_fuel": 1125879.3266666667,
+          "p95_fuel": 2311738.65,
+          "peak_fuel": 3652468,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.19723255286870917,
+            "rms_log_error": 0.5759684631799027,
+            "fraction_beyond_3sigma": 0.07142857142857142
+          }
+        },
+        "exact_startup": {
+          "ate_m": 1.1693756378421323,
+          "mean_fuel": 1120965.7916666667,
+          "p95_fuel": 2267081.9499999997,
+          "peak_fuel": 3651619,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": -0.03749511196796071,
+            "rms_log_error": 0.40842324486191495,
+            "fraction_beyond_3sigma": 0.06896551724137931
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.8630563671674559,
+          "mean_fuel": 1135278.0816666668,
+          "p95_fuel": 2324530.15,
+          "peak_fuel": 3652468,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.22456489093480844,
+            "rms_log_error": 0.6431503385778792,
+            "fraction_beyond_3sigma": 0.10714285714285714
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300259",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300259.zip",
+        "asset_key": "sha256:4a2d2018f46f1daafd8f54d0ac1a12a4a55c8f60cfed40ef43ee323124dcd552",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300252",
+      "cache_sha256": "fb82145b64b8adf36bb607b444b55bfcf38c045249efad013a79b5fb88e52c00",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.5284428720120179,
+          "mean_fuel": 1627978.1316666666,
+          "p95_fuel": 2955061.65,
+          "peak_fuel": 3772249
+        },
+        "cnn_startup": {
+          "ate_m": 0.5578000706147374,
+          "mean_fuel": 1657630.5466666666,
+          "p95_fuel": 2971421.65,
+          "peak_fuel": 3521904,
+          "depth_residual": {
+            "attempted_rows": 3,
+            "mean_log_error": 0.5795454118894593,
+            "rms_log_error": 0.5880765432793603,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.5530196591856297,
+          "mean_fuel": 1651008.1816666666,
+          "p95_fuel": 2944836.65,
+          "peak_fuel": 3746966,
+          "depth_residual": {
+            "attempted_rows": 3,
+            "mean_log_error": -0.022153769426940664,
+            "rms_log_error": 0.06071383039857391,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.5291574166211228,
+          "mean_fuel": 1657944.7483333333,
+          "p95_fuel": 2977606.0999999996,
+          "peak_fuel": 3659539,
+          "depth_residual": {
+            "attempted_rows": 3,
+            "mean_log_error": 0.8008767642041388,
+            "rms_log_error": 0.8179906679127581,
+            "fraction_beyond_3sigma": 0.3333333333333333
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300252",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300252.zip",
+        "asset_key": "sha256:5533609b0c257d756c21f5553f6a42ed6be885b8d6361571a18a0141a0d827e6",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300166",
+      "cache_sha256": "d5a2ca148a1cb71890c98c6f87aa94ee8c2de8e4e502adcf377b081203898d30",
+      "wasm_sha256": {
+        "row10": "4709254b4ac027b812851fd198ff782f581e792f12abbe7e67c53d95c8d6776f",
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.11736286634740296,
+          "mean_fuel": 2489379.8466666667,
+          "p95_fuel": 3186972.4499999997,
+          "peak_fuel": 3682152
+        },
+        "cnn_startup": {
+          "ate_m": 0.23149430802429932,
+          "mean_fuel": 2493160.635,
+          "p95_fuel": 3185963.15,
+          "peak_fuel": 3614124,
+          "depth_residual": {
+            "attempted_rows": 79,
+            "mean_log_error": -0.2512816926537741,
+            "rms_log_error": 0.5142725225916507,
+            "fraction_beyond_3sigma": 0.08860759493670886
+          }
+        },
+        "exact_startup": {
+          "ate_m": 0.1451673998740967,
+          "mean_fuel": 2489640.995833333,
+          "p95_fuel": 3192692.5,
+          "peak_fuel": 3692406,
+          "depth_residual": {
+            "attempted_rows": 62,
+            "mean_log_error": -0.00719418329789909,
+            "rms_log_error": 0.4866152791152028,
+            "fraction_beyond_3sigma": 0.08064516129032258
+          }
+        },
+        "cnn_coarse_startup": {
+          "ate_m": 0.14322104187142748,
+          "mean_fuel": 2496094.9725,
+          "p95_fuel": 3211680.5,
+          "peak_fuel": 3702549,
+          "depth_residual": {
+            "attempted_rows": 71,
+            "mean_log_error": -0.30462074874139944,
+            "rms_log_error": 0.6959115553391504,
+            "fraction_beyond_3sigma": 0.16901408450704225
+          }
+        }
+      },
+      "cohort": {
+        "episode": "s3v3va-ro-9300166",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300166.zip",
+        "asset_key": "sha256:1106a7c73f639f79efe6934f8869654197a1db4c2bc09b8ccac76fe7fab470ec",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false
+      }
+    }
+  ],
+  "fuel_scope": "WASM filter with residual counters, host inference excluded"
+}

@@ -1,0 +1,183 @@
+{
+  "ar1_tau1": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.039203574697698355,
+      0.04053818540351948,
+      0.0392476149124302
+    ],
+    "actual_scale_values": [
+      0.0
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      0.5774391299190914,
+      0.6102349804246254,
+      0.6018073415709932
+    ],
+    "empirical_lag1_correlation_mean": 0.5964938173049034,
+    "mean_ate": 0.3883787656703968,
+    "n_flights": 24,
+    "paired_delta_mean": -0.06165148309841301,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": 0.6065306597126334
+  },
+  "matched_white05_vs_ar1_tau1": {
+    "ar1_minus_white_mean_ate": 0.091865831682775,
+    "n": 24,
+    "per_episode_ar1_minus_white_ate": {
+      "s3v3va-fo-9300457": 0.07063148306261546,
+      "s3v3va-fo-9300460": 0.059023553078251634,
+      "s3v3va-fo-9300463": 0.217296462517319,
+      "s3v3va-fo-9300467": 0.041002924937320606,
+      "s3v3va-fo-9300477": -0.10283037677259821,
+      "s3v3va-fo-9300497": 0.021080194539646824,
+      "s3v3va-fo-9300514": 0.2565907005154594,
+      "s3v3va-fo-9300522": 0.17903401645322997,
+      "s3v3va-ro-9300005": 0.03208448022706922,
+      "s3v3va-ro-9300014": 0.1055972990548874,
+      "s3v3va-ro-9300017": 0.0891020778154244,
+      "s3v3va-ro-9300021": 0.0852356903657284,
+      "s3v3va-ro-9300032": 0.00783367547914339,
+      "s3v3va-ro-9300047": 0.008081989530281414,
+      "s3v3va-ro-9300060": 0.01775502649037633,
+      "s3v3va-ro-9300067": 0.10207142062422148,
+      "s3v3va-wa-9300305": 0.1505844728720915,
+      "s3v3va-wa-9300314": -0.0071089626678066675,
+      "s3v3va-wa-9300324": 0.02243293000784935,
+      "s3v3va-wa-9300329": 0.27786427985907397,
+      "s3v3va-wa-9300337": 0.032606208650695606,
+      "s3v3va-wa-9300338": 0.29957766550486437,
+      "s3v3va-wa-9300342": 0.04383910640092267,
+      "s3v3va-wa-9300347": 0.1953936418405322
+    },
+    "same_assumed_covariance": true
+  },
+  "scale_m05": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_scale_values": [
+      -0.05
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      null,
+      null,
+      null
+    ],
+    "empirical_lag1_correlation_mean": null,
+    "mean_ate": 0.4136527185982745,
+    "n_flights": 24,
+    "paired_delta_mean": -0.036377530170535334,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": null
+  },
+  "scale_m10": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_scale_values": [
+      -0.1
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      null,
+      null,
+      null
+    ],
+    "empirical_lag1_correlation_mean": null,
+    "mean_ate": 0.6839909088522463,
+    "n_flights": 24,
+    "paired_delta_mean": 0.23396066008343644,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": null
+  },
+  "scale_p05": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_scale_values": [
+      0.05
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      null,
+      null,
+      null
+    ],
+    "empirical_lag1_correlation_mean": null,
+    "mean_ate": 0.42183370884790244,
+    "n_flights": 24,
+    "paired_delta_mean": -0.028196539920907374,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": null
+  },
+  "scale_p10": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_scale_values": [
+      0.1
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      null,
+      null,
+      null
+    ],
+    "empirical_lag1_correlation_mean": null,
+    "mean_ate": 0.6983944295598792,
+    "n_flights": 24,
+    "paired_delta_mean": 0.24836418079106928,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": null
+  },
+  "white05": {
+    "actual_additive_noise_rms_m_by_axis": [
+      0.03965142750359332,
+      0.04004219966149221,
+      0.03941190566514613
+    ],
+    "actual_scale_values": [
+      0.0
+    ],
+    "attempt_count": 2856,
+    "bad_clone_map": 0,
+    "baseline_mean_ate": 0.45003024876880987,
+    "empirical_lag1_correlation_by_axis": [
+      -0.038979804767962555,
+      0.0044596516310994655,
+      0.008052197103441251
+    ],
+    "empirical_lag1_correlation_mean": -0.008822652011140613,
+    "mean_ate": 0.29651293398762185,
+    "n_flights": 24,
+    "paired_delta_mean": -0.153517314781188,
+    "schedule_pair_changes": 24,
+    "standardized_with_assumed_sigma": true,
+    "theoretical_AR_rho_at_event_interval_0.5s": 0.0
+  }
+}

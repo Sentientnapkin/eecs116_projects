@@ -1,0 +1,12 @@
+{
+  "input_source_sha256": "8e946e63bf7c9e008bf3e3e68d43978bbada3041c24c3f02d067074e43df8537",
+  "delay_frames": 4,
+  "frame_period_seconds": 0.05,
+  "measurement_event": "every clone addition after first; exact oldest/newest retained clone IDs at generation time",
+  "delivery": "at or_k + delay; both exact endpoints must still exist as clones; otherwise drop and count",
+  "measurement": "R_ref.T @ (p_current-p_ref), synthesized at event time from local diagnostic GT",
+  "noise": "per-axis scale-free stationary AR(1) unit process with rho=exp(-dt_seconds/OR_TAU), multiplied by current sd; common per-episode multiplicative scale OR_SCALE",
+  "filter_assumed_covariance": "diagonal sd^2 per event, independent axes and events; does not model actual temporal AR covariance",
+  "delay_is_not_current_pose_substitution": true,
+  "source_sha256": "b3e40595d0496179aec5d8059701d953d99e78cb4e78a8da94271b1be0060c1c"
+}

@@ -1,0 +1,201 @@
+{
+  "episodes": 12,
+  "assets": 4,
+  "activated": 5,
+  "gate_by_scene": {
+    "forest": 3,
+    "warehouse": 2
+  },
+  "arms": {
+    "off": {
+      "mean_ate_m": 0.5474662998687035,
+      "median_ate_m": 0.4918251932542669,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7111224042175084,
+      "mean_delta_m": 0.0,
+      "paired_95_ci_m": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "degraded": 0,
+      "mean_fuel": 2324432.599930556,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.5530137938326779,
+          "mean_delta_m": 0.0
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5419188059047291,
+          "mean_delta_m": 0.0
+        }
+      },
+      "paired_asset_bootstrap_95_ci_m": [
+        0.0,
+        0.0
+      ],
+      "mean_delta_m_given_active": 0.0,
+      "asset_mean_delta_m": {
+        "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf": 0.0,
+        "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c": 0.0,
+        "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d": 0.0,
+        "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c": 0.0
+      }
+    },
+    "cnn": {
+      "mean_ate_m": 0.5805645576173047,
+      "median_ate_m": 0.613119188944472,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7508188249493576,
+      "mean_delta_m": 0.03309825774860132,
+      "paired_95_ci_m": [
+        -0.020894177364074017,
+        0.08712592879516162
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2321367.054097222,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.6238089558795101,
+          "mean_delta_m": 0.07079516204683213
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5373201593550996,
+          "mean_delta_m": -0.004598646549629502
+        }
+      },
+      "paired_asset_bootstrap_95_ci_m": [
+        -0.025152852210848186,
+        0.07081271544573886
+      ],
+      "mean_delta_m_given_active": 0.07943581859664316,
+      "asset_mean_delta_m": {
+        "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf": 0.0793928414636983,
+        "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c": 0.04507233739186056,
+        "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d": 0.06219748262996596,
+        "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c": -0.05426963049111957
+      }
+    },
+    "exact": {
+      "mean_ate_m": 0.5721775070016597,
+      "median_ate_m": 0.5152549294976805,
+      "worst_ate_m": 1.0122120961960654,
+      "hard_top6_baseline_mean_ate_m": 0.7422765314810018,
+      "mean_delta_m": 0.02471120713295619,
+      "paired_95_ci_m": [
+        -0.033658819835523233,
+        0.09762046274988294
+      ],
+      "improved": 3,
+      "degraded": 2,
+      "mean_fuel": 2320801.482291667,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.570531566202379,
+          "mean_delta_m": 0.017517772369700924
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5738234478009405,
+          "mean_delta_m": 0.03190464189621145
+        }
+      },
+      "paired_asset_bootstrap_95_ci_m": [
+        -0.027570405765892498,
+        0.07699282003180487
+      ],
+      "mean_delta_m_given_active": 0.05930689711909485,
+      "asset_mean_delta_m": {
+        "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf": 0.06230825452698676,
+        "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c": 0.09167738553662298,
+        "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d": -0.02727270978758491,
+        "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c": -0.027868101744200086
+      }
+    },
+    "cnn_8x6": {
+      "mean_ate_m": 0.6412957632145363,
+      "median_ate_m": 0.667234392034409,
+      "worst_ate_m": 0.9938573907395475,
+      "hard_top6_baseline_mean_ate_m": 0.8100545667327057,
+      "mean_delta_m": 0.09382946334583271,
+      "paired_95_ci_m": [
+        0.020500800601967007,
+        0.18106887967218804
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2324658.433194444,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.7112295022430226,
+          "mean_delta_m": 0.15821570841034469
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5713620241860498,
+          "mean_delta_m": 0.029443218281320738
+        }
+      },
+      "paired_asset_bootstrap_95_ci_m": [
+        0.028632988865865537,
+        0.16345611427402565
+      ],
+      "mean_delta_m_given_active": 0.22519071202999852,
+      "asset_mean_delta_m": {
+        "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf": 0.1978643250303945,
+        "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c": 0.06023148200491905,
+        "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d": 0.11856709179029488,
+        "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c": -0.0013450454422775742
+      }
+    },
+    "cheap_a2": {
+      "mean_ate_m": 0.5992645715617486,
+      "median_ate_m": 0.5675578028612178,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7111037116168117,
+      "mean_delta_m": 0.05179827169304509,
+      "paired_95_ci_m": [
+        0.00028468323266420126,
+        0.1344111208053775
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2323531.8558333335,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.6237572790996956,
+          "mean_delta_m": 0.0707434852670175
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5747718640238018,
+          "mean_delta_m": 0.03285305811907269
+        }
+      },
+      "paired_asset_bootstrap_95_ci_m": [
+        0.003228054736262883,
+        0.10776664047005088
+      ],
+      "mean_delta_m_given_active": 0.12431585206330822,
+      "asset_mean_delta_m": {
+        "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf": -3.73852013931808e-05,
+        "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c": 0.0064934946739189465,
+        "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d": 0.14152435573542818,
+        "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c": 0.05921262156422643
+      }
+    }
+  }
+}

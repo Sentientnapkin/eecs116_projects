@@ -1,0 +1,73 @@
+--- base.c	2026-11-30 23:20:52.539672000 +0000
++++ es.c	2026-11-30 23:21:18.027105000 +0000
+@@ -22,8 +22,8 @@
+ #define VVP_SOFT 0.3
+ #define LV_PSCALE 1.35
+ #define SC_GATE 1
+-#define PIXEL_STD 0.6
+-#define FC_RMAX 0.6
++#define PIXEL_STD (0.6 * es_pmul())
++#define FC_RMAX (0.6 * es_pmul())
+ #ifndef SC_GATE
+ #define SC_GATE 0   /* gate each point feature with its residual-scaled sigma (scripts/patch_scgate.py) */
+ #endif
+@@ -855,6 +855,33 @@
+ #endif
+ static int tc_nanch;        /* number of net re-anchors started (>0 keeps the startup heading prior off) */
+ static float tc_lcscale = 1.0f, tc_lcfloor = -1.0f;
++/* ---- early-phase (startup_room) switches, all default off (neutral) ---- */
++#ifndef ES_PIX_K
++#define ES_PIX_K 1.0   /* pixel-noise / reprojection-gate multiplier at t=0, ramps linearly to 1 at ES_PIX_T */
++#endif
++#ifndef ES_PIX_T
++#define ES_PIX_T 0.0
++#endif
++#ifndef ES_HOLD_T
++#define ES_HOLD_T 0.0  /* s: no MSCKF feature updates before this flight time */
++#endif
++#ifndef ES_RE_K
++#define ES_RE_K 1.0    /* multiplier on the periodic net re-anchor sigma while t < ES_RE_T */
++#endif
++#ifndef ES_RE_T
++#define ES_RE_T 0.0
++#endif
++#ifndef ES_EIG_K
++#define ES_EIG_K 1.0   /* multiplier on tri_min_eig (triangulation conditioning / parallax) while t < ES_EIG_T */
++#endif
++#ifndef ES_EIG_T
++#define ES_EIG_T 0.0
++#endif
++static double es_pmul(void) {
++    double t = last_t - t_start;
++    if (ES_PIX_T <= 0 || t >= ES_PIX_T) return 1.0;
++    return 1.0 + (ES_PIX_K - 1.0) * (1.0 - (t < 0 ? 0 : t) / ES_PIX_T);
++}
+ 
+ 
+ typedef struct { int id; double R[9], p[3]; } Clone;
+@@ -37939,7 +37966,7 @@
+     }
+     double lmin, lmax;
+     sym3_eig_minmax(A, &lmin, &lmax);
+-    if (lmin < tri_min_eig * lmax) return 0;
++    if (lmin < tri_min_eig * ((ES_EIG_T > 0 && last_t - t_start < ES_EIG_T) ? ES_EIG_K : 1.0) * lmax) return 0;
+     if (!solve3(A, b, pf)) return 0;
+     for (int it = 0; it < 3; it++) {
+         double JtJ[9] = {0}, Jtr[3] = {0};
+@@ -41004,6 +41031,7 @@
+ #if NET_SLICE
+     if (NS_HOLD && lc_active && !lc_applied && tc_nanch == 0 && frame_no < NS_HOLD_MAX) cap = 0;
+ #endif
++    if (ES_HOLD_T > 0 && last_t - t_start < ES_HOLD_T) cap = 0;
+     if (GOV_PRUNE) { /* drop observations of marginalized clones (they would cost budget but give no rows) */
+         int w = 0;
+         for (int q = 0; q < nlost; q++) {
+@@ -41654,7 +41682,7 @@
+ #endif
+     if (tc_fire && imu_count) {
+ #if LV_PERIOD > 0
+-        tc_lcscale = (float)(tc_fire == 6 ? LV_PSCALE : TC_RE_SCALE); tc_lcfloor = (float)TC_RE_FLOOR;
++        tc_lcscale = (float)(tc_fire == 6 ? LV_PSCALE * ((ES_RE_T > 0 && last_t - t_start < ES_RE_T) ? ES_RE_K : 1.0) : TC_RE_SCALE); tc_lcfloor = (float)TC_RE_FLOOR;
+         tc_fire = 0; tc_nanch++;
+ #else
+         tc_fire = 0; tc_nanch++;

@@ -1,0 +1,77 @@
+{
+  "camera_to_body_extrinsics_used": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "body_pose_world_R": [
+    [
+      0.9442358165609048,
+      -0.3154189183560677,
+      -0.0944967124647704
+    ],
+    [
+      0.28847445449965536,
+      0.9308129334676005,
+      -0.22443210998109533
+    ],
+    [
+      0.15874889550698443,
+      0.18465694905020094,
+      0.969897210709869
+    ]
+  ],
+  "body_position_world": [
+    1.2,
+    -0.7,
+    0.4
+  ],
+  "landmark_world": [
+    8.269695791011983,
+    0.5794598153540924,
+    1.694173096398437
+  ],
+  "camera_point_true": [
+    0.8000000000000002,
+    -0.3,
+    7.25
+  ],
+  "pixel_guest320": [
+    179.24152198557843,
+    112.09692925540809
+  ],
+  "pixel_domain_bounds": [
+    320,
+    240
+  ],
+  "optical_axis_Z_m": 7.25,
+  "exact_factor_residual_m": 0.0,
+  "backprojected_ray_direction_error": 1.1631705747361534e-16,
+  "analytic_vs_central_difference_max_abs": {
+    "right_body_rotation": 4.909736506242268e-10,
+    "body_position": 1.4449172414110478e-10,
+    "world_point": 8.023730568851306e-10
+  },
+  "conclusion": "Using the actual episode camera-to-body extrinsic, source camera_pose composition, and guest-scaled intrinsics, the known point has exact optical-Z residual zero; coordinates remain in 320x240 guest pixel units."
+}

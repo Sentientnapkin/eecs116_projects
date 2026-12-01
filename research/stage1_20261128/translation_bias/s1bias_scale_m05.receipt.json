@@ -1,0 +1,22 @@
+{
+  "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 OR_RT_ON=1 OR_RT=0.05 OR_NK=1 OR_NT=0 OR_RT_EV=10 OR_RT_SPAN=10 OR_RT_ABS=0.002 S1_FIXED_SCALE=-0.05",
+  "meta": {
+    "ar_process": "unit stationary Gaussian AR(1), rho=exp(-delta_t_seconds/tau), multiplied by current event sd; axis-specific history",
+    "ar_tau_seconds": null,
+    "arm": "scale_m05",
+    "deterministic_model_input": true,
+    "event_schedule": "existing OR_RT_EV=10 and OR_RT_SPAN=10; original current baseline scheduler",
+    "filter_assumed_covariance": "diagonal independent axes and events, sd=0.05*true_displacement_norm+0.002 m in every arm",
+    "fixed_metric_scale": -0.05,
+    "input_source_sha256": "8e946e63bf7c9e008bf3e3e68d43978bbada3041c24c3f02d067074e43df8537",
+    "measurement": "screened current-hook body-relative translation, R_clone.T @ (p_current-p_clone)",
+    "noise_mode": "none",
+    "noise_sd_actual": "0 m",
+    "source_sha256": "68aaf5ee064ef4caae776d0eeca6329175b1231a4b051ab9b8fd453c2ae36b07",
+    "timebase": "GT event timestamps in seconds, raw frame period 0.05 s; no frame-count tau",
+    "training_or_model_input_noise": false
+  },
+  "source_sha256": "68aaf5ee064ef4caae776d0eeca6329175b1231a4b051ab9b8fd453c2ae36b07",
+  "wasm": "/data/backups/rganapa/Sebastian/gen3/research/i3/builds/s1bias_scale_m05/solution.wasm",
+  "wasm_sha256": "f3d6c80097d41618482be6010ebc9434070dd6edbdcec4a7365ad5dc47885c90"
+}

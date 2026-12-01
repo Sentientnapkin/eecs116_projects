@@ -1,0 +1,17 @@
+{
+  "status": "invalid_measurement",
+  "pid": null,
+  "launched_utc": "2026-11-28T18:07:33Z",
+  "command": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python -u research/four_direction_loop/efficiency_review_20261128/profile_msckf_split.py --run",
+  "capacity_reservation_name": "r4_msckf_split_20261128",
+  "capacity_reservation_bytes": 2000000000,
+  "workers": 2,
+  "profile_flights": 6,
+  "frames_per_flight": 1200,
+  "phase": "completed_but_invalid_markers",
+  "build_log": "results/build.log",
+  "identity_log": "results/identity.log",
+  "profile_log": "results/profile.log",
+  "invalid_reason": "Segment 41/43 were identically zero on all flights because instrumentation was inserted into the ITER_UPD>1 implementation, which production ITER_UPD=1 preprocesses out. Identity gate remains valid for the old source, but fuel measurements are invalid.",
+  "identity_gate_still_valid_for_old_source": true
+}

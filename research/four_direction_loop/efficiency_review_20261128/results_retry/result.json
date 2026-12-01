@@ -1,0 +1,118 @@
+{
+  "schema": "msckf_split_profile.v1",
+  "mode": "run",
+  "baseline_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "source_sha256": "368673b5e21ed4172927f7dc18d7c397ad8fe3ddd620dcf5e18b301e01b6d443",
+  "source_input": "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/fuel/r4_fuel_fullprof.c",
+  "instrumented_output": "/data/backups/rganapa/Sebastian/eecs116_projects/research/four_direction_loop/efficiency_review_20261128/r4_fuel_fullprof_msckf_split_v2_20261128.c",
+  "build_name": "r4_fuel_fullprof_msckf_split_v2_20261128",
+  "profile_ids": [
+    "s3v3va-ro-9300005",
+    "s3v3va-ro-9300014",
+    "s3v3va-wa-9300305",
+    "s3v3va-wa-9300314",
+    "s3v3va-fo-9300457",
+    "s3v3va-fo-9300460"
+  ],
+  "frames_per_flight": 1200,
+  "workers": 2,
+  "marker_ids": {
+    "41": "build_rows fuel",
+    "43": "final EKF update fuel"
+  },
+  "limitations": "Instrumentation-only; not an optimization candidate. Frozen production flags use ITER_UPD=1 and ITER_MAXF=0.",
+  "instrumented_wasm": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/r4_fuel_fullprof_msckf_split_v2_20261128/solution.wasm",
+  "instrumented_wasm_sha256": "c69df987b02e8a6d4f9bc248abe5fb7b5ed3a560d338a2acea51b33492f3dc12",
+  "identity_gate": {
+    "status": "pass",
+    "rows": [
+      {
+        "id": "s3v3va-ro-9300005",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-ro-9300014",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-wa-9300305",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-wa-9300314",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-fo-9300457",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-fo-9300460",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      }
+    ]
+  },
+  "per_flight_fuel": {
+    "s3v3va-ro-9300005": {
+      "frames": 1200,
+      "peak_total_fuel": 3649592,
+      "mean_build_rows_fuel": 253887.03333333333,
+      "p95_build_rows_fuel": 719597.95,
+      "mean_ekf_update_fuel": 543825.2216666667,
+      "p95_ekf_update_fuel": 1507805.15
+    },
+    "s3v3va-ro-9300014": {
+      "frames": 1200,
+      "peak_total_fuel": 3810984,
+      "mean_build_rows_fuel": 282519.46,
+      "p95_build_rows_fuel": 665332.3,
+      "mean_ekf_update_fuel": 652322.0283333333,
+      "p95_ekf_update_fuel": 1507805.0
+    },
+    "s3v3va-wa-9300305": {
+      "frames": 1200,
+      "peak_total_fuel": 3462411,
+      "mean_build_rows_fuel": 377300.9141666667,
+      "p95_build_rows_fuel": 616063.0,
+      "mean_ekf_update_fuel": 789860.6333333333,
+      "p95_ekf_update_fuel": 1289631.6999999993
+    },
+    "s3v3va-wa-9300314": {
+      "frames": 1200,
+      "peak_total_fuel": 3588675,
+      "mean_build_rows_fuel": 356416.18583333335,
+      "p95_build_rows_fuel": 567018.0,
+      "mean_ekf_update_fuel": 742898.095,
+      "p95_ekf_update_fuel": 1270246.0
+    },
+    "s3v3va-fo-9300457": {
+      "frames": 1200,
+      "peak_total_fuel": 3439649,
+      "mean_build_rows_fuel": 197233.17416666666,
+      "p95_build_rows_fuel": 615802.6,
+      "mean_ekf_update_fuel": 443983.1675,
+      "p95_ekf_update_fuel": 1416989.0
+    },
+    "s3v3va-fo-9300460": {
+      "frames": 1200,
+      "peak_total_fuel": 3411775,
+      "mean_build_rows_fuel": 302096.3591666667,
+      "p95_build_rows_fuel": 616063.0,
+      "mean_ekf_update_fuel": 666848.4375,
+      "p95_ekf_update_fuel": 1376289.0
+    }
+  },
+  "status": "complete"
+}

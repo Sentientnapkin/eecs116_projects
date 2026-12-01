@@ -1,0 +1,124 @@
+{
+  "baseline_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "capacity_gate": {
+    "cap_bytes": 600000000000,
+    "headroom_bytes": 20000000000,
+    "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/storage/capacity_gate.py",
+    "reservations_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/storage/reservations.json",
+    "reserved_bytes": 124100000000,
+    "updated_utc": "2026-11-28T21:27:47.079400+00:00"
+  },
+  "cohorts": {
+    "confirmation": {
+      "archive_bytes": 8444823299,
+      "by_class": {
+        "forest": 8,
+        "room": 8,
+        "warehouse": 8
+      },
+      "ids": [
+        "s3v3va-fo-9300526",
+        "s3v3va-fo-9300530",
+        "s3v3va-fo-9300535",
+        "s3v3va-fo-9300536",
+        "s3v3va-fo-9300541",
+        "s3v3va-fo-9300542",
+        "s3v3va-fo-9300546",
+        "s3v3va-fo-9300547",
+        "s3v3va-ro-9300084",
+        "s3v3va-ro-9300090",
+        "s3v3va-ro-9300094",
+        "s3v3va-ro-9300098",
+        "s3v3va-ro-9300104",
+        "s3v3va-ro-9300105",
+        "s3v3va-ro-9300110",
+        "s3v3va-ro-9300118",
+        "s3v3va-wa-9300350",
+        "s3v3va-wa-9300351",
+        "s3v3va-wa-9300360",
+        "s3v3va-wa-9300364",
+        "s3v3va-wa-9300379",
+        "s3v3va-wa-9300387",
+        "s3v3va-wa-9300394",
+        "s3v3va-wa-9300397"
+      ]
+    },
+    "screen": {
+      "archive_bytes": 8250929606,
+      "by_class": {
+        "forest": 8,
+        "room": 8,
+        "warehouse": 8
+      },
+      "ids": [
+        "s3v3va-fo-9300457",
+        "s3v3va-fo-9300460",
+        "s3v3va-fo-9300463",
+        "s3v3va-fo-9300467",
+        "s3v3va-fo-9300477",
+        "s3v3va-fo-9300497",
+        "s3v3va-fo-9300514",
+        "s3v3va-fo-9300522",
+        "s3v3va-ro-9300005",
+        "s3v3va-ro-9300014",
+        "s3v3va-ro-9300017",
+        "s3v3va-ro-9300021",
+        "s3v3va-ro-9300032",
+        "s3v3va-ro-9300047",
+        "s3v3va-ro-9300060",
+        "s3v3va-ro-9300067",
+        "s3v3va-wa-9300305",
+        "s3v3va-wa-9300314",
+        "s3v3va-wa-9300324",
+        "s3v3va-wa-9300329",
+        "s3v3va-wa-9300337",
+        "s3v3va-wa-9300338",
+        "s3v3va-wa-9300342",
+        "s3v3va-wa-9300347"
+      ]
+    }
+  },
+  "dataset_storage_audit": {
+    "broad_root_allocated_bytes": 597464907776,
+    "cap_bytes": 600000000000,
+    "caveat": "Path-based classification; inventory is a point-in-time snapshot. Unknown and cache/temp are counted against cap conservatively.",
+    "classification": "dataset_or_supervision + cache_or_temporary + unknown; recognizable experiment outputs/weights excluded",
+    "classification_bytes": {
+      "cache_or_temporary": 140934373376,
+      "dataset_or_supervision": 141707329536,
+      "experiment_output_or_weight_excluded": 264081047552,
+      "unknown_conservatively_counted": 50742157312
+    },
+    "complete": true,
+    "inventory_status": "storage_inventory/status.json",
+    "known_occupied_bytes": 333383860224,
+    "manifest": "storage_inventory/accounting_manifest.json",
+    "method": "allocated st_blocks*512; no symlink traversal; global dev+ino hardlink dedup",
+    "receipt": "storage/accounting_receipt.json",
+    "scope_roots": [
+      "/data/backups/rganapa/Sebastian/gen",
+      "/data/backups/rganapa/Sebastian/gen3",
+      "/data/backups/rganapa/Sebastian/hf",
+      "/data/backups/rganapa/Sebastian/tmp",
+      "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128"
+    ],
+    "stat_errors": 0,
+    "status": "complete_conservative_upper_bound_cache_and_unknown_included",
+    "unaccounted_current_partitions": 0,
+    "updated_utc": "2026-11-28T06:24:37Z"
+  },
+  "episode_overlap": [],
+  "new_dataset_downloads_allowed": false,
+  "pid": 1908601,
+  "scene_separation": "NOT guaranteed: previous audit established shared scenes",
+  "storage": {
+    "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128": 1994489856,
+    "/data/backups/rganapa/Sebastian/gen": 166405799936,
+    "/data/backups/rganapa/Sebastian/gen3": 346469408768,
+    "/data/backups/rganapa/Sebastian/hf": 660561920,
+    "/data/backups/rganapa/Sebastian/tmp": 81934647296
+  },
+  "storage_accounting": "allocated st_blocks*512; no symlink traversal; global hardlink dedup; dataset capacity upper bound includes cache/temp and unknown; mixed roots also contain excluded experiment outputs",
+  "storage_audit_complete": true,
+  "storage_total_bytes_conservative": 597464907776
+}

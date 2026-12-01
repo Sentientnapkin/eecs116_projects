@@ -1,0 +1,909 @@
+{
+  "status": "complete",
+  "comparison_scope": "warehouse only: direct-model frozen validation shard contains this flight; exact same 20 cache-index pairs, 10-sample/0.5 s horizon",
+  "direct_model": "stage2_translation_intermediate best checkpoint; 96-train/24-validation corpus, selected at epoch 86; this held-out flight participated in validation/model selection",
+  "direct_checkpoint_sha256": "daed81a6d935c2c198cee415b0aafe3c7c5a9f7ea76e148d942cedf2e5ce02c2",
+  "direct_training_manifest_sha256": "039c9495a6dbe309953505305e83aaaa402c19704acc5343690ec9d0aaec1902",
+  "direct_training_source_sha256": "6c210224e439088819a72b26c3528f44139a738689378ac60dd2ca6d6d436c91",
+  "direct_model_source_sha256": "b83c6f3ad442ea1c07ce35ca8c38efee243bd843f8db7d0d3d9fbcf55f9d15a1",
+  "test745_opened": false,
+  "summary": {
+    "pairs": 20,
+    "direct_error_m": {
+      "median": 0.18128971662567267,
+      "mean": 0.18094876722484146
+    },
+    "same_pair_comparisons": {
+      "learned_depth_gt_rotation": {
+        "attempted": 20,
+        "geometric_success": 20,
+        "geometric_coverage": 1.0,
+        "paired_direct_error_median": 0.18128971662567267,
+        "geometric_error_median": 0.090419262653393,
+        "geometric_win_count": 16,
+        "paired_count": 20
+      },
+      "learned_depth_gyro_rotation": {
+        "attempted": 20,
+        "geometric_success": 20,
+        "geometric_coverage": 1.0,
+        "paired_direct_error_median": 0.18128971662567267,
+        "geometric_error_median": 0.1266452262044082,
+        "geometric_win_count": 14,
+        "paired_count": 20
+      },
+      "gt_depth_gt_rotation": {
+        "attempted": 20,
+        "geometric_success": 3,
+        "geometric_coverage": 0.15,
+        "paired_direct_error_median": 0.2188422771288962,
+        "geometric_error_median": 0.07458222818416237,
+        "geometric_win_count": 3,
+        "paired_count": 3
+      },
+      "gt_depth_gyro_rotation": {
+        "attempted": 20,
+        "geometric_success": 3,
+        "geometric_coverage": 0.15,
+        "paired_direct_error_median": 0.2188422771288962,
+        "geometric_error_median": 0.090749579594932,
+        "geometric_win_count": 3,
+        "paired_count": 3
+      }
+    }
+  },
+  "windows": [
+    {
+      "window_id": "s3v3va-wa-9300313:0:10->12",
+      "direct_prediction_body_m": [
+        -0.36558330059051514,
+        -0.3570980131626129,
+        -0.17037147283554077
+      ],
+      "metadata_gt_body_m": [
+        -0.45592324103896453,
+        -0.33926618260875213,
+        -0.2638517710816521
+      ],
+      "translation_shard_label_body_m": [
+        -0.4559231996536255,
+        -0.33926621079444885,
+        -0.26385176181793213
+      ],
+      "direct_endpoint_norm_error_m": 0.13121678696459882,
+      "shard_label_metadata_gt_delta_m": 5.092147184582639e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.05106330420488898,
+          "direct_endpoint_error_m": 0.13121678696459882,
+          "geometric_minus_direct_m": -0.08015348275970985,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.07097499035811805,
+          "direct_endpoint_error_m": 0.13121678696459882,
+          "geometric_minus_direct_m": -0.06024179660648077,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.07458222818416237,
+          "direct_endpoint_error_m": 0.13121678696459882,
+          "geometric_minus_direct_m": -0.05663455878043645,
+          "geometric_win": true
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.09575653327806892,
+          "direct_endpoint_error_m": 0.13121678696459882,
+          "geometric_minus_direct_m": -0.0354602536865299,
+          "geometric_win": true
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:1:21->23",
+      "direct_prediction_body_m": [
+        -0.5657844543457031,
+        -0.11431924253702164,
+        -0.12550723552703857
+      ],
+      "metadata_gt_body_m": [
+        -0.49062889868007586,
+        -0.06326227316552556,
+        -0.26698670292590504
+      ],
+      "translation_shard_label_body_m": [
+        -0.4906288981437683,
+        -0.06326227635145187,
+        -0.2669867277145386
+      ],
+      "direct_endpoint_norm_error_m": 0.16814164078026003,
+      "shard_label_metadata_gt_delta_m": 2.499828203681494e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.04596905984559667,
+          "direct_endpoint_error_m": 0.16814164078026003,
+          "geometric_minus_direct_m": -0.12217258093466336,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.1330709858683519,
+          "direct_endpoint_error_m": 0.16814164078026003,
+          "geometric_minus_direct_m": -0.03507065491190814,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.16814164078026003
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.16814164078026003
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:2:33->35",
+      "direct_prediction_body_m": [
+        -0.24506531655788422,
+        0.5503972768783569,
+        -0.20557700097560883
+      ],
+      "metadata_gt_body_m": [
+        -0.2674025902353719,
+        0.38026163470800495,
+        -0.31883589600030876
+      ],
+      "translation_shard_label_body_m": [
+        -0.2674025893211365,
+        0.38026162981987,
+        -0.31883588433265686
+      ],
+      "direct_endpoint_norm_error_m": 0.20560318050622914,
+      "shard_label_metadata_gt_delta_m": 1.2683209000910185e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.11977969043191289,
+          "direct_endpoint_error_m": 0.20560318050622914,
+          "geometric_minus_direct_m": -0.08582349007431625,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.13745088974064054,
+          "direct_endpoint_error_m": 0.20560318050622914,
+          "geometric_minus_direct_m": -0.0681522907655886,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "ransac_no_consensus",
+          "direct_endpoint_error_m": 0.20560318050622914
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "ransac_no_consensus",
+          "direct_endpoint_error_m": 0.20560318050622914
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:3:44->46",
+      "direct_prediction_body_m": [
+        -0.23966948688030243,
+        0.0930652916431427,
+        -0.038240883499383926
+      ],
+      "metadata_gt_body_m": [
+        -0.12848423082544402,
+        -0.02610413224773058,
+        -0.10901760955935956
+      ],
+      "translation_shard_label_body_m": [
+        -0.12848423421382904,
+        -0.02610412985086441,
+        -0.10901761054992676
+      ],
+      "direct_endpoint_norm_error_m": 0.17768752827994402,
+      "shard_label_metadata_gt_delta_m": 4.267006425762447e-09,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.1468851928924791,
+          "direct_endpoint_error_m": 0.17768752827994402,
+          "geometric_minus_direct_m": -0.030802335387464935,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.16602124331432708,
+          "direct_endpoint_error_m": 0.17768752827994402,
+          "geometric_minus_direct_m": -0.011666284965616947,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.17768752827994402
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.17768752827994402
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:4:56->58",
+      "direct_prediction_body_m": [
+        -0.1865159422159195,
+        0.28949174284935,
+        0.049779921770095825
+      ],
+      "metadata_gt_body_m": [
+        -0.3758614069017481,
+        0.389981289827338,
+        -0.15668564626228412
+      ],
+      "translation_shard_label_body_m": [
+        -0.37586140632629395,
+        0.3899812698364258,
+        -0.15668565034866333
+      ],
+      "direct_endpoint_norm_error_m": 0.29762037032412103,
+      "shard_label_metadata_gt_delta_m": 2.0412403415655502e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.051238466393820105,
+          "direct_endpoint_error_m": 0.29762037032412103,
+          "geometric_minus_direct_m": -0.24638190393030093,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.35653270159548006,
+          "direct_endpoint_error_m": 0.29762037032412103,
+          "geometric_minus_direct_m": 0.05891233127135903,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.29762037032412103
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.29762037032412103
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:5:67->69",
+      "direct_prediction_body_m": [
+        0.8748261332511902,
+        0.07950632274150848,
+        0.3353709578514099
+      ],
+      "metadata_gt_body_m": [
+        0.7443246959704157,
+        0.2646126178733788,
+        0.40217776191672194
+      ],
+      "translation_shard_label_body_m": [
+        0.7443246841430664,
+        0.26461261510849,
+        0.40217775106430054
+      ],
+      "direct_endpoint_norm_error_m": 0.23613156226818977,
+      "shard_label_metadata_gt_delta_m": 1.628821207303598e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.09372175855759335,
+          "direct_endpoint_error_m": 0.23613156226818977,
+          "geometric_minus_direct_m": -0.14240980371059642,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.10479376905180011,
+          "direct_endpoint_error_m": 0.23613156226818977,
+          "geometric_minus_direct_m": -0.13133779321638966,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.2242016146224983,
+          "direct_endpoint_error_m": 0.23613156226818977,
+          "geometric_minus_direct_m": -0.011929947645691469,
+          "geometric_win": true
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.090749579594932,
+          "direct_endpoint_error_m": 0.23613156226818977,
+          "geometric_minus_direct_m": -0.14538198267325775,
+          "geometric_win": true
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:6:79->81",
+      "direct_prediction_body_m": [
+        -0.2652398347854614,
+        0.3543197810649872,
+        0.24528923630714417
+      ],
+      "metadata_gt_body_m": [
+        -0.3870291212450694,
+        0.06480810651772916,
+        0.22764509410710368
+      ],
+      "translation_shard_label_body_m": [
+        -0.38702911138534546,
+        0.06480810791254044,
+        0.22764509916305542
+      ],
+      "direct_endpoint_norm_error_m": 0.314580602945371,
+      "shard_label_metadata_gt_delta_m": 1.1167913968687781e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.029516814908327863,
+          "direct_endpoint_error_m": 0.314580602945371,
+          "geometric_minus_direct_m": -0.28506378803704313,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.22074304210767293,
+          "direct_endpoint_error_m": 0.314580602945371,
+          "geometric_minus_direct_m": -0.09383756083769806,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.314580602945371
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.314580602945371
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:7:90->92",
+      "direct_prediction_body_m": [
+        -0.5474493503570557,
+        0.11795812845230103,
+        0.13625670969486237
+      ],
+      "metadata_gt_body_m": [
+        -0.5159951015783516,
+        0.09125945691896009,
+        0.11221064264005326
+      ],
+      "translation_shard_label_body_m": [
+        -0.5159950852394104,
+        0.09125945717096329,
+        0.11221064627170563
+      ],
+      "direct_endpoint_norm_error_m": 0.04775355660767281,
+      "shard_label_metadata_gt_delta_m": 1.6739575982330966e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.03713765385340269,
+          "direct_endpoint_error_m": 0.04775355660767281,
+          "geometric_minus_direct_m": -0.010615902754270122,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.15665856428944072,
+          "direct_endpoint_error_m": 0.04775355660767281,
+          "geometric_minus_direct_m": 0.10890500768176792,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.04775355660767281
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.04775355660767281
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:8:102->104",
+      "direct_prediction_body_m": [
+        0.24719029664993286,
+        0.49945297837257385,
+        -0.011160637252032757
+      ],
+      "metadata_gt_body_m": [
+        0.32175128277690235,
+        0.39408000198138154,
+        0.01651964088758668
+      ],
+      "translation_shard_label_body_m": [
+        0.32175129652023315,
+        0.3940800130367279,
+        0.016519641503691673
+      ],
+      "direct_endpoint_norm_error_m": 0.13201894789632132,
+      "shard_label_metadata_gt_delta_m": 1.7648779282958728e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.058017500652482706,
+          "direct_endpoint_error_m": 0.13201894789632132,
+          "geometric_minus_direct_m": -0.07400144724383861,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.12752374237768094,
+          "direct_endpoint_error_m": 0.13201894789632132,
+          "geometric_minus_direct_m": -0.004495205518640383,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.13201894789632132
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.13201894789632132
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:9:113->115",
+      "direct_prediction_body_m": [
+        -0.06491956114768982,
+        0.6387498378753662,
+        -0.06732779741287231
+      ],
+      "metadata_gt_body_m": [
+        -0.2007150664030282,
+        0.5613982040468442,
+        -0.13639739151893346
+      ],
+      "translation_shard_label_body_m": [
+        -0.2007150799036026,
+        0.5613982081413269,
+        -0.13639739155769348
+      ],
+      "direct_endpoint_norm_error_m": 0.17086340548365067,
+      "shard_label_metadata_gt_delta_m": 1.4107863080911496e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.3510253168940846,
+          "direct_endpoint_error_m": 0.17086340548365067,
+          "geometric_minus_direct_m": 0.18016191141043394,
+          "geometric_win": false
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.3830800554857475,
+          "direct_endpoint_error_m": 0.17086340548365067,
+          "geometric_minus_direct_m": 0.2122166500020968,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.17086340548365067
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.17086340548365067
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:10:125->127",
+      "direct_prediction_body_m": [
+        -0.5484530925750732,
+        0.08508341759443283,
+        -0.5425059199333191
+      ],
+      "metadata_gt_body_m": [
+        -0.5119852669536393,
+        0.21163597051111677,
+        -0.570195750221475
+      ],
+      "translation_shard_label_body_m": [
+        -0.5119852423667908,
+        0.21163597702980042,
+        -0.570195734500885
+      ],
+      "direct_endpoint_norm_error_m": 0.1345814907655294,
+      "shard_label_metadata_gt_delta_m": 2.990222912374779e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.20086452521494164,
+          "direct_endpoint_error_m": 0.1345814907655294,
+          "geometric_minus_direct_m": 0.06628303444941225,
+          "geometric_win": false
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.40357732307299543,
+          "direct_endpoint_error_m": 0.1345814907655294,
+          "geometric_minus_direct_m": 0.26899583230746604,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.1345814907655294
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.1345814907655294
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:11:136->138",
+      "direct_prediction_body_m": [
+        0.6767241358757019,
+        -0.1603366732597351,
+        0.1393842101097107
+      ],
+      "metadata_gt_body_m": [
+        0.4817351995873622,
+        -0.20299256569845758,
+        0.0496527673242603
+      ],
+      "translation_shard_label_body_m": [
+        0.4817352294921875,
+        -0.2029925435781479,
+        0.049652766436338425
+      ],
+      "direct_endpoint_norm_error_m": 0.2188422771288962,
+      "shard_label_metadata_gt_delta_m": 3.720746002421505e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.08711676674919268,
+          "direct_endpoint_error_m": 0.2188422771288962,
+          "geometric_minus_direct_m": -0.13172551037970354,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.08453112827701367,
+          "direct_endpoint_error_m": 0.2188422771288962,
+          "geometric_minus_direct_m": -0.13431114885188253,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.043214546598476,
+          "direct_endpoint_error_m": 0.2188422771288962,
+          "geometric_minus_direct_m": -0.1756277305304202,
+          "geometric_win": true
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.08918208588087066,
+          "direct_endpoint_error_m": 0.2188422771288962,
+          "geometric_minus_direct_m": -0.12966019124802552,
+          "geometric_win": true
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:12:148->150",
+      "direct_prediction_body_m": [
+        0.4702126383781433,
+        0.3700484037399292,
+        0.35145971179008484
+      ],
+      "metadata_gt_body_m": [
+        0.29408005428568934,
+        0.3605576165696734,
+        0.240633157729604
+      ],
+      "translation_shard_label_body_m": [
+        0.29408004879951477,
+        0.3605576157569885,
+        0.24063315987586975
+      ],
+      "direct_endpoint_norm_error_m": 0.20831535542325522,
+      "shard_label_metadata_gt_delta_m": 5.94684998680358e-09,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.14532641245096908,
+          "direct_endpoint_error_m": 0.20831535542325522,
+          "geometric_minus_direct_m": -0.06298894297228613,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.0949798817290685,
+          "direct_endpoint_error_m": 0.20831535542325522,
+          "geometric_minus_direct_m": -0.11333547369418671,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.20831535542325522
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.20831535542325522
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:13:159->161",
+      "direct_prediction_body_m": [
+        -0.3053620457649231,
+        0.033938176929950714,
+        0.4862973392009735
+      ],
+      "metadata_gt_body_m": [
+        -0.04282213413120128,
+        0.2199452844667827,
+        0.5964107999661222
+      ],
+      "translation_shard_label_body_m": [
+        -0.04282213747501373,
+        0.2199452817440033,
+        0.5964108109474182
+      ],
+      "direct_endpoint_norm_error_m": 0.3400747322229909,
+      "shard_label_metadata_gt_delta_m": 1.17976044531578e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.35889375944782625,
+          "direct_endpoint_error_m": 0.3400747322229909,
+          "geometric_minus_direct_m": 0.01881902722483536,
+          "geometric_win": false
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.4159100661451424,
+          "direct_endpoint_error_m": 0.3400747322229909,
+          "geometric_minus_direct_m": 0.07583533392215153,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.3400747322229909
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.3400747322229909
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:14:171->173",
+      "direct_prediction_body_m": [
+        0.231621652841568,
+        -0.47955337166786194,
+        0.21205811202526093
+      ],
+      "metadata_gt_body_m": [
+        0.3462148114947641,
+        -0.6077053576010818,
+        0.14401038601469573
+      ],
+      "translation_shard_label_body_m": [
+        0.34621483087539673,
+        -0.6077053546905518,
+        0.14401037991046906
+      ],
+      "direct_endpoint_norm_error_m": 0.18489190497140132,
+      "shard_label_metadata_gt_delta_m": 2.052660932901507e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.11655992570245688,
+          "direct_endpoint_error_m": 0.18489190497140132,
+          "geometric_minus_direct_m": -0.06833197926894444,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.09399823138867022,
+          "direct_endpoint_error_m": 0.18489190497140132,
+          "geometric_minus_direct_m": -0.0908936735827311,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.18489190497140132
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.18489190497140132
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:15:182->184",
+      "direct_prediction_body_m": [
+        0.3072704076766968,
+        0.44176167249679565,
+        -0.09720350056886673
+      ],
+      "metadata_gt_body_m": [
+        0.3456326870782061,
+        0.4588484137371395,
+        -0.12700427015073312
+      ],
+      "translation_shard_label_body_m": [
+        0.3456326723098755,
+        0.4588484466075897,
+        -0.12700426578521729
+      ],
+      "direct_endpoint_norm_error_m": 0.05149472861143583,
+      "shard_label_metadata_gt_delta_m": 3.629914342900425e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.07360546187779073,
+          "direct_endpoint_error_m": 0.05149472861143583,
+          "geometric_minus_direct_m": 0.022110733266354897,
+          "geometric_win": false
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.06964493337284454,
+          "direct_endpoint_error_m": 0.05149472861143583,
+          "geometric_minus_direct_m": 0.01815020476140871,
+          "geometric_win": false
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "ransac_no_consensus",
+          "direct_endpoint_error_m": 0.05149472861143583
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "ransac_no_consensus",
+          "direct_endpoint_error_m": 0.05149472861143583
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:16:194->196",
+      "direct_prediction_body_m": [
+        0.04106631129980087,
+        0.4758269786834717,
+        0.1650623381137848
+      ],
+      "metadata_gt_body_m": [
+        0.2176601504803707,
+        0.5090595773292091,
+        0.1061233011102929
+      ],
+      "translation_shard_label_body_m": [
+        0.21766014397144318,
+        0.5090595483779907,
+        0.10612329840660095
+      ],
+      "direct_endpoint_norm_error_m": 0.1891126641242744,
+      "shard_label_metadata_gt_delta_m": 2.9796797411566086e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.1123058886127535,
+          "direct_endpoint_error_m": 0.1891126641242744,
+          "geometric_minus_direct_m": -0.07680677551152092,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.11060734924668034,
+          "direct_endpoint_error_m": 0.1891126641242744,
+          "geometric_minus_direct_m": -0.07850531487759407,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.1891126641242744
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.1891126641242744
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:17:205->207",
+      "direct_prediction_body_m": [
+        0.5664460062980652,
+        0.04459460824728012,
+        -0.11336062103509903
+      ],
+      "metadata_gt_body_m": [
+        0.5535025865470693,
+        0.08260118398580088,
+        -0.06478324145487739
+      ],
+      "translation_shard_label_body_m": [
+        0.5535025000572205,
+        0.08260118216276169,
+        -0.0647832378745079
+      ],
+      "direct_endpoint_norm_error_m": 0.06302216848934444,
+      "shard_label_metadata_gt_delta_m": 8.658311884917077e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.03260618112572669,
+          "direct_endpoint_error_m": 0.06302216848934444,
+          "geometric_minus_direct_m": -0.030415987363617752,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.03264884968071662,
+          "direct_endpoint_error_m": 0.06302216848934444,
+          "geometric_minus_direct_m": -0.03037331880862782,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.06302216848934444
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.06302216848934444
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:18:217->219",
+      "direct_prediction_body_m": [
+        0.07143417000770569,
+        -0.07286935299634933,
+        -0.19839568436145782
+      ],
+      "metadata_gt_body_m": [
+        -0.03956166734481523,
+        0.0026751438507562455,
+        -0.18243902791341648
+      ],
+      "translation_shard_label_body_m": [
+        -0.0395616739988327,
+        0.0026751437690109015,
+        -0.18243902921676636
+      ],
+      "direct_endpoint_norm_error_m": 0.13520969565260638,
+      "shard_label_metadata_gt_delta_m": 6.780955077345762e-09,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.12533516083956336,
+          "direct_endpoint_error_m": 0.13520969565260638,
+          "geometric_minus_direct_m": -0.009874534813043012,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.1257667100311355,
+          "direct_endpoint_error_m": 0.13520969565260638,
+          "geometric_minus_direct_m": -0.00944298562147089,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.13520969565260638
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.13520969565260638
+        }
+      }
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:19:229->231",
+      "direct_prediction_body_m": [
+        -0.11107553541660309,
+        -0.3779866695404053,
+        -0.2795849144458771
+      ],
+      "metadata_gt_body_m": [
+        0.08708117956932669,
+        -0.39635747826821854,
+        -0.35211813896126326
+      ],
+      "translation_shard_label_body_m": [
+        0.087081179022789,
+        -0.3963574469089508,
+        -0.3521181344985962
+      ],
+      "direct_endpoint_norm_error_m": 0.21181274505073658,
+      "shard_label_metadata_gt_delta_m": 3.1679926986789935e-08,
+      "arms": {
+        "learned_depth_gt_rotation": {
+          "geometric_endpoint_error_m": 0.023473892504917607,
+          "direct_endpoint_error_m": 0.21181274505073658,
+          "geometric_minus_direct_m": -0.18833885254581897,
+          "geometric_win": true
+        },
+        "learned_depth_gyro_rotation": {
+          "geometric_endpoint_error_m": 0.05481390424791747,
+          "direct_endpoint_error_m": 0.21181274505073658,
+          "geometric_minus_direct_m": -0.15699884080281912,
+          "geometric_win": true
+        },
+        "gt_depth_gt_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.21181274505073658
+        },
+        "gt_depth_gyro_rotation": {
+          "geometric_failure_status": "too_few_depth_tracks",
+          "direct_endpoint_error_m": 0.21181274505073658
+        }
+      }
+    }
+  ]
+}

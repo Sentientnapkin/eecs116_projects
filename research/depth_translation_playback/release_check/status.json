@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "ids": [
+    "s3v3va-wa-9300313",
+    "s3v3va-ro-9300009",
+    "s3v3va-fo-9300479"
+  ],
+  "frames_per_episode": 1200,
+  "split": "generated local VAL; used for depth model selection",
+  "started_unix": 1795928676.8270922,
+  "episodes": [
+    {
+      "id": "s3v3va-wa-9300313",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check/s3v3va-wa-9300313/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 1.5783869880350645,
+          "peak_fuel": 2920880
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 1.53441228491648,
+          "peak_fuel": 2876305
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 114,
+        "queued": 114,
+        "accepted": 114,
+        "gate_rejected": 0,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    },
+    {
+      "id": "s3v3va-ro-9300009",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check/s3v3va-ro-9300009/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.7990655000943365,
+          "peak_fuel": 2821730
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.8519056633262808,
+          "peak_fuel": 2778940
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 45,
+        "queued": 45,
+        "accepted": 44,
+        "gate_rejected": 1,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300479",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check/s3v3va-fo-9300479/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.40675713268771674,
+          "peak_fuel": 3047321
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.6552723195988474,
+          "peak_fuel": 2988619
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 98,
+        "queued": 98,
+        "accepted": 97,
+        "gate_rejected": 1,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    }
+  ],
+  "finished_unix": 1795928718.732089
+}

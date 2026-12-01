@@ -1,0 +1,30 @@
+{
+  "class_counts": {
+    "train": {
+      "forest": 171,
+      "room": 171,
+      "warehouse": 170
+    },
+    "val": {
+      "forest": 8,
+      "room": 8,
+      "warehouse": 8
+    }
+  },
+  "data_pipeline_sha256": "48dbd77558a25b8a55422e7c848fcffa40969f921f12ced15c33833416eed5a7",
+  "depth_membership_expanded_sha256": "52c727832852c2a923951cc770c74a03df00d973badd7005730cfd1765baff91",
+  "label_builder_sha256": "fbaa8f1356d36b28ab44c2d0d8f2107f2cee3072ae832bede705137e345206f9",
+  "metadata_reads": "local cached metadata ZIPs only; no network/source helper",
+  "model_local_sha256": "b83c6f3ad442ea1c07ce35ca8c38efee243bd843f8db7d0d3d9fbcf55f9d15a1",
+  "model_source_sha256": "b83c6f3ad442ea1c07ce35ca8c38efee243bd843f8db7d0d3d9fbcf55f9d15a1",
+  "old96_manifest_sha256": "039c9495a6dbe309953505305e83aaaa402c19704acc5343690ec9d0aaec1902",
+  "preprocessing": "official build_flight; exact raw gyro Rcum0 prefix; unchanged labels/model preprocessing",
+  "protected_ids_excluded": true,
+  "scene_independence": "unknown; no unseen-scene claim",
+  "test745_opened": false,
+  "train_ids_sha256": "cf6c55b07126d95c4f0ac3330e8e6b29b4202258010c4d2b0ee86686d49207e1",
+  "training_change": "only strict dataset membership guard and run-scope text changed; all preprocessing, model, optimizer, schedule and loss unchanged",
+  "training_local_sha256": "ed725dd2a45835af8930105a39fc8ceafc3bd1d6d1336e3694a62a620e940e8e",
+  "training_source_sha256": "6c210224e439088819a72b26c3528f44139a738689378ac60dd2ca6d6d436c91",
+  "val_ids_sha256": "6f29c7bf43bbb8907eba10022fb4e39f105ccca0356328659f375d551a571c64"
+}

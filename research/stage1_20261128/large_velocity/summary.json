@@ -1,0 +1,123 @@
+{
+  "n": 24,
+  "screen": "frozen Stage1 strong 24-flight panel",
+  "paired_episode_set_sha256": "c7a399b549ab7877e42cf066ad7b5f3f46007988541f85effcbfe4211d0a7b4a",
+  "arms": {
+    "period1": {
+      "mean_ate": 0.591829634601859,
+      "median_ate": 0.5652275777910188,
+      "by_class": {
+        "forest": {
+          "n": 8,
+          "mean_ate": 0.7540829948179822
+        },
+        "room": {
+          "n": 8,
+          "mean_ate": 0.27840364638930587
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate": 0.7430022625982889
+        }
+      },
+      "peak_fuel_per_frame_max": 13217551,
+      "mean_fuel_per_frame_p95": 11962856.972916666,
+      "paired_delta_vs_baseline_mean": 0.14179938583304919,
+      "paired_delta_vs_baseline_sd": 0.28331880698200784,
+      "window_counts": {
+        "s3v3va-fo-9300457": 1195,
+        "s3v3va-fo-9300460": 1195,
+        "s3v3va-fo-9300463": 1195,
+        "s3v3va-fo-9300467": 1195,
+        "s3v3va-fo-9300477": 1195,
+        "s3v3va-fo-9300497": 1195,
+        "s3v3va-fo-9300514": 1195,
+        "s3v3va-fo-9300522": 1195,
+        "s3v3va-ro-9300005": 1195,
+        "s3v3va-ro-9300014": 1195,
+        "s3v3va-ro-9300017": 1195,
+        "s3v3va-ro-9300021": 1195,
+        "s3v3va-ro-9300032": 1195,
+        "s3v3va-ro-9300047": 1195,
+        "s3v3va-ro-9300060": 1195,
+        "s3v3va-ro-9300067": 1195,
+        "s3v3va-wa-9300305": 1195,
+        "s3v3va-wa-9300314": 1195,
+        "s3v3va-wa-9300324": 1195,
+        "s3v3va-wa-9300329": 1195,
+        "s3v3va-wa-9300337": 1195,
+        "s3v3va-wa-9300338": 1195,
+        "s3v3va-wa-9300342": 1195,
+        "s3v3va-wa-9300347": 1195
+      }
+    },
+    "period10": {
+      "mean_ate": 0.42330051780312705,
+      "median_ate": 0.40859841120688734,
+      "by_class": {
+        "forest": {
+          "n": 8,
+          "mean_ate": 0.5992051850352086
+        },
+        "room": {
+          "n": 8,
+          "mean_ate": 0.25244827854385465
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate": 0.41824808983031786
+        }
+      },
+      "peak_fuel_per_frame_max": 12340954,
+      "mean_fuel_per_frame_p95": 11115694.227083333,
+      "paired_delta_vs_baseline_mean": -0.026729730965682794,
+      "paired_delta_vs_baseline_sd": 0.12837970632939721,
+      "window_counts": {
+        "s3v3va-fo-9300457": 120,
+        "s3v3va-fo-9300460": 121,
+        "s3v3va-fo-9300463": 121,
+        "s3v3va-fo-9300467": 121,
+        "s3v3va-fo-9300477": 121,
+        "s3v3va-fo-9300497": 121,
+        "s3v3va-fo-9300514": 121,
+        "s3v3va-fo-9300522": 120,
+        "s3v3va-ro-9300005": 120,
+        "s3v3va-ro-9300014": 120,
+        "s3v3va-ro-9300017": 121,
+        "s3v3va-ro-9300021": 121,
+        "s3v3va-ro-9300032": 120,
+        "s3v3va-ro-9300047": 121,
+        "s3v3va-ro-9300060": 120,
+        "s3v3va-ro-9300067": 121,
+        "s3v3va-wa-9300305": 121,
+        "s3v3va-wa-9300314": 121,
+        "s3v3va-wa-9300324": 120,
+        "s3v3va-wa-9300329": 121,
+        "s3v3va-wa-9300337": 121,
+        "s3v3va-wa-9300338": 121,
+        "s3v3va-wa-9300342": 121,
+        "s3v3va-wa-9300347": 120
+      }
+    },
+    "baseline": {
+      "mean_ate": 0.4500302487688098,
+      "median_ate": 0.3886353088655701,
+      "by_class": {
+        "forest": {
+          "n": 8,
+          "mean_ate": 0.6812237387463039
+        },
+        "room": {
+          "n": 8,
+          "mean_ate": 0.241056777888609
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate": 0.4278102296715166
+        }
+      },
+      "peak_fuel_per_frame_max": 3852083,
+      "mean_fuel_per_frame_p95": 3025785.5104166665
+    }
+  }
+}

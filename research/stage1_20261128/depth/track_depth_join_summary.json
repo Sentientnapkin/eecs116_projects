@@ -1,0 +1,40 @@
+{
+  "episode": "s3v3va-wa-9300300",
+  "depth_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+  "trace_rows": 8811,
+  "rows_with_valid_nearest_depth": 8811,
+  "valid_fraction_at_actual_MSCKF_observation_pixels": 1.0,
+  "rows_with_smooth_bilinear_neighborhood": 5705,
+  "smooth_gate_fraction": 0.6474860969242991,
+  "nearest_depth_z_m_quantiles": [
+    1.873046875,
+    5.8125,
+    10.2734375,
+    17.21875,
+    35.875
+  ],
+  "neighbor_spread_m_quantiles": [
+    0.0,
+    0.0625,
+    0.234375,
+    2.046875,
+    8.109375
+  ],
+  "filter_triangulation_z_residual_m_quantiles": [
+    -28.463287504999997,
+    -10.012919025999999,
+    -0.056883419000000046,
+    5.227119362,
+    16.194025023099993,
+    30.006616193
+  ],
+  "frame_index_range": [
+    0,
+    1196
+  ],
+  "distinct_observation_frames": 203,
+  "distinct_update_frames": 880,
+  "distinct_track_slots": 61,
+  "pixel_mapping": "640x480 to 320x240 with center mapping (u+0.5)*0.5-0.5; nearest pixel sample, bilinear emitted only with four valid neighbours and spread <= max(3 cm, 1% z)",
+  "uses_GT_correspondences": false
+}

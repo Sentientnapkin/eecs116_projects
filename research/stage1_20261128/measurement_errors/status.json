@@ -1,0 +1,26 @@
+{
+  "status": "complete_cached_measurement_error_analysis",
+  "scope": "existing cache only; no training, inference, downloads, or additional evaluation",
+  "finished_utc": "2026-11-28",
+  "commands": [
+    "research/stage1_20261128/measurement_errors/run.sh"
+  ],
+  "python": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python",
+  "protected_test745_inspected": false,
+  "input_receipts": {
+    "/data/backups/rganapa/Sebastian/gen3/research/overnight_20261127/gpu/seed6_wide/ctx5/ctx5_val_predictions.npz": "cdacfd35ef0cd99324a19d5c4f94d5b0ea0b42eef3036f5b9705a0ae61022f09",
+    "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/learned/screen_learned_table.bin": "2cec867f656b7431ba21c371d5a896f092483d88429caf7ec3347f7590209646",
+    "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/learned/confirm_learned_table.bin": "7b22baee26795fc26bc9828d8503332facdaaa51a33308ad188e9ffe44813190",
+    "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/screen_manifest.json": "f49775198391b4ad8446620c5462496e439b2842955ac3ef342ee242a2b4baa1",
+    "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/confirm_manifest.json": "e50e86b0d245175ccbe5e94b94c6cf56f8106a6d95ce14bcf449bcf6929064c9"
+  },
+  "output": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/measurement_errors/measurement_error_audit.json",
+  "output_sha256": "c110ae796a0f1ff57d270c05881edafe8b6eced7f72d240cd5c3761c9bda0197",
+  "model_comparison": "A2_L2 and A2_kd prediction caches were not found in inspected inputs; no comparison performed",
+  "limitations": [
+    "24 flights per cohort, same scenes may overlap",
+    "World z vertical assumes z-up frame convention",
+    "No independent delayed prediction arms or inference latency data; accuracy-vs-delay effect not estimable",
+    "Standalone prediction errors do not establish downstream ATE"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "status": "complete",
+  "scope": "descriptive target-only evaluation on same three frozen VAL flights used by cached-prediction local fusion; no fitting/correction",
+  "checkpoint_sha256": "daed81a6d935c2c198cee415b0aafe3c7c5a9f7ea76e148d942cedf2e5ce02c2",
+  "prediction_artifact_sha256": "62d22244846ed19befecdf290821cc19733e9757bc54d406997bb1e7e69c1c11",
+  "flight_ids": [
+    "s3v3va-fo-9300553",
+    "s3v3va-ro-9300205",
+    "s3v3va-wa-h9500095"
+  ],
+  "pair_count_total": 714,
+  "definition": "prediction minus label_gt_body_displacement_m; both in older body frame",
+  "per_flight": {
+    "s3v3va-fo-9300553": {
+      "pair_count": 238,
+      "exact_pairs_verified": true,
+      "frame": "older body frame; canonical target R_world_body(t0).T @ (p1-p0)",
+      "prediction_axis_mean_m": [
+        -0.003670999388985273,
+        -0.2205494664210294,
+        -0.016542831697978645
+      ],
+      "truth_axis_mean_m": [
+        -0.038720889935285115,
+        -0.21842826341431462,
+        0.026286673091328507
+      ],
+      "residual_bias_pred_minus_truth_axis_m": [
+        0.03504989054629984,
+        -0.00212120300671477,
+        -0.04282950478930715
+      ],
+      "axis_mae_m": [
+        0.13611921112126713,
+        0.12140355059121806,
+        0.13985390386430688
+      ],
+      "axis_rmse_m": [
+        0.17663500090925993,
+        0.15364749523578267,
+        0.18059327567513575
+      ],
+      "prediction_magnitude_mean_m": 0.6570316694454679,
+      "truth_magnitude_mean_m": 0.7336784297866454,
+      "magnitude_bias_mean_m": -0.07664676034117761,
+      "magnitude_abs_error_mean_m": 0.17031845923629366,
+      "vector_error_norm_mean_m": 0.26246239476820465,
+      "vector_error_norm_median_m": 0.2539368173079092,
+      "direction_angle_deg_mean": 18.235816477313282,
+      "direction_angle_deg_median": 13.81817076833098,
+      "same_direction_fraction": 0.9873949579831933,
+      "temporal_adjacent_k10_residual_correlation": {
+        "residual_norm": 0.5621575729212902,
+        "magnitude_error": 0.7003867348455514,
+        "axis_residual": [
+          0.6155841335534359,
+          0.7093244794522997,
+          0.7010495198495091
+        ]
+      }
+    },
+    "s3v3va-ro-9300205": {
+      "pair_count": 238,
+      "exact_pairs_verified": true,
+      "frame": "older body frame; canonical target R_world_body(t0).T @ (p1-p0)",
+      "prediction_axis_mean_m": [
+        0.07137652317515943,
+        -0.025816342595792494,
+        0.016610617753306106
+      ],
+      "truth_axis_mean_m": [
+        -0.01457650468346248,
+        -0.0075513741682369665,
+        0.037549356614217995
+      ],
+      "residual_bias_pred_minus_truth_axis_m": [
+        0.0859530278586219,
+        -0.018264968427555525,
+        -0.020938738860911885
+      ],
+      "axis_mae_m": [
+        0.16997094678901872,
+        0.13423692021605035,
+        0.09659108640396177
+      ],
+      "axis_rmse_m": [
+        0.22598074178180816,
+        0.18934217855177418,
+        0.13988456617775205
+      ],
+      "prediction_magnitude_mean_m": 0.49024564607415,
+      "truth_magnitude_mean_m": 0.5311991891697594,
+      "magnitude_bias_mean_m": -0.04095354309560937,
+      "magnitude_abs_error_mean_m": 0.16132942335722758,
+      "vector_error_norm_mean_m": 0.2711979020185519,
+      "vector_error_norm_median_m": 0.2303127826774259,
+      "direction_angle_deg_mean": 25.654609223443142,
+      "direction_angle_deg_median": 16.446318177539478,
+      "same_direction_fraction": 0.9747899159663865,
+      "temporal_adjacent_k10_residual_correlation": {
+        "residual_norm": 0.5604784168137599,
+        "magnitude_error": 0.4756049683823198,
+        "axis_residual": [
+          0.5191524222284996,
+          0.617532874836149,
+          0.2893203945172857
+        ]
+      }
+    },
+    "s3v3va-wa-h9500095": {
+      "pair_count": 238,
+      "exact_pairs_verified": true,
+      "frame": "older body frame; canonical target R_world_body(t0).T @ (p1-p0)",
+      "prediction_axis_mean_m": [
+        -0.12375325900541634,
+        0.12855168644528633,
+        0.06508993850473095
+      ],
+      "truth_axis_mean_m": [
+        -0.21656223620530687,
+        0.0967546212795616,
+        0.05199209585817171
+      ],
+      "residual_bias_pred_minus_truth_axis_m": [
+        0.09280897719989054,
+        0.03179706516572473,
+        0.013097842646559247
+      ],
+      "axis_mae_m": [
+        0.13659417497174142,
+        0.17130777873034803,
+        0.10261174304872564
+      ],
+      "axis_rmse_m": [
+        0.19665956101097573,
+        0.22289725010743372,
+        0.13930205908207685
+      ],
+      "prediction_magnitude_mean_m": 0.6045439024143472,
+      "truth_magnitude_mean_m": 0.7365702626251329,
+      "magnitude_bias_mean_m": -0.13202636021078573,
+      "magnitude_abs_error_mean_m": 0.15988954703585953,
+      "vector_error_norm_mean_m": 0.27138652467102337,
+      "vector_error_norm_median_m": 0.23596272348782288,
+      "direction_angle_deg_mean": 20.834142854313175,
+      "direction_angle_deg_median": 16.052046509912284,
+      "same_direction_fraction": 0.9789915966386554,
+      "temporal_adjacent_k10_residual_correlation": {
+        "residual_norm": 0.7183560125375671,
+        "magnitude_error": 0.7790188644104704,
+        "axis_residual": [
+          0.7448439442521291,
+          0.8462189853796925,
+          0.8314844877185804
+        ]
+      }
+    }
+  }
+}

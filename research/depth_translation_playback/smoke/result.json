@@ -1,0 +1,83 @@
+{
+  "episode": "s3v3va-wa-9300313",
+  "frames": 80,
+  "archive_sha256": "8d001915585c5b7d65b646b74b07cc9e457bbd053c338455acb18208482cc082",
+  "wasm_sha256": "bee807d28888f5cac7fa0695b7857b6a2544d93d1897168d325740f11325f6ac",
+  "checkpoint_sha256": "42bff6997a2ae3cc4320b699e8f42b782f80661c43b0ac6fa17a68b47565259f",
+  "playback_sha256": "ffd72e0a7b1af17d25a32d1c064ddaf94ced401b1b362853b4394ba465948455",
+  "arm_scores": {
+    "off": {
+      "finite_states": 80,
+      "frames": 80,
+      "ate_m": 0.48297965810596205,
+      "peak_fuel": 2460740
+    },
+    "on": {
+      "finite_states": 80,
+      "frames": 80,
+      "ate_m": 0.4620311971318824,
+      "peak_fuel": 2460740
+    }
+  },
+  "ate_on_minus_off_m": -0.020948460974079652,
+  "counts": {
+    "runtime_windows": 7,
+    "runtime_valid": 7,
+    "queued": 7,
+    "accepted": 7,
+    "gate_rejected": 0,
+    "missing_clone": 0,
+    "missed_endpoint": 0,
+    "queue_failed": 0
+  },
+  "events": [
+    {
+      "frame": 10,
+      "start_timestamp_ns": 42500000,
+      "end_timestamp_ns": 542500000,
+      "status": 2
+    },
+    {
+      "frame": 20,
+      "start_timestamp_ns": 542500000,
+      "end_timestamp_ns": 1042500000,
+      "status": 2
+    },
+    {
+      "frame": 30,
+      "start_timestamp_ns": 1042500000,
+      "end_timestamp_ns": 1542500000,
+      "status": 2
+    },
+    {
+      "frame": 40,
+      "start_timestamp_ns": 1542500000,
+      "end_timestamp_ns": 2042500000,
+      "status": 2
+    },
+    {
+      "frame": 50,
+      "start_timestamp_ns": 2042500000,
+      "end_timestamp_ns": 2542500000,
+      "status": 2
+    },
+    {
+      "frame": 60,
+      "start_timestamp_ns": 2542500000,
+      "end_timestamp_ns": 3042500000,
+      "status": 2
+    },
+    {
+      "frame": 70,
+      "start_timestamp_ns": 3042500000,
+      "end_timestamp_ns": 3542500000,
+      "status": 2
+    }
+  ],
+  "sigma_m": 0.35,
+  "gate": 11.345,
+  "frame_stride": 10,
+  "elapsed_s": 0.9151566028594971,
+  "timing": "exact camera CSV ns relative to archive origin; pinned delivered IMU windows; future IMU rejected",
+  "scoring": "unaligned RMSE camera relative position after both arms finish; no GT consumed by producer or filter"
+}

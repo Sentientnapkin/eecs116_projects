@@ -1,0 +1,40 @@
+{
+  "status": "local_dense_depth_query_diagnostic",
+  "map": "research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+  "shape": [
+    1200,
+    240,
+    320
+  ],
+  "stored_dtype": "float16",
+  "units": "meters optical-axis Z",
+  "pixel_mapping": "u320=(u640+0.5)*0.5-0.5; v analogous",
+  "sampling": "bilinear; all four corners valid and spread <= max(3cm,1% median Z)",
+  "random_queries": 10000,
+  "random_counts": {
+    "hit": 6648,
+    "bounds": 81,
+    "invalid": 0,
+    "discontinuity": 3271
+  },
+  "scalar_reference_max_abs_mismatch": 0.0,
+  "scalar_reference_max_relative_mismatch": 0.0,
+  "actual_trace_files": [
+    "research/stage1_20261128/depth/measurement_runs/finite10-07af9f54/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt"
+  ],
+  "actual_trace_queries": 9379,
+  "actual_trace_counts": {
+    "hit": 6043,
+    "bounds": 0,
+    "invalid": 0,
+    "discontinuity": 3336
+  },
+  "float16_rounding_abs_error_m": {
+    "count": 92160000,
+    "max_rounding_bound": 0.015625,
+    "p50_rounding_bound": 0.001953125,
+    "p95_rounding_bound": 0.0078125,
+    "max_relative_rounding_bound": 0.00048828125,
+    "note": "half-ULP worst-case bound from adjacent float16 representable values; renderer float32 pre-quantization labels are unavailable in saved NPZ"
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "asset_disjoint": true,
+  "asset_exclusion_audit": {
+    "all_train_cache_roster_count": 9682,
+    "all_train_metadata_checked": false,
+    "excluded_heldout_asset_count": 0,
+    "protected_ids_excluded": true
+  },
+  "built_subset": true,
+  "data_pipeline_sha256": "b2850ac51f6c31313640ea31755f74f0a825976d79e0170db27fe6e04c63c321",
+  "frames_per_flight": 20,
+  "membership_sha256": "136bd2906b699b3fd514fc3e3c8e91473f6348d7ad9f34957091a08751309ee6",
+  "splits": {
+    "train": [
+      {
+        "asset_key": "sha256:9d0c32f316c66352c3a10f6623428c182df60fab5b1dee15dc169ce181d98fd0",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308700",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-fo-9308700.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-fo-9308700.json",
+        "sha256": "e4924d9918844f10cf44afc20a501db611ee4420bd8ff32f0c833c40f8dadb90"
+      },
+      {
+        "asset_key": "sha256:7e4db3ee308e87b6d8c4521abe9d677a5284a960db4d2e4ac3c5b5325682b1bd",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301288",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-ro-9301288.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-ro-9301288.json",
+        "sha256": "0dbd4e312155d49af1b2ddb17757c65b6fd15e17ff09fca34ff5211578a8fbd2"
+      },
+      {
+        "asset_key": "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306200",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-wa-9306200.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-wa-9306200.json",
+        "sha256": "273b87bb34d317c2e49af0d10d3186a662247299ee1c3c373dfa9e7947ed46ae"
+      },
+      {
+        "asset_key": "sha256:3a6373086ee05ef426ef2fd45fcd5347c46233dcc9d3c24ee5a190b2571ab4ce",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308707",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-fo-9308707.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-fo-9308707.json",
+        "sha256": "19142501532966ef220746fcda9df8952b89f0aa00d45bdf933a1c8a82e25b12"
+      },
+      {
+        "asset_key": "sha256:9ca003c5d8ff548afdcebba65a4e566122cc38c668e2547814cd7d3f6f2e8c69",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301230",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-ro-9301230.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-ro-9301230.json",
+        "sha256": "a4e3d9bdf5ca4c2aa1a0eb28191e1bc987bf3d84e09bda80e75e0dc784ad8af8"
+      },
+      {
+        "asset_key": "sha256:99cb00166350ae400c3a8e4c516b30ffb66b0bed1c9175978746c2af37f32502",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306205",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-wa-9306205.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-wa-9306205.json",
+        "sha256": "dc975a8106655de37c284bc1fa0b550e1b5f08903980520885394cd1af847112"
+      },
+      {
+        "asset_key": "sha256:1ebd17607308abb4c1087af934b0865291cdf663bc35c167754862e4bc379a03",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308713",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308713.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308713.json",
+        "sha256": "c48ff3247f13462ee84381f7bf27f93baf4d40f7c2042916bf0b95d74ad1657a"
+      },
+      {
+        "asset_key": "sha256:e01ebfcb1686a9269eb9f4c427b9a4d56fdd532d0e86ccbee95ed9d6c335adb0",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301232",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301232.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301232.json",
+        "sha256": "9981f50e08aabc4b882b3bea0cbd76a06ae661e4c3c4a05e86202e60b2782577"
+      },
+      {
+        "asset_key": "sha256:d954bd3395121f2986c82ae7a61daf942d0c56b20a9ce7e130c4be654e01dc38",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306203",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306203.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306203.json",
+        "sha256": "0b730a2d17fd0193a578c2e47e1a028588318013599efa696e1499c40dcf8bae"
+      },
+      {
+        "asset_key": "sha256:6033253647ad6c5f9babbb631c4d7dc2a587de8a318aa78ef623e6669287237a",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308703",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308703.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308703.json",
+        "sha256": "3b87533022ae274862e8e11638172c198f1793de5fa85ae5d34841cc69402a41"
+      },
+      {
+        "asset_key": "sha256:8b6f1d87b9629154dac073f236f3ab5dc17b027879e2f7a12dda42a5882b2d5f",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301283",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301283.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301283.json",
+        "sha256": "759d4e35768056f7bc29049c494acb5c03c3ad4466560bcfc266e1b6aea56bed"
+      },
+      {
+        "asset_key": "sha256:9508bb6dd9bd9d14ba25893566ba30537f3dbf45482842518a7e4026c6e9b964",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306231",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306231.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306231.json",
+        "sha256": "64730bd027cd9b5e6d8b2882dcbeb9c028a5cdffd46e5e48b83078ac90897bfa"
+      },
+      {
+        "asset_key": "sha256:16b1289ab35c1cb0f21dad09bfaea59f3083ac48bda9c6591a6e3a7cc7b4e17e",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308729",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308729.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308729.json",
+        "sha256": "c836e9c4233b240f1dd7dd340bd916d570238a6461552211d954b600db06a97c"
+      },
+      {
+        "asset_key": "sha256:91ed61d5505dc29967669697addc8368302479fc342d70ac9a992ddea1db6f40",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301268",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301268.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301268.json",
+        "sha256": "d707ed4e4c4dfc0e8e0b2f122536363bc5d3bfdc9adce508ab36b02b7a3ecc61"
+      },
+      {
+        "asset_key": "sha256:dde6a176b775d8ea4b5d76a67e45eb75f6bf4baaacf464f3bc8ceccc190496a5",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306221",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306221.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306221.json",
+        "sha256": "a7bcd4488b11bf17f474e07fb05b12532f60b4651db7532200ba8f8379ffa578"
+      },
+      {
+        "asset_key": "sha256:dfb97541ec9c5df52bd14757ef539870f22d57ee50f1cd77016bb349ea4bd237",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308715",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308715.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308715.json",
+        "sha256": "3c98280116415d1d81f1cb85499ce03b35d2baaa7ec82fc24552b7ff15ab2e0b"
+      },
+      {
+        "asset_key": "sha256:e3e18225c633754b24dd1e0bb7d24ef8657430404e3d035a2d0d3ed08a90eaad",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301333",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301333.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301333.json",
+        "sha256": "eb98fba228afcd99e5cc2cb805d502daaaf15fbbbb5021467473433cad07957f"
+      },
+      {
+        "asset_key": "sha256:105d442758e8fad1a6e8082021ca584f21e5f3913352d9774ac5f7af113ceaa1",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306207",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306207.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306207.json",
+        "sha256": "29b53ca331eee1a7d1d04bc310c3d188945f0fc121d08bf4b6871f507fd60226"
+      },
+      {
+        "asset_key": "sha256:470c44246b6eb43492377d45614f00d5708331c79ebf04d0e084b206085082a7",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308701",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308701.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308701.json",
+        "sha256": "18c914122af582f481063b995960490fb34469e2b6f36a6d9cc99c6d71182b53"
+      },
+      {
+        "asset_key": "sha256:951ac17574a6d232440f7bc7aeba347b4a34c400e62a3f0814b184a204d7e46f",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301328",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301328.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301328.json",
+        "sha256": "377543799ab141c7f85ce2602cd0c5554d64215afaa58d4ac35ff6eb105ce95b"
+      },
+      {
+        "asset_key": "sha256:29deeaca1a49ec0c9a68dbde3ff6cd22e9c677428bf15c876fd10fc593f380e2",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306213",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306213.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306213.json",
+        "sha256": "e6fad4afcb7bccb1d5a5732690b559c99051eba4a9f52278d89fa24ac0dd697d"
+      },
+      {
+        "asset_key": "sha256:cb6b3b5c9f9c934411e408b9188d1376948912517d6be64195020cb3a7025871",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308737",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308737.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308737.json",
+        "sha256": "76fb004d10d49b5bc209db216d984bea30f1058846408f0c7e24e672554dbd11"
+      },
+      {
+        "asset_key": "sha256:5eb66f40e287d53d8c7fac42cc06aad9814c9922c4beadbd295cc5c34f555288",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301378",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301378.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301378.json",
+        "sha256": "1d9fae0e53add6561f06128d02c9e478cfeca36967eba71f6e664d6ccde9c1e0"
+      },
+      {
+        "asset_key": "sha256:59255d0beeef4650e281cf454c94fd834e0e2151d5dbb8b77b387e5d9c730989",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306215",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306215.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306215.json",
+        "sha256": "ae91dc1e26d403651c799d5979ef3a4251f37b43cd7c82a0f7962ba95296d9b5"
+      },
+      {
+        "asset_key": "sha256:9819ab60a79e073810cf5a54b2f3c1d017629ef6ea1d789a5df61a87ce8b14cf",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308709",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308709.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308709.json",
+        "sha256": "9814aafc5956c00ef6df26ea380ea3ebafb3f70cba929e87edf48915705a6dcc"
+      },
+      {
+        "asset_key": "sha256:3ab0d2b106fd2d8831a9161665d288df1fefa0543f2169052e44e8521de6db0a",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301246",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301246.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301246.json",
+        "sha256": "37eee80919dbba2861adbe480289ccb3b5d972620b4fe254e94f544b307befea"
+      },
+      {
+        "asset_key": "sha256:4959f9d097b9a6ca158222b3ec1e0b3dd3cd72b2deb25e82f9821b5bb7ca4430",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306227",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306227.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306227.json",
+        "sha256": "cb5b05e2dfe35f9fa48d469498d2d89d801a7b19fa3833b812151ce606be2fa8"
+      },
+      {
+        "asset_key": "sha256:2be1872cd99eb86fa459621116f59ed107d03ea54aaeaf10db3b643e129c1fbd",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308719",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308719.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308719.json",
+        "sha256": "5f092e0b752b10dada8db1e8309ff0bf64ba69a86e9d599d87df82fb13010ba4"
+      },
+      {
+        "asset_key": "sha256:d6f780f4137d03c400121ec99d4dcac46d277657f206c5863c33ff48bec1fe48",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301297",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301297.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301297.json",
+        "sha256": "2d3ca2df096fec99690842f5a10bcf1ba879a8ba1f4da1cd4ab0efd3d57319aa"
+      },
+      {
+        "asset_key": "sha256:ebaeb5eac30f013d5b78d388345408bb27a94ae50567855f2d0d0a8e1827862c",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-wa-9306229",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306229.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-wa-9306229.json",
+        "sha256": "03fccb569f2b54a157d07a9b1cc5cd1bf8bf734909c8e9042280e0e0c5a4a320"
+      },
+      {
+        "asset_key": "sha256:224cd166d1100fbf41e912b455261f1ac8a899ea715e673a72c1087672a61c1d",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-fo-9308727",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308727.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-fo-9308727.json",
+        "sha256": "42ff06422182b054a684d032a89e393f1e4440f7fadf3b84c61d55d5f3d56ce8"
+      },
+      {
+        "asset_key": "sha256:3e1327bc6eb731315b7240fca72d6d560b3923475189873e0b3cfcfc17166e03",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3tr-ro-9301221",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301221.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/train/s3v3tr-ro-9301221.json",
+        "sha256": "01d0f37996311d9975e280170b7d650aeb1a03cb1dee7e48565bf0a056d25543"
+      }
+    ],
+    "val": [
+      {
+        "asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-fo-9300479",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-fo-9300479.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-fo-9300479.json",
+        "sha256": "48278827b81e868d5784de2224ecf5117e562ccb44ba2b11bc3ba467a9641db4"
+      },
+      {
+        "asset_key": "sha256:27220df597e3420826bda77ecbf15ad2a8bfb4b98960a747ba02bb8bc8c3a783",
+        "class": "forest",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-fo-9300481",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-fo-9300481.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-fo-9300481.json",
+        "sha256": "fc470c7cf4b822c070b7d50d6ea14e4ade5357b92ac6e9c7ce501d7b63e1677f"
+      },
+      {
+        "asset_key": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-ro-9300009",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-ro-9300009.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-ro-9300009.json",
+        "sha256": "09e21c610c0d7a452173f73c3f2d69270aba7c88060ca32acb0ee2b89a93122f"
+      },
+      {
+        "asset_key": "sha256:f9ff3978964e4298c8175b6f94092eb966fc391cfc968f71f339e62e8e8cf97c",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-ro-9300016",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300016.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300016.json",
+        "sha256": "94b71ba2b3a3f38c74c3bdda4cee1a77f0b921bef3e062c3148e0ac8f82e631e"
+      },
+      {
+        "asset_key": "sha256:71ae51c6f5411387e1babe85a16b6fe68f0cb6b427753155520e83c581712a9e",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-ro-9300024",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300024.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300024.json",
+        "sha256": "36c4570bbc43cf4492e516a341b58ba2b4ceb721a49f6dbc8d4910912ca44d6c"
+      },
+      {
+        "asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-wa-9300313",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-wa-9300313.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-wa-9300313.json",
+        "sha256": "741d2bf9f25c31670ea31a386fdf72e23519bb1a98fe5013e5528e6a2ed04539"
+      },
+      {
+        "asset_key": "sha256:49321c7e8ff44eb4755ee721dc958f76ffc8249a03e8e0af812e3fb55b489444",
+        "class": "warehouse",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-wa-9300323",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-wa-9300323.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-wa-9300323.json",
+        "sha256": "8b4d014e59a597352b0c9bbb37223bb4ee9775d0b01126547eb52272f85184f2"
+      },
+      {
+        "asset_key": "sha256:183a26759c0e5b6ff01c1050657fb39624f9b4e5afd679577b68d481c6877517",
+        "class": "room",
+        "count": 20,
+        "frames": 20,
+        "id": "s3v3va-ro-9300030",
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300030.npz",
+        "receipt_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_full/data/val/s3v3va-ro-9300030.json",
+        "sha256": "bdb97a26ee34bfdd578cb300a9ff413ddd35c5ae6c5662b651f93bbae4ea6027"
+      }
+    ]
+  },
+  "stage": "bootstrap",
+  "status": "data_ready_subset",
+  "supervision": "metric optical Z at exposure midpoint; inputs cached blurred grayscale",
+  "test745_opened": false
+}

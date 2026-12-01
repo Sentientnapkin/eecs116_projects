@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "npz_integrity": {
+      "atomic_npz": true,
+      "corrupt_shard_rejected": true,
+      "hash_sha256": "be48f2a1a1f38f7088ea6155223f9a17006e6174b0206d8d98d382ae763957db",
+      "provenance_key_binds_builder": true
+    },
+    "resume_equivalence": {
+      "all_rows_each_epoch": true,
+      "batch_size": 4,
+      "epochs": 3,
+      "optimizer_state_restored": true,
+      "resume_matches_uninterrupted": true,
+      "resume_sample_stream_matches": true,
+      "rows_per_epoch": 13
+    }
+  },
+  "errors": [],
+  "passed": true,
+  "schema": "translation_resume_checks.v1"
+}

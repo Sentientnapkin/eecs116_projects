@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "flights": [
+    {
+      "id": "s3v3va-ro-9300035",
+      "rows": 239,
+      "live_track_samples": 7628
+    },
+    {
+      "id": "s3v3va-ro-9300282",
+      "rows": 239,
+      "live_track_samples": 6156
+    },
+    {
+      "id": "s3v3va-fo-h9500130",
+      "rows": 239,
+      "live_track_samples": 7648
+    },
+    {
+      "id": "s3v3va-fo-9300496",
+      "rows": 239,
+      "live_track_samples": 7625
+    },
+    {
+      "id": "s3v3va-wa-h9500014",
+      "rows": 239,
+      "live_track_samples": 7648
+    }
+  ],
+  "causality": "DS_ROW and DS_TRACK precede matching DS_POST immediately before write_state; endpoint timestamps match base shard",
+  "normalization": "not computed on validation; finalize_v3 uses only train masks"
+}

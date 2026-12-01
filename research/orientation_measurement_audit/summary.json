@@ -1,0 +1,126 @@
+{
+  "n_flights": 6,
+  "n_pairs": 714,
+  "flights": [
+    {
+      "episode": "s3v3va-fo-9300457",
+      "cohort": "screen",
+      "ate_m": 0.15389703544095804,
+      "clone_total_deg_rms": 0.4926114654794765,
+      "clone_tilt_deg_rms": 0.44542151240757394,
+      "clone_yaw_deg_rms": 0.21039423044937894,
+      "gyro_total_deg_rms": 0.4955407097010883,
+      "gyro_tilt_deg_rms": 0.4464100339940144,
+      "gyro_yaw_deg_rms": 0.2151247929005882,
+      "gravity_deg_rms": 0.4672131261895694,
+      "world_yaw_deg_rms": 0.7822770266459819
+    },
+    {
+      "episode": "s3v3va-ro-9300005",
+      "cohort": "screen",
+      "ate_m": 0.332450414141951,
+      "clone_total_deg_rms": 0.6009597670302744,
+      "clone_tilt_deg_rms": 0.5495665727287843,
+      "clone_yaw_deg_rms": 0.2431650133720318,
+      "gyro_total_deg_rms": 0.6003475258623308,
+      "gyro_tilt_deg_rms": 0.5493985946794617,
+      "gyro_yaw_deg_rms": 0.24202961796700678,
+      "gravity_deg_rms": 2.257268725667982,
+      "world_yaw_deg_rms": 5.273225767426942
+    },
+    {
+      "episode": "s3v3va-wa-9300305",
+      "cohort": "screen",
+      "ate_m": 0.26948702586585616,
+      "clone_total_deg_rms": 0.4024124827721051,
+      "clone_tilt_deg_rms": 0.3239103580628005,
+      "clone_yaw_deg_rms": 0.23878418337576762,
+      "gyro_total_deg_rms": 0.40840278791703066,
+      "gyro_tilt_deg_rms": 0.32606523260220804,
+      "gyro_yaw_deg_rms": 0.24591523187160338,
+      "gravity_deg_rms": 0.9138793177221256,
+      "world_yaw_deg_rms": 1.9217345826953685
+    },
+    {
+      "episode": "s3v3va-fo-9300526",
+      "cohort": "confirm",
+      "ate_m": 0.14186466248559104,
+      "clone_total_deg_rms": 0.3804397019421406,
+      "clone_tilt_deg_rms": 0.30913620254927004,
+      "clone_yaw_deg_rms": 0.22174123452177588,
+      "gyro_total_deg_rms": 0.38344306067229267,
+      "gyro_tilt_deg_rms": 0.3096107764139341,
+      "gyro_yaw_deg_rms": 0.22620731178743095,
+      "gravity_deg_rms": 0.8265295193344907,
+      "world_yaw_deg_rms": 0.7086129334843537
+    },
+    {
+      "episode": "s3v3va-ro-9300084",
+      "cohort": "confirm",
+      "ate_m": 0.12774546701197356,
+      "clone_total_deg_rms": 0.5235032402844598,
+      "clone_tilt_deg_rms": 0.4488430900265553,
+      "clone_yaw_deg_rms": 0.26943556395498125,
+      "gyro_total_deg_rms": 0.5238396130770194,
+      "gyro_tilt_deg_rms": 0.44831114184189497,
+      "gyro_yaw_deg_rms": 0.2709705894171798,
+      "gravity_deg_rms": 0.8406597617264638,
+      "world_yaw_deg_rms": 2.0370623328858017
+    },
+    {
+      "episode": "s3v3va-wa-9300350",
+      "cohort": "confirm",
+      "ate_m": 0.17896896991655042,
+      "clone_total_deg_rms": 0.36643450025599594,
+      "clone_tilt_deg_rms": 0.31495258252771835,
+      "clone_yaw_deg_rms": 0.18729419034499156,
+      "gyro_total_deg_rms": 0.37031126361935734,
+      "gyro_tilt_deg_rms": 0.3161065168570261,
+      "gyro_yaw_deg_rms": 0.1928914253249413,
+      "gravity_deg_rms": 0.7973918964212893,
+      "world_yaw_deg_rms": 0.8301625870263579
+    }
+  ],
+  "summary": {
+    "clone_total_deg_rms": {
+      "mean_flight_rms_deg": 0.4610601929607421,
+      "pearson_with_ate": 0.39768768127929083,
+      "spearman_with_ate": 0.14285714285714288
+    },
+    "clone_tilt_deg_rms": {
+      "mean_flight_rms_deg": 0.39863838638378374,
+      "pearson_with_ate": 0.39784767006909955,
+      "spearman_with_ate": 0.2571428571428572
+    },
+    "clone_yaw_deg_rms": {
+      "mean_flight_rms_deg": 0.2284690693364879,
+      "pearson_with_ate": 0.15356123723225729,
+      "spearman_with_ate": -0.08571428571428573
+    },
+    "gyro_total_deg_rms": {
+      "mean_flight_rms_deg": 0.4636474934748532,
+      "pearson_with_ate": 0.4039269798817335,
+      "spearman_with_ate": 0.14285714285714288
+    },
+    "gyro_tilt_deg_rms": {
+      "mean_flight_rms_deg": 0.39931704939808993,
+      "pearson_with_ate": 0.402024255268934,
+      "spearman_with_ate": 0.2571428571428572
+    },
+    "gyro_yaw_deg_rms": {
+      "mean_flight_rms_deg": 0.23218982821145842,
+      "pearson_with_ate": 0.12779740214023746,
+      "spearman_with_ate": -0.14285714285714288
+    },
+    "gravity_deg_rms": {
+      "mean_flight_rms_deg": 1.0171570578436535,
+      "pearson_with_ate": 0.8211368464427158,
+      "spearman_with_ate": 0.48571428571428577
+    },
+    "world_yaw_deg_rms": {
+      "mean_flight_rms_deg": 1.9255125383608007,
+      "pearson_with_ate": 0.8143634691241244,
+      "spearman_with_ate": 0.4285714285714286
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "synthetic_solver_error_m": 2.2591401799415137e-16,
+  "synthetic_solver_inliers": 45,
+  "synthetic_lever_closure_m": 0.0,
+  "sensor_frame_smoke": {
+    "valid": true,
+    "reason": null,
+    "start_timestamp_ns": 0,
+    "end_timestamp_ns": 500000000,
+    "dt_ns": 500000000,
+    "frame": "body_at_start",
+    "checkpoint_sha256": "42bff6997a2ae3cc4320b699e8f42b782f80661c43b0ac6fa17a68b47565259f",
+    "detected": 39,
+    "tracked": 26,
+    "depth_valid_tracks": 26,
+    "geometry": {
+      "status": "ok",
+      "tracks": 26,
+      "inliers": 14,
+      "inlier_fraction": 0.5384615384615384,
+      "median_residual_m": 0.0762086898422781,
+      "cheiral_fraction": 1.0,
+      "condition": 2.315924400458063
+    },
+    "displacement_body_start_m": [
+      -0.2405250114014745,
+      0.48748727424461624,
+      0.05561417917664178
+    ],
+    "lever_arm_change_body_start_m": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gap_test": {
+    "valid": false,
+    "reason": "window_gap",
+    "start_timestamp_ns": 500000000,
+    "end_timestamp_ns": 2000000000,
+    "dt_ns": 1500000000
+  },
+  "timestamp_note": "API exercise uses synthetic timestamps"
+}

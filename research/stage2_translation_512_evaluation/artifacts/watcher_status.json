@@ -1,0 +1,65 @@
+{
+  "status": "failed",
+  "started_utc": "2026-11-29T04:45:03.809910+00:00",
+  "config_sha256": "2b29cb3d1c5e7a95f9a02178877d02712793574e8b02315be5e7539c644c1be7",
+  "models": {
+    "512": {
+      "status": "complete",
+      "training_status_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/artifacts/training_status.json",
+      "checkpoint_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/artifacts/checkpoint_best.pt",
+      "started_utc": "2026-11-29T04:45:03.814162+00:00",
+      "last_training_status": "training_complete",
+      "last_epoch": 200,
+      "last_poll_utc": "2026-11-29T04:45:03.824004+00:00",
+      "checkpoint_sha256": "69ffceb359c933d353aa9f888e16e0ae1b90bf87fdcb2d6007a6f85678181cce",
+      "evaluation_receipt": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/artifacts/512/evaluation_receipt.json",
+      "resumed_from_receipt": true,
+      "completed_utc": "2026-11-29T04:45:03.850566+00:00"
+    },
+    "full": {
+      "status": "failed",
+      "training_status_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/artifacts/training_status.json",
+      "checkpoint_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/artifacts/checkpoint_best.pt",
+      "started_utc": "2026-11-29T04:45:03.918912+00:00",
+      "last_training_status": "training_complete",
+      "last_epoch": 200,
+      "last_poll_utc": "2026-11-30T18:43:18.397103+00:00",
+      "attempt": 3,
+      "phase": "predict-original24-cal24-score-fusion",
+      "started_attempt_utc": "2026-11-30T18:47:47.332164+00:00",
+      "last_error": "Command '['/data/backups/rganapa/Sebastian/venv-teacher/bin/python', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluate_one_model.py', '--model', 'full', '--config', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluation_config.json']' returned non-zero exit status 1.",
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "Command '['/data/backups/rganapa/Sebastian/venv-teacher/bin/python', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluate_one_model.py', '--model', 'full', '--config', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluation_config.json']' returned non-zero exit status 1.",
+          "log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/artifacts/full/evaluation_attempt_1.log",
+          "utc": "2026-11-30T18:43:33.292223+00:00"
+        },
+        {
+          "attempt": 2,
+          "error": "Command '['/data/backups/rganapa/Sebastian/venv-teacher/bin/python', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluate_one_model.py', '--model', 'full', '--config', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluation_config.json']' returned non-zero exit status 1.",
+          "log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/artifacts/full/evaluation_attempt_2.log",
+          "utc": "2026-11-30T18:45:47.328997+00:00"
+        },
+        {
+          "attempt": 3,
+          "error": "Command '['/data/backups/rganapa/Sebastian/venv-teacher/bin/python', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluate_one_model.py', '--model', 'full', '--config', '/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/evaluation_config.json']' returned non-zero exit status 1.",
+          "log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/artifacts/full/evaluation_attempt_3.log",
+          "utc": "2026-11-30T18:48:01.667273+00:00"
+        }
+      ],
+      "finished_utc": "2026-11-30T18:48:01.669571+00:00"
+    }
+  },
+  "constraints": {
+    "device": "cpu",
+    "max_cpu_threads": 2,
+    "fusion_workers": 1,
+    "max_new_artifact_bytes": 1000000000,
+    "training_gpu_used_by_evaluation": false,
+    "server_or_test745": false
+  },
+  "comparison_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/artifacts/cross_model_comparison.json",
+  "failed_model": "full",
+  "finished_utc": "2026-11-30T18:48:01.669577+00:00"
+}

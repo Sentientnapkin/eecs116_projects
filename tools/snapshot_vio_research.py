@@ -3,7 +3,7 @@ from pathlib import Path
 repo=Path('/data/backups/rganapa/Sebastian/eecs116_projects')
 dest=repo/'gen3'; sibling=repo.parent/'gen3'
 skip={'.git','__pycache__','cache','raw','ep','data','shard','scenes','pilot','smoke','scratch_up','dbg','tmp','out_test','cutoff_checkpoints','valcache','traincache'}
-allowed={'.py','.sh','.c','.cc','.cpp','.h','.hpp','.md','.txt','.json','.jsonl','.csv','.yaml','.yml','.toml','.log','.png','.jpg','.svg','.pt','.wasm'}
+allowed={'.py','.sh','.c','.cc','.cpp','.h','.hpp','.md','.txt','.json','.jsonl','.csv','.yaml','.yml','.toml','.log','.png','.svg'}
 manifest=[];omitted=collections.Counter()
 def copytree(src,dst):
  if not src.exists():return
@@ -33,8 +33,8 @@ for name in ['vio_overnight','vio_loop3','vio_loop2','vio_fourlane_20261127','vi
 copytree(repo.parent/'tmp/vio_loop3/geometric_tokens',dest/'archived_prototypes/geometric_tokens')
 # Preserve the exact current best and its source/configuration.
 b=dest/'preserved_best';b.mkdir(exist_ok=True)
-for s,n in [('scratch_up/gslv_s3_snace6e1.wasm','gslv_s3_snace6e1.wasm'),('agents/anchors/base_sn.c','base_sn.c'),('agents/anchors/builds/snace6e1/flags.txt','flags.txt')]:
+for s,n in [('agents/anchors/base_sn.c','base_sn.c'),('agents/anchors/builds/snace6e1/flags.txt','flags.txt')]:
  p=sibling/s
  if p.exists():shutil.copy2(p,b/n)
-(repo/'gen3/SNAPSHOT_MANIFEST.json').write_text(json.dumps({'files':manifest,'omitted_counts':dict(omitted),'note':'Raw datasets, image/track arrays, caches, generated build copies and large files remain at original locations; checkpoint and result files from the overnight batch are included.'},indent=2)+'\n')
+(repo/'gen3/SNAPSHOT_MANIFEST.json').write_text(json.dumps({'files':manifest,'omitted_counts':dict(omitted),'note':'Raw datasets, image/track arrays, caches, generated build copies and large files remain at original locations; Research scripts and results are included; model checkpoints and compiled artifacts remain local/Hugging Face.'},indent=2)+'\n')
 print(json.dumps({'files':len(manifest),'bytes':sum(x['bytes'] for x in manifest),'omitted':dict(omitted)}),flush=True)

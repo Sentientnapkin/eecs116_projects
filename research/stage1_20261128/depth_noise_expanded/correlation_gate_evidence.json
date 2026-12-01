@@ -1,0 +1,81 @@
+{
+  "conclusion": "The physically shared scale produces rank-1 off-diagonal covariance. Keeping only marginal variances still overstates scale-direction information; the existing per-feature independent update cannot be called correlation-aware.",
+  "depths_m": [
+    2.0,
+    3.0,
+    5.0
+  ],
+  "independent_feature_sigma_fraction": 0.1,
+  "linearization": "depth observation y = z * scale_parameter + independent_feature_noise + alpha*z; alpha is common to the batch",
+  "model": "R = diag(feature_variance) + sigma_scale_fraction^2 * z z^T",
+  "scale_10pct": {
+    "covariance_m2": [
+      [
+        0.08000000000000002,
+        0.06000000000000001,
+        0.10000000000000002
+      ],
+      [
+        0.06000000000000001,
+        0.18000000000000005,
+        0.15000000000000002
+      ],
+      [
+        0.10000000000000002,
+        0.15000000000000002,
+        0.5
+      ]
+    ],
+    "eigenvalues_m2": [
+      0.04901002027028159,
+      0.1254464707704366,
+      0.585543508959282
+    ],
+    "information_overstatement_factor_if_only_diagonal_marginals_used": 1.9999999999999996,
+    "information_overstatement_factor_if_scale_ignored": 3.999999999999999,
+    "off_diagonal_m2": [
+      0.06000000000000001,
+      0.10000000000000002,
+      0.15000000000000002
+    ],
+    "sample_covariance_relative_max_error": 0.001035191951279657,
+    "scale_direction_information_exact_shared_R": 75.0,
+    "scale_direction_information_ignoring_shared_scale": 299.99999999999994,
+    "scale_direction_information_marginal_variances_as_independent": 149.99999999999997
+  },
+  "scale_5pct": {
+    "covariance_m2": [
+      [
+        0.05000000000000001,
+        0.015000000000000003,
+        0.025000000000000005
+      ],
+      [
+        0.015000000000000003,
+        0.11250000000000003,
+        0.037500000000000006
+      ],
+      [
+        0.025000000000000005,
+        0.037500000000000006,
+        0.3125
+      ]
+    ],
+    "eigenvalues_m2": [
+      0.045520280070050025,
+      0.10744007155234575,
+      0.3220396483776045
+    ],
+    "information_overstatement_factor_if_only_diagonal_marginals_used": 1.4,
+    "information_overstatement_factor_if_scale_ignored": 1.75,
+    "off_diagonal_m2": [
+      0.015000000000000003,
+      0.025000000000000005,
+      0.037500000000000006
+    ],
+    "sample_covariance_relative_max_error": 0.0013896129270120738,
+    "scale_direction_information_exact_shared_R": 171.4285714285714,
+    "scale_direction_information_ignoring_shared_scale": 299.99999999999994,
+    "scale_direction_information_marginal_variances_as_independent": 239.99999999999994
+  }
+}

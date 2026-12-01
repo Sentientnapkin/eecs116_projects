@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "phase": "complete",
+  "candidate_sha256": "83c1957883af70b2e6b1a0b0f01a40d1b5c05b3fee0bee1fc547b48e2d6ac6fd",
+  "source_commit": "26e46304",
+  "test745_opened": false,
+  "identity": {
+    "status": "pass",
+    "rows": [
+      {
+        "id": "s3v3va-ro-9300005",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-ro-9300014",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-wa-9300305",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-wa-9300314",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-fo-9300457",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      },
+      {
+        "id": "s3v3va-fo-9300460",
+        "frames": 1200,
+        "exact_pose_twist_identity": true,
+        "max_abs_delta": 0.0
+      }
+    ]
+  },
+  "fuel": [
+    {
+      "id": "s3v3va-ro-9300005",
+      "frames": 1200,
+      "peak": 2799501,
+      "mean": 1489174.0641666667,
+      "p95": 2179382.75
+    },
+    {
+      "id": "s3v3va-ro-9300014",
+      "frames": 1200,
+      "peak": 2801954,
+      "mean": 1612647.7075,
+      "p95": 2211171.1999999997
+    },
+    {
+      "id": "s3v3va-wa-9300305",
+      "frames": 1200,
+      "peak": 2507448,
+      "mean": 1698768.66,
+      "p95": 2068192.7
+    },
+    {
+      "id": "s3v3va-wa-9300314",
+      "frames": 1200,
+      "peak": 2567822,
+      "mean": 1682587.1675,
+      "p95": 2041956.7
+    },
+    {
+      "id": "s3v3va-fo-9300457",
+      "frames": 1200,
+      "peak": 2545943,
+      "mean": 1448666.5758333334,
+      "p95": 2135442.1
+    },
+    {
+      "id": "s3v3va-fo-9300460",
+      "frames": 1200,
+      "peak": 2437447,
+      "mean": 1612363.9675,
+      "p95": 2123810.6999999997
+    }
+  ],
+  "peak_fuel": 2801954
+}

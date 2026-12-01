@@ -1,0 +1,94 @@
+{
+  "columns": {
+    "body_rotation_world": [
+      0,
+      9
+    ],
+    "body_velocity_world": [
+      9,
+      12
+    ],
+    "body_position_world": [
+      12,
+      15
+    ],
+    "gyro_bias": [
+      15,
+      18
+    ],
+    "accel_bias": [
+      18,
+      21
+    ],
+    "covariance_diag_core": [
+      21,
+      39
+    ],
+    "attempted_depth_residual_count_sum_squares_beyond3s": [
+      39,
+      43
+    ],
+    "accepted_count_nis_ratio_sum": [
+      43,
+      45
+    ],
+    "tri_count_eigen_ratio_sum": [
+      45,
+      47
+    ],
+    "visual_update_count": [
+      47,
+      48
+    ],
+    "net_visual_update_core_delta": [
+      48,
+      63
+    ],
+    "depth_batch_update_count": [
+      63,
+      64
+    ],
+    "net_depth_batch_core_delta": [
+      64,
+      79
+    ],
+    "a2_update_count": [
+      79,
+      80
+    ],
+    "last_a2_prediction": [
+      80,
+      83
+    ],
+    "last_a2_scaled_innovation": [
+      83,
+      86
+    ],
+    "last_a2_world_velocity_correction": [
+      86,
+      89
+    ],
+    "clone_count_interval_and_core_cov_cross": [
+      89,
+      93
+    ]
+  },
+  "wasm_sha256": "edf50c3443d2aab6b8869fc9b7b2f534f16efb80379c5a0ae111d984b71d44e2",
+  "corrections": "Net nominal-state correction for complete visual batches, plus A2 velocity correction. No per-factor Kalman attribution.",
+  "covariance": "18 core diagonal entries, plus one position/velocity and one velocity/accel-bias cross entry",
+  "row_columns": [
+    "processing_frame",
+    "anchor_clone_id",
+    "obs_count",
+    "anchor_u",
+    "anchor_v",
+    "input_z",
+    "triangulated_z",
+    "log_residual",
+    "nis_over_gate",
+    "under_gate",
+    "last_imu_t_s",
+    "max_derotated_parallax_rad"
+  ],
+  "depth_innovation": "Pre-projection residual sums and accepted track-batch NIS ratio; acceptance count uses the existing gate"
+}

@@ -1,0 +1,37 @@
+{
+ "guest": {
+  "name": "oracle",
+  "wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/translation_epoch74_vsc/k5_cycle/schedule/replays/s3v3va-ro-9300030/build_oracle/solution.wasm",
+  "sha256": "7812d840d65ef5846aafa9f6e15708e2f4f804463c3fb5b83a9121a77810d558",
+  "archives": [
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/translation_epoch74_vsc/k5_cycle/schedule/replays/s3v3va-ro-9300030/pool/s3v3va-ro-9300030.zip"
+  ],
+  "evaluator_src": "/dev/shm/sebastian-vio/viobench",
+  "shared_cache": "/dev/shm/sebastian-vio/guard-cache/7812d840d65ef5846aafa9f6e15708e2f4f804463c3fb5b83a9121a77810d558",
+  "compile_lock": "/dev/shm/sebastian-vio/guard-cache/7812d840d65ef5846aafa9f6e15708e2f4f804463c3fb5b83a9121a77810d558/compile.lock",
+  "video": false
+ },
+ "rows": [
+  {
+   "episode": "s3v3va-ro-9300030",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 3738694,
+   "median_fuel_per_frame": 1707015.0,
+   "p95_fuel_per_frame": 2931313.25,
+   "scene": "ProcTHOR-Train-25",
+   "duration_s": 59.95,
+   "ate_30s": 0.19557329616470218,
+   "filled_30s": 0,
+   "ate_60s": 0.19178500785200067,
+   "filled_60s": 0,
+   "ate_full": 0.19178500785200067,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.19178500781877658
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-28T05:53:31.885797+00:00",
+  "policy": "Luna setup agents; detached compute; max3 concurrent children; no active polling",
+  "tasks": [
+    {
+      "name": "storage_enforcement",
+      "status": "gate_implemented_accounting_incomplete",
+      "dependencies": [],
+      "scope": "finish dataset-only accounting; shared reservation lock; hard600GB download gate; no deletions outside verified reproducible cache",
+      "agent": "/root/stage1_storage"
+    },
+    {
+      "name": "scene_split_audit",
+      "status": "flight_membership_complete_scene_identity_unverified",
+      "dependencies": [],
+      "scope": "train/val/twin120/environment membership audit from metadata; determine genuinely unseen-scene claims; never open TEST745",
+      "agent": "/root/stage1_scene_audit"
+    },
+    {
+      "name": "measurement_error_audit",
+      "status": "agent_running",
+      "dependencies": [],
+      "scope": "reuse cached A2/K5 residuals; signed perflight bias, autocorrelation, overlap inflation and calibration; no training; causal latency requirements",
+      "agent": "/root/stage1_measurement_errors"
+    },
+    {
+      "name": "translation_delay_noise",
+      "status": "agent_running",
+      "dependencies": [],
+      "scope": "separate diagnostic source finiteclone relativeT delayedfusion and correlated/sharedscale errors; finite-difference Jacobians and offidentity beforeeval",
+      "agent": "/root/stage1_translation_delay"
+    }
+  ]
+}

@@ -1,0 +1,5062 @@
+{
+  "windows": [
+    {
+      "window_id": "s3v3va-fo-9300479:0:10->12",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 0,
+      "cache_indices": [
+        10,
+        12
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 137,
+        "lk": 62,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.422134084188732,
+      "gt_body_displacement_m": [
+        -0.7408457243557324,
+        -0.8380969388742258,
+        -0.10143957402723927
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.8447265625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:1:21->23",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 1,
+      "cache_indices": [
+        21,
+        23
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 164,
+        "lk": 98,
+        "fb": 6
+      },
+      "rotation_gt_deg": 0.5559768557516488,
+      "gt_body_displacement_m": [
+        1.280893060197793,
+        -0.3324051951976077,
+        -0.4058709224876628
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 3
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 3
+        }
+      },
+      "dense_gt_median_depth_m": 4.06640625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:2:33->35",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 2,
+      "cache_indices": [
+        33,
+        35
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 153,
+        "lk": 128,
+        "fb": 71
+      },
+      "rotation_gt_deg": 0.7584254125080697,
+      "gt_body_displacement_m": [
+        -0.23083284681308347,
+        -0.4826312485483672,
+        0.0716331535042439
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 71,
+          "inliers": 45,
+          "inlier_fraction": 0.6338028169014085,
+          "median_residual_m": 0.10855496114524478,
+          "cheiral_inliers": 45,
+          "parallax_median": 0.223674590571058,
+          "singular_values": [
+            8.975033695067738,
+            7.529283482017641,
+            6.182039968089652
+          ],
+          "condition": 1.4517915997623623,
+          "displacement_body_m": [
+            -0.02968804270427217,
+            -0.18798510615644648,
+            0.028030706607383722
+          ],
+          "endpoint_norm_error_m": 0.3594116787498781,
+          "direction_error_deg": 16.44084837900432,
+          "speed_equiv_error_mps": 0.7188233574997562,
+          "estimated_norm_m": 0.19236813803010716,
+          "ground_truth_norm_m": 0.5397666476581809
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 71,
+          "inliers": 44,
+          "inlier_fraction": 0.6197183098591549,
+          "median_residual_m": 0.11767962646949676,
+          "cheiral_inliers": 44,
+          "parallax_median": 0.35647480457067193,
+          "singular_values": [
+            8.806210766980858,
+            7.457133894467341,
+            6.008451946626717
+          ],
+          "condition": 1.4656372132467275,
+          "displacement_body_m": [
+            -0.012101037282709275,
+            -0.2785671450867194,
+            0.05415752532191865
+          ],
+          "endpoint_norm_error_m": 0.29965173185283756,
+          "direction_error_deg": 23.00941833458638,
+          "speed_equiv_error_mps": 0.5993034637056751,
+          "estimated_norm_m": 0.2840407135853541,
+          "ground_truth_norm_m": 0.5397666476581809
+        }
+      },
+      "dense_gt_median_depth_m": 2.216796875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:3:44->46",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 3,
+      "cache_indices": [
+        44,
+        46
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 190,
+        "lk": 101,
+        "fb": 14
+      },
+      "rotation_gt_deg": 0.5351884583703089,
+      "gt_body_displacement_m": [
+        -0.0972986668954293,
+        -0.5653152470073703,
+        0.260648063197959
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 14,
+          "inliers": 9,
+          "inlier_fraction": 0.6428571428571429,
+          "median_residual_m": 0.0977417831071439,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.7436812201618092,
+          "singular_values": [
+            3.3736393863272163,
+            3.2549326340471603,
+            1.0122978819541044
+          ],
+          "condition": 3.3326547911123363,
+          "displacement_body_m": [
+            -0.01007079398295461,
+            -0.5608340624462667,
+            0.2731503732742566
+          ],
+          "endpoint_norm_error_m": 0.08823316034886998,
+          "direction_error_deg": 8.050015770795556,
+          "speed_equiv_error_mps": 0.17646632069773996,
+          "estimated_norm_m": 0.6238969409376005,
+          "ground_truth_norm_m": 0.6300680692809937
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 14,
+          "inliers": 8,
+          "inlier_fraction": 0.5714285714285714,
+          "median_residual_m": 0.07983846001998067,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.7689321295725582,
+          "singular_values": [
+            3.254678547751196,
+            3.126194349216853,
+            0.9380484752146244
+          ],
+          "condition": 3.4696272460829163,
+          "displacement_body_m": [
+            -0.17239290969727505,
+            -0.6194337252945642,
+            0.36005834283527155
+          ],
+          "endpoint_norm_error_m": 0.1358320974279375,
+          "direction_error_deg": 7.055454593160561,
+          "speed_equiv_error_mps": 0.271664194855875,
+          "estimated_norm_m": 0.7369256852569847,
+          "ground_truth_norm_m": 0.6300680692809937
+        }
+      },
+      "dense_gt_median_depth_m": 3.3193359375,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:4:56->58",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 4,
+      "cache_indices": [
+        56,
+        58
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 167,
+        "lk": 96,
+        "fb": 12
+      },
+      "rotation_gt_deg": 0.6474517946024525,
+      "gt_body_displacement_m": [
+        0.10779989499373314,
+        0.014052203469893366,
+        -0.0757627111145588
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 12,
+          "inliers": 5,
+          "inlier_fraction": 0.4166666666666667,
+          "median_residual_m": 0.06565711702282277,
+          "cheiral_inliers": 5,
+          "parallax_median": 0.12101272344485141,
+          "singular_values": [
+            2.60749136299724,
+            2.57390121211064,
+            0.5188526783845557
+          ],
+          "condition": 5.02549465701063,
+          "displacement_body_m": [
+            0.19148171434627645,
+            0.18966717818770595,
+            -0.10622142556346088
+          ],
+          "endpoint_norm_error_m": 0.1969035284629745,
+          "direction_error_deg": 35.23301340726076,
+          "speed_equiv_error_mps": 0.393807056925949,
+          "estimated_norm_m": 0.2896927280057438,
+          "ground_truth_norm_m": 0.13250762309560635
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 12,
+          "inliers": 6,
+          "inlier_fraction": 0.5,
+          "median_residual_m": 0.0903397640020564,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.1099231340263188,
+          "singular_values": [
+            2.662105077979231,
+            2.6573131424426757,
+            0.3635064344778571
+          ],
+          "condition": 7.323405655261909,
+          "displacement_body_m": [
+            0.1022635121366204,
+            0.13943802180173823,
+            -0.07574245169159395
+          ],
+          "endpoint_norm_error_m": 0.12550798932470855,
+          "direction_error_deg": 41.545127438592424,
+          "speed_equiv_error_mps": 0.2510159786494171,
+          "estimated_norm_m": 0.18877951908708787,
+          "ground_truth_norm_m": 0.13250762309560635
+        }
+      },
+      "dense_gt_median_depth_m": 4.78515625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:5:67->69",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 5,
+      "cache_indices": [
+        67,
+        69
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 165,
+        "lk": 139,
+        "fb": 12
+      },
+      "rotation_gt_deg": 0.5307437706536898,
+      "gt_body_displacement_m": [
+        0.03755847834097184,
+        0.11019216281411184,
+        -0.04539218464980212
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 12,
+          "inliers": 6,
+          "inlier_fraction": 0.5,
+          "median_residual_m": 0.08661093210020353,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.09961507186588453,
+          "singular_values": [
+            3.633807013697813,
+            3.036057199015256,
+            2.4363299486310437
+          ],
+          "condition": 1.4915085765536902,
+          "displacement_body_m": [
+            -0.012387250691951877,
+            -0.006726281515852283,
+            0.007259524244065288
+          ],
+          "endpoint_norm_error_m": 0.1376106860771129,
+          "direction_error_deg": 140.83032716670007,
+          "speed_equiv_error_mps": 0.2752213721542258,
+          "estimated_norm_m": 0.01585520529624041,
+          "ground_truth_norm_m": 0.12495360126151912
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 12,
+          "inliers": 8,
+          "inlier_fraction": 0.6666666666666666,
+          "median_residual_m": 0.13203478702531435,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.15320916449867544,
+          "singular_values": [
+            3.6648898416141766,
+            3.0421373713090447,
+            2.3500409770822905
+          ],
+          "condition": 1.5595003990799963,
+          "displacement_body_m": [
+            -0.03277781452240608,
+            -0.04133396759828647,
+            -0.029976820260641263
+          ],
+          "endpoint_norm_error_m": 0.16776470353077436,
+          "direction_error_deg": 125.70815699779433,
+          "speed_equiv_error_mps": 0.3355294070615487,
+          "estimated_norm_m": 0.06067529773491221,
+          "ground_truth_norm_m": 0.12495360126151912
+        }
+      },
+      "dense_gt_median_depth_m": 4.265625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:6:79->81",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 6,
+      "cache_indices": [
+        79,
+        81
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 162,
+        "lk": 133,
+        "fb": 26
+      },
+      "rotation_gt_deg": 0.5901788361752424,
+      "gt_body_displacement_m": [
+        -0.37958964067292905,
+        0.9574858380116984,
+        0.2968703242211987
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 26,
+          "inliers": 14,
+          "inlier_fraction": 0.5384615384615384,
+          "median_residual_m": 0.13303135701821028,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.5539397628206237,
+          "singular_values": [
+            4.756658631158099,
+            4.607822249953934,
+            1.6189572587176169
+          ],
+          "condition": 2.9381001910611704,
+          "displacement_body_m": [
+            -0.1841219260323553,
+            0.6454701744015129,
+            0.19458277635614452
+          ],
+          "endpoint_norm_error_m": 0.3821310563840094,
+          "direction_error_deg": 5.480803049787582,
+          "speed_equiv_error_mps": 0.7642621127680188,
+          "estimated_norm_m": 0.6988526930206744,
+          "ground_truth_norm_m": 1.0719139026537379
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 26,
+          "inliers": 14,
+          "inlier_fraction": 0.5384615384615384,
+          "median_residual_m": 0.13571966327857188,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.48803435087908476,
+          "singular_values": [
+            4.754602127832629,
+            4.605733378871195,
+            1.6191602670700613
+          ],
+          "condition": 2.9364617107584303,
+          "displacement_body_m": [
+            -0.24307301324625794,
+            0.6038719714459702,
+            0.22746266247705763
+          ],
+          "endpoint_norm_error_m": 0.38535305850649,
+          "direction_error_deg": 3.1952095619876917,
+          "speed_equiv_error_mps": 0.77070611701298,
+          "estimated_norm_m": 0.6895542839311565,
+          "ground_truth_norm_m": 1.0719139026537379
+        }
+      },
+      "dense_gt_median_depth_m": 4.01953125,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:7:90->92",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 7,
+      "cache_indices": [
+        90,
+        92
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 168,
+        "lk": 149,
+        "fb": 10
+      },
+      "rotation_gt_deg": 0.6067740904105936,
+      "gt_body_displacement_m": [
+        0.12461590570515527,
+        0.5469508524950938,
+        0.9082049797336608
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 6,
+          "inlier_fraction": 0.6,
+          "median_residual_m": 0.09143246725457027,
+          "cheiral_inliers": 6,
+          "parallax_median": 1.2260084960778634,
+          "singular_values": [
+            3.1896269877304504,
+            3.08301270016637,
+            0.8504177643078988
+          ],
+          "condition": 3.750658936818289,
+          "displacement_body_m": [
+            0.1973893021036167,
+            0.53432159485062,
+            0.8007947737476376
+          ],
+          "endpoint_norm_error_m": 0.13035496815226497,
+          "direction_error_deg": 5.5420470869266145,
+          "speed_equiv_error_mps": 0.26070993630452993,
+          "estimated_norm_m": 0.9827178501330853,
+          "ground_truth_norm_m": 1.0674833226860478
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 6,
+          "inlier_fraction": 0.6,
+          "median_residual_m": 0.10107585181380457,
+          "cheiral_inliers": 6,
+          "parallax_median": 1.2341030524651968,
+          "singular_values": [
+            3.1896269877304504,
+            3.08301270016637,
+            0.8504177643078988
+          ],
+          "condition": 3.750658936818289,
+          "displacement_body_m": [
+            0.15109141461784095,
+            0.4851733066898331,
+            0.8674489603472366
+          ],
+          "endpoint_norm_error_m": 0.07860324964105087,
+          "direction_error_deg": 2.6616385388943318,
+          "speed_equiv_error_mps": 0.15720649928210173,
+          "estimated_norm_m": 1.0053305187365342,
+          "ground_truth_norm_m": 1.0674833226860478
+        }
+      },
+      "dense_gt_median_depth_m": 3.0498046875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:8:102->104",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 8,
+      "cache_indices": [
+        102,
+        104
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 139,
+        "lk": 127,
+        "fb": 27
+      },
+      "rotation_gt_deg": 0.8337523074272172,
+      "gt_body_displacement_m": [
+        0.0329298935912892,
+        0.9586646335936939,
+        -0.2393831442655319
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 27,
+          "inliers": 8,
+          "inlier_fraction": 0.2962962962962963,
+          "median_residual_m": 0.09426299412512856,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.2912778785463152,
+          "singular_values": [
+            3.783350237915277,
+            3.7225453851950245,
+            0.7939766940494682
+          ],
+          "condition": 4.765064599842722,
+          "displacement_body_m": [
+            -0.21958550586428455,
+            0.3306142992457012,
+            -0.22128604036854052
+          ],
+          "endpoint_norm_error_m": 0.6771548970555348,
+          "direction_error_deg": 36.165729770772536,
+          "speed_equiv_error_mps": 1.3543097941110696,
+          "estimated_norm_m": 0.4544129409616182,
+          "ground_truth_norm_m": 0.9886488493665067
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 27,
+          "inliers": 9,
+          "inlier_fraction": 0.3333333333333333,
+          "median_residual_m": 0.12392064665679432,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.39417733688543083,
+          "singular_values": [
+            3.8655976078449714,
+            3.7064238128038003,
+            1.4543031411774063
+          ],
+          "condition": 2.6580411596411575,
+          "displacement_body_m": [
+            -0.16138776165342092,
+            0.34766155217096706,
+            -0.13577336075683077
+          ],
+          "endpoint_norm_error_m": 0.6494760225647975,
+          "direction_error_deg": 26.275299891223764,
+          "speed_equiv_error_mps": 1.298952045129595,
+          "estimated_norm_m": 0.406631245676758,
+          "ground_truth_norm_m": 0.9886488493665067
+        }
+      },
+      "dense_gt_median_depth_m": 1.353515625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:9:113->115",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 9,
+      "cache_indices": [
+        113,
+        115
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 150,
+        "lk": 132,
+        "fb": 51
+      },
+      "rotation_gt_deg": 0.2674217852344058,
+      "gt_body_displacement_m": [
+        -0.16036431213575958,
+        -0.01833576398525511,
+        0.3564261545247466
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 51,
+          "inliers": 24,
+          "inlier_fraction": 0.47058823529411764,
+          "median_residual_m": 0.09452054746208347,
+          "cheiral_inliers": 24,
+          "parallax_median": 0.34846987473965046,
+          "singular_values": [
+            6.221898514966814,
+            5.649911835823779,
+            2.9114360760119133
+          ],
+          "condition": 2.1370548253594404,
+          "displacement_body_m": [
+            -0.018779568674784343,
+            -0.1021859039386006,
+            0.24597244970754337
+          ],
+          "endpoint_norm_error_m": 0.19818452628535774,
+          "direction_error_deg": 27.63546039850802,
+          "speed_equiv_error_mps": 0.3963690525707155,
+          "estimated_norm_m": 0.26701512537399413,
+          "ground_truth_norm_m": 0.3912703879378004
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 51,
+          "inliers": 25,
+          "inlier_fraction": 0.49019607843137253,
+          "median_residual_m": 0.12416248062910869,
+          "cheiral_inliers": 25,
+          "parallax_median": 0.400987501139776,
+          "singular_values": [
+            6.476294229600949,
+            5.6816390636961405,
+            3.448965595490985
+          ],
+          "condition": 1.877749734026849,
+          "displacement_body_m": [
+            -0.1418649853959562,
+            -0.06681175392383594,
+            0.3111843893163696
+          ],
+          "endpoint_norm_error_m": 0.06884013371225613,
+          "direction_error_deg": 8.372717583447285,
+          "speed_equiv_error_mps": 0.13768026742451225,
+          "estimated_norm_m": 0.348461201137194,
+          "ground_truth_norm_m": 0.3912703879378004
+        }
+      },
+      "dense_gt_median_depth_m": 3.791015625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:10:125->127",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 10,
+      "cache_indices": [
+        125,
+        127
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 151,
+        "lk": 128,
+        "fb": 15
+      },
+      "rotation_gt_deg": 0.5742936382505327,
+      "gt_body_displacement_m": [
+        0.26589178908980005,
+        0.6315986768618883,
+        0.41265981840883253
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 15,
+          "inliers": 5
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 15,
+          "inliers": 5
+        }
+      },
+      "dense_gt_median_depth_m": 5.32421875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:11:136->138",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 11,
+      "cache_indices": [
+        136,
+        138
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 174,
+        "lk": 154,
+        "fb": 67
+      },
+      "rotation_gt_deg": 0.6463701748884353,
+      "gt_body_displacement_m": [
+        1.094462181421544,
+        0.1089967208826149,
+        -0.3773849363245181
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 67,
+          "inliers": 20,
+          "inlier_fraction": 0.29850746268656714,
+          "median_residual_m": 0.15571189861465407,
+          "cheiral_inliers": 20,
+          "parallax_median": 0.34112789332732946,
+          "singular_values": [
+            5.34313385203037,
+            5.24887933603867,
+            2.2589895692011783
+          ],
+          "condition": 2.3652760175956913,
+          "displacement_body_m": [
+            0.32392702037609106,
+            0.1404052777750067,
+            -0.13682160544729063
+          ],
+          "endpoint_norm_error_m": 0.8078252583425151,
+          "direction_error_deg": 16.811440557049036,
+          "speed_equiv_error_mps": 1.6156505166850301,
+          "estimated_norm_m": 0.37863241841393264,
+          "ground_truth_norm_m": 1.1628186195145949
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 67,
+          "inliers": 22,
+          "inlier_fraction": 0.3283582089552239,
+          "median_residual_m": 0.11751981865594892,
+          "cheiral_inliers": 22,
+          "parallax_median": 0.2607954393101391,
+          "singular_values": [
+            5.595364271578327,
+            5.519962053171333,
+            2.1710156215617795
+          ],
+          "condition": 2.57730263016401,
+          "displacement_body_m": [
+            0.2965800175775464,
+            0.10100255178917684,
+            -0.06862970532883282
+          ],
+          "endpoint_norm_error_m": 0.8555756230673438,
+          "direction_error_deg": 14.235811169164693,
+          "speed_equiv_error_mps": 1.7111512461346876,
+          "estimated_norm_m": 0.32073549655088923,
+          "ground_truth_norm_m": 1.1628186195145949
+        }
+      },
+      "dense_gt_median_depth_m": 6.86328125,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:12:148->150",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 12,
+      "cache_indices": [
+        148,
+        150
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 170,
+        "lk": 86,
+        "fb": 38
+      },
+      "rotation_gt_deg": 0.5248451102068106,
+      "gt_body_displacement_m": [
+        1.2909139186156111,
+        0.04964469509966517,
+        0.26751583208898033
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 38,
+          "inliers": 22,
+          "inlier_fraction": 0.5789473684210527,
+          "median_residual_m": 0.09876593998893685,
+          "cheiral_inliers": 22,
+          "parallax_median": 0.36549569595788456,
+          "singular_values": [
+            5.7051434579799345,
+            5.570680984231533,
+            2.886638565068136
+          ],
+          "condition": 1.9763968814867097,
+          "displacement_body_m": [
+            0.704834903675499,
+            0.06175510932056408,
+            0.15642403135983252
+          ],
+          "endpoint_norm_error_m": 0.5966377980609497,
+          "direction_error_deg": 2.8480621131660464,
+          "speed_equiv_error_mps": 1.1932755961218995,
+          "estimated_norm_m": 0.7246201850302726,
+          "ground_truth_norm_m": 1.3192755820696869
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 38,
+          "inliers": 24,
+          "inlier_fraction": 0.631578947368421,
+          "median_residual_m": 0.09752885225977159,
+          "cheiral_inliers": 24,
+          "parallax_median": 0.37106989443250027,
+          "singular_values": [
+            5.9184060000823795,
+            5.796396783922018,
+            2.9754952177523473
+          ],
+          "condition": 1.9890490714863494,
+          "displacement_body_m": [
+            0.7166835700988071,
+            0.0436211257663255,
+            0.23813401603107798
+          ],
+          "endpoint_norm_error_m": 0.5750131021638586,
+          "direction_error_deg": 6.763181325915045,
+          "speed_equiv_error_mps": 1.1500262043277172,
+          "estimated_norm_m": 0.7564693991522612,
+          "ground_truth_norm_m": 1.3192755820696869
+        }
+      },
+      "dense_gt_median_depth_m": 1.0302734375,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:13:159->161",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 13,
+      "cache_indices": [
+        159,
+        161
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 165,
+        "lk": 107,
+        "fb": 25
+      },
+      "rotation_gt_deg": 0.4945619737544349,
+      "gt_body_displacement_m": [
+        0.9605875295936818,
+        -0.8399944047660146,
+        -0.43135092584418194
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 7,
+          "inlier_fraction": 0.28,
+          "median_residual_m": 0.12700691204843018,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.5308652103789883,
+          "singular_values": [
+            3.178978209310271,
+            3.0505007696360553,
+            1.654971507387617
+          ],
+          "condition": 1.9208658246499413,
+          "displacement_body_m": [
+            0.2529178613157333,
+            -0.29262513108592025,
+            -0.24978128929424756
+          ],
+          "endpoint_norm_error_m": 0.9128948537956443,
+          "direction_error_deg": 15.886083515585712,
+          "speed_equiv_error_mps": 1.8257897075912886,
+          "estimated_norm_m": 0.46042111636747624,
+          "ground_truth_norm_m": 1.3469902090496932
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 7,
+          "inlier_fraction": 0.28,
+          "median_residual_m": 0.11956187375498357,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.45806970930856056,
+          "singular_values": [
+            3.3965935685318756,
+            3.2842073617335372,
+            1.7057363074352836
+          ],
+          "condition": 1.991277053625561,
+          "displacement_body_m": [
+            0.23814631948396622,
+            -0.2820686990831872,
+            -0.18256745520629838
+          ],
+          "endpoint_norm_error_m": 0.9460949267325672,
+          "direction_error_deg": 11.05250468426243,
+          "speed_equiv_error_mps": 1.8921898534651345,
+          "estimated_norm_m": 0.4118340638980033,
+          "ground_truth_norm_m": 1.3469902090496932
+        }
+      },
+      "dense_gt_median_depth_m": 5.455078125,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:14:171->173",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 14,
+      "cache_indices": [
+        171,
+        173
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 167,
+        "lk": 68,
+        "fb": 1
+      },
+      "rotation_gt_deg": 0.40177880592610576,
+      "gt_body_displacement_m": [
+        -0.54143925968776,
+        -1.3932399335354857,
+        -0.30507454901498116
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 0.65576171875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:15:182->184",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 15,
+      "cache_indices": [
+        182,
+        184
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 165,
+        "lk": 128,
+        "fb": 29
+      },
+      "rotation_gt_deg": 0.6472576822862973,
+      "gt_body_displacement_m": [
+        -0.39598529856651066,
+        -0.6397251581832972,
+        0.5963347838309826
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 29,
+          "inliers": 15,
+          "inlier_fraction": 0.5172413793103449,
+          "median_residual_m": 0.13131864296347104,
+          "cheiral_inliers": 15,
+          "parallax_median": 0.5446504229531669,
+          "singular_values": [
+            5.139172027127727,
+            4.725382431776878,
+            2.697696326727224
+          ],
+          "condition": 1.9050224357025531,
+          "displacement_body_m": [
+            -0.22162132091393788,
+            -0.4925404823933532,
+            0.36580338436370186
+          ],
+          "endpoint_norm_error_m": 0.3243622228783136,
+          "direction_error_deg": 7.432456593987245,
+          "speed_equiv_error_mps": 0.6487244457566272,
+          "estimated_norm_m": 0.6523222000605635,
+          "ground_truth_norm_m": 0.960035316590071
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 29,
+          "inliers": 15,
+          "inlier_fraction": 0.5172413793103449,
+          "median_residual_m": 0.12489002491437454,
+          "cheiral_inliers": 15,
+          "parallax_median": 0.6853183900506169,
+          "singular_values": [
+            5.0028806689287695,
+            4.577353405970018,
+            2.6930687144310883
+          ],
+          "condition": 1.8576877159206202,
+          "displacement_body_m": [
+            -0.16925413121779806,
+            -0.5510907835922418,
+            0.42071588157348566
+          ],
+          "endpoint_norm_error_m": 0.30017507131103627,
+          "direction_error_deg": 11.893518021107825,
+          "speed_equiv_error_mps": 0.6003501426220725,
+          "estimated_norm_m": 0.7136875126431441,
+          "ground_truth_norm_m": 0.960035316590071
+        }
+      },
+      "dense_gt_median_depth_m": 3.26171875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:16:194->196",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 16,
+      "cache_indices": [
+        194,
+        196
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 138,
+        "lk": 121,
+        "fb": 46
+      },
+      "rotation_gt_deg": 0.6576357377096244,
+      "gt_body_displacement_m": [
+        0.4030187973956434,
+        -0.17870004804781503,
+        0.4549968641165539
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 46,
+          "inliers": 27,
+          "inlier_fraction": 0.5869565217391305,
+          "median_residual_m": 0.09259068433613596,
+          "cheiral_inliers": 27,
+          "parallax_median": 0.3886583848291824,
+          "singular_values": [
+            6.265744477891444,
+            5.798906513248448,
+            3.283671908075745
+          ],
+          "condition": 1.9081518048382657,
+          "displacement_body_m": [
+            0.32234514800766084,
+            -0.20460819213280385,
+            0.34802466527277226
+          ],
+          "endpoint_norm_error_m": 0.13646435784107597,
+          "direction_error_deg": 7.050598598366532,
+          "speed_equiv_error_mps": 0.27292871568215193,
+          "estimated_norm_m": 0.5166159834636945,
+          "ground_truth_norm_m": 0.6335455820873663
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 46,
+          "inliers": 25,
+          "inlier_fraction": 0.5434782608695652,
+          "median_residual_m": 0.1137789336119638,
+          "cheiral_inliers": 25,
+          "parallax_median": 0.386930418721566,
+          "singular_values": [
+            6.095483130109614,
+            5.675124785710905,
+            3.218033419591775
+          ],
+          "condition": 1.8941640235926636,
+          "displacement_body_m": [
+            0.2987574993279711,
+            -0.2573333670063502,
+            0.361393806084699
+          ],
+          "endpoint_norm_error_m": 0.1606709357603469,
+          "direction_error_deg": 12.504990897890764,
+          "speed_equiv_error_mps": 0.3213418715206938,
+          "estimated_norm_m": 0.534866327465015,
+          "ground_truth_norm_m": 0.6335455820873663
+        }
+      },
+      "dense_gt_median_depth_m": 1.9365234375,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:17:205->207",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 17,
+      "cache_indices": [
+        205,
+        207
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 171,
+        "lk": 116,
+        "fb": 18
+      },
+      "rotation_gt_deg": 0.2521324496096569,
+      "gt_body_displacement_m": [
+        1.0243950017668169,
+        0.6014985655241217,
+        -0.3714043474813718
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 18,
+          "inliers": 1
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 18,
+          "inliers": 1
+        }
+      },
+      "dense_gt_median_depth_m": 5.0625,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:18:217->219",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 18,
+      "cache_indices": [
+        217,
+        219
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 166,
+        "lk": 134,
+        "fb": 78
+      },
+      "rotation_gt_deg": 0.92278860639104,
+      "gt_body_displacement_m": [
+        0.8468490763219069,
+        0.7145610541220944,
+        -0.3216441769158201
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 78,
+          "inliers": 52,
+          "inlier_fraction": 0.6666666666666666,
+          "median_residual_m": 0.1009535129410723,
+          "cheiral_inliers": 52,
+          "parallax_median": 0.5593563809953317,
+          "singular_values": [
+            8.399084409699327,
+            7.719683015932315,
+            4.976508998209464
+          ],
+          "condition": 1.687746251985337,
+          "displacement_body_m": [
+            0.46191812803812804,
+            0.4766436328633262,
+            -0.17407305445483034
+          ],
+          "endpoint_norm_error_m": 0.47597664908004444,
+          "direction_error_deg": 5.731510184435647,
+          "speed_equiv_error_mps": 0.9519532981600889,
+          "estimated_norm_m": 0.6861916190442959,
+          "ground_truth_norm_m": 1.1537789366595321
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 78,
+          "inliers": 52,
+          "inlier_fraction": 0.6666666666666666,
+          "median_residual_m": 0.10107265543383878,
+          "cheiral_inliers": 52,
+          "parallax_median": 0.36977405401190316,
+          "singular_values": [
+            8.413679556648203,
+            7.728077267249382,
+            4.939287803112667
+          ],
+          "condition": 1.703419580318042,
+          "displacement_body_m": [
+            0.42680569198857327,
+            0.31949737912608733,
+            -0.11778391115489024
+          ],
+          "endpoint_norm_error_m": 0.6116132437902798,
+          "direction_error_deg": 4.93683925324441,
+          "speed_equiv_error_mps": 1.2232264875805596,
+          "estimated_norm_m": 0.5459988312343047,
+          "ground_truth_norm_m": 1.1537789366595321
+        }
+      },
+      "dense_gt_median_depth_m": 4.671875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-fo-9300479:19:229->231",
+      "id": "s3v3va-fo-9300479",
+      "setting_class": "forest",
+      "label_index": 19,
+      "cache_indices": [
+        229,
+        231
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 159,
+        "lk": 130,
+        "fb": 82
+      },
+      "rotation_gt_deg": 0.3905569316818372,
+      "gt_body_displacement_m": [
+        0.936512666550793,
+        0.11134734451245659,
+        0.13349794673827486
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 82,
+          "inliers": 38,
+          "inlier_fraction": 0.4634146341463415,
+          "median_residual_m": 0.1352801454969223,
+          "cheiral_inliers": 38,
+          "parallax_median": 0.3251810819604908,
+          "singular_values": [
+            7.591572695099686,
+            7.217443850471888,
+            4.133532493161528
+          ],
+          "condition": 1.836582319761391,
+          "displacement_body_m": [
+            0.40905481436602603,
+            0.09002004624527679,
+            0.0465275954255362
+          ],
+          "endpoint_norm_error_m": 0.5350051228635162,
+          "direction_error_deg": 5.844345421338056,
+          "speed_equiv_error_mps": 1.0700102457270324,
+          "estimated_norm_m": 0.4214193481772143,
+          "ground_truth_norm_m": 0.9525103188540205
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 82,
+          "inliers": 39,
+          "inlier_fraction": 0.47560975609756095,
+          "median_residual_m": 0.14277823901718018,
+          "cheiral_inliers": 39,
+          "parallax_median": 0.26975191301680723,
+          "singular_values": [
+            7.529573403393511,
+            7.041752132811716,
+            4.072256172875649
+          ],
+          "condition": 1.8489930602957267,
+          "displacement_body_m": [
+            0.3722930866227977,
+            0.04708568686441847,
+            0.05859323094551873
+          ],
+          "endpoint_norm_error_m": 0.5727861830262587,
+          "direction_error_deg": 0.9207919168729073,
+          "speed_equiv_error_mps": 1.1455723660525174,
+          "estimated_norm_m": 0.37980570159919785,
+          "ground_truth_norm_m": 0.9525103188540205
+        }
+      },
+      "dense_gt_median_depth_m": 1.77685546875,
+      "sampled_exposure_s": 0.03756,
+      "exposure_blur_proxy_bin": "medium_10_to_40ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:0:10->12",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 0,
+      "cache_indices": [
+        10,
+        12
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 32,
+        "lk": 26,
+        "fb": 8
+      },
+      "rotation_gt_deg": 0.6521762811179497,
+      "gt_body_displacement_m": [
+        0.6251240048859581,
+        -0.5150553064094451,
+        -0.4761088311611654
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 5,
+          "inlier_fraction": 0.8333333333333334,
+          "median_residual_m": 0.08874113564761002,
+          "cheiral_inliers": 5,
+          "parallax_median": 0.977738712138582,
+          "singular_values": [
+            2.731055752314002,
+            2.469318882102491,
+            1.2577720923857736
+          ],
+          "condition": 2.171343893577466,
+          "displacement_body_m": [
+            0.29640968257180245,
+            -0.7292708030742764,
+            -0.4566421600653919
+          ],
+          "endpoint_norm_error_m": 0.3928362712242417,
+          "direction_error_deg": 24.4577147404444,
+          "speed_equiv_error_mps": 0.7856725424484834,
+          "estimated_norm_m": 0.9100641002083885,
+          "ground_truth_norm_m": 0.9395432982331564
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 5,
+          "inlier_fraction": 0.8333333333333334,
+          "median_residual_m": 0.09867519659557385,
+          "cheiral_inliers": 5,
+          "parallax_median": 1.029305502273621,
+          "singular_values": [
+            2.723859496402461,
+            2.463187801566646,
+            1.2540016708171726
+          ],
+          "condition": 2.1721338653619595,
+          "displacement_body_m": [
+            0.29768432575459164,
+            -0.7379619175706701,
+            -0.4883185994568018
+          ],
+          "endpoint_norm_error_m": 0.39629935555191975,
+          "direction_error_deg": 24.425655487589722,
+          "speed_equiv_error_mps": 0.7925987111038395,
+          "estimated_norm_m": 0.9336266942199107,
+          "ground_truth_norm_m": 0.9395432982331564
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 8,
+          "inliers": 7,
+          "inlier_fraction": 0.875,
+          "median_residual_m": 0.07601844701473436,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.7106360689115984,
+          "singular_values": [
+            3.11839042295578,
+            2.8407959475458466,
+            1.39019313707219
+          ],
+          "condition": 2.2431346694195686,
+          "displacement_body_m": [
+            0.19664799190283222,
+            -0.518516649892706,
+            -0.35331813316400656
+          ],
+          "endpoint_norm_error_m": 0.4457367273573655,
+          "direction_error_deg": 25.369746190406563,
+          "speed_equiv_error_mps": 0.891473454714731,
+          "estimated_norm_m": 0.65754365038214,
+          "ground_truth_norm_m": 0.9395432982331564
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 8,
+          "inliers": 7,
+          "inlier_fraction": 0.875,
+          "median_residual_m": 0.09252858918413727,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.7446742967094298,
+          "singular_values": [
+            2.9171702287848404,
+            2.701883922861509,
+            1.2097404813279742
+          ],
+          "condition": 2.4114016797904965,
+          "displacement_body_m": [
+            0.10300291444241975,
+            -0.5174950813178354,
+            -0.41621852285869265
+          ],
+          "endpoint_norm_error_m": 0.5255504111083146,
+          "direction_error_deg": 33.07629843558658,
+          "speed_equiv_error_mps": 1.0511008222166291,
+          "estimated_norm_m": 0.6720480774040333,
+          "ground_truth_norm_m": 0.9395432982331564
+        }
+      },
+      "dense_gt_median_depth_m": 2.4453125,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:1:21->23",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 1,
+      "cache_indices": [
+        21,
+        23
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 32,
+        "lk": 24,
+        "fb": 13
+      },
+      "rotation_gt_deg": 0.7337952354417068,
+      "gt_body_displacement_m": [
+        0.029188683566582496,
+        0.2900472559229253,
+        0.11873884122403615
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 6,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.022785347648280694,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.33399718862225675,
+          "singular_values": [
+            2.7654346777026575,
+            2.752439674598635,
+            0.5023270418342393
+          ],
+          "condition": 5.50524747305006,
+          "displacement_body_m": [
+            -0.018976831207858598,
+            0.29746150475174743,
+            0.12053626596064713
+          ],
+          "endpoint_norm_error_m": 0.04876595774581255,
+          "direction_error_deg": 8.706874491733702,
+          "speed_equiv_error_mps": 0.0975319154916251,
+          "estimated_norm_m": 0.3215158757256028,
+          "ground_truth_norm_m": 0.31476706043040126
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 6,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.022650422021800606,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.30539714038604693,
+          "singular_values": [
+            2.7654346777026575,
+            2.752439674598635,
+            0.5023270418342393
+          ],
+          "condition": 5.50524747305006,
+          "displacement_body_m": [
+            -0.03230442499727245,
+            0.285602830976854,
+            0.07700177384449873
+          ],
+          "endpoint_norm_error_m": 0.07445225387717526,
+          "direction_error_deg": 13.593064160950801,
+          "speed_equiv_error_mps": 0.14890450775435052,
+          "estimated_norm_m": 0.2975597857769043,
+          "ground_truth_norm_m": 0.31476706043040126
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 13,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.05125970044230959,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.23923912186210786,
+          "singular_values": [
+            4.219242568392166,
+            4.0780388930146,
+            1.456814870944136
+          ],
+          "condition": 2.8962105292471025,
+          "displacement_body_m": [
+            -0.007720929687689859,
+            0.23072783484350692,
+            0.09610960481234741
+          ],
+          "endpoint_norm_error_m": 0.07343837966862696,
+          "direction_error_deg": 7.098744274646408,
+          "speed_equiv_error_mps": 0.14687675933725391,
+          "estimated_norm_m": 0.2500639971367339,
+          "ground_truth_norm_m": 0.31476706043040126
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 13,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.04786468669375135,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.22038238678598354,
+          "singular_values": [
+            4.219242568392166,
+            4.0780388930146,
+            1.456814870944136
+          ],
+          "condition": 2.8962105292471025,
+          "displacement_body_m": [
+            -0.010218696022487745,
+            0.21848533012849727,
+            0.06423528238700354
+          ],
+          "endpoint_norm_error_m": 0.0982073760742347,
+          "direction_error_deg": 9.835993763463446,
+          "speed_equiv_error_mps": 0.1964147521484694,
+          "estimated_norm_m": 0.2279614720366065,
+          "ground_truth_norm_m": 0.31476706043040126
+        }
+      },
+      "dense_gt_median_depth_m": 2.80859375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:2:33->35",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 2,
+      "cache_indices": [
+        33,
+        35
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 22,
+        "lk": 0,
+        "fb": 0
+      },
+      "rotation_gt_deg": 1.1406320483447505,
+      "gt_body_displacement_m": [
+        0.24312769911792717,
+        -0.5092115278463933,
+        -0.15121069852572205
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 0.7177734375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:3:44->46",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 3,
+      "cache_indices": [
+        44,
+        46
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 41,
+        "lk": 28,
+        "fb": 13
+      },
+      "rotation_gt_deg": 1.2057899423792158,
+      "gt_body_displacement_m": [
+        -0.6861867970101484,
+        0.44879808875770827,
+        0.26805642715734174
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 6,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.06328093230408863,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.2664449790956081,
+          "singular_values": [
+            3.2033571720042726,
+            2.9635549067923965,
+            1.245821001078322
+          ],
+          "condition": 2.5712820455198644,
+          "displacement_body_m": [
+            -0.5469981006582944,
+            0.36539196745410985,
+            0.23352153536820167
+          ],
+          "endpoint_norm_error_m": 0.16589976797430073,
+          "direction_error_deg": 1.5337781599181786,
+          "speed_equiv_error_mps": 0.33179953594860145,
+          "estimated_norm_m": 0.6980333226175446,
+          "ground_truth_norm_m": 0.8626275517301645
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 6,
+          "inliers": 6,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.0576313036171533,
+          "cheiral_inliers": 6,
+          "parallax_median": 0.3779243150703442,
+          "singular_values": [
+            3.2033571720042726,
+            2.9635549067923965,
+            1.245821001078322
+          ],
+          "condition": 2.5712820455198644,
+          "displacement_body_m": [
+            -0.5619030146013391,
+            0.3226671649116614,
+            0.3063618591719141
+          ],
+          "endpoint_norm_error_m": 0.18117056781365057,
+          "direction_error_deg": 7.8330192926878315,
+          "speed_equiv_error_mps": 0.36234113562730114,
+          "estimated_norm_m": 0.7167333436400694,
+          "ground_truth_norm_m": 0.8626275517301645
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 13,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.06256504858568626,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.16907465056159232,
+          "singular_values": [
+            4.728568656110226,
+            4.5157843539221245,
+            1.5940811441662328
+          ],
+          "condition": 2.9663287050443428,
+          "displacement_body_m": [
+            -0.5670992450747728,
+            0.40298276161638047,
+            0.2244492023736443
+          ],
+          "endpoint_norm_error_m": 0.13484242388938125,
+          "direction_error_deg": 2.114840121649499,
+          "speed_equiv_error_mps": 0.2696848477787625,
+          "estimated_norm_m": 0.731008963262768,
+          "ground_truth_norm_m": 0.8626275517301645
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 13,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.04669130345083191,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.20958499621083826,
+          "singular_values": [
+            4.728568656110226,
+            4.5157843539221245,
+            1.5940811441662328
+          ],
+          "condition": 2.9663287050443428,
+          "displacement_body_m": [
+            -0.5685344062333285,
+            0.36637118847577005,
+            0.27603879042875523
+          ],
+          "endpoint_norm_error_m": 0.1438749355134067,
+          "direction_error_deg": 4.113724305418886,
+          "speed_equiv_error_mps": 0.2877498710268134,
+          "estimated_norm_m": 0.7305180577080911,
+          "ground_truth_norm_m": 0.8626275517301645
+        }
+      },
+      "dense_gt_median_depth_m": 1.9638671875,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:4:56->58",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 4,
+      "cache_indices": [
+        56,
+        58
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 39,
+        "lk": 34,
+        "fb": 16
+      },
+      "rotation_gt_deg": 1.0905413929260626,
+      "gt_body_displacement_m": [
+        0.7574008146774419,
+        -0.2283016643171528,
+        -0.10506483771952718
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 16,
+          "inliers": 14,
+          "inlier_fraction": 0.875,
+          "median_residual_m": 0.06375431502660554,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.43283271268061285,
+          "singular_values": [
+            4.383164572784876,
+            4.311378516856495,
+            1.3002016114725163
+          ],
+          "condition": 3.3711422398721798,
+          "displacement_body_m": [
+            0.5355017397022799,
+            -0.12288619017507359,
+            -0.04866266642284129
+          ],
+          "endpoint_norm_error_m": 0.25205718912661995,
+          "direction_error_deg": 4.572696060333228,
+          "speed_equiv_error_mps": 0.5041143782532399,
+          "estimated_norm_m": 0.5515715584249187,
+          "ground_truth_norm_m": 0.7980076842543968
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 16,
+          "inliers": 14,
+          "inlier_fraction": 0.875,
+          "median_residual_m": 0.05797271811665719,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.4092088646732349,
+          "singular_values": [
+            4.383164572784876,
+            4.311378516856495,
+            1.3002016114725163
+          ],
+          "condition": 3.3711422398721798,
+          "displacement_body_m": [
+            0.5162611798115326,
+            -0.13104322617217534,
+            -0.06301498195806543
+          ],
+          "endpoint_norm_error_m": 0.2633927061693702,
+          "direction_error_deg": 2.641777494514077,
+          "speed_equiv_error_mps": 0.5267854123387404,
+          "estimated_norm_m": 0.536347667895725,
+          "ground_truth_norm_m": 0.7980076842543968
+        }
+      },
+      "dense_gt_median_depth_m": 2.53515625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:5:67->69",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 5,
+      "cache_indices": [
+        67,
+        69
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 3,
+        "lk": 0,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.8599495361822421,
+      "gt_body_displacement_m": [
+        -0.12391310641423654,
+        -0.008686306348926956,
+        0.0124405032663503
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 0.68212890625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:6:79->81",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 6,
+      "cache_indices": [
+        79,
+        81
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 26,
+        "lk": 16,
+        "fb": 9
+      },
+      "rotation_gt_deg": 0.514208321508191,
+      "gt_body_displacement_m": [
+        0.24002326848185876,
+        0.5043028671363253,
+        -0.31376858573399724
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 9,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.1178379629325224,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.7640834484793592,
+          "singular_values": [
+            3.982313485969817,
+            3.744600767115572,
+            1.3972952381238088
+          ],
+          "condition": 2.85001578572399,
+          "displacement_body_m": [
+            -0.006440475726956958,
+            0.5416922696141472,
+            -0.22126028512723075
+          ],
+          "endpoint_norm_error_m": 0.26589496104332055,
+          "direction_error_deg": 24.522342794130758,
+          "speed_equiv_error_mps": 0.5317899220866411,
+          "estimated_norm_m": 0.5851735712264344,
+          "ground_truth_norm_m": 0.6406116425792974
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 9,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.11610177148419502,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.749175890079929,
+          "singular_values": [
+            3.982313485969817,
+            3.744600767115572,
+            1.3972952381238088
+          ],
+          "condition": 2.85001578572399,
+          "displacement_body_m": [
+            -0.01595685335255786,
+            0.5273278534622234,
+            -0.22225081848046388
+          ],
+          "endpoint_norm_error_m": 0.2728213233835333,
+          "direction_error_deg": 25.19678837873754,
+          "speed_equiv_error_mps": 0.5456426467670666,
+          "estimated_norm_m": 0.5724724556878062,
+          "ground_truth_norm_m": 0.6406116425792974
+        }
+      },
+      "dense_gt_median_depth_m": 1.5712890625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:7:90->92",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 7,
+      "cache_indices": [
+        90,
+        92
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 28,
+        "lk": 26,
+        "fb": 15
+      },
+      "rotation_gt_deg": 0.740011145811467,
+      "gt_body_displacement_m": [
+        0.15086924580252906,
+        -0.1521679874977008,
+        0.14636718456599904
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 5
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 5
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 15,
+          "inliers": 14,
+          "inlier_fraction": 0.9333333333333333,
+          "median_residual_m": 0.052468412723240404,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.22985955335373864,
+          "singular_values": [
+            4.209280281746888,
+            4.0371407629214175,
+            1.8625448436651009
+          ],
+          "condition": 2.2599618452481924,
+          "displacement_body_m": [
+            0.11538738720760232,
+            -0.12530610691663274,
+            0.14496015246718938
+          ],
+          "endpoint_norm_error_m": 0.04452530355908894,
+          "direction_error_deg": 6.290421849214775,
+          "speed_equiv_error_mps": 0.08905060711817787,
+          "estimated_norm_m": 0.22367233928340477,
+          "ground_truth_norm_m": 0.2594994768123851
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 15,
+          "inliers": 14,
+          "inlier_fraction": 0.9333333333333333,
+          "median_residual_m": 0.047789804187686524,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.21312049662932678,
+          "singular_values": [
+            4.209280281746888,
+            4.0371407629214175,
+            1.8625448436651009
+          ],
+          "condition": 2.2599618452481924,
+          "displacement_body_m": [
+            0.10784267758788524,
+            -0.13114487933721639,
+            0.12426479009699261
+          ],
+          "endpoint_norm_error_m": 0.052742511225010794,
+          "direction_error_deg": 4.7282270688125125,
+          "speed_equiv_error_mps": 0.10548502245002159,
+          "estimated_norm_m": 0.21040617990816535,
+          "ground_truth_norm_m": 0.2594994768123851
+        }
+      },
+      "dense_gt_median_depth_m": 2.40625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:8:102->104",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 8,
+      "cache_indices": [
+        102,
+        104
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 1,
+        "lk": 1,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.7376895181623444,
+      "gt_body_displacement_m": [
+        -0.3595449483546494,
+        -0.14060066772008434,
+        -0.19438323719448572
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 0.71728515625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:9:113->115",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 9,
+      "cache_indices": [
+        113,
+        115
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 16,
+        "lk": 8,
+        "fb": 0
+      },
+      "rotation_gt_deg": 1.215850796098306,
+      "gt_body_displacement_m": [
+        -0.2218523651590519,
+        0.7354053142907242,
+        -0.08872536209987467
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.2099609375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:10:125->127",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 10,
+      "cache_indices": [
+        125,
+        127
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 24,
+        "lk": 14,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.7156147034872499,
+      "gt_body_displacement_m": [
+        0.06229113501917946,
+        0.2161827648212096,
+        0.0866574463270528
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.134765625,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:11:136->138",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 11,
+      "cache_indices": [
+        136,
+        138
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 36,
+        "lk": 33,
+        "fb": 14
+      },
+      "rotation_gt_deg": 0.37796005091512236,
+      "gt_body_displacement_m": [
+        0.4426563260546516,
+        0.595069993423606,
+        0.12743061193111882
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 4,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 4,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 14,
+          "inliers": 10,
+          "inlier_fraction": 0.7142857142857143,
+          "median_residual_m": 0.05450802585837726,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.4512767788031147,
+          "singular_values": [
+            3.770992417821728,
+            3.6711902686102733,
+            1.737885454977568
+          ],
+          "condition": 2.1698739735815344,
+          "displacement_body_m": [
+            0.17659587240528093,
+            0.39999134699793454,
+            0.1530577362824509
+          ],
+          "endpoint_norm_error_m": 0.3309087378566781,
+          "direction_error_deg": 15.643010487853562,
+          "speed_equiv_error_mps": 0.6618174757133563,
+          "estimated_norm_m": 0.4632557074227069,
+          "ground_truth_norm_m": 0.7525234088893926
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 14,
+          "inliers": 10,
+          "inlier_fraction": 0.7142857142857143,
+          "median_residual_m": 0.055737806823542194,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.44800242351386954,
+          "singular_values": [
+            3.779262432426012,
+            3.6801340322419223,
+            1.7413102364871382
+          ],
+          "condition": 2.170355605357361,
+          "displacement_body_m": [
+            0.17792494740103293,
+            0.3920139511343583,
+            0.1468767841214978
+          ],
+          "endpoint_norm_error_m": 0.334204447556995,
+          "direction_error_deg": 14.924419026947112,
+          "speed_equiv_error_mps": 0.66840889511399,
+          "estimated_norm_m": 0.45486812869831234,
+          "ground_truth_norm_m": 0.7525234088893926
+        }
+      },
+      "dense_gt_median_depth_m": 2.083984375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:12:148->150",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 12,
+      "cache_indices": [
+        148,
+        150
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 9,
+        "lk": 3,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.8560752555899804,
+      "gt_body_displacement_m": [
+        -0.22986223068802902,
+        0.3042889999700686,
+        -0.0866272957496352
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.0458984375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:13:159->161",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 13,
+      "cache_indices": [
+        159,
+        161
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 30,
+        "lk": 27,
+        "fb": 13
+      },
+      "rotation_gt_deg": 0.687350338225243,
+      "gt_body_displacement_m": [
+        0.1341165329524952,
+        -0.04718571930370641,
+        -0.06011161268091642
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 5
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 6,
+          "inliers": 5
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 12,
+          "inlier_fraction": 0.9230769230769231,
+          "median_residual_m": 0.04749546877463897,
+          "cheiral_inliers": 12,
+          "parallax_median": 0.04868388678201001,
+          "singular_values": [
+            3.758286942608395,
+            3.7067160676086903,
+            1.293072529490775
+          ],
+          "condition": 2.9064780643731147,
+          "displacement_body_m": [
+            0.12100111943370219,
+            -0.03769437539146223,
+            -0.062319149125004324
+          ],
+          "endpoint_norm_error_m": 0.016339305315141443,
+          "direction_error_deg": 3.7741003595882843,
+          "speed_equiv_error_mps": 0.032678610630282885,
+          "estimated_norm_m": 0.1412296469868351,
+          "ground_truth_norm_m": 0.15436043047525624
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 13,
+          "inliers": 12,
+          "inlier_fraction": 0.9230769230769231,
+          "median_residual_m": 0.042053704231849856,
+          "cheiral_inliers": 12,
+          "parallax_median": 0.07956313374632924,
+          "singular_values": [
+            3.758286942608395,
+            3.7067160676086903,
+            1.293072529490775
+          ],
+          "condition": 2.9064780643731147,
+          "displacement_body_m": [
+            0.11064874637863271,
+            -0.05871493318782198,
+            -0.08638717231883485
+          ],
+          "endpoint_norm_error_m": 0.037068380241762,
+          "direction_error_deg": 13.867572608834505,
+          "speed_equiv_error_mps": 0.074136760483524,
+          "estimated_norm_m": 0.15216218977018386,
+          "ground_truth_norm_m": 0.15436043047525624
+        }
+      },
+      "dense_gt_median_depth_m": 1.28955078125,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:14:171->173",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 14,
+      "cache_indices": [
+        171,
+        173
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 3,
+        "lk": 3,
+        "fb": 2
+      },
+      "rotation_gt_deg": 0.48314014892704177,
+      "gt_body_displacement_m": [
+        -0.09890796248501506,
+        -0.05199359487429791,
+        0.008296819004794453
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 0.69873046875,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:15:182->184",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 15,
+      "cache_indices": [
+        182,
+        184
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 30,
+        "lk": 25,
+        "fb": 1
+      },
+      "rotation_gt_deg": 0.35696432664485894,
+      "gt_body_displacement_m": [
+        -0.15372085517827275,
+        0.523850045416107,
+        -0.1570287297385538
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.0615234375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:16:194->196",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 16,
+      "cache_indices": [
+        194,
+        196
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 30,
+        "lk": 24,
+        "fb": 0
+      },
+      "rotation_gt_deg": 0.6726671030087094,
+      "gt_body_displacement_m": [
+        0.08300744090715259,
+        0.37106579546005075,
+        0.24162845229025817
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.09375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:17:205->207",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 17,
+      "cache_indices": [
+        205,
+        207
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 44,
+        "lk": 38,
+        "fb": 25
+      },
+      "rotation_gt_deg": 0.9664789582281021,
+      "gt_body_displacement_m": [
+        0.3594792674236598,
+        0.06923858110909793,
+        -0.02378714308254526
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 9,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.030491318879011506,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.22404117681021135,
+          "singular_values": [
+            3.6808325075256936,
+            3.6415167065695986,
+            0.8985298572157087
+          ],
+          "condition": 4.096505506151525,
+          "displacement_body_m": [
+            0.3876052503447519,
+            0.09605158669070463,
+            -0.02995920990203639
+          ],
+          "endpoint_norm_error_m": 0.03934593489067325,
+          "direction_error_deg": 3.062521748356513,
+          "speed_equiv_error_mps": 0.0786918697813465,
+          "estimated_norm_m": 0.4004513599160003,
+          "ground_truth_norm_m": 0.3668584917887029
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 9,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.03399438818547922,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.27215038517363793,
+          "singular_values": [
+            3.6808325075256936,
+            3.6415167065695986,
+            0.8985298572157087
+          ],
+          "condition": 4.096505506151525,
+          "displacement_body_m": [
+            0.40651833147766453,
+            0.07106508248755386,
+            -0.05545235627958992
+          ],
+          "endpoint_norm_error_m": 0.05673354722892401,
+          "direction_error_deg": 4.0558073203224145,
+          "speed_equiv_error_mps": 0.11346709445784801,
+          "estimated_norm_m": 0.4163920791673465,
+          "ground_truth_norm_m": 0.3668584917887029
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 25,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.030829793203199132,
+          "cheiral_inliers": 25,
+          "parallax_median": 0.1326090437478316,
+          "singular_values": [
+            5.57620201171215,
+            5.227169352037754,
+            2.426603865846844
+          ],
+          "condition": 2.297944913957412,
+          "displacement_body_m": [
+            0.2711867087451979,
+            0.05447338154014552,
+            -0.024850656608615188
+          ],
+          "endpoint_norm_error_m": 0.08952495795765987,
+          "direction_error_deg": 1.4872319580058782,
+          "speed_equiv_error_mps": 0.17904991591531974,
+          "estimated_norm_m": 0.277717726172368,
+          "ground_truth_norm_m": 0.3668584917887029
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 25,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.034041192199026696,
+          "cheiral_inliers": 25,
+          "parallax_median": 0.13328311654398753,
+          "singular_values": [
+            5.57620201171215,
+            5.227169352037754,
+            2.426603865846844
+          ],
+          "condition": 2.297944913957412,
+          "displacement_body_m": [
+            0.2810356424177715,
+            0.026032338620464765,
+            -0.033554311505101436
+          ],
+          "endpoint_norm_error_m": 0.09008650993931097,
+          "direction_error_deg": 6.369999079157988,
+          "speed_equiv_error_mps": 0.18017301987862194,
+          "estimated_norm_m": 0.2842263302085179,
+          "ground_truth_norm_m": 0.3668584917887029
+        }
+      },
+      "dense_gt_median_depth_m": 2.814453125,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:18:217->219",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 18,
+      "cache_indices": [
+        217,
+        219
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 21,
+        "lk": 11,
+        "fb": 5
+      },
+      "rotation_gt_deg": 0.6003448351969964,
+      "gt_body_displacement_m": [
+        0.0811494143463306,
+        0.09752107714749386,
+        0.42239568197780564
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 1.630859375,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-ro-9300009:19:229->231",
+      "id": "s3v3va-ro-9300009",
+      "setting_class": "room",
+      "label_index": 19,
+      "cache_indices": [
+        229,
+        231
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 30,
+        "lk": 25,
+        "fb": 1
+      },
+      "rotation_gt_deg": 0.1457333327807076,
+      "gt_body_displacement_m": [
+        0.15130049341082816,
+        0.01436607657710194,
+        -0.4373356195024828
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "no_valid_depth_tracks",
+          "tracks": 0,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        }
+      },
+      "dense_gt_median_depth_m": 2.501953125,
+      "sampled_exposure_s": 0.04433,
+      "exposure_blur_proxy_bin": "long_>40ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:0:10->12",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 0,
+      "cache_indices": [
+        10,
+        12
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 36,
+        "lk": 32,
+        "fb": 25
+      },
+      "rotation_gt_deg": 0.48875195563075285,
+      "gt_body_displacement_m": [
+        -0.45592324103896453,
+        -0.33926618260875213,
+        -0.2638517710816521
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 10,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.12330500111245309,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.42952753462610577,
+          "singular_values": [
+            3.582088975651886,
+            3.337040341817028,
+            1.7687705035174326
+          ],
+          "condition": 2.0251858387102404,
+          "displacement_body_m": [
+            -0.4538717248732829,
+            -0.2651548979357496,
+            -0.2557389709205739
+          ],
+          "endpoint_norm_error_m": 0.07458222818416237,
+          "direction_error_deg": 5.8369213216772655,
+          "speed_equiv_error_mps": 0.14916445636832473,
+          "estimated_norm_m": 0.5845588796573712,
+          "ground_truth_norm_m": 0.6265662786045172
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 9,
+          "inlier_fraction": 0.9,
+          "median_residual_m": 0.13510382069115198,
+          "cheiral_inliers": 9,
+          "parallax_median": 0.37483204613011883,
+          "singular_values": [
+            3.4840043860382,
+            3.271273917893827,
+            1.6930324938208936
+          ],
+          "condition": 2.0578485048301585,
+          "displacement_body_m": [
+            -0.45285923352415836,
+            -0.25067437193237113,
+            -0.22763828458195978
+          ],
+          "endpoint_norm_error_m": 0.09575653327806892,
+          "direction_error_deg": 7.100725351028375,
+          "speed_equiv_error_mps": 0.19151306655613784,
+          "estimated_norm_m": 0.565454078364631,
+          "ground_truth_norm_m": 0.6265662786045172
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 23,
+          "inlier_fraction": 0.92,
+          "median_residual_m": 0.07609119436141391,
+          "cheiral_inliers": 23,
+          "parallax_median": 0.45832110168993184,
+          "singular_values": [
+            5.73680086381778,
+            5.6509871174677695,
+            2.724287111303311
+          ],
+          "condition": 2.1057989225934666,
+          "displacement_body_m": [
+            -0.43221634636980705,
+            -0.2995932684515611,
+            -0.24213762675721104
+          ],
+          "endpoint_norm_error_m": 0.05106330420488898,
+          "direction_error_deg": 1.75765314160434,
+          "speed_equiv_error_mps": 0.10212660840977796,
+          "estimated_norm_m": 0.5789626299359645,
+          "ground_truth_norm_m": 0.6265662786045172
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 22,
+          "inlier_fraction": 0.88,
+          "median_residual_m": 0.0793035424827185,
+          "cheiral_inliers": 22,
+          "parallax_median": 0.40649882437389034,
+          "singular_values": [
+            5.719773076450619,
+            5.629604476692121,
+            2.7117605318289293
+          ],
+          "condition": 2.1092471143065703,
+          "displacement_body_m": [
+            -0.43044411876336813,
+            -0.2881601333678287,
+            -0.2217039915982147
+          ],
+          "endpoint_norm_error_m": 0.07097499035811805,
+          "direction_error_deg": 3.129905657437202,
+          "speed_equiv_error_mps": 0.1419499807162361,
+          "estimated_norm_m": 0.5634457043328298,
+          "ground_truth_norm_m": 0.6265662786045172
+        }
+      },
+      "dense_gt_median_depth_m": 4.23046875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:1:21->23",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 1,
+      "cache_indices": [
+        21,
+        23
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 33,
+        "lk": 32,
+        "fb": 19
+      },
+      "rotation_gt_deg": 0.6530842388201386,
+      "gt_body_displacement_m": [
+        -0.49062889868007586,
+        -0.06326227316552556,
+        -0.26698670292590504
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 19,
+          "inliers": 12,
+          "inlier_fraction": 0.631578947368421,
+          "median_residual_m": 0.08629623433912526,
+          "cheiral_inliers": 12,
+          "parallax_median": 0.23318835273230792,
+          "singular_values": [
+            4.240502488553805,
+            4.031456717807517,
+            1.8424605434771286
+          ],
+          "condition": 2.301543174732547,
+          "displacement_body_m": [
+            -0.5179649978749402,
+            -0.07309916751318263,
+            -0.2313618849826563
+          ],
+          "endpoint_norm_error_m": 0.04596905984559667,
+          "direction_error_deg": 4.538440289426572,
+          "speed_equiv_error_mps": 0.09193811969119334,
+          "estimated_norm_m": 0.5719786264690623,
+          "ground_truth_norm_m": 0.5621394230663237
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 19,
+          "inliers": 13,
+          "inlier_fraction": 0.6842105263157895,
+          "median_residual_m": 0.09218007337145123,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.1519803093197263,
+          "singular_values": [
+            4.245669130236656,
+            4.038759406226242,
+            1.8511132050449244
+          ],
+          "condition": 2.2935761673925383,
+          "displacement_body_m": [
+            -0.5140512997485142,
+            -0.0840514702762288,
+            -0.13765346013173144
+          ],
+          "endpoint_norm_error_m": 0.1330709858683519,
+          "direction_error_deg": 13.671260653802443,
+          "speed_equiv_error_mps": 0.2661419717367038,
+          "estimated_norm_m": 0.538759560021881,
+          "ground_truth_norm_m": 0.5621394230663237
+        }
+      },
+      "dense_gt_median_depth_m": 4.3515625,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:2:33->35",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 2,
+      "cache_indices": [
+        33,
+        35
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 57,
+        "lk": 55,
+        "fb": 43
+      },
+      "rotation_gt_deg": 0.32559847807244197,
+      "gt_body_displacement_m": [
+        -0.2674025902353719,
+        0.38026163470800495,
+        -0.31883589600030876
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 10,
+          "inliers": 4
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 10,
+          "inliers": 4
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 43,
+          "inliers": 22,
+          "inlier_fraction": 0.5116279069767442,
+          "median_residual_m": 0.10454251239959544,
+          "cheiral_inliers": 22,
+          "parallax_median": 0.5710954594706277,
+          "singular_values": [
+            5.5604339923407675,
+            5.178705557179315,
+            2.891819404232303
+          ],
+          "condition": 1.922815091496665,
+          "displacement_body_m": [
+            -0.29783531430180754,
+            0.45334765994695286,
+            -0.40872169276839077
+          ],
+          "endpoint_norm_error_m": 0.11977969043191289,
+          "direction_error_deg": 2.9464325387555927,
+          "speed_equiv_error_mps": 0.23955938086382578,
+          "estimated_norm_m": 0.6791784723944755,
+          "ground_truth_norm_m": 0.5637015031678646
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 43,
+          "inliers": 21,
+          "inlier_fraction": 0.4883720930232558,
+          "median_residual_m": 0.11093344808176948,
+          "cheiral_inliers": 21,
+          "parallax_median": 0.5466831896026512,
+          "singular_values": [
+            5.169091383889567,
+            4.99342624590707,
+            2.390750685400072
+          ],
+          "condition": 2.1621206324257787,
+          "displacement_body_m": [
+            -0.22516201260013902,
+            0.5108342381486722,
+            -0.32653498180719714
+          ],
+          "endpoint_norm_error_m": 0.13745088974064054,
+          "direction_error_deg": 10.408017339735181,
+          "speed_equiv_error_mps": 0.2749017794812811,
+          "estimated_norm_m": 0.6467415597647225,
+          "ground_truth_norm_m": 0.5637015031678646
+        }
+      },
+      "dense_gt_median_depth_m": 11.296875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:3:44->46",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 3,
+      "cache_indices": [
+        44,
+        46
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 53,
+        "lk": 47,
+        "fb": 28
+      },
+      "rotation_gt_deg": 0.5664919524673141,
+      "gt_body_displacement_m": [
+        -0.12848423082544402,
+        -0.02610413224773058,
+        -0.10901760955935956
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 28,
+          "inliers": 17,
+          "inlier_fraction": 0.6071428571428571,
+          "median_residual_m": 0.09255152919651513,
+          "cheiral_inliers": 17,
+          "parallax_median": 0.15300071519176855,
+          "singular_values": [
+            5.34480808204364,
+            5.207813897961671,
+            2.299973884656891
+          ],
+          "condition": 2.3238559871043822,
+          "displacement_body_m": [
+            -0.2692633838656658,
+            -0.007141811305467617,
+            -0.14639300714682646
+          ],
+          "endpoint_norm_error_m": 0.1468851928924791,
+          "direction_error_deg": 13.905164792153244,
+          "speed_equiv_error_mps": 0.2937703857849582,
+          "estimated_norm_m": 0.3065692220380294,
+          "ground_truth_norm_m": 0.17051235288168992
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 28,
+          "inliers": 18,
+          "inlier_fraction": 0.6428571428571429,
+          "median_residual_m": 0.10904714274684557,
+          "cheiral_inliers": 18,
+          "parallax_median": 0.13893512663018767,
+          "singular_values": [
+            5.221629277720474,
+            5.06511651662812,
+            2.2853126366101897
+          ],
+          "condition": 2.2848643087475904,
+          "displacement_body_m": [
+            -0.2895716229912128,
+            0.013688448466190122,
+            -0.10349892882997218
+          ],
+          "endpoint_norm_error_m": 0.16602124331432708,
+          "direction_error_deg": 23.505619047864965,
+          "speed_equiv_error_mps": 0.33204248662865415,
+          "estimated_norm_m": 0.3078167096376158,
+          "ground_truth_norm_m": 0.17051235288168992
+        }
+      },
+      "dense_gt_median_depth_m": 5.92578125,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:4:56->58",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 4,
+      "cache_indices": [
+        56,
+        58
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 50,
+        "lk": 45,
+        "fb": 17
+      },
+      "rotation_gt_deg": 0.8410156122933136,
+      "gt_body_displacement_m": [
+        -0.3758614069017481,
+        0.389981289827338,
+        -0.15668564626228412
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 17,
+          "inliers": 8,
+          "inlier_fraction": 0.47058823529411764,
+          "median_residual_m": 0.14676777759664622,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.45909216112144,
+          "singular_values": [
+            3.5253365364924423,
+            3.4595790393669175,
+            1.1397770351815426
+          ],
+          "condition": 3.0930054104230393,
+          "displacement_body_m": [
+            -0.366893622535864,
+            0.34071765523168185,
+            -0.16755089307877705
+          ],
+          "endpoint_norm_error_m": 0.051238466393820105,
+          "direction_error_deg": 3.8456403268430295,
+          "speed_equiv_error_mps": 0.10247693278764021,
+          "estimated_norm_m": 0.5279893489603366,
+          "ground_truth_norm_m": 0.5638329498691835
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 17,
+          "inliers": 7,
+          "inlier_fraction": 0.4117647058823529,
+          "median_residual_m": 0.12925529652706652,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.3427913291000815,
+          "singular_values": [
+            3.4711740152472963,
+            3.371079725756738,
+            1.149570371122848
+          ],
+          "condition": 3.019540258206909,
+          "displacement_body_m": [
+            -0.5822775023378256,
+            0.10044027714820443,
+            -0.1307248136747576
+          ],
+          "endpoint_norm_error_m": 0.35653270159548006,
+          "direction_error_deg": 35.29058478150975,
+          "speed_equiv_error_mps": 0.7130654031909601,
+          "estimated_norm_m": 0.6051647014761227,
+          "ground_truth_norm_m": 0.5638329498691835
+        }
+      },
+      "dense_gt_median_depth_m": 6.1484375,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:5:67->69",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 5,
+      "cache_indices": [
+        67,
+        69
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 68,
+        "lk": 68,
+        "fb": 56
+      },
+      "rotation_gt_deg": 0.48955289365062565,
+      "gt_body_displacement_m": [
+        0.7443246959704157,
+        0.2646126178733788,
+        0.40217776191672194
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 5,
+          "inlier_fraction": 0.5555555555555556,
+          "median_residual_m": 0.1329531790112713,
+          "cheiral_inliers": 5,
+          "parallax_median": 0.6901826972601496,
+          "singular_values": [
+            2.973553034626063,
+            2.4691270621654313,
+            1.6773024678108173
+          ],
+          "condition": 1.7728186130358985,
+          "displacement_body_m": [
+            0.5901166602195861,
+            0.3922056580021629,
+            0.30115171666154733
+          ],
+          "endpoint_norm_error_m": 0.2242016146224983,
+          "direction_error_deg": 13.313696431043745,
+          "speed_equiv_error_mps": 0.4484032292449966,
+          "estimated_norm_m": 0.7699060379590648,
+          "ground_truth_norm_m": 0.8864457359306311
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 9,
+          "inliers": 7,
+          "inlier_fraction": 0.7777777777777778,
+          "median_residual_m": 0.12564591700720626,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.7222634821226642,
+          "singular_values": [
+            3.2022359357940733,
+            2.745230641426147,
+            1.6678088252868746
+          ],
+          "condition": 1.9200257770810552,
+          "displacement_body_m": [
+            0.7306068229863716,
+            0.3319877342970022,
+            0.34295023584688067
+          ],
+          "endpoint_norm_error_m": 0.090749579594932,
+          "direction_error_deg": 5.846021424350938,
+          "speed_equiv_error_mps": 0.181499159189864,
+          "estimated_norm_m": 0.8727067375615518,
+          "ground_truth_norm_m": 0.8864457359306311
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 56,
+          "inliers": 41,
+          "inlier_fraction": 0.7321428571428571,
+          "median_residual_m": 0.08390795709924304,
+          "cheiral_inliers": 41,
+          "parallax_median": 0.5059497039321181,
+          "singular_values": [
+            7.925633315489205,
+            7.263459688338487,
+            4.362688231684009
+          ],
+          "condition": 1.8166856980357475,
+          "displacement_body_m": [
+            0.6582997461342387,
+            0.25863852741181886,
+            0.3654655531031931
+          ],
+          "endpoint_norm_error_m": 0.09372175855759335,
+          "direction_error_deg": 1.7068041220769907,
+          "speed_equiv_error_mps": 0.1874435171151867,
+          "estimated_norm_m": 0.7961265691629568,
+          "ground_truth_norm_m": 0.8864457359306311
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 56,
+          "inliers": 39,
+          "inlier_fraction": 0.6964285714285714,
+          "median_residual_m": 0.08735126489248249,
+          "cheiral_inliers": 39,
+          "parallax_median": 0.5238271789360828,
+          "singular_values": [
+            7.874961612504176,
+            7.158729856921698,
+            4.479372033747471
+          ],
+          "condition": 1.75805035910713,
+          "displacement_body_m": [
+            0.6574965560444646,
+            0.27149797558181427,
+            0.3439094171804215
+          ],
+          "endpoint_norm_error_m": 0.10479376905180011,
+          "direction_error_deg": 2.8253056196342436,
+          "speed_equiv_error_mps": 0.20958753810360023,
+          "estimated_norm_m": 0.7901180666082331,
+          "ground_truth_norm_m": 0.8864457359306311
+        }
+      },
+      "dense_gt_median_depth_m": 13.46875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:6:79->81",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 6,
+      "cache_indices": [
+        79,
+        81
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 62,
+        "lk": 55,
+        "fb": 34
+      },
+      "rotation_gt_deg": 0.7890233332319682,
+      "gt_body_displacement_m": [
+        -0.3870291212450694,
+        0.06480810651772916,
+        0.22764509410710368
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 34,
+          "inliers": 20,
+          "inlier_fraction": 0.5882352941176471,
+          "median_residual_m": 0.11004609744674497,
+          "cheiral_inliers": 20,
+          "parallax_median": 0.4074367576361903,
+          "singular_values": [
+            5.304202018410597,
+            5.094292486063592,
+            2.207077211011775
+          ],
+          "condition": 2.4032698049467096,
+          "displacement_body_m": [
+            -0.3678436971690813,
+            0.087045628898092,
+            0.23058694110173872
+          ],
+          "endpoint_norm_error_m": 0.029516814908327863,
+          "direction_error_deg": 3.507971095880628,
+          "speed_equiv_error_mps": 0.059033629816655726,
+          "estimated_norm_m": 0.44278241209869645,
+          "ground_truth_norm_m": 0.4536671910477724
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 34,
+          "inliers": 21,
+          "inlier_fraction": 0.6176470588235294,
+          "median_residual_m": 0.15319449406803493,
+          "cheiral_inliers": 21,
+          "parallax_median": 0.6136761968809804,
+          "singular_values": [
+            5.235612734618725,
+            5.110960937680741,
+            2.2117663974442947
+          ],
+          "condition": 2.3671635217301867,
+          "displacement_body_m": [
+            -0.3947806856620912,
+            0.19067826555034575,
+            0.4088193388361557
+          ],
+          "endpoint_norm_error_m": 0.22074304210767293,
+          "direction_error_deg": 18.2887484150134,
+          "speed_equiv_error_mps": 0.44148608421534585,
+          "estimated_norm_m": 0.5994524522691942,
+          "ground_truth_norm_m": 0.4536671910477724
+        }
+      },
+      "dense_gt_median_depth_m": 10.8671875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:7:90->92",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 7,
+      "cache_indices": [
+        90,
+        92
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 56,
+        "lk": 49,
+        "fb": 32
+      },
+      "rotation_gt_deg": 0.3840324031771209,
+      "gt_body_displacement_m": [
+        -0.5159951015783516,
+        0.09125945691896009,
+        0.11221064264005326
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 32,
+          "inliers": 14,
+          "inlier_fraction": 0.4375,
+          "median_residual_m": 0.11888289897925115,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.34597320151546407,
+          "singular_values": [
+            4.367513331522828,
+            4.065951606623154,
+            1.9392578934194888
+          ],
+          "condition": 2.252157047468092,
+          "displacement_body_m": [
+            -0.49995208862346,
+            0.06446328226844474,
+            0.13230522134087241
+          ],
+          "endpoint_norm_error_m": 0.03713765385340269,
+          "direction_error_deg": 3.6973049812576657,
+          "speed_equiv_error_mps": 0.07427530770680538,
+          "estimated_norm_m": 0.5211643476618852,
+          "ground_truth_norm_m": 0.5358828805361211
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 32,
+          "inliers": 13,
+          "inlier_fraction": 0.40625,
+          "median_residual_m": 0.13036157765514847,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.30875138759388937,
+          "singular_values": [
+            3.8183750835477444,
+            3.6508665568414793,
+            1.4992353271335936
+          ],
+          "condition": 2.5468817432738478,
+          "displacement_body_m": [
+            -0.3608017510704931,
+            0.07654661883278606,
+            0.12771748367308897
+          ],
+          "endpoint_norm_error_m": 0.15665856428944072,
+          "direction_error_deg": 7.259254930504549,
+          "speed_equiv_error_mps": 0.31331712857888144,
+          "estimated_norm_m": 0.3903191566731662,
+          "ground_truth_norm_m": 0.5358828805361211
+        }
+      },
+      "dense_gt_median_depth_m": 12.08203125,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:8:102->104",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 8,
+      "cache_indices": [
+        102,
+        104
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 68,
+        "lk": 61,
+        "fb": 45
+      },
+      "rotation_gt_deg": 0.537334074229337,
+      "gt_body_displacement_m": [
+        0.32175128277690235,
+        0.39408000198138154,
+        0.01651964088758668
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 45,
+          "inliers": 38,
+          "inlier_fraction": 0.8444444444444444,
+          "median_residual_m": 0.09672998933348612,
+          "cheiral_inliers": 38,
+          "parallax_median": 0.5180422958593331,
+          "singular_values": [
+            7.863948748910791,
+            7.064595979991098,
+            4.517715728793656
+          ],
+          "condition": 1.740691362847362,
+          "displacement_body_m": [
+            0.2759927163538472,
+            0.3739151782465062,
+            -0.012900825876370182
+          ],
+          "endpoint_norm_error_m": 0.058017500652482706,
+          "direction_error_deg": 4.4420774991795495,
+          "speed_equiv_error_mps": 0.11603500130496541,
+          "estimated_norm_m": 0.4649203924456144,
+          "ground_truth_norm_m": 0.5090145719577021
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 45,
+          "inliers": 38,
+          "inlier_fraction": 0.8444444444444444,
+          "median_residual_m": 0.10358374489630487,
+          "cheiral_inliers": 38,
+          "parallax_median": 0.67664807881388,
+          "singular_values": [
+            7.7049767406816025,
+            6.836023727302862,
+            4.394610840486196
+          ],
+          "condition": 1.7532785086902405,
+          "displacement_body_m": [
+            0.32803533738438495,
+            0.5194743870779671,
+            -0.005820093084609903
+          ],
+          "endpoint_norm_error_m": 0.12752374237768094,
+          "direction_error_deg": 7.361072793784532,
+          "speed_equiv_error_mps": 0.2550474847553619,
+          "estimated_norm_m": 0.614405969116862,
+          "ground_truth_norm_m": 0.5090145719577021
+        }
+      },
+      "dense_gt_median_depth_m": 12.96875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:9:113->115",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 9,
+      "cache_indices": [
+        113,
+        115
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 63,
+        "lk": 58,
+        "fb": 23
+      },
+      "rotation_gt_deg": 0.3746863921647667,
+      "gt_body_displacement_m": [
+        -0.2007150664030282,
+        0.5613982040468442,
+        -0.13639739151893346
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 23,
+          "inliers": 11,
+          "inlier_fraction": 0.4782608695652174,
+          "median_residual_m": 0.1383007475319081,
+          "cheiral_inliers": 11,
+          "parallax_median": 0.5646260647446806,
+          "singular_values": [
+            3.636451294306177,
+            3.545308549394068,
+            1.1340756271126322
+          ],
+          "condition": 3.206533327556486,
+          "displacement_body_m": [
+            0.11382996175501245,
+            0.5434153905072847,
+            0.01838250633234245
+          ],
+          "endpoint_norm_error_m": 0.3510253168940846,
+          "direction_error_deg": 34.58402514346732,
+          "speed_equiv_error_mps": 0.7020506337881692,
+          "estimated_norm_m": 0.5555136932357212,
+          "ground_truth_norm_m": 0.6116034089190178
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 23,
+          "inliers": 10,
+          "inlier_fraction": 0.43478260869565216,
+          "median_residual_m": 0.1308762674823059,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.648607162689963,
+          "singular_values": [
+            3.5897948004974536,
+            3.534601733600894,
+            1.141161343728077
+          ],
+          "condition": 3.1457381729825333,
+          "displacement_body_m": [
+            0.16354731079466947,
+            0.5870922619215411,
+            -0.020625785072545467
+          ],
+          "endpoint_norm_error_m": 0.3830800554857475,
+          "direction_error_deg": 36.55713426471602,
+          "speed_equiv_error_mps": 0.766160110971495,
+          "estimated_norm_m": 0.6097954328183989,
+          "ground_truth_norm_m": 0.6116034089190178
+        }
+      },
+      "dense_gt_median_depth_m": 14.171875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:10:125->127",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 10,
+      "cache_indices": [
+        125,
+        127
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 54,
+        "lk": 51,
+        "fb": 25
+      },
+      "rotation_gt_deg": 0.6410902246681778,
+      "gt_body_displacement_m": [
+        -0.5119852669536393,
+        0.21163597051111677,
+        -0.570195750221475
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 7,
+          "inlier_fraction": 0.28,
+          "median_residual_m": 0.13460446398397935,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.438521461797564,
+          "singular_values": [
+            3.3744447226505945,
+            3.3596712006712153,
+            1.005943847250791
+          ],
+          "condition": 3.3545060510811147,
+          "displacement_body_m": [
+            -0.373332601647223,
+            0.11929468559536886,
+            -0.4579679328437879
+          ],
+          "endpoint_norm_error_m": 0.20086452521494164,
+          "direction_error_deg": 4.82307886442765,
+          "speed_equiv_error_mps": 0.40172905042988327,
+          "estimated_norm_m": 0.6027794629689984,
+          "ground_truth_norm_m": 0.7950106233016023
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 25,
+          "inliers": 7,
+          "inlier_fraction": 0.28,
+          "median_residual_m": 0.1152844536280639,
+          "cheiral_inliers": 7,
+          "parallax_median": 0.642513715704713,
+          "singular_values": [
+            3.2101799567847555,
+            3.188579702102255,
+            0.8532628569575192
+          ],
+          "condition": 3.7622403584181545,
+          "displacement_body_m": [
+            -0.8653993471714955,
+            0.10326496939375186,
+            -0.7321490450917918
+          ],
+          "endpoint_norm_error_m": 0.40357732307299543,
+          "direction_error_deg": 12.811830553093028,
+          "speed_equiv_error_mps": 0.8071546461459909,
+          "estimated_norm_m": 1.1382538856588917,
+          "ground_truth_norm_m": 0.7950106233016023
+        }
+      },
+      "dense_gt_median_depth_m": 15.33984375,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "far_>=15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:11:136->138",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 11,
+      "cache_indices": [
+        136,
+        138
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 64,
+        "lk": 59,
+        "fb": 56
+      },
+      "rotation_gt_deg": 0.4426316897994006,
+      "gt_body_displacement_m": [
+        0.4817351995873622,
+        -0.20299256569845758,
+        0.0496527673242603
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 8,
+          "inliers": 8,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.05704878085181767,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.6382122451858165,
+          "singular_values": [
+            4.293200179224141,
+            3.417159777249291,
+            2.6489685901919113
+          ],
+          "condition": 1.6207063364662655,
+          "displacement_body_m": [
+            0.522672108340134,
+            -0.2037241327362713,
+            0.035827741134474074
+          ],
+          "endpoint_norm_error_m": 0.043214546598476,
+          "direction_error_deg": 2.353830604626308,
+          "speed_equiv_error_mps": 0.086429093196952,
+          "estimated_norm_m": 0.562115007921569,
+          "ground_truth_norm_m": 0.525109685259447
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 8,
+          "inliers": 8,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.09491991386900123,
+          "cheiral_inliers": 8,
+          "parallax_median": 0.7099889415479599,
+          "singular_values": [
+            4.271498278795705,
+            3.4110284411308456,
+            2.621616782980541
+          ],
+          "condition": 1.629337402219175,
+          "displacement_body_m": [
+            0.5581287612051185,
+            -0.15920469630674347,
+            0.035507426057565565
+          ],
+          "endpoint_norm_error_m": 0.08918208588087066,
+          "direction_error_deg": 7.170655385754348,
+          "speed_equiv_error_mps": 0.17836417176174132,
+          "estimated_norm_m": 0.5814762477657329,
+          "ground_truth_norm_m": 0.525109685259447
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 56,
+          "inliers": 52,
+          "inlier_fraction": 0.9285714285714286,
+          "median_residual_m": 0.04702965089219745,
+          "cheiral_inliers": 52,
+          "parallax_median": 0.3556327959502831,
+          "singular_values": [
+            10.245798834043873,
+            8.678885865004395,
+            6.3626462989531465
+          ],
+          "condition": 1.610304636253256,
+          "displacement_body_m": [
+            0.4021252270946016,
+            -0.1676736379517587,
+            0.047613975682477945
+          ],
+          "endpoint_norm_error_m": 0.08711676674919268,
+          "direction_error_deg": 0.8387501547309295,
+          "speed_equiv_error_mps": 0.17423353349838536,
+          "estimated_norm_m": 0.43827643994419085,
+          "ground_truth_norm_m": 0.525109685259447
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 56,
+          "inliers": 50,
+          "inlier_fraction": 0.8928571428571429,
+          "median_residual_m": 0.07037127604167766,
+          "cheiral_inliers": 50,
+          "parallax_median": 0.357763888921358,
+          "singular_values": [
+            9.985143689749785,
+            8.65346674911598,
+            5.950702949233182
+          ],
+          "condition": 1.6779771692412386,
+          "displacement_body_m": [
+            0.432926108850702,
+            -0.1340275423965329,
+            0.047005151375828114
+          ],
+          "endpoint_norm_error_m": 0.08453112827701367,
+          "direction_error_deg": 5.641835200204295,
+          "speed_equiv_error_mps": 0.16906225655402735,
+          "estimated_norm_m": 0.45562910585401456,
+          "ground_truth_norm_m": 0.525109685259447
+        }
+      },
+      "dense_gt_median_depth_m": 6.3828125,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "high_>40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:12:148->150",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 12,
+      "cache_indices": [
+        148,
+        150
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 60,
+        "lk": 58,
+        "fb": 31
+      },
+      "rotation_gt_deg": 0.42085047813611354,
+      "gt_body_displacement_m": [
+        0.29408005428568934,
+        0.3605576165696734,
+        0.240633157729604
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 1,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 31,
+          "inliers": 14,
+          "inlier_fraction": 0.45161290322580644,
+          "median_residual_m": 0.12107423711684455,
+          "cheiral_inliers": 14,
+          "parallax_median": 0.40307162580074374,
+          "singular_values": [
+            4.273028059147581,
+            4.061253642117809,
+            1.8617019895267009
+          ],
+          "condition": 2.2952266706412607,
+          "displacement_body_m": [
+            0.2466700857155384,
+            0.23510208706654037,
+            0.29660610792105807
+          ],
+          "endpoint_norm_error_m": 0.14532641245096908,
+          "direction_error_deg": 14.906637119275528,
+          "speed_equiv_error_mps": 0.29065282490193817,
+          "estimated_norm_m": 0.4517679778227232,
+          "ground_truth_norm_m": 0.5238217156571481
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 31,
+          "inliers": 12,
+          "inlier_fraction": 0.3870967741935484,
+          "median_residual_m": 0.1558529444451613,
+          "cheiral_inliers": 12,
+          "parallax_median": 0.38598899543107185,
+          "singular_values": [
+            4.276515252602663,
+            4.051352853167503,
+            1.852873401384358
+          ],
+          "condition": 2.3080450339497034,
+          "displacement_body_m": [
+            0.23237442010521356,
+            0.29403198259250923,
+            0.2687032960903161
+          ],
+          "endpoint_norm_error_m": 0.0949798817290685,
+          "direction_error_deg": 8.326643597043518,
+          "speed_equiv_error_mps": 0.189959763458137,
+          "estimated_norm_m": 0.4611443800333211,
+          "ground_truth_norm_m": 0.5238217156571481
+        }
+      },
+      "dense_gt_median_depth_m": 12.83203125,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:13:159->161",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 13,
+      "cache_indices": [
+        159,
+        161
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 53,
+        "lk": 44,
+        "fb": 23
+      },
+      "rotation_gt_deg": 0.6916137871156361,
+      "gt_body_displacement_m": [
+        -0.04282213413120128,
+        0.2199452844667827,
+        0.5964107999661222
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 23,
+          "inliers": 13,
+          "inlier_fraction": 0.5652173913043478,
+          "median_residual_m": 0.1575372462983978,
+          "cheiral_inliers": 13,
+          "parallax_median": 0.8931418814348371,
+          "singular_values": [
+            3.7865381836175946,
+            3.719179762625243,
+            1.2343486869365803
+          ],
+          "condition": 3.0676406299868684,
+          "displacement_body_m": [
+            0.2157208470959959,
+            0.4342973831762723,
+            0.7229550025499806
+          ],
+          "endpoint_norm_error_m": 0.35889375944782625,
+          "direction_error_deg": 21.093300212940655,
+          "speed_equiv_error_mps": 0.7177875188956525,
+          "estimated_norm_m": 0.8705249201588743,
+          "ground_truth_norm_m": 0.6371149862049663
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 23,
+          "inliers": 12,
+          "inlier_fraction": 0.5217391304347826,
+          "median_residual_m": 0.09630799354204102,
+          "cheiral_inliers": 12,
+          "parallax_median": 1.0004127685419821,
+          "singular_values": [
+            3.661742674894852,
+            3.5970220947791995,
+            1.156407839904105
+          ],
+          "condition": 3.1664803268702344,
+          "displacement_body_m": [
+            0.10156458072018275,
+            0.5657980143077304,
+            0.7767425746394901
+          ],
+          "endpoint_norm_error_m": 0.4159100661451424,
+          "direction_error_deg": 18.64265689014421,
+          "speed_equiv_error_mps": 0.8318201322902848,
+          "estimated_norm_m": 0.9663186763739078,
+          "ground_truth_norm_m": 0.6371149862049663
+        }
+      },
+      "dense_gt_median_depth_m": 10.6640625,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:14:171->173",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 14,
+      "cache_indices": [
+        171,
+        173
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 33,
+        "lk": 32,
+        "fb": 26
+      },
+      "rotation_gt_deg": 0.8160373510763292,
+      "gt_body_displacement_m": [
+        0.3462148114947641,
+        -0.6077053576010818,
+        0.14401038601469573
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 26,
+          "inliers": 20,
+          "inlier_fraction": 0.7692307692307693,
+          "median_residual_m": 0.10314785924071462,
+          "cheiral_inliers": 20,
+          "parallax_median": 0.7202602003637469,
+          "singular_values": [
+            5.3102781528476966,
+            4.8284267667038865,
+            3.0725618973017284
+          ],
+          "condition": 1.728290049261853,
+          "displacement_body_m": [
+            0.41570742530703997,
+            -0.7012839929614083,
+            0.14383175399293893
+          ],
+          "endpoint_norm_error_m": 0.11655992570245688,
+          "direction_error_deg": 1.8962786238557052,
+          "speed_equiv_error_mps": 0.23311985140491376,
+          "estimated_norm_m": 0.8278281679768997,
+          "ground_truth_norm_m": 0.7140794694118544
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 26,
+          "inliers": 17,
+          "inlier_fraction": 0.6538461538461539,
+          "median_residual_m": 0.126514528390264,
+          "cheiral_inliers": 17,
+          "parallax_median": 0.5816361700538792,
+          "singular_values": [
+            4.935656127599194,
+            4.386687602800455,
+            2.801203964094847
+          ],
+          "condition": 1.7619767038970517,
+          "displacement_body_m": [
+            0.43281112802275873,
+            -0.5713334774637014,
+            0.14772949924951176
+          ],
+          "endpoint_norm_error_m": 0.09399823138867022,
+          "direction_error_deg": 7.321120268556171,
+          "speed_equiv_error_mps": 0.18799646277734045,
+          "estimated_norm_m": 0.7318274523134604,
+          "ground_truth_norm_m": 0.7140794694118544
+        }
+      },
+      "dense_gt_median_depth_m": 5.98046875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:15:182->184",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 15,
+      "cache_indices": [
+        182,
+        184
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 43,
+        "lk": 32,
+        "fb": 24
+      },
+      "rotation_gt_deg": 0.6467302584690027,
+      "gt_body_displacement_m": [
+        0.3456326870782061,
+        0.4588484137371395,
+        -0.12700427015073312
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 7,
+          "inliers": 2
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "ransac_no_consensus",
+          "tracks": 7,
+          "inliers": 2
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 24,
+          "inliers": 10,
+          "inlier_fraction": 0.4166666666666667,
+          "median_residual_m": 0.07008139437386893,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.49307097040431325,
+          "singular_values": [
+            3.6234075485235326,
+            3.454935212537538,
+            1.6485830275842783
+          ],
+          "condition": 2.197892061179975,
+          "displacement_body_m": [
+            0.3994051926580453,
+            0.4170578397037366,
+            -0.1549296991334316
+          ],
+          "endpoint_norm_error_m": 0.07360546187779073,
+          "direction_error_deg": 7.0550374929038036,
+          "speed_equiv_error_mps": 0.14721092375558145,
+          "estimated_norm_m": 0.5978837355658152,
+          "ground_truth_norm_m": 0.5883314591304044
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 24,
+          "inliers": 10,
+          "inlier_fraction": 0.4166666666666667,
+          "median_residual_m": 0.04349944942260066,
+          "cheiral_inliers": 10,
+          "parallax_median": 0.5273616939544418,
+          "singular_values": [
+            3.619359026610416,
+            3.4741044626160975,
+            1.6224646628954758
+          ],
+          "condition": 2.230778339511722,
+          "displacement_body_m": [
+            0.39222423128921796,
+            0.44032608726535777,
+            -0.07866620880551557
+          ],
+          "endpoint_norm_error_m": 0.06964493337284454,
+          "direction_error_deg": 6.718623323638219,
+          "speed_equiv_error_mps": 0.13928986674568908,
+          "estimated_norm_m": 0.5949077938173868,
+          "ground_truth_norm_m": 0.5883314591304044
+        }
+      },
+      "dense_gt_median_depth_m": 7.20703125,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "mid_5_to_15m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:16:194->196",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 16,
+      "cache_indices": [
+        194,
+        196
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 36,
+        "lk": 32,
+        "fb": 24
+      },
+      "rotation_gt_deg": 0.3502876215357838,
+      "gt_body_displacement_m": [
+        0.2176601504803707,
+        0.5090595773292091,
+        0.1061233011102929
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 24,
+          "inliers": 15,
+          "inlier_fraction": 0.625,
+          "median_residual_m": 0.07358314690267702,
+          "cheiral_inliers": 15,
+          "parallax_median": 0.5007171329619376,
+          "singular_values": [
+            4.601477882251947,
+            4.3733578166659495,
+            2.66205535859184
+          ],
+          "condition": 1.7285432729265302,
+          "displacement_body_m": [
+            0.11730063052759518,
+            0.4752765894722204,
+            0.06871622820418068
+          ],
+          "endpoint_norm_error_m": 0.1123058886127535,
+          "direction_error_deg": 9.5961715553079,
+          "speed_equiv_error_mps": 0.224611777225507,
+          "estimated_norm_m": 0.49433712630261345,
+          "ground_truth_norm_m": 0.5637195662883067
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 24,
+          "inliers": 17,
+          "inlier_fraction": 0.7083333333333334,
+          "median_residual_m": 0.07968498462530707,
+          "cheiral_inliers": 17,
+          "parallax_median": 0.5763060724674538,
+          "singular_values": [
+            4.644888918054366,
+            4.406339612492712,
+            2.70791414964103
+          ],
+          "condition": 1.7153013948651612,
+          "displacement_body_m": [
+            0.11677928584751633,
+            0.5160027251888113,
+            0.061303332836045644
+          ],
+          "endpoint_norm_error_m": 0.11060734924668034,
+          "direction_error_deg": 11.11582982401904,
+          "speed_equiv_error_mps": 0.22121469849336067,
+          "estimated_norm_m": 0.5325920696200261,
+          "ground_truth_norm_m": 0.5637195662883067
+        }
+      },
+      "dense_gt_median_depth_m": 4.69921875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:17:205->207",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 17,
+      "cache_indices": [
+        205,
+        207
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 18,
+        "lk": 16,
+        "fb": 15
+      },
+      "rotation_gt_deg": 0.4437869030835989,
+      "gt_body_displacement_m": [
+        0.5535025865470693,
+        0.08260118398580088,
+        -0.06478324145487739
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 5,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 15,
+          "inliers": 15,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.07458438457371766,
+          "cheiral_inliers": 15,
+          "parallax_median": 0.47075054946175215,
+          "singular_values": [
+            4.72009244170205,
+            4.616003783491166,
+            2.8860689743635644
+          ],
+          "condition": 1.6354745793083219,
+          "displacement_body_m": [
+            0.5800782842427248,
+            0.08023119623124575,
+            -0.08352566652838604
+          ],
+          "endpoint_norm_error_m": 0.03260618112572669,
+          "direction_error_deg": 1.6318224189967823,
+          "speed_equiv_error_mps": 0.06521236225145338,
+          "estimated_norm_m": 0.5915271740737624,
+          "ground_truth_norm_m": 0.5633692725766581
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 15,
+          "inliers": 15,
+          "inlier_fraction": 1.0,
+          "median_residual_m": 0.07955697666009151,
+          "cheiral_inliers": 15,
+          "parallax_median": 0.4689595843550352,
+          "singular_values": [
+            4.7206341839839245,
+            4.61630517221481,
+            2.8865438906583107
+          ],
+          "condition": 1.6353931770312793,
+          "displacement_body_m": [
+            0.5785005109192521,
+            0.09944920229800412,
+            -0.07732100208061599
+          ],
+          "endpoint_norm_error_m": 0.03264884968071662,
+          "direction_error_deg": 1.5464112915140023,
+          "speed_equiv_error_mps": 0.06529769936143325,
+          "estimated_norm_m": 0.5920570262519446,
+          "ground_truth_norm_m": 0.5633692725766581
+        }
+      },
+      "dense_gt_median_depth_m": 2.96484375,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:18:217->219",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 18,
+      "cache_indices": [
+        217,
+        219
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 33,
+        "lk": 29,
+        "fb": 10
+      },
+      "rotation_gt_deg": 0.3923130340043004,
+      "gt_body_displacement_m": [
+        -0.03956166734481523,
+        0.0026751438507562455,
+        -0.18243902791341648
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 2,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 5,
+          "inlier_fraction": 0.5,
+          "median_residual_m": 0.12787778608264752,
+          "cheiral_inliers": 5,
+          "parallax_median": 0.2485385908350988,
+          "singular_values": [
+            2.647620645962457,
+            2.563790139031356,
+            1.1041947425418381
+          ],
+          "condition": 2.397784144369025,
+          "displacement_body_m": [
+            0.03832992678078854,
+            -0.04760747357931404,
+            -0.2667803611470844
+          ],
+          "endpoint_norm_error_m": 0.12533516083956336,
+          "direction_error_deg": 23.024250669949428,
+          "speed_equiv_error_mps": 0.25067032167912673,
+          "estimated_norm_m": 0.27369219192624855,
+          "ground_truth_norm_m": 0.18669836856201077
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 10,
+          "inliers": 5,
+          "inlier_fraction": 0.5,
+          "median_residual_m": 0.13120747534713698,
+          "cheiral_inliers": 5,
+          "parallax_median": 0.2679003726026921,
+          "singular_values": [
+            2.635068217910563,
+            2.551500881133221,
+            1.1020796635459238
+          ],
+          "condition": 2.390996136733231,
+          "displacement_body_m": [
+            0.04525772216882581,
+            -0.04079556624504155,
+            -0.26449531273277727
+          ],
+          "endpoint_norm_error_m": 0.1257667100311355,
+          "direction_error_deg": 23.828486005482343,
+          "speed_equiv_error_mps": 0.251533420062271,
+          "estimated_norm_m": 0.27142275162331886,
+          "ground_truth_norm_m": 0.18669836856201077
+        }
+      },
+      "dense_gt_median_depth_m": 1.88623046875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "low_<=10",
+      "dense_depth_bin": "near_<5m"
+    },
+    {
+      "window_id": "s3v3va-wa-9300313:19:229->231",
+      "id": "s3v3va-wa-9300313",
+      "setting_class": "warehouse",
+      "label_index": 19,
+      "cache_indices": [
+        229,
+        231
+      ],
+      "dt_s": 0.5,
+      "frontend": {
+        "detected": 58,
+        "lk": 54,
+        "fb": 33
+      },
+      "rotation_gt_deg": 0.5769602572099475,
+      "gt_body_displacement_m": [
+        0.08708117956932669,
+        -0.39635747826821854,
+        -0.35211813896126326
+      ],
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "gt_depth_gyro_rotation": {
+          "status": "too_few_depth_tracks",
+          "tracks": 3,
+          "inliers": 0
+        },
+        "learned_depth_gt_rotation": {
+          "status": "ok",
+          "tracks": 33,
+          "inliers": 18,
+          "inlier_fraction": 0.5454545454545454,
+          "median_residual_m": 0.10940089803741372,
+          "cheiral_inliers": 18,
+          "parallax_median": 0.5969998307810788,
+          "singular_values": [
+            5.352509929221463,
+            4.649604310424775,
+            3.231150985497139
+          ],
+          "condition": 1.6565335241980144,
+          "displacement_body_m": [
+            0.10289570620714406,
+            -0.407919038494731,
+            -0.3391854400285997
+          ],
+          "endpoint_norm_error_m": 0.023473892504917607,
+          "direction_error_deg": 2.474072455905485,
+          "speed_equiv_error_mps": 0.046947785009835215,
+          "estimated_norm_m": 0.5404000657380859,
+          "ground_truth_norm_m": 0.5372797839113902
+        },
+        "learned_depth_gyro_rotation": {
+          "status": "ok",
+          "tracks": 33,
+          "inliers": 18,
+          "inlier_fraction": 0.5454545454545454,
+          "median_residual_m": 0.10924617272031766,
+          "cheiral_inliers": 18,
+          "parallax_median": 0.6123391518444012,
+          "singular_values": [
+            5.195375969092673,
+            4.482657175448107,
+            3.108875461175344
+          ],
+          "condition": 1.6711431622058301,
+          "displacement_body_m": [
+            0.12079809105994893,
+            -0.3821968536128683,
+            -0.39294963033500196
+          ],
+          "endpoint_norm_error_m": 0.05481390424791747,
+          "direction_error_deg": 5.14140728752506,
+          "speed_equiv_error_mps": 0.10962780849583494,
+          "estimated_norm_m": 0.5613163330028075,
+          "ground_truth_norm_m": 0.5372797839113902
+        }
+      },
+      "dense_gt_median_depth_m": 2.6875,
+      "sampled_exposure_s": 0.00639,
+      "exposure_blur_proxy_bin": "short_<=10ms",
+      "lk_trackability_bin": "medium_11_to_40",
+      "dense_depth_bin": "near_<5m"
+    }
+  ],
+  "status": "complete",
+  "finished_unix": 1795901266.138324,
+  "checkpoint_sha256": "42bff6997a2ae3cc4320b699e8f42b782f80661c43b0ac6fa17a68b47565259f",
+  "test745_opened": false,
+  "summary": {
+    "gt_depth_gt_rotation": {
+      "attempted": 60,
+      "success": 7,
+      "coverage": 0.11666666666666667,
+      "endpoint_norm_error_m": {
+        "median": 0.07458222818416237,
+        "mean": 0.1412637601771664
+      },
+      "direction_error_deg": {
+        "median": 5.8369213216772655,
+        "mean": 8.466476785400015
+      },
+      "speed_equiv_error_mps": {
+        "median": 0.14916445636832473,
+        "mean": 0.2825275203543328
+      }
+    },
+    "gt_depth_gyro_rotation": {
+      "attempted": 60,
+      "success": 7,
+      "coverage": 0.11666666666666667,
+      "endpoint_norm_error_m": {
+        "median": 0.090749579594932,
+        "mean": 0.14062056046079158
+      },
+      "direction_error_deg": {
+        "median": 7.170655385754348,
+        "mean": 10.003564060383491
+      },
+      "speed_equiv_error_mps": {
+        "median": 0.181499159189864,
+        "mean": 0.28124112092158315
+      }
+    },
+    "learned_depth_gt_rotation": {
+      "attempted": 60,
+      "success": 44,
+      "coverage": 0.7333333333333333,
+      "endpoint_norm_error_m": {
+        "median": 0.1356533908652286,
+        "mean": 0.22438321552983345
+      },
+      "direction_error_deg": {
+        "median": 6.067383635276416,
+        "mean": 13.411972491101169
+      },
+      "speed_equiv_error_mps": {
+        "median": 0.2713067817304572,
+        "mean": 0.4487664310596669
+      }
+    },
+    "learned_depth_gyro_rotation": {
+      "attempted": 60,
+      "success": 44,
+      "coverage": 0.7333333333333333,
+      "endpoint_norm_error_m": {
+        "median": 0.1502667499014237,
+        "mean": 0.2521417053410437
+      },
+      "direction_error_deg": {
+        "median": 10.122005551599313,
+        "mean": 15.324482002609994
+      },
+      "speed_equiv_error_mps": {
+        "median": 0.3005334998028474,
+        "mean": 0.5042834106820874
+      }
+    }
+  },
+  "source_hashes": {
+    "prototype": "26bb4f86400e0695a84f4f8e5b1ac196b06007f5ae2328a7d9def69efbccc0a4",
+    "depth_checkpoint": "42bff6997a2ae3cc4320b699e8f42b782f80661c43b0ac6fa17a68b47565259f"
+  }
+}

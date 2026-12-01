@@ -1,0 +1,387 @@
+{
+  "capacity_gate": "OK: occupied=333383860224 reserved=82612000000 cap=600000000000 safety_headroom=20000000000",
+  "finished_unix": 1795889617.9311028,
+  "manifest": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/manifest_v2.json",
+  "model_training": false,
+  "pid": 2789662,
+  "planned_train": 32,
+  "planned_val": 8,
+  "range_bytes": 0,
+  "range_caps": {
+    "global": 512000000,
+    "per_archive": 8000000
+  },
+  "render_limit": 3,
+  "rendered": [
+    {
+      "K_128x96": [
+        [
+          39.176301109505005,
+          0.0,
+          63.5
+        ],
+        [
+          0.0,
+          39.176301109505005,
+          47.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+      "cache_frames": [
+        10,
+        21,
+        33,
+        44,
+        56,
+        67,
+        79,
+        90,
+        102,
+        113,
+        125,
+        136,
+        148,
+        159,
+        171,
+        182,
+        194,
+        205,
+        217,
+        229
+      ],
+      "cached_rgb_sha256": "d789ff44bb963b10528226a993ea8dab2ede3b3c8d5a94918eab7b606c91f421",
+      "cached_rgb_source": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache/val/s3v3va-wa-9300313.npz",
+      "class": "warehouse",
+      "depth_dtype": "float16",
+      "depth_shape": [
+        20,
+        96,
+        128
+      ],
+      "depth_units": "meters, optical-axis Z",
+      "edge_flag_definition": "4-neighbor depth jump > max(0.02m, 2% of nearer Z), or valid/invalid boundary",
+      "float16_quantization_abs_error_m": {
+        "max": 0.013698577880859375,
+        "p99": 0.0065460205078125
+      },
+      "id": "s3v3va-wa-9300313",
+      "image_modality": "cached grayscale from blurred RGB",
+      "image_shape": [
+        20,
+        96,
+        128
+      ],
+      "invalid_encoding": "depth=0 with valid=false",
+      "label_sha256": "741d2bf9f25c31670ea31a386fdf72e23519bb1a98fe5013e5528e6a2ed04539",
+      "labels": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-wa-9300313.npz",
+      "metadata_source": {
+        "archive_bytes": 213010451,
+        "archive_sha256": null,
+        "metadata_read": "local ZIP metadata members only",
+        "metadata_uncompressed_bytes": 2401474,
+        "range_bytes_total": 0,
+        "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300313.zip"
+      },
+      "renderer_focal_check_px": 39.17630386352539,
+      "renderer_output": "Depth only; no regenerated RGB",
+      "scene": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+      "scene_geometry": "/data/backups/rganapa/Sebastian/gen3/scenes/warehouse-022.glb",
+      "scene_truth": {
+        "audited_asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "canonical_asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "cross_split_scene_disjointness": "not established; compare resolved asset keys",
+        "episode_scene": "/data/backups/rganapa/Sebastian/gen3/scenes/warehouse-022.glb",
+        "name_mapping_verified": false,
+        "render_asset_source": "episode flight.glb or spawn.scene",
+        "roster_scene": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "scene_translation": [
+          -14.5546875,
+          -0.1388881355524063,
+          1.67680025100708
+        ],
+        "scene_yaw": [
+          -0.4747278690338135,
+          -0.8801326155662537
+        ],
+        "source": "TRAIN roster display name + episode asset identity"
+      },
+      "source_camera_indices": [
+        50,
+        105,
+        165,
+        220,
+        280,
+        335,
+        395,
+        450,
+        510,
+        565,
+        625,
+        680,
+        740,
+        795,
+        855,
+        910,
+        970,
+        1025,
+        1085,
+        1145
+      ],
+      "split": "val",
+      "valid_fraction": 1.0
+    },
+    {
+      "K_128x96": [
+        [
+          53.2322320521325,
+          0.0,
+          63.5
+        ],
+        [
+          0.0,
+          53.2322320521325,
+          47.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "asset_key": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+      "cache_frames": [
+        10,
+        21,
+        33,
+        44,
+        56,
+        67,
+        79,
+        90,
+        102,
+        113,
+        125,
+        136,
+        148,
+        159,
+        171,
+        182,
+        194,
+        205,
+        217,
+        229
+      ],
+      "cached_rgb_sha256": "83a741cf331437d23f8a99934dd42a434302809b0cd2995297bab77f69c2dcfa",
+      "cached_rgb_source": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache/val/s3v3va-ro-9300009.npz",
+      "class": "room",
+      "depth_dtype": "float16",
+      "depth_shape": [
+        20,
+        96,
+        128
+      ],
+      "depth_units": "meters, optical-axis Z",
+      "edge_flag_definition": "4-neighbor depth jump > max(0.02m, 2% of nearer Z), or valid/invalid boundary",
+      "float16_quantization_abs_error_m": {
+        "max": 0.0019526481628417969,
+        "p99": 0.0012935734121128917
+      },
+      "id": "s3v3va-ro-9300009",
+      "image_modality": "cached grayscale from blurred RGB",
+      "image_shape": [
+        20,
+        96,
+        128
+      ],
+      "invalid_encoding": "depth=0 with valid=false",
+      "label_sha256": "09e21c610c0d7a452173f73c3f2d69270aba7c88060ca32acb0ee2b89a93122f",
+      "labels": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-ro-9300009.npz",
+      "metadata_source": {
+        "archive_bytes": 113215454,
+        "archive_sha256": null,
+        "metadata_read": "local ZIP metadata members only",
+        "metadata_uncompressed_bytes": 2375580,
+        "range_bytes_total": 0,
+        "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300009.zip"
+      },
+      "renderer_focal_check_px": 53.23222732543945,
+      "renderer_output": "Depth only; no regenerated RGB",
+      "scene": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+      "scene_geometry": "/data/backups/rganapa/Sebastian/gen/conta/430387557f4575f9c400e7a010aaa632e8a03dd9",
+      "scene_truth": {
+        "audited_asset_key": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+        "canonical_asset_key": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+        "cross_split_scene_disjointness": "not established; compare resolved asset keys",
+        "episode_scene": "430387557f4575f9c400e7a010aaa632e8a03dd9",
+        "name_mapping_verified": false,
+        "render_asset_source": "episode flight.glb or spawn.scene",
+        "roster_scene": "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+        "scene_translation": [
+          -6.39509916305542,
+          -5.545816898345947,
+          1.828363299369812
+        ],
+        "scene_yaw": [
+          0.6861512660980225,
+          0.7274588942527771
+        ],
+        "source": "TRAIN roster display name + episode asset identity"
+      },
+      "source_camera_indices": [
+        50,
+        105,
+        165,
+        220,
+        280,
+        335,
+        395,
+        450,
+        510,
+        565,
+        625,
+        680,
+        740,
+        795,
+        855,
+        910,
+        970,
+        1025,
+        1085,
+        1145
+      ],
+      "split": "val",
+      "valid_fraction": 1.0
+    },
+    {
+      "K_128x96": [
+        [
+          47.401994964989285,
+          0.0,
+          63.5
+        ],
+        [
+          0.0,
+          47.401994964989285,
+          47.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+      "cache_frames": [
+        10,
+        21,
+        33,
+        44,
+        56,
+        67,
+        79,
+        90,
+        102,
+        113,
+        125,
+        136,
+        148,
+        159,
+        171,
+        182,
+        194,
+        205,
+        217,
+        229
+      ],
+      "cached_rgb_sha256": "9d2826f6223bb4909402162607ec26a4a3179510e270ee37996078f79397dcc7",
+      "cached_rgb_source": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache/val/s3v3va-fo-9300479.npz",
+      "class": "forest",
+      "depth_dtype": "float16",
+      "depth_shape": [
+        20,
+        96,
+        128
+      ],
+      "depth_units": "meters, optical-axis Z",
+      "edge_flag_definition": "4-neighbor depth jump > max(0.02m, 2% of nearer Z), or valid/invalid boundary",
+      "float16_quantization_abs_error_m": {
+        "max": 0.015625,
+        "p99": 0.00908660888671875
+      },
+      "id": "s3v3va-fo-9300479",
+      "image_modality": "cached grayscale from blurred RGB",
+      "image_shape": [
+        20,
+        96,
+        128
+      ],
+      "invalid_encoding": "depth=0 with valid=false",
+      "label_sha256": "48278827b81e868d5784de2224ecf5117e562ccb44ba2b11bc3ba467a9641db4",
+      "labels": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3va-fo-9300479.npz",
+      "metadata_source": {
+        "archive_bytes": 591562741,
+        "archive_sha256": null,
+        "metadata_read": "local ZIP metadata members only",
+        "metadata_uncompressed_bytes": 2376641,
+        "range_bytes_total": 0,
+        "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300479.zip"
+      },
+      "renderer_focal_check_px": 47.402000427246094,
+      "renderer_output": "Depth only; no regenerated RGB",
+      "scene": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+      "scene_geometry": "/data/backups/rganapa/Sebastian/gen3/scenes/forest-022.glb",
+      "scene_truth": {
+        "audited_asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "canonical_asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "cross_split_scene_disjointness": "not established; compare resolved asset keys",
+        "episode_scene": "/data/backups/rganapa/Sebastian/gen3/scenes/forest-022.glb",
+        "name_mapping_verified": false,
+        "render_asset_source": "episode flight.glb or spawn.scene",
+        "roster_scene": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "scene_translation": [
+          -1.7808332443237305,
+          2.1681008338928223,
+          5.246460914611816
+        ],
+        "scene_yaw": [
+          -0.5248464941978455,
+          0.8511968851089478
+        ],
+        "source": "TRAIN roster display name + episode asset identity"
+      },
+      "source_camera_indices": [
+        50,
+        105,
+        165,
+        220,
+        280,
+        335,
+        395,
+        450,
+        510,
+        565,
+        625,
+        680,
+        740,
+        795,
+        855,
+        910,
+        970,
+        1025,
+        1085,
+        1145
+      ],
+      "split": "val",
+      "valid_fraction": 0.97608642578125
+    }
+  ],
+  "split": "val",
+  "started_unix": 1795889611.2583299,
+  "status": "complete",
+  "test745_opened": false
+}

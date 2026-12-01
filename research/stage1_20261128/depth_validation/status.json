@@ -1,0 +1,1653 @@
+{
+  "status": "complete",
+  "screen": "24 episodes, 8 per class",
+  "started_utc": "2026-11-28T07:24:07Z",
+  "capacity_gate": "OK: occupied=333383860224 reserved=0 cap=600000000000 safety_headroom=20000000000",
+  "assumed_sigma_frac": 0.1,
+  "noise_injection": false,
+  "episodes": {
+    "s3v3va-ro-9300005": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300005_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9999985134548611,
+        "K_renderer_guest320": [
+          69.02887125151865,
+          69.02887125151865,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          69.02887125151865,
+          69.02887125151865,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8797,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 1.486545138873474e-06
+      },
+      "active_sha256": "0595bb7ebaf20572daaa57f9489c1fc2a11d1eb5e599070fa5e482ad1da85fb9",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300005-f8131669/scores.json",
+        "ate_full": 0.25119342545661555,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300005-f8131669/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300005-0595bb7e/scores.json",
+        "ate_full": 0.22502079822382431,
+        "filled_full": 0,
+        "drow": [
+          1254,
+          592,
+          662,
+          592,
+          566,
+          26,
+          26
+        ],
+        "innovation_gate_ratio_count": 592,
+        "innovation_gate_ratio_mean": 0.2545932457065811,
+        "innovation_gate_ratio_median": 0.126192168,
+        "innovation_gate_ratio_worst": 3.79242858,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300005-0595bb7e/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt"
+      },
+      "control_ate": 0.25119342545661555,
+      "anchor_ate": 0.25119342545661555,
+      "off_ate_identical_to_anchor": true,
+      "delta_active_vs_control": -0.026172627232791235,
+      "delta_active_vs_anchor": -0.026172627232791235
+    },
+    "s3v3va-ro-9300009": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300009_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.99999697265625,
+        "K_renderer_guest320": [
+          133.08058013033124,
+          133.08058013033124,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          133.08058013033124,
+          133.08058013033124,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 9153,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 3.0273437500172307e-06
+      },
+      "active_sha256": "b37178c60eaf47400fd636663c65591a1ab202708a36d462d5fba937f45de5d6",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300009-f8131669/scores.json",
+        "ate_full": 0.24592568697990974,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300009-f8131669/s3v3va-ro-9300009/report/logs/b6ab101273d20efc0328c41713f4212a1e8c2db2/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300009-b37178c6/scores.json",
+        "ate_full": 0.41434479512819056,
+        "filled_full": 0,
+        "drow": [
+          784,
+          539,
+          245,
+          539,
+          529,
+          10,
+          10
+        ],
+        "innovation_gate_ratio_count": 539,
+        "innovation_gate_ratio_mean": 0.18966944756543597,
+        "innovation_gate_ratio_median": 0.0874076229,
+        "innovation_gate_ratio_worst": 6.21090792,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300009-b37178c6/s3v3va-ro-9300009/report/logs/b6ab101273d20efc0328c41713f4212a1e8c2db2/stderr.txt"
+      },
+      "control_ate": 0.24592568697990974,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.16841910814828082,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300014": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300014_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          183.03719563162818,
+          183.03719563162818,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          183.03719563162818,
+          183.03719563162818,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8801,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "9bea4a7196dee057f3ac0c063bac8e48ec8138f85bd2e81c9769fdb49aa13c79",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300014-f8131669/scores.json",
+        "ate_full": 0.2446345284659375,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300014-f8131669/s3v3va-ro-9300014/report/logs/b7afcfd6290df7a7ba5fc77933bbf8dd241fdb8b/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300014-9bea4a71/scores.json",
+        "ate_full": 0.3223736145044073,
+        "filled_full": 0,
+        "drow": [
+          1732,
+          1330,
+          402,
+          1330,
+          1278,
+          52,
+          52
+        ],
+        "innovation_gate_ratio_count": 1330,
+        "innovation_gate_ratio_mean": 0.293876665595694,
+        "innovation_gate_ratio_median": 0.061316117350000005,
+        "innovation_gate_ratio_worst": 71.7908285,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300014-9bea4a71/s3v3va-ro-9300014/report/logs/b7afcfd6290df7a7ba5fc77933bbf8dd241fdb8b/stderr.txt"
+      },
+      "control_ate": 0.2446345284659375,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.07773908603846982,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300016": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300016_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9991644314236111,
+        "K_renderer_guest320": [
+          114.68817487357137,
+          114.68817487357137,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          114.68817487357137,
+          114.68817487357137,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8881,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0008355685763888898
+      },
+      "active_sha256": "716a76165605f1e0c9b820d33c598a7d1059f7f9371ccac5ee8f64552258e6a8",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300016-f8131669/scores.json",
+        "ate_full": 2.4431222566825,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300016-f8131669/s3v3va-ro-9300016/report/logs/2087b3685f2a4f1d2a01ac2a6db03ad24cd58de4/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300016-716a7616/scores.json",
+        "ate_full": 1.9082940181372774,
+        "filled_full": 0,
+        "drow": [
+          370,
+          130,
+          240,
+          130,
+          117,
+          13,
+          13
+        ],
+        "innovation_gate_ratio_count": 130,
+        "innovation_gate_ratio_mean": 0.5361324531427691,
+        "innovation_gate_ratio_median": 0.07903039575000001,
+        "innovation_gate_ratio_worst": 16.3508779,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300016-716a7616/s3v3va-ro-9300016/report/logs/2087b3685f2a4f1d2a01ac2a6db03ad24cd58de4/stderr.txt"
+      },
+      "control_ate": 2.4431222566825,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.5348282385452225,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300017": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300017_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          108.61124605076427,
+          108.61124605076427,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          108.61124605076427,
+          108.61124605076427,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8732,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "ff44b9ffa75791c4fc9d338f6250fd35970c21caecacc7a0c661b5737f3f267e",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300017-f8131669/scores.json",
+        "ate_full": 0.23098823759937234,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300017-f8131669/s3v3va-ro-9300017/report/logs/27a2fc5f996ce8878f961b64141a590e77324b09/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300017-ff44b9ff/scores.json",
+        "ate_full": 0.29052227063959446,
+        "filled_full": 0,
+        "drow": [
+          1402,
+          724,
+          678,
+          724,
+          696,
+          28,
+          28
+        ],
+        "innovation_gate_ratio_count": 724,
+        "innovation_gate_ratio_mean": 0.19940828877320443,
+        "innovation_gate_ratio_median": 0.05876811395,
+        "innovation_gate_ratio_worst": 4.56269731,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300017-ff44b9ff/s3v3va-ro-9300017/report/logs/27a2fc5f996ce8878f961b64141a590e77324b09/stderr.txt"
+      },
+      "control_ate": 0.23098823759937234,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.05953403304022212,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300021": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300021_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9999992947048612,
+        "K_renderer_guest320": [
+          198.98486841010646,
+          198.98486841010646,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          198.98486841010646,
+          198.98486841010646,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 9055,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 7.052951388475392e-07
+      },
+      "active_sha256": "f65d7a1d709db9b0161e75ca2c3267ca4402d271870b8b20305e8de1aa74f782",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300021-f8131669/scores.json",
+        "ate_full": 0.37621290549655984,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300021-f8131669/s3v3va-ro-9300021/report/logs/070927eadadc7e8a4de4a7a2d13de309ca95ae7b/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300021-f65d7a1d/scores.json",
+        "ate_full": 0.38022118204066324,
+        "filled_full": 0,
+        "drow": [
+          911,
+          588,
+          323,
+          588,
+          575,
+          13,
+          13
+        ],
+        "innovation_gate_ratio_count": 588,
+        "innovation_gate_ratio_mean": 0.22304086875105442,
+        "innovation_gate_ratio_median": 0.121364105,
+        "innovation_gate_ratio_worst": 8.15497444,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300021-f65d7a1d/s3v3va-ro-9300021/report/logs/070927eadadc7e8a4de4a7a2d13de309ca95ae7b/stderr.txt"
+      },
+      "control_ate": 0.37621290549655984,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.004008276544103406,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300024": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300024_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9999999565972222,
+        "K_renderer_guest320": [
+          125.30611959247067,
+          125.30611959247067,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          125.30611959247067,
+          125.30611959247067,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8782,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 4.3402777816226035e-08
+      },
+      "active_sha256": "19ef29ee37e09ff08f8dc5603d8c29ccf8802b56ba39379f339d49329678d28a",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300024-f8131669/scores.json",
+        "ate_full": 0.1601538974454306,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300024-f8131669/s3v3va-ro-9300024/report/logs/338510e6a0d157fb981b55dc4b1d80e4faa91920/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300024-19ef29ee/scores.json",
+        "ate_full": 0.13160604283320487,
+        "filled_full": 0,
+        "drow": [
+          1411,
+          788,
+          623,
+          788,
+          776,
+          12,
+          12
+        ],
+        "innovation_gate_ratio_count": 788,
+        "innovation_gate_ratio_mean": 0.2284012454014264,
+        "innovation_gate_ratio_median": 0.0424752358,
+        "innovation_gate_ratio_worst": 65.7368786,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300024-19ef29ee/s3v3va-ro-9300024/report/logs/338510e6a0d157fb981b55dc4b1d80e4faa91920/stderr.txt"
+      },
+      "control_ate": 0.1601538974454306,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.028547854612225726,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-ro-9300030": {
+      "status": "complete",
+      "class": "ro",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-ro-9300030_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9999999891493055,
+        "K_renderer_guest320": [
+          141.3369414483481,
+          141.3369414483481,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          141.3369414483481,
+          141.3369414483481,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 8958,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 1.0850694454056509e-08
+      },
+      "active_sha256": "11d436e91867ea235da4c7fe5ac3532d76c31f04137ab275767fbe5201299db7",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300030-f8131669/scores.json",
+        "ate_full": 0.16777708627091747,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-ro-9300030-f8131669/s3v3va-ro-9300030/report/logs/11148d73d48fdf73e2ce4456b16cc26132a4708b/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300030-11d436e9/scores.json",
+        "ate_full": 0.1744929717180242,
+        "filled_full": 0,
+        "drow": [
+          882,
+          473,
+          409,
+          473,
+          453,
+          20,
+          20
+        ],
+        "innovation_gate_ratio_count": 473,
+        "innovation_gate_ratio_mean": 0.21304838423418604,
+        "innovation_gate_ratio_median": 0.046761962,
+        "innovation_gate_ratio_worst": 25.462268,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-ro-9300030-11d436e9/s3v3va-ro-9300030/report/logs/11148d73d48fdf73e2ce4456b16cc26132a4708b/stderr.txt"
+      },
+      "control_ate": 0.16777708627091747,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.0067158854471067175,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300300": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          178.9075429943045,
+          178.9075429943045,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          178.9075429943045,
+          178.9075429943045,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 6587,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "45802acc1263a98c90ddfa086ef4edf564b8abab2e407bff0cfe76df17db971d",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300300-f8131669/scores.json",
+        "ate_full": 0.8866927699066314,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300300-f8131669/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300300-45802acc/scores.json",
+        "ate_full": 0.41072327030321637,
+        "filled_full": 0,
+        "drow": [
+          1596,
+          806,
+          790,
+          806,
+          794,
+          12,
+          12
+        ],
+        "innovation_gate_ratio_count": 806,
+        "innovation_gate_ratio_mean": 0.10602959677489454,
+        "innovation_gate_ratio_median": 0.02474902315,
+        "innovation_gate_ratio_worst": 10.2364998,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300300-45802acc/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt"
+      },
+      "control_ate": 0.8866927699066314,
+      "anchor_ate": 0.8866927699066314,
+      "off_ate_identical_to_anchor": true,
+      "delta_active_vs_control": -0.475969499603415,
+      "delta_active_vs_anchor": -0.475969499603415
+    },
+    "s3v3va-wa-9300305": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300305_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          66.7340639539869,
+          66.7340639539869,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          66.7340639539869,
+          66.7340639539869,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 4574,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "287176d2c279f9cfdee19ed4d911f4a7eaa9f761970fc91da122a9cb32ebdcd5",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300305-f8131669/scores.json",
+        "ate_full": 0.3862578264722624,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300305-f8131669/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300305-287176d2/scores.json",
+        "ate_full": 0.3557361824287469,
+        "filled_full": 0,
+        "drow": [
+          1779,
+          509,
+          1270,
+          509,
+          499,
+          10,
+          10
+        ],
+        "innovation_gate_ratio_count": 509,
+        "innovation_gate_ratio_mean": 0.19380011538376032,
+        "innovation_gate_ratio_median": 0.0266357451,
+        "innovation_gate_ratio_worst": 19.0204927,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300305-287176d2/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt"
+      },
+      "control_ate": 0.3862578264722624,
+      "anchor_ate": 0.3862578264722624,
+      "off_ate_identical_to_anchor": true,
+      "delta_active_vs_control": -0.03052164404351554,
+      "delta_active_vs_anchor": -0.03052164404351554
+    },
+    "s3v3va-wa-9300306": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300306_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          194.05948021353632,
+          194.05948021353632,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          194.05948021353632,
+          194.05948021353632,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 7022,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "6ea0327ad4307aaf81d8dc8b41c3f975a62ac8a55c128cb879a23f249f8d1157",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300306-f8131669/scores.json",
+        "ate_full": 0.464425728723685,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300306-f8131669/s3v3va-wa-9300306/report/logs/d3ad516abb0bfd14e3eb74e0b47d55c1f5b6e3dd/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300306-6ea0327a/scores.json",
+        "ate_full": 0.5207885994963444,
+        "filled_full": 0,
+        "drow": [
+          1731,
+          1014,
+          717,
+          1014,
+          979,
+          35,
+          35
+        ],
+        "innovation_gate_ratio_count": 1014,
+        "innovation_gate_ratio_mean": 0.1646683378940588,
+        "innovation_gate_ratio_median": 0.027995743599999998,
+        "innovation_gate_ratio_worst": 22.2293343,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300306-6ea0327a/s3v3va-wa-9300306/report/logs/d3ad516abb0bfd14e3eb74e0b47d55c1f5b6e3dd/stderr.txt"
+      },
+      "control_ate": 0.464425728723685,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.05636287077265939,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300313": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300313_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          97.94075277376251,
+          97.94075277376251,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          97.94075277376251,
+          97.94075277376251,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 5506,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "91f1729c7969cb3b374cb008ffa1445d4d9f700a263e26689dd20b7500c45ce5",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300313-f8131669/scores.json",
+        "ate_full": 2.0574251070672247,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300313-f8131669/s3v3va-wa-9300313/report/logs/846b80014f8586f9362cb44d551b44db2033629d/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300313-91f1729c/scores.json",
+        "ate_full": 1.3037174882979048,
+        "filled_full": 0,
+        "drow": [
+          1703,
+          769,
+          934,
+          769,
+          760,
+          9,
+          9
+        ],
+        "innovation_gate_ratio_count": 769,
+        "innovation_gate_ratio_mean": 0.11291339100707154,
+        "innovation_gate_ratio_median": 0.030057994,
+        "innovation_gate_ratio_worst": 20.3150539,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300313-91f1729c/s3v3va-wa-9300313/report/logs/846b80014f8586f9362cb44d551b44db2033629d/stderr.txt"
+      },
+      "control_ate": 2.0574251070672247,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.7537076187693199,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300314": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300314_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          141.97577404536355,
+          141.97577404536355,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          141.97577404536355,
+          141.97577404536355,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 5664,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "e498bd94417c43eb571bdd71bf1424d0e5ff7db594bfd648985557dc5c7a6fc2",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300314-f8131669/scores.json",
+        "ate_full": 0.36679825962277285,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300314-f8131669/s3v3va-wa-9300314/report/logs/846d86d9e2ffef88469b0f4ccbccc812b0b44c70/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300314-e498bd94/scores.json",
+        "ate_full": 0.21617737736347314,
+        "filled_full": 0,
+        "drow": [
+          1591,
+          641,
+          950,
+          641,
+          634,
+          7,
+          7
+        ],
+        "innovation_gate_ratio_count": 641,
+        "innovation_gate_ratio_mean": 0.06887181518309829,
+        "innovation_gate_ratio_median": 0.0189809515,
+        "innovation_gate_ratio_worst": 5.88555302,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300314-e498bd94/s3v3va-wa-9300314/report/logs/846d86d9e2ffef88469b0f4ccbccc812b0b44c70/stderr.txt"
+      },
+      "control_ate": 0.36679825962277285,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.1506208822592997,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300316": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300316_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          125.39821354735774,
+          125.39821354735774,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          125.39821354735774,
+          125.39821354735774,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 5984,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "15cd61d5b6ffb5b70962c060d90101743378a7f3e2ea236b9913fb99f6e9b415",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300316-f8131669/scores.json",
+        "ate_full": 0.5388703923171632,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300316-f8131669/s3v3va-wa-9300316/report/logs/4fa50b171e769634c7e305c1639c1b73ce7464fd/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300316-15cd61d5/scores.json",
+        "ate_full": 0.542673964415133,
+        "filled_full": 0,
+        "drow": [
+          1717,
+          840,
+          877,
+          840,
+          820,
+          20,
+          20
+        ],
+        "innovation_gate_ratio_count": 840,
+        "innovation_gate_ratio_mean": 0.15842553174458895,
+        "innovation_gate_ratio_median": 0.0253977607,
+        "innovation_gate_ratio_worst": 10.9115749,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300316-15cd61d5/s3v3va-wa-9300316/report/logs/4fa50b171e769634c7e305c1639c1b73ce7464fd/stderr.txt"
+      },
+      "control_ate": 0.5388703923171632,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.0038035720979698873,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300318": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300318_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          175.19995242896795,
+          175.19995242896795,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          175.19995242896795,
+          175.19995242896795,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 7574,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "9a933cdb268cff1f63e616bd79e79e6b2d8f5283e90bf535f3a7f8962d8f4f68",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300318-f8131669/scores.json",
+        "ate_full": 0.3209450593968791,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300318-f8131669/s3v3va-wa-9300318/report/logs/d3054c8701f94fef05c531462d768044d52c1e12/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300318-9a933cdb/scores.json",
+        "ate_full": 0.20527906702689808,
+        "filled_full": 0,
+        "drow": [
+          1389,
+          794,
+          595,
+          794,
+          744,
+          50,
+          50
+        ],
+        "innovation_gate_ratio_count": 794,
+        "innovation_gate_ratio_mean": 0.7428886352062847,
+        "innovation_gate_ratio_median": 0.03153040825,
+        "innovation_gate_ratio_worst": 87.5510401,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300318-9a933cdb/s3v3va-wa-9300318/report/logs/d3054c8701f94fef05c531462d768044d52c1e12/stderr.txt"
+      },
+      "control_ate": 0.3209450593968791,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.11566599236998104,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-wa-9300321": {
+      "status": "complete",
+      "class": "wa",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-wa-9300321_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 1.0,
+        "K_renderer_guest320": [
+          152.22912217534693,
+          152.22912217534693,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          152.22912217534693,
+          152.22912217534693,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 6944,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.0
+      },
+      "active_sha256": "8d2b77fbaf130ebcfc9686ab7084f7dd4af4de920b96c624e3ae60ac6c6939d6",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300321-f8131669/scores.json",
+        "ate_full": 1.2097477706064905,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-wa-9300321-f8131669/s3v3va-wa-9300321/report/logs/40fe4e0395ce0ed01032a57a54a35d42decaf865/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300321-8d2b77fb/scores.json",
+        "ate_full": 1.371208394993054,
+        "filled_full": 0,
+        "drow": [
+          1515,
+          866,
+          649,
+          866,
+          851,
+          15,
+          15
+        ],
+        "innovation_gate_ratio_count": 866,
+        "innovation_gate_ratio_mean": 0.09315139517483949,
+        "innovation_gate_ratio_median": 0.01816908715,
+        "innovation_gate_ratio_worst": 7.24954635,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-wa-9300321-8d2b77fb/s3v3va-wa-9300321/report/logs/40fe4e0395ce0ed01032a57a54a35d42decaf865/stderr.txt"
+      },
+      "control_ate": 1.2097477706064905,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.1614606243865635,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300452": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300452_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9260720703125,
+        "K_renderer_guest320": [
+          116.1112664979343,
+          116.1112664979343,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          116.1112664979343,
+          116.1112664979343,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 1721,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.07392792968749995
+      },
+      "active_sha256": "9295dc651a961f5373a01d63b19e379a23e77d41a100d187b003d63977ee61a6",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300452-f8131669/scores.json",
+        "ate_full": 0.5850178771267159,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300452-f8131669/s3v3va-fo-9300452/report/logs/adb5eb6a1a059b15e4d057b4ed2a169356645bb3/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300452-9295dc65/scores.json",
+        "ate_full": 0.5938415417368964,
+        "filled_full": 0,
+        "drow": [
+          1881,
+          174,
+          1707,
+          174,
+          157,
+          17,
+          17
+        ],
+        "innovation_gate_ratio_count": 174,
+        "innovation_gate_ratio_mean": 0.38662658033091957,
+        "innovation_gate_ratio_median": 0.08973400045,
+        "innovation_gate_ratio_worst": 7.21139568,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300452-9295dc65/s3v3va-fo-9300452/report/logs/adb5eb6a1a059b15e4d057b4ed2a169356645bb3/stderr.txt"
+      },
+      "control_ate": 0.5850178771267159,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.00882366461018047,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300457": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300457_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9405564344618056,
+        "K_renderer_guest320": [
+          175.56869327844174,
+          175.56869327844174,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          175.56869327844174,
+          175.56869327844174,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 2268,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.05944356553819441
+      },
+      "active_sha256": "0b9073cab511b1f7950ec93ad29c19d92e6f9b7d903c4c814b08a20057c4a8c0",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300457-f8131669/scores.json",
+        "ate_full": 0.31793105061083277,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300457-f8131669/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300457-0b9073ca/scores.json",
+        "ate_full": 0.3396524429769103,
+        "filled_full": 0,
+        "drow": [
+          1517,
+          188,
+          1329,
+          188,
+          159,
+          29,
+          29
+        ],
+        "innovation_gate_ratio_count": 188,
+        "innovation_gate_ratio_mean": 0.6616833698350001,
+        "innovation_gate_ratio_median": 0.09146950635000001,
+        "innovation_gate_ratio_worst": 15.7931156,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300457-0b9073ca/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt"
+      },
+      "control_ate": 0.31793105061083277,
+      "anchor_ate": 0.31793105061083277,
+      "off_ate_identical_to_anchor": true,
+      "delta_active_vs_control": 0.021721392366077508,
+      "delta_active_vs_anchor": 0.021721392366077508
+    },
+    "s3v3va-fo-9300460": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300460_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9639104058159722,
+        "K_renderer_guest320": [
+          145.25782610832493,
+          145.25782610832493,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          145.25782610832493,
+          145.25782610832493,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 2158,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.036089594184027796
+      },
+      "active_sha256": "daea2d3302b9844d72945e75bd9a951024eaa2f0ffbb92d5544dd51c0510055c",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300460-f8131669/scores.json",
+        "ate_full": 0.7257718304134436,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300460-f8131669/s3v3va-fo-9300460/report/logs/d140a6a198687d3e01320b11cd1709c9498aaf6a/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300460-daea2d33/scores.json",
+        "ate_full": 0.7206741841359557,
+        "filled_full": 0,
+        "drow": [
+          1788,
+          159,
+          1629,
+          159,
+          136,
+          23,
+          23
+        ],
+        "innovation_gate_ratio_count": 159,
+        "innovation_gate_ratio_mean": 0.6105798898510063,
+        "innovation_gate_ratio_median": 0.0984694476,
+        "innovation_gate_ratio_worst": 18.5014821,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300460-daea2d33/s3v3va-fo-9300460/report/logs/d140a6a198687d3e01320b11cd1709c9498aaf6a/stderr.txt"
+      },
+      "control_ate": 0.7257718304134436,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.005097646277487877,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300463": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300463_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9276955620659723,
+        "K_renderer_guest320": [
+          77.86232763099456,
+          77.86232763099456,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          77.86232763099456,
+          77.86232763099456,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 2157,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.07230443793402774
+      },
+      "active_sha256": "99f7e1d351fad515bb2b2fc3fb18c1b598a5f34bb25fa7f7af257193f85cb78d",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300463-f8131669/scores.json",
+        "ate_full": 0.6149126428222315,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300463-f8131669/s3v3va-fo-9300463/report/logs/4b8b097874716cc3a05496786e9a2cf9c441fe10/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300463-99f7e1d3/scores.json",
+        "ate_full": 0.38634871377465646,
+        "filled_full": 0,
+        "drow": [
+          1789,
+          112,
+          1677,
+          112,
+          102,
+          10,
+          10
+        ],
+        "innovation_gate_ratio_count": 112,
+        "innovation_gate_ratio_mean": 0.35332350772071425,
+        "innovation_gate_ratio_median": 0.09380289685000001,
+        "innovation_gate_ratio_worst": 8.40908732,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300463-99f7e1d3/s3v3va-fo-9300463/report/logs/4b8b097874716cc3a05496786e9a2cf9c441fe10/stderr.txt"
+      },
+      "control_ate": 0.6149126428222315,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.228563929047575,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300467": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300467_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9141211480034722,
+        "K_renderer_guest320": [
+          90.99671661476282,
+          90.99671661476282,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          90.99671661476282,
+          90.99671661476282,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 1805,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.08587885199652778
+      },
+      "active_sha256": "8cd6a870f0530852c0dca4bde5c2c36188b60b6765b2945bfe04a5aa44e83762",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300467-f8131669/scores.json",
+        "ate_full": 0.712384649189602,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300467-f8131669/s3v3va-fo-9300467/report/logs/bb5417d93e413ad98dc3bff6862db9863093f00c/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300467-8cd6a870/scores.json",
+        "ate_full": 0.5471725925125206,
+        "filled_full": 0,
+        "drow": [
+          1840,
+          132,
+          1708,
+          132,
+          113,
+          19,
+          19
+        ],
+        "innovation_gate_ratio_count": 132,
+        "innovation_gate_ratio_mean": 0.4372243048173484,
+        "innovation_gate_ratio_median": 0.08672760705,
+        "innovation_gate_ratio_worst": 6.48058088,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300467-8cd6a870/s3v3va-fo-9300467/report/logs/bb5417d93e413ad98dc3bff6862db9863093f00c/stderr.txt"
+      },
+      "control_ate": 0.712384649189602,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.1652120566770814,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300472": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300472_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9035785264756945,
+        "K_renderer_guest320": [
+          88.50584349155626,
+          88.50584349155626,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          88.50584349155626,
+          88.50584349155626,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 1712,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.09642147352430552
+      },
+      "active_sha256": "798c3ed9915eb54a30207f5588d807cf4b681cd5780832765cc3fd9f612632ff",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300472-f8131669/scores.json",
+        "ate_full": 0.4192549417528858,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300472-f8131669/s3v3va-fo-9300472/report/logs/f0e509664c0004c795ff38c6d526b44968c574f9/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300472-798c3ed9/scores.json",
+        "ate_full": 0.6768907740775973,
+        "filled_full": 0,
+        "drow": [
+          1824,
+          130,
+          1694,
+          130,
+          124,
+          6,
+          6
+        ],
+        "innovation_gate_ratio_count": 130,
+        "innovation_gate_ratio_mean": 0.1982428704397692,
+        "innovation_gate_ratio_median": 0.07734765334999999,
+        "innovation_gate_ratio_worst": 2.00269536,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300472-798c3ed9/s3v3va-fo-9300472/report/logs/f0e509664c0004c795ff38c6d526b44968c574f9/stderr.txt"
+      },
+      "control_ate": 0.4192549417528858,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": 0.25763583232471154,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300474": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300474_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.9645555772569444,
+        "K_renderer_guest320": [
+          140.31896678736248,
+          140.31896678736248,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          140.31896678736248,
+          140.31896678736248,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 2315,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.03544442274305559
+      },
+      "active_sha256": "3acae93e054f7113e2227baec19ab5d28fa1ea905cc9891fae3aeef2af2ce2dc",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300474-f8131669/scores.json",
+        "ate_full": 0.5296179151745403,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300474-f8131669/s3v3va-fo-9300474/report/logs/89c27eb9399a31a6d1aced584d15c834b4d88359/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300474-3acae93e/scores.json",
+        "ate_full": 0.47697453097705145,
+        "filled_full": 0,
+        "drow": [
+          1851,
+          209,
+          1642,
+          209,
+          174,
+          35,
+          35
+        ],
+        "innovation_gate_ratio_count": 209,
+        "innovation_gate_ratio_mean": 0.6293913389622965,
+        "innovation_gate_ratio_median": 0.128582704,
+        "innovation_gate_ratio_worst": 10.4883404,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300474-3acae93e/s3v3va-fo-9300474/report/logs/89c27eb9399a31a6d1aced584d15c834b4d88359/stderr.txt"
+      },
+      "control_ate": 0.5296179151745403,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.05264338419748882,
+      "delta_active_vs_anchor": null
+    },
+    "s3v3va-fo-9300477": {
+      "status": "complete",
+      "class": "fo",
+      "reference": {
+        "npz": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out/s3v3va-fo-9300477_depth320.npz",
+        "shape": [
+          1200,
+          240,
+          320
+        ],
+        "dtype": "float16",
+        "valid_fraction": 0.95593115234375,
+        "K_renderer_guest320": [
+          103.30828566026699,
+          103.30828566026699,
+          159.5,
+          119.5
+        ],
+        "K_from_sensor_guest_config": [
+          103.30828566026699,
+          103.30828566026699,
+          159.5,
+          119.5
+        ],
+        "intrinsics_match": true,
+        "python_reference_seeded_queries": 10000,
+        "python_reference_hits": 2119,
+        "full_float16_payload_bytes": 184320000,
+        "invalid_pixel_fraction": 0.044068847656249965
+      },
+      "active_sha256": "084144835b9e07cfca0bf701531b9b551f3d3986df2e19668901534e87e29132",
+      "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+      "off": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300477-f8131669/scores.json",
+        "ate_full": 0.8023003031080215,
+        "filled_full": 0,
+        "drow": null,
+        "innovation_gate_ratio_count": 0,
+        "innovation_gate_ratio_mean": null,
+        "innovation_gate_ratio_median": null,
+        "innovation_gate_ratio_worst": null,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_off_s3v3va-fo-9300477-f8131669/s3v3va-fo-9300477/report/logs/3e1ea2b96a9ca4291b7972c564a58fae4201a537/stderr.txt"
+      },
+      "active": {
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300477-08414483/scores.json",
+        "ate_full": 0.761218015170716,
+        "filled_full": 0,
+        "drow": [
+          1778,
+          181,
+          1597,
+          181,
+          161,
+          20,
+          20
+        ],
+        "innovation_gate_ratio_count": 181,
+        "innovation_gate_ratio_mean": 0.39452137552116023,
+        "innovation_gate_ratio_median": 0.0762687568,
+        "innovation_gate_ratio_worst": 8.52268871,
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_validation/runs/corrected_finite10_s3v3va-fo-9300477-08414483/s3v3va-fo-9300477/report/logs/3e1ea2b96a9ca4291b7972c564a58fae4201a537/stderr.txt"
+      },
+      "control_ate": 0.8023003031080215,
+      "anchor_ate": null,
+      "off_ate_identical_to_anchor": null,
+      "delta_active_vs_control": -0.041082287937305506,
+      "delta_active_vs_anchor": null
+    }
+  },
+  "parity": {
+    "or0_hash": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "or0_expected": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "or0_identical": true,
+    "or1_off_hash": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "or1_off_expected": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "or1_off_identical": true
+  },
+  "source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/r4_depth_oracle.c",
+  "current_episode": "s3v3va-fo-9300477",
+  "completed_utc": "2026-11-28T07:38:02Z"
+}

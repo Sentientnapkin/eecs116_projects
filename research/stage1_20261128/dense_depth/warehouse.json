@@ -1,0 +1,40 @@
+{
+  "status": "local_dense_depth_query_diagnostic",
+  "map": "research/stage1_20261128/depth/out/s3v3va-wa-9300305_depth320.npz",
+  "shape": [
+    1200,
+    240,
+    320
+  ],
+  "stored_dtype": "float16",
+  "units": "meters optical-axis Z",
+  "pixel_mapping": "u320=(u640+0.5)*0.5-0.5; v analogous",
+  "sampling": "bilinear; all four corners valid and spread <= max(3cm,1% median Z)",
+  "random_queries": 10000,
+  "random_counts": {
+    "hit": 4407,
+    "bounds": 81,
+    "invalid": 0,
+    "discontinuity": 5512
+  },
+  "scalar_reference_max_abs_mismatch": 0.0,
+  "scalar_reference_max_relative_mismatch": 0.0,
+  "actual_trace_files": [
+    "research/stage1_20261128/depth/track_depth_trace_s3v3va-wa-9300305.txt"
+  ],
+  "actual_trace_queries": 11294,
+  "actual_trace_counts": {
+    "hit": 2672,
+    "bounds": 0,
+    "invalid": 0,
+    "discontinuity": 8622
+  },
+  "float16_rounding_abs_error_m": {
+    "count": 92160000,
+    "max_rounding_bound": 0.015625,
+    "p50_rounding_bound": 0.0009765625,
+    "p95_rounding_bound": 0.00390625,
+    "max_relative_rounding_bound": 0.00048828125,
+    "note": "half-ULP worst-case bound from adjacent float16 representable values; renderer float32 pre-quantization labels are unavailable in saved NPZ"
+  }
+}

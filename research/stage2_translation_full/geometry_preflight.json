@@ -1,0 +1,85 @@
+{
+  "checks": {
+    "dataset_contract": {
+      "body_camera_label_mean_abs_delta_m": 0.4389117956161499,
+      "examples": 477,
+      "gt_arrays_are_separate": true,
+      "horizons": [
+        5,
+        10
+      ],
+      "imu_windows_within_interval": 477,
+      "input_arrays": [
+        "input_frame_index_a",
+        "input_frame_index_b",
+        "input_endpoint_times_s",
+        "input_horizon_frames",
+        "input_duration_s",
+        "input_imu_summary_mean_std",
+        "input_imu_summary_mask",
+        "input_imu_sample_count",
+        "input_imu_offsets",
+        "input_imu_timestamps_s",
+        "input_imu_values_body_si"
+      ],
+      "lever_arm_m": 0.0,
+      "raw_resolution_wh": [
+        128,
+        96
+      ],
+      "resize_intrinsics_once": {
+        "K64_cx_cy": [
+          31.5,
+          23.5
+        ],
+        "K64_fx_fy": [
+          26.30480982851752,
+          26.30480982851752
+        ],
+        "formula": "f'=f/2; c'=(c+0.5)/2-0.5"
+      },
+      "shard": "train_s3v3tr-fo-9308793.npz",
+      "shards_checked": 1
+    },
+    "pilot_calibration_audit": {
+      "K_max_abs_range": 55.957742693185835,
+      "T_max_abs_range": 0.0,
+      "interpretation": "calibration constancy is reported; no claim of FOV/pose diversity follows from one value",
+      "shards": 120,
+      "unique_K": 120,
+      "unique_T_body_camera": 1
+    },
+    "synthetic_geometry": {
+      "fixtures": [
+        {
+          "focal_fraction": [
+            0.63,
+            0.71
+          ],
+          "height": 48,
+          "known_3d_points": 3,
+          "synthetic_image_warp_mae": 0.002699775500262002,
+          "valid_fraction": 0.9280598759651184,
+          "width": 64
+        },
+        {
+          "focal_fraction": [
+            1.18,
+            0.92
+          ],
+          "height": 40,
+          "known_3d_points": 3,
+          "synthetic_image_warp_mae": 0.002673606925842631,
+          "valid_fraction": 0.9190972447395325,
+          "width": 72
+        }
+      ],
+      "model_helpers_compared": true
+    },
+    "training_artifact_contract": {
+      "checked": false
+    }
+  },
+  "failures": [],
+  "status": "passed"
+}

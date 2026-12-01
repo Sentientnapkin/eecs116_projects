@@ -1,0 +1,123 @@
+--- "../../Final Project/classical_vio/snace_vsc/solution.c"	2026-11-29 18:11:55.478148000 +0000
++++ base.c	2026-11-30 23:19:52.608516000 +0000
+@@ -24,6 +24,61 @@
+ #define SC_GATE 1
+ #define PIXEL_STD 0.6
+ #define FC_RMAX 0.6
++#ifndef AT_A2MUL
++#define AT_A2MUL
++#endif
++#ifndef AT
++#define AT 0 /* adaptive measurement trust (research/adaptive_trust); 0 = bit-exact snace_vsc */
++#endif
++#if AT
++#undef AT_A2MUL
++#define AT_A2MUL * at_a2
++#ifndef AT_PX0
++#define AT_PX0 0.6
++#endif
++#ifndef AT_EA
++#define AT_EA 0.2      /* per-frame EMA weight of the health signals */
++#endif
++#ifndef AT_NISK
++#define AT_NISK 0.0    /* sigma scale += NISK*max(0, nis_ema-AT_NIS0) */
++#endif
++#ifndef AT_NIS0
++#define AT_NIS0 0.3
++#endif
++#ifndef AT_USEK
++#define AT_USEK 0.0    /* sigma scale += USEK*max(0, AT_USE0-used_ema)/AT_USE0 */
++#endif
++#ifndef AT_USE0
++#define AT_USE0 0.8
++#endif
++#ifndef AT_PVK
++#define AT_PVK 0.0     /* sigma scale += PVK*max(0, pm_vel_sd/AT_PV0-1) */
++#endif
++#ifndef AT_PV0
++#define AT_PV0 0.1
++#endif
++#ifndef AT_SMAX
++#define AT_SMAX 2.0
++#endif
++#ifndef AT_GK
++#define AT_GK 0.0      /* chi2 gate scale = 1/(1+GK*max(0,nis_ema-AT_NIS0)) (tighter when nis high) */
++#endif
++#ifndef AT_RS_U
++#define AT_RS_U 0.0    /* rescue: used_ema < RS_U => sigma *= RS_S, A2 re-anchor sigma *= RS_A2 */
++#endif
++#ifndef AT_RS_S
++#define AT_RS_S 1.0
++#endif
++#ifndef AT_RS_A2
++#define AT_RS_A2 1.0
++#endif
++#ifndef AT_DBG
++#define AT_DBG 0
++#endif
++static double at_s = 1.0, at_g = 1.0, at_a2 = 1.0, at_nis = 0.26, at_use = 1.3;
++#undef PIXEL_STD
++#define PIXEL_STD (AT_PX0 * at_s)
++#endif
+ #ifndef SC_GATE
+ #define SC_GATE 0   /* gate each point feature with its residual-scaled sigma (scripts/patch_scgate.py) */
+ #endif
+@@ -37891,7 +37946,11 @@
+ 
+ static double chi2_quantile(int dof) { /* Wilson-Hilferty */
+     double a = 2.0 / (9.0 * dof), b = 1 - a + chi2_z * sqrt(a);
++#if AT
++    return dof * b * b * b * at_g;
++#else
+     return dof * b * b * b;
++#endif
+ }
+ 
+ /* feature position from its clone observations: linear (sum of ray-orthogonal projectors), then 3 Gauss-Newton steps
+@@ -41537,6 +41596,27 @@
+ }
+ #endif
+ 
++#if AT
++static void at_update(void) {
++    int att = tc_att;
++    if (att > 0) {
++        double used = (double)(att - tc_gate - tc_tri); if (used < 0) used = 0;
++        at_nis += AT_EA * (tc_nis / att - at_nis);
++        at_use += AT_EA * (used - at_use);
++    } else at_use += AT_EA * (0.0 - at_use);
++    double pv = sqrt(Pm[V * MAXD + V] + Pm[(V + 1) * MAXD + V + 1] + Pm[(V + 2) * MAXD + V + 2]);
++    double s = 1.0, g = 1.0, a2 = 1.0, dn = at_nis - AT_NIS0;
++    if (AT_NISK > 0 && dn > 0) s += AT_NISK * dn;
++    if (AT_USEK > 0 && at_use < AT_USE0) s += AT_USEK * (AT_USE0 - at_use) / AT_USE0;
++    if (AT_PVK > 0 && pv > AT_PV0) s += AT_PVK * (pv / AT_PV0 - 1.0);
++    if (s > AT_SMAX) s = AT_SMAX;
++    if (AT_GK > 0 && dn > 0) g = 1.0 / (1.0 + AT_GK * dn);
++    if (AT_RS_U > 0 && at_use < AT_RS_U) { s *= AT_RS_S; a2 = AT_RS_A2; }
++    at_s = s; at_g = g; at_a2 = a2;
++    if (AT_DBG) fprintf(stderr, "AT %d att=%d nis=%.3f use=%.3f pv=%.3f s=%.3f g=%.3f a2=%.3f\n", frame_no, att, at_nis, at_use, pv, s, g, a2);
++}
++#endif
++
+ int32_t abi_version(void) { return VIOBENCH_ABI_VERSION; }
+ void *alloc(uint32_t size) { return malloc(size ? size : 1); }
+ int32_t frame_width(void) { return IMG_W; }
+@@ -41654,7 +41734,7 @@
+ #endif
+     if (tc_fire && imu_count) {
+ #if LV_PERIOD > 0
+-        tc_lcscale = (float)(tc_fire == 6 ? LV_PSCALE : TC_RE_SCALE); tc_lcfloor = (float)TC_RE_FLOOR;
++        tc_lcscale = (float)((tc_fire == 6 ? LV_PSCALE : TC_RE_SCALE) AT_A2MUL); tc_lcfloor = (float)TC_RE_FLOOR;
+         tc_fire = 0; tc_nanch++;
+ #else
+         tc_fire = 0; tc_nanch++;
+@@ -41702,6 +41782,9 @@
+       m0 = mp_tries; m1 = mp_match; m2_ = mp_acc;
+       st_it1 = st_it2 = st_back = st_fb = st_fbrej = st_kfail = st_zupt = st_fzupt = st_thr = st_det = st_detnew = st_cholf = st_ugate = st_upd = 0; }
+ #endif
++#if AT
++    at_update();
++#endif
+ #if WD
+     wd_check(imu, imu_count);
+ #endif

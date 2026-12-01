@@ -1,0 +1,108 @@
+{
+  "status": "sliding_inference_implemented",
+  "data": "one Stage1 screen flight per class",
+  "arms": {
+    "p1_c1": {
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.43628829467488767,
+          "peak_fuel": 4915995,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.21794423344322045,
+          "peak_fuel": 5012029,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.8190767853553622,
+          "peak_fuel": 4949560,
+          "completed": true
+        }
+      ],
+      "mean_ate_m": 0.49110310449115674,
+      "mean_baseline_ate_m": 0.31846076751323693,
+      "wasm_sha256": "ccf28406c7f37129cdb38dbc33343161e49cfe49c2cf4fa25dd6bd72c7f08bf9"
+    },
+    "p5_c1": {
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.3669116423774927,
+          "peak_fuel": 4861935,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.1843593162705784,
+          "peak_fuel": 4867247,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.6360238512405513,
+          "peak_fuel": 4788535,
+          "completed": true
+        }
+      ],
+      "mean_ate_m": 0.3957649366295408,
+      "mean_baseline_ate_m": 0.31846076751323693,
+      "wasm_sha256": "fed18ea58b320908779d9b7ba95dd19b958adf11256400b638a68128f4a72a09"
+    },
+    "p10_c1": {
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.31749288137866444,
+          "peak_fuel": 4612900,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.2509112065164376,
+          "peak_fuel": 4677716,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.54920632649622,
+          "peak_fuel": 4628922,
+          "completed": true
+        }
+      ],
+      "mean_ate_m": 0.3725368047971074,
+      "mean_baseline_ate_m": 0.31846076751323693,
+      "wasm_sha256": "5459061b574ff8fa66daa4432b62637566bdfcccb4bc2909966eb76861916781"
+    },
+    "p1_c2.23607": {
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.3037140080374913,
+          "peak_fuel": 4900626,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.1662556390971358,
+          "peak_fuel": 5071574,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.4956265081292912,
+          "peak_fuel": 4914973,
+          "completed": true
+        }
+      ],
+      "mean_ate_m": 0.32186538508797274,
+      "mean_baseline_ate_m": 0.31846076751323693,
+      "wasm_sha256": "91075a819629c5e650201b1619e4d8dfc32d87063236fbebeba80f4fa1f5e95c"
+    }
+  },
+  "parity": "not rechecked after preserving tc_fire triggers 1-5",
+  "trigger_handling": "preserves TC monitor fire events 1-5; uses TC_RE_SCALE on triggered windows and flushes map when configured"
+}

@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "npz_integrity": {
+      "atomic_npz": true,
+      "corrupt_shard_rejected": true,
+      "hash_sha256": "be48f2a1a1f38f7088ea6155223f9a17006e6174b0206d8d98d382ae763957db",
+      "provenance_key_binds_builder": true
+    },
+    "pipeline": {
+      "data": {
+        "exports_checked": [
+          "build_dataset"
+        ],
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/data_pipeline.py",
+        "sha256": "48dbd77558a25b8a55422e7c848fcffa40969f921f12ced15c33833416eed5a7"
+      },
+      "expected_rows": {
+        "train": null,
+        "val": null
+      },
+      "model": {
+        "exports_checked": [
+          "build_model"
+        ],
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/training_model.py",
+        "sha256": "b83c6f3ad442ea1c07ce35ca8c38efee243bd843f8db7d0d3d9fbcf55f9d15a1"
+      },
+      "orchestrator": {
+        "exports_checked": [
+          "main"
+        ],
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/run_full.py",
+        "sha256": "388e9d21949aeb5fe082bcc0181a85b0d74ff12df73c651530b57e3307482f7d"
+      },
+      "training": {
+        "exports_checked": [
+          "train"
+        ],
+        "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/training.py",
+        "sha256": "e4ab38d8fd861d9612facfa2c952d6b534b519fe55017229b2599d70525dc707"
+      }
+    },
+    "resume_equivalence": {
+      "all_rows_each_epoch": true,
+      "batch_size": 4,
+      "epochs": 3,
+      "optimizer_state_restored": true,
+      "resume_matches_uninterrupted": true,
+      "resume_sample_stream_matches": true,
+      "rows_per_epoch": 13
+    }
+  },
+  "errors": [],
+  "passed": true,
+  "schema": "translation_resume_checks.v1"
+}
