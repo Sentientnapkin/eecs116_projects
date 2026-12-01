@@ -1,0 +1,21 @@
+waiting for lock
+lock 23:30:24
+done 23:39:32 120 flights
+waiting for lock
+lock 23:39:32
+done 23:40:33 19 flights
+=== twin120
+wasm 1: identical 120/120; aggregate peak 2826224 -> 2826346 ratio 1.0000; per-flight ratio median 0.9900 worst 1.0187 (r5v_tw/s3v3tr-fo-9309803) best 0.9742; fails []
+   top-10 ref peaks: s3v3tr-ro-9301603:2.826->2.826 s3v3tr-ro-9303547:2.807->2.773 s3v3tr-ro-9304959:2.804->2.754 s3v3tr-ro-9302512:2.786->2.739 s3v3tr-ro-9301912:2.785->2.723 s3v3tr-ro-9301232:2.785->2.767 s3v3tr-ro-9305703:2.773->2.739 s3v3tr-ro-9302001:2.769->2.754 s3v3tr-ro-9305983:2.743->2.791 s3v3tr-ro-9302142:2.735->2.676
+wasm 2: identical 120/120; aggregate peak 2826224 -> 2826233 ratio 1.0000; per-flight ratio median 0.9931 worst 1.0000 (r5v_tw/s3v3tr-ro-9305982) best 0.9880; fails []
+   top-10 ref peaks: s3v3tr-ro-9301603:2.826->2.826 s3v3tr-ro-9303547:2.807->2.794 s3v3tr-ro-9304959:2.804->2.785 s3v3tr-ro-9302512:2.786->2.766 s3v3tr-ro-9301912:2.785->2.760 s3v3tr-ro-9301232:2.785->2.779 s3v3tr-ro-9305703:2.773->2.756 s3v3tr-ro-9302001:2.769->2.753 s3v3tr-ro-9305983:2.743->2.720 s3v3tr-ro-9302142:2.735->2.710
+=== hard
+wasm 1: identical 19/19; aggregate peak 2710210 -> 2679770 ratio 0.9888; per-flight ratio median 0.9859 worst 1.0186 (r5v_hard/sim-ProcTHOR-Train-133-0000) best 0.9763; fails []
+   top-10 ref peaks: sim-ProcTHOR-Train-25-0000:2.710->2.678 sim-ProcTHOR-Train-27-0000:2.653->2.594 sim-ProcTHOR-Train-133-0000:2.631->2.680 sim-ProcTHOR-Train-77-0000:2.614->2.557 sim-ProcTHOR-Train-151-0000:2.589->2.545 sim-ProcTHOR-Train-109-0000:2.581->2.557 sim-ProcTHOR-Train-88-0000:2.572->2.563 sim-ProcTHOR-Train-52-0000:2.552->2.514 sim-ProcTHOR-Train-170-0000:2.549->2.489 sim-ProcTHOR-Train-101-0000:2.525->2.471
+wasm 2: identical 19/19; aggregate peak 2710210 -> 2694521 ratio 0.9942; per-flight ratio median 0.9936 worst 0.9985 (r5v_hard/sim-ProcTHOR-Train-44-0000) best 0.9895; fails []
+   top-10 ref peaks: sim-ProcTHOR-Train-25-0000:2.710->2.695 sim-ProcTHOR-Train-27-0000:2.653->2.625 sim-ProcTHOR-Train-133-0000:2.631->2.614 sim-ProcTHOR-Train-77-0000:2.614->2.589 sim-ProcTHOR-Train-151-0000:2.589->2.569 sim-ProcTHOR-Train-109-0000:2.581->2.573 sim-ProcTHOR-Train-88-0000:2.572->2.563 sim-ProcTHOR-Train-52-0000:2.552->2.537 sim-ProcTHOR-Train-170-0000:2.549->2.527 sim-ProcTHOR-Train-101-0000:2.525->2.508
+=== all 191
+wasm 1: identical 191/191; aggregate peak 2826224 -> 2826346 ratio 1.0000; per-flight ratio median 0.9899 worst 1.0212 (r5v_h52/s3va-fo-9010469) best 0.9734; fails []
+   top-10 ref peaks: s3v3tr-ro-9301603:2.826->2.826 s3v3te-ro-9300636:2.825->2.769 s3v3tr-ro-9303547:2.807->2.773 s3v3tr-ro-9304959:2.804->2.754 s3v3tr-ro-9302512:2.786->2.739 s3v3tr-ro-9301912:2.785->2.723 s3v3tr-ro-9301232:2.785->2.767 s3v3tr-ro-9305703:2.773->2.739 s3v3tr-ro-9302001:2.769->2.754 s3v3tr-ro-9305983:2.743->2.791
+wasm 2: identical 191/191; aggregate peak 2826224 -> 2826233 ratio 1.0000; per-flight ratio median 0.9932 worst 1.0000 (r5v_tw/s3v3tr-ro-9305982) best 0.9880; fails []
+   top-10 ref peaks: s3v3tr-ro-9301603:2.826->2.826 s3v3te-ro-9300636:2.825->2.808 s3v3tr-ro-9303547:2.807->2.794 s3v3tr-ro-9304959:2.804->2.785 s3v3tr-ro-9302512:2.786->2.766 s3v3tr-ro-9301912:2.785->2.760 s3v3tr-ro-9301232:2.785->2.779 s3v3tr-ro-9305703:2.773->2.756 s3v3tr-ro-9302001:2.769->2.753 s3v3tr-ro-9305983:2.743->2.720

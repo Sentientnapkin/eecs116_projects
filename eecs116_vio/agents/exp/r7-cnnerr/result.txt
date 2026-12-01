@@ -1,0 +1,79 @@
+s3te-ro-9010603 dense med 0.053  feat med 0.084  featfg med 0.118  nfeat 1439
+s3te-ro-9010716 dense med -0.073  feat med -0.070  featfg med -0.039  nfeat 1273
+s3te-ro-9010718 dense med -0.011  feat med -0.168  featfg med -0.113  nfeat 1622
+s3v3te-ro-9300649 dense med 0.146  feat med 0.099  featfg med 0.136  nfeat 1239
+s3v3te-ro-9300603 dense med -0.078  feat med -0.073  featfg med -0.057  nfeat 1812
+s3v3te-ro-9300627 dense med 0.086  feat med 0.054  featfg med 0.065  nfeat 1461
+s3v3te-ro-9300713 dense med -0.060  feat med -0.140  featfg med -0.111  nfeat 1768
+s3v3te-ro-9300741 dense med -0.016  feat med -0.029  featfg med -0.009  nfeat 837
+s3v3te-ro-9300764 dense med -0.397  feat med -0.453  featfg med -0.422  nfeat 1904
+s3v3te-ro-9300648 dense med 0.001  feat med -0.070  featfg med -0.017  nfeat 1658
+s3te-wa-9011014 dense med -0.017  feat med -0.002  featfg med 0.040  nfeat 1994
+s3v3te-wa-9300970 dense med -0.009  feat med -0.013  featfg med 0.022  nfeat 1990
+s3v3te-wa-h9500228 dense med 0.026  feat med 0.025  featfg med 0.048  nfeat 2000
+s3v3te-wa-h9500234 dense med 0.011  feat med 0.040  featfg med 0.097  nfeat 2000
+s3v3te-wa-h9500244 dense med 0.024  feat med 0.019  featfg med 0.041  nfeat 1953
+s3v3te-wa-h9500246 dense med 0.016  feat med 0.021  featfg med 0.053  nfeat 2000
+s3va-wa-9010322 dense med 0.025  feat med 0.031  featfg med 0.069  nfeat 1964
+s3va-wa-9010356 dense med 0.002  feat med 0.008  featfg med 0.044  nfeat 1973
+C:\Users\alexa\Projects\eecs_116\eecs116_projects\eecs116_vio\agents\exp\r7-cnnerr\analyze.py:61: RuntimeWarning: All-NaN slice encountered
+  gcell = np.nanmedian(ld, -1)
+s3v3te-fo-9301102 dense med -0.156  feat med -0.575  featfg med -0.180  nfeat 1583
+s3v3te-fo-9301104 dense med -0.092  feat med -0.488  featfg med -0.215  nfeat 1432
+s3v3te-fo-9301052 dense med -0.185  feat med -0.751  featfg med -0.328  nfeat 1390
+s3v3te-fo-9301056 dense med -0.170  feat med -0.622  featfg med -0.149  nfeat 1430
+s3v3te-fo-9301066 dense med -0.183  feat med -0.545  featfg med -0.281  nfeat 1358
+s3v3te-fo-9301090 dense med -0.159  feat med -0.564  featfg med -0.302  nfeat 1611
+s3v3te-fo-9301116 dense med -0.183  feat med -0.578  featfg med -0.277  nfeat 1589
+s3v3te-fo-9301156 dense med -0.185  feat med -0.667  featfg med -0.387  nfeat 1729
+== dense
+metric                 all        ro        wa        fo
+n_eps                   26        10         8         8
+n_px             1.555e+06 6.144e+05 4.915e+05 4.493e+05
+ep_med_mean       -0.06106  -0.03496  0.009599   -0.1644
+ep_med_std          0.1154    0.1461   0.01647   0.03141
+ep_med_rms          0.1286     0.143   0.01815     0.167
+fr_dev_std          0.1632    0.2261   0.05921    0.1378
+fr_dev_rsig         0.1075    0.1842   0.03727     0.141
+fr_dev_lag1       0.006592   -0.0047   0.06124   0.02486
+resid_rsig          0.1712    0.1832    0.0842    0.3941
+resid_std            0.341    0.2613    0.1343    0.5374
+outlier_3sig        0.1045   0.05168   0.05922   0.04551
+outlier_abs_0p3      0.219    0.1886     0.039    0.4573
+absrel_raw          0.2556    0.2762    0.1063    0.3909
+absrel_epcorr       0.2622    0.2674    0.1037    0.4285
+absrel_frcorr       0.2205     0.186   0.08983    0.4108
+== feat
+metric                 all        ro        wa        fo
+n_eps                   26        10         8         8
+n_px             4.299e+04   1.5e+04 1.587e+04 1.212e+04
+ep_med_mean        -0.2088  -0.07686   0.01611   -0.5987
+ep_med_std          0.2881    0.1603   0.01752    0.0809
+ep_med_rms          0.3513    0.1704   0.02298    0.6035
+fr_dev_std          0.2225    0.2655   0.06289    0.2628
+fr_dev_rsig         0.1459    0.1943   0.04244    0.2327
+fr_dev_lag1         0.1155   0.01022-0.0007246    0.2435
+resid_rsig          0.1719    0.1804   0.07938     0.639
+resid_std           0.4104    0.2946    0.1367    0.6817
+outlier_3sig        0.1535   0.07822    0.0669  0.009899
+outlier_abs_0p3     0.2674    0.2123   0.04088    0.6322
+absrel_raw          0.2898    0.2981    0.1062    0.5198
+absrel_epcorr       0.3211    0.2948     0.102    0.6404
+absrel_frcorr        0.271     0.199   0.08776       0.6
+== featfg
+metric                 all        ro        wa        fo
+n_eps                   26        10         8         8
+n_px             4.687e+04   1.5e+04 1.587e+04   1.6e+04
+ep_med_mean       -0.08293    -0.045   0.05168   -0.2649
+ep_med_std          0.1671    0.1584   0.02258   0.07934
+ep_med_rms          0.1836    0.1568   0.05583    0.2751
+fr_dev_std          0.2131    0.2591   0.06396    0.2452
+fr_dev_rsig         0.1383    0.1942   0.04572    0.2201
+fr_dev_lag1         0.0981   0.02951   0.04444    0.1914
+resid_rsig          0.1861    0.1799   0.07522    0.6025
+resid_std            0.435    0.2963    0.1321    0.6738
+outlier_3sig        0.1522   0.07653   0.07005   0.01231
+outlier_abs_0p3     0.2883    0.2124   0.03843    0.6075
+absrel_raw           0.319    0.3067    0.1204    0.5275
+absrel_epcorr       0.3448    0.2981    0.1017    0.6297
+absrel_frcorr       0.2939    0.2033   0.08572    0.5852
