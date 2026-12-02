@@ -1,0 +1,16 @@
+group  system  ATE mean/median | Sim3 mean/median
+room    g38d100              0.239/0.210 | 0.122/0.112
+room    v0 DPVO+IMU EKF      303.045/0.560 | 0.854/0.323
+room    v0+g38 blend/guard   0.233/0.190 | 0.148/0.130
+  room: DPVO-healthy (visual Sim3<0.25, post-hoc) 13/22: v0 0.824 vs g38 0.188
+  oracle best-of(v0,g38) per flight 0.21
+w13     g38d100              1.088/0.988 | 0.425/0.381
+w13     v0 DPVO+IMU EKF      0.662/0.525 | 0.359/0.250
+w13     v0+g38 blend/guard   0.825/0.633 | 0.369/0.345
+  w13: DPVO-healthy (visual Sim3<0.25, post-hoc) 9/13: v0 0.549 vs g38 1.114
+  oracle best-of(v0,g38) per flight 0.565
+rest26  g38d100              0.620/0.514 | 0.305/0.303
+rest26  v0 DPVO+IMU EKF      1.069/0.561 | 0.526/0.320
+rest26  v0+g38 blend/guard   0.520/0.476 | 0.266/0.234
+  rest26: DPVO-healthy (visual Sim3<0.25, post-hoc) 18/26: v0 0.795 vs g38 0.641
+  oracle best-of(v0,g38) per flight 0.507

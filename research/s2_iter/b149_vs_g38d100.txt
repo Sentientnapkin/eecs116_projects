@@ -1,0 +1,19 @@
+param               g38d100    B149
+DETECT_MIN_SCORE    100        430.7
+PIXEL_STD           0.6        0.617
+KLT_MIN_EIG         2.0        3.25
+KLT_MAX_ERR         25         18.3
+KLT_ITERS           5          7
+MAX_CLONES/OBS/MIN  8/10/3     8/10/3 (same)
+CHI2_Z              1.645      1.362
+GYRO_NOISE          0.07       0.0496
+ACCEL_NOISE         0.28       0.229
+GYRO_BIAS_WALK      0.0006     0.000712
+ACCEL_BIAS_WALK     0.001      0.000711
+LV_PSCALE           1.35       1.789
+LV_PERIOD           10         6
+VVP_SIG             3.0        2.50
+EDGE_PIX            0.3        0.215
+MAX_UPDATE_FEATURES 20         17
+GOV_B               3.8e6      4.59e6
+(AN_DTH/AN_CEF/TRI_MIN_EIG/EDGE_RMAX/FC_RMAX/RC1/RC2: see s1_sweeps/final/s1B149_r0/flags.txt vs srcs/tav.c defaults)

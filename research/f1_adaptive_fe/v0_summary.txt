@@ -1,0 +1,42 @@
+scene n | mean gA gB | mean mseA mseB | frac B<A | window-ATE-ish
+ro 6916 | 0.1527 0.1327 | 0.2035 0.1370 | 0.586
+wa 5656 | 0.1567 0.1528 | 0.3172 0.3076 | 0.511
+fo 4368 | 0.2214 0.2206 | 0.5095 0.4908 | 0.505
+all 16940 | 0.1718 0.1621 | 0.3204 0.2852 | 0.540
+
+Spearman(y=gB-gA, feature) per scene; (ym = mse diff)
+ro live:+0.098 surv:+0.045 cov1000:+0.076 cov100:+0.033 cov_gap:-0.048 contrast:+0.054 gE:+0.059 lines:+0.045 free1000:+0.047 freeweak:-0.046 nfree:-0.080
+wa live:-0.006 surv:-0.003 cov1000:-0.008 cov100:-0.005 cov_gap:-0.000 contrast:-0.021 gE:-0.013 lines:+0.001 free1000:-0.022 freeweak:-0.000 nfree:-0.013
+fo live:+0.005 surv:-0.000 cov1000:+0.012 cov100:-0.003 cov_gap:-0.011 contrast:-0.008 gE:+0.000 lines:+0.009 free1000:+0.006 freeweak:-0.014 nfree:-0.017
+
+mean y (m) by quartile of feature, per scene (Q1..Q4)
+live      ro -3.84cm -1.92cm -1.53cm -0.73cm  edges 14.40 26.89 45.56
+live      wa -0.62cm -0.21cm -0.10cm -0.57cm  edges 52.92 58.96 59.75
+live      fo -0.58cm +0.70cm +nancm -0.21cm  edges 59.90 60.00 60.00
+surv      ro -2.82cm -2.14cm -1.88cm -1.17cm  edges 0.90 0.93 0.96
+surv      wa -0.64cm -0.19cm -0.25cm -0.46cm  edges 0.96 0.98 0.99
+surv      fo -0.17cm -0.21cm -0.23cm +0.26cm  edges 0.95 0.97 0.98
+cov1000   ro -3.59cm -1.72cm -1.79cm -0.91cm  edges 12.07 19.32 30.25
+cov1000   wa -0.41cm -0.26cm -0.06cm -0.80cm  edges 29.50 35.55 41.42
+cov1000   fo -0.21cm +0.06cm -0.32cm +0.11cm  edges 55.27 58.40 59.60
+cov_gap   ro -1.83cm -1.99cm -1.74cm -2.45cm  edges 4.68 8.07 12.97
+cov_gap   wa -0.55cm -0.37cm -0.28cm -0.34cm  edges 9.85 13.60 16.95
+cov_gap   fo +0.21cm -0.21cm -0.08cm -0.27cm  edges 0.30 1.38 3.85
+contrast  ro -3.17cm -2.14cm -1.48cm -1.22cm  edges 71.29 105.42 142.41
+contrast  wa -0.04cm -0.50cm -0.41cm -0.59cm  edges 76.49 94.46 117.73
+contrast  fo +0.07cm -0.20cm -0.04cm -0.18cm  edges 97.48 140.53 175.66
+gE        ro -3.57cm -1.54cm -1.55cm -1.34cm  edges 3.35 5.63 9.29
+gE        wa -0.23cm -0.49cm +0.14cm -0.95cm  edges 9.68 11.87 15.02
+gE        fo -0.03cm +0.04cm -0.05cm -0.32cm  edges 21.61 27.64 33.61
+lines     ro -2.81cm -2.41cm -1.52cm -1.27cm  edges 14.07 24.62 37.46
+lines     wa -0.19cm -0.78cm -0.23cm -0.34cm  edges 64.10 73.96 81.48
+lines     fo -0.12cm -0.25cm -0.43cm +0.46cm  edges 6.67 11.60 18.56
+freeweak  ro -1.89cm -2.04cm -1.64cm -2.44cm  edges 4.42 7.58 12.07
+freeweak  wa -0.58cm -0.15cm -0.41cm -0.38cm  edges 9.47 12.95 16.12
+freeweak  fo +0.23cm -0.34cm +0.06cm -0.31cm  edges 0.29 1.27 3.48
+
+linear ridge CV R2 on y: 0.0078  corr 0.090
+ro: drift growth/window  A 0.1527 B 0.1327 gated 0.1327 oracle 0.1097
+wa: drift growth/window  A 0.1567 B 0.1528 gated 0.1543 oracle 0.1193
+fo: drift growth/window  A 0.2214 B 0.2206 gated 0.2216 oracle 0.1722
+all: drift growth/window  A 0.1718 B 0.1621 gated 0.1629 oracle 0.1290

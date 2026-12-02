@@ -1,0 +1,5 @@
+base flags (ta_g7_m3): -mllvm -disable-lsr -mllvm -unroll-threshold=3000 -mllvm -unroll-max-count=16 -mllvm -inline-threshold=1000 VVP_DEFER=1 VVP_DEFER2=1 GOV_B=7e6 TA_MODE=3
+rc40ob55nb55: + P1A_ROWCAP=40 P1A_OPTB=5.5e6 P1A_NETB=5.5e6   (PIXEL_STD 0.6 = rep0 source; build: bld.sh NAME "DEFS" -> mk.py)
+rc40nb55:     + P1A_ROWCAP=40 P1A_NETB=5.5e6
+default (no P1A_*) build is bit-identical: 092c404d5accb0c8 == r2_trackage/builds/ta_g7_m3_r0
+NOT a winner: peak -24% but val749 weighted +0.010 (val90 +0.006); score-neutral.

@@ -1,0 +1,43 @@
+import sys,json
+m=json.load(open(sys.argv[1]+'/meta.json')); T=m['T_body_cam']
+print(f'''%YAML:1.0
+File.version: "1.0"
+Camera.type: "PinHole"
+Camera1.fx: {m['fx']}
+Camera1.fy: {m['fy']}
+Camera1.cx: {m['cx']}
+Camera1.cy: {m['cy']}
+Camera1.k1: 0.0
+Camera1.k2: 0.0
+Camera1.p1: 0.0
+Camera1.p2: 0.0
+Camera.width: 640
+Camera.height: 480
+Camera.fps: 20
+Camera.RGB: 1
+IMU.T_b_c1: !!opencv-matrix
+   rows: 4
+   cols: 4
+   dt: f
+   data: [{",".join(repr(float(x)) for r in T for x in r)}]
+IMU.NoiseGyro: 0.004949747468305833
+IMU.NoiseAcc: 0.019798989873223333
+IMU.GyroWalk: 0.00848528137423857
+IMU.AccWalk: 0.01414213562373095
+IMU.Frequency: 200.0
+IMU.InsertKFsWhenLost: 0
+ORBextractor.nFeatures: 1500
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -3.5
+Viewer.ViewpointF: 500.0''')
