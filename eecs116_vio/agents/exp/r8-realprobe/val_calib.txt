@@ -1,0 +1,51 @@
+fast-102344439-60: N=1200 base(k>=1) unique=[10503792] frame0 extra=45590 init_base=602735 wall=19.03s  max_fuel=6,656,249,448 total=65,500,480,350 init=6,948,300,833
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=71.4811903 fy=71.4811903 cx=159.5 cy=119.5 t=-0,-0,-0 rv=1.2092,-1.2092,1.2092 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 71.47500000000001, 'fy': 71.47500000000001, 'cfg_ok': True} vel {'cx': 159.5, 'cy': 119.5, 'tx': 0.0, 'ty': 0.0, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.20984, -1.20984, 1.20984] tz 0.0
+   residuals: v0x 0.3112040482191662 w0x -0.13183335286260583 p_last_x 2.4999999999999987
+fast-ProcTHOR-Train-23-50: N=1200 base(k>=1) unique=[10503792] frame0 extra=45975 init_base=602735 wall=21.25s  max_fuel=6,794,661,480 total=65,295,912,327 init=7,538,029,753
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=112.385786 fy=112.385786 cx=159.5 cy=119.5 t=-0,-0,-0 rv=1.2092,-1.2092,1.2092 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 112.375, 'fy': 112.375, 'cfg_ok': True} vel {'cx': 159.5, 'cy': 119.5, 'tx': 0.0, 'ty': 0.0, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.20984, -1.20984, 1.20984] tz 0.0
+   residuals: v0x 0.3112040482191662 w0x -0.13183335286260583 p_last_x -0.5000000000000001
+fastmid-ProcTHOR-Train-119-50: N=1200 base(k>=1) unique=[10503792] frame0 extra=45590 init_base=602735 wall=16.40s  max_fuel=6,748,524,136 total=63,511,245,762 init=7,067,976,873
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=79.7731375 fy=79.7731375 cx=159.5 cy=119.5 t=-0,-0,-0 rv=1.2092,-1.2092,1.2092 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 79.775, 'fy': 79.775, 'cfg_ok': True} vel {'cx': 159.5, 'cy': 119.5, 'tx': 0.0, 'ty': 0.0, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.20984, -1.20984, 1.20984] tz 0.0
+   residuals: v0x 0.3112040482191662 w0x 0.13879958582003124 p_last_x -1.5000000000000002
+r8_1397_down: N=1397 base(k>=1) unique=[10503792] frame0 extra=85225 init_base=602735 wall=16.85s  max_fuel=6,656,249,448 total=71,299,135,553 init=9,003,341,183
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=215 fy=214 cx=165.2 cy=110.9 t=0.0327662,-0.125123,-0.0130632 rv=2.18769,-2.22144,0.385749 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 215.0, 'fy': 214.0, 'cfg_ok': True} vel {'cx': 165.20000000000002, 'cy': 110.9, 'tx': 0.03, 'ty': -0.13, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [2.18722, -2.22098, 0.38589] tz -0.01
+   residuals: v0x -0.30689303256048117 w0x 0.23577984213014358 p_last_x -1.750000000000001
+r8_2400_cam: N=2400 base(k>=1) unique=[10503792] frame0 extra=98458 init_base=602735 wall=32.05s  max_fuel=6,662,016,616 total=107,576,483,774 init=9,021,363,803
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=215.26 fy=215.26 cx=158.1 cy=121.4 t=0.000243335,0.0796956,0.00696821 rv=1.28822,-1.24766,1.13972 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 215.25, 'fy': 215.25, 'cfg_ok': True} vel {'cx': 158.1, 'cy': 121.4, 'tx': 0.0, 'ty': 0.08, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.28809, -1.2482, 1.13926] tz 0.01
+   residuals: v0x -0.4663829167567201 w0x 0.6499140013752838 p_last_x -5.500000000000006
+r8_531_cam: N=531 base(k>=1) unique=[10503792] frame0 extra=100818 init_base=602735 wall=11.60s  max_fuel=6,659,133,032 total=49,454,224,510 init=9,223,935,579
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=215.26 fy=229.3 cx=150.3 cy=131.7 t=-0.0186099,0.117992,-0.0270481 rv=1.34128,-1.3994,1.14556 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 215.25, 'fy': 229.3, 'cfg_ok': True} vel {'cx': 150.3, 'cy': 131.7, 'tx': -0.02, 'ty': 0.12, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.34179, -1.4001, 1.1454] tz -0.03
+   residuals: v0x 0.14401322982432713 w0x -0.2318305526634605 p_last_x -2.7500000000000044
+r8_600_gray: N=600 base(k>=1) unique=[10503792] frame0 extra=33573 init_base=602735 wall=9.29s  max_fuel=2,229,948,008 total=44,404,703,477 init=8,657,289,103
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=190 fy=190 cx=159.5 cy=119.5 t=-0,-0,-0 rv=1.2092,-1.2092,1.2092 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 190.0, 'fy': 190.0, 'cfg_ok': True} vel {'cx': 159.5, 'cy': 119.5, 'tx': 0.0, 'ty': 0.0, 'parsers_agree': True, 'frame0_gray': True, 't_clamped': [False, False]} ang [1.20984, -1.20984, 1.20984] tz 0.0
+   residuals: v0x 0.17067242800280255 w0x -0.2868705317959929 p_last_x 0.8749999999999993
+r8_790_def: N=790 base(k>=1) unique=[10503792] frame0 extra=45871 init_base=602735 wall=15.03s  max_fuel=6,659,133,032 total=54,803,068,163 init=7,420,516,533
+   checks ALL OK ; payload mismatches vs debug: none
+   debug cfg: fx=104.237407 fy=104.237407 cx=159.5 cy=119.5 t=-0,-0,-0 rv=1.2092,-1.2092,1.2092 agree=1 cfg_ok=1 npv=22
+   decoded : init {'fx': 104.22500000000001, 'fy': 104.22500000000001, 'cfg_ok': True} vel {'cx': 159.5, 'cy': 119.5, 'tx': 0.0, 'ty': 0.0, 'parsers_agree': True, 'frame0_gray': False, 't_clamped': [False, False]} ang [1.20984, -1.20984, 1.20984] tz 0.0
+   residuals: v0x -0.05684537585352859 w0x -0.14524923071872153 p_last_x 0.49999999999999994
+
+SUMMARY name N base_ok checks_ok payloads_exact
+fast-102344439-60 1200 True True True
+fast-ProcTHOR-Train-23-50 1200 True True True
+fastmid-ProcTHOR-Train-119-50 1200 True True True
+r8_1397_down 1397 True True True
+r8_2400_cam 2400 True True True
+r8_531_cam 531 True True True
+r8_600_gray 600 True True True
+r8_790_def 790 True True True
+FAILS 0

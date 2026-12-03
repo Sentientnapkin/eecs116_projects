@@ -1,5 +1,8 @@
 # Stage-3 probe: what the hidden test flights look like, and how to make local copies of them
 
+> **Real-world episodes (added 2026-12-02):** see [`../real/README.md`](../real/README.md) for the new probe (r8) and what it found.
+
+
 Stage 3 (announced 2026-11-25) scores on **24 new hidden episodes**. What the course staff announced:
 - The trajectory distribution is the same as stage 2.
 - Horizontal FoV is uniform in 75–135°, fixed per episode.
