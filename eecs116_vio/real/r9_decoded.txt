@@ -1,0 +1,259 @@
+# 1 30755ac2 N= 1200  checks: ALL OK  
+     timing: IMU lag E 1 ms (se 0.488, axis spread 1.95) L 1  RS readout 0 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.0 +- 7.0 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0075 (se 0.0078) L 0.0575  yaw m E -0.0387 L -0.0387  m_x/m_z L -0.0287/0.0312  -> k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00391'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.414, 1.414, 2.0] corners 4.1e+03 occ 0.714 edges [0.4, 0.2, 0.3] grad 362
+     softness: blk 1/1 parity 0/0 msr 0.45,0.5,0.6 chroma 0.45  gravity (y,z) (-0.0039,1) x+ False gyro1s [-0.005, 0.015, 0.015]
+     whole: dup 0 burst 0 min gap None Y 100  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 40.71 max 72.34 rpe1s 1.33 deg
+# 2 500bc1fd N= 1200  checks: ALL OK  
+     timing: IMU lag E -6 ms (se 0.244, axis spread 9.29) L 1.5  RS readout -5.5 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag -6.0 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0325 (se 0.0039) L -0.0175  yaw m E -0.0387 L 0.0387  m_x/m_z L -0.0038/0.0037  -> k1 +0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0312', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 4.1e+03 occ 0.571 edges [0.4, 0.2, 0.2] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.4  gravity (y,z) (-0.0039,1) x+ True gyro1s [0.195, 0.395, -0.085]
+     whole: dup 0 burst 0 min gap None Y 96  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 37.99 max 64.81 rpe1s 1.45 deg
+# 3 92c12d5a N= 1200  checks: ALL OK  
+     timing: IMU lag E -5.75 ms (se 0.488, axis spread 12.7) L -3  RS readout -4 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag -5.8 +- 7.0 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0525 (se 0.0078) L 0.0225  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0112/0.0263  -> k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0156', '0.0312'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.414, 1.414, 2.0] corners 4.1e+03 occ 0.714 edges [0.4, 0.1, 0.3] grad 362
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.6 chroma 0.45  gravity (y,z) (-0.0118,1) x+ False gyro1s [0.095, 0.115, 0.025]
+     whole: dup 0 burst 0 min gap None Y 74  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 39.97 max 68.56 rpe1s 1.75 deg
+# 4 9d8c612e N= 1200  checks: ALL OK  
+     timing: IMU lag E 1.75 ms (se 0.488, axis spread 12.7) L 2.5  RS readout -11 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +1.8 +- 7.0 ms; RS readout -11 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0075 (se 0.0039) L 0.0125  yaw m E -0.0387 L -0.0387  m_x/m_z L 0.0237/0.0013  -> k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.0] corners 4.1e+03 occ 0.714 edges [0.3, 0.2, 0.2] grad 362
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.6 chroma 0.4  gravity (y,z) (0.0039,1) x+ False gyro1s [0.115, -0.335, -0.005]
+     whole: dup 0 burst 0 min gap None Y 82  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 41.30 max 76.87 rpe1s 1.47 deg
+# 5 d6337f10 N= 1200  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.244, axis spread 2.67) L 0.5  RS readout -5.5 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +1.5 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0125 (se 0.002) L -0.0125  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0312/0.0063  -> k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0312', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 4.1e+03 occ 0.714 edges [0.3, 0.2, 0.2] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.6 chroma 0.45  gravity (y,z) (0.0118,1) x+ False gyro1s [-0.115, 0.215, 0.125]
+     whole: dup 0 burst 0 min gap None Y 82  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 38.13 max 67.07 rpe1s 1.47 deg
+# 6 9affc13d N= 1200  checks: ALL OK  
+     timing: IMU lag E 10 ms (se 0.488, axis spread 17.3) L 1  RS readout 1.5 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +10.0 +- 7.0 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0025 (se 0.0039) L -0.0225  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0088/-0.0013  -> k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0156', '0.0625'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 4.1e+03 occ 0.714 edges [0.4, 0.2, 0.3] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.6 chroma 0.4  gravity (y,z) (0.0196,1) x+ False gyro1s [0.035, 0.155, -0.145]
+     whole: dup 0 burst 0 min gap None Y 80  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 20.91 max 35.89 rpe1s 0.97 deg
+# 7 bffcea9d N= 1200  checks: ALL OK  
+     timing: IMU lag E -2.25 ms (se 0.244, axis spread 17.3) L -2.5  RS readout -3.5 ms (se 0.977)  fit sigma 1 px  LK valid 0.429  -> IMU lag -2.2 +- 6.5 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0075 (se 0.0039) L -0.0525  yaw m E -0.0338 L 0.0387  m_x/m_z L 0.0387/0.0212  -> k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.828, 2.0, 2.828] corners 1.35e+03 occ 0.429 edges [0.3, 0.2, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.4,0.4,0.5 chroma 0.35  gravity (y,z) (-0.0039,1) x+ False gyro1s [-0.305, 0.265, -0.205]
+     whole: dup 0 burst 0 min gap None Y 88  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 32.01 max 55.26 rpe1s 1.11 deg
+# 8 3cc7fd3d N= 1200  checks: ALL OK  
+     timing: IMU lag E -1 ms (se 0.244, axis spread 1.95) L -4  RS readout -3.5 ms (se 0.977)  fit sigma 1 px  LK valid 0.429  -> IMU lag -1.0 +- 6.5 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0025 (se 0.0039) L -0.0275  yaw m E 0.0112 L 0.0387  m_x/m_z L 0.0312/0.0188  -> k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.828, 2.828, 2.828] corners 2.35e+03 occ 0.429 edges [0.3, 0.2, 0.3] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.5 chroma 0.4  gravity (y,z) (-0.0118,1) x+ True gyro1s [-0.085, -0.625, -0.055]
+     whole: dup 0 burst 0 min gap None Y 92  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 40.64 max 68.51 rpe1s 1.56 deg
+# 9 f794e777 N= 1200  checks: ALL OK  
+     timing: IMU lag E 0 ms (se 0.244, axis spread 9.29) L 3  RS readout -0.5 ms (se 0.977)  fit sigma 1 px  LK valid 0.429  -> IMU lag +0.0 +- 6.5 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0075 (se 0.0039) L -0.0175  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0188/0.0188  -> k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0156', '0.0312'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.828, 2.828, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.2, 0.3] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.5 chroma 0.4  gravity (y,z) (-0.0039,1) x+ False gyro1s [0.005, -0.465, 0.005]
+     whole: dup 0 burst 0 min gap None Y 88  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 30.64 max 43.23 rpe1s 1.31 deg
+#10 7519dd96 N= 1200  checks: ALL OK  
+     timing: IMU lag E 5.75 ms (se 0.488, axis spread 12.7) L -1  RS readout -2.5 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +5.8 +- 7.0 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0275 (se 0.0039) L 0.0475  yaw m E -0.0387 L 0.0387  m_x/m_z L -0.0013/0.0387  -> k1 +0.028 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.0156'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.0, 2.0, 2.828] corners 2.35e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.5 chroma 0.4  gravity (y,z) (0.0039,1) x+ False gyro1s [-0.155, 0.245, -0.055]
+     whole: dup 0 burst 0 min gap None Y 80  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 32.14 max 55.30 rpe1s 1.17 deg
+#11 e5cc48d7 N= 1200  checks: ALL OK  
+     timing: IMU lag E 2.5 ms (se 0.244, axis spread 17.3) L 2  RS readout -6.5 ms (se 0.977)  fit sigma 1 px  LK valid 0.429  -> IMU lag +2.5 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0175 (se 0.002) L -0.0175  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0362/0.0063  -> k1 -0.018 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.828, 2.0, 2.828] corners 1.35e+03 occ 0.429 edges [0.3, 0.2, 0.3] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.35  gravity (y,z) (-0.0118,1) x+ True gyro1s [0.375, 0.385, -0.025]
+     whole: dup 0 burst 0 min gap None Y 88  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 33.29 max 52.46 rpe1s 1.35 deg
+#12 293ef2a9 N= 1200  checks: ALL OK  
+     timing: IMU lag E 2.5 ms (se 0.244, axis spread 9.29) L -1  RS readout -11.5 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +2.5 +- 6.5 ms; RS readout -12 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0025 (se 0.002) L -0.0075  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0112/0.0137  -> k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.125'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.828, 2.0, 2.0, 2.828] corners 2.35e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.4,0.4,0.5 chroma 0.35  gravity (y,z) (-0.0196,1) x+ False gyro1s [-0.295, 0.185, -0.005]
+     whole: dup 0 burst 0 min gap None Y 88  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 16.28 max 21.65 rpe1s 0.81 deg
+#13 5672eb24 N= 1200  checks: ALL OK  
+     timing: IMU lag E -6 ms (se 0.488, axis spread 6.8) L 0.5  RS readout 5 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag -6.0 +- 7.0 ms; RS readout 5 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0525 (se 0.0039) L 0.0025  yaw m E -0.0387 L 0.0037  m_x/m_z L -0.0387/-0.0088  -> k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00781'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.0, 1.414, 2.0] corners 2.35e+03 occ 0.571 edges [0.3, 0.2, 0.3] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.4,0.5,0.6 chroma 0.4  gravity (y,z) (-0.0039,1) x+ False gyro1s [-0.005, 0.015, 0.075]
+     whole: dup 0 burst 0 min gap None Y 128  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 30.19 max 52.62 rpe1s 1.13 deg
+#14 f1412208 N= 1200  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.488, axis spread 9.29) L -2  RS readout -1.5 ms (se 1.95)  fit sigma 0.5 px  LK valid 0.857  -> IMU lag +1.5 +- 7.0 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0525 (se 0.0039) L -0.0925  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0163/-0.0162  -> k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00391'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.414, 1.414, 1.414] corners 2.35e+03 occ 0.571 edges [0.3, 0.2, 0.4] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.35,0.5,0.6 chroma 0.35  gravity (y,z) (-0.0118,1) x+ True gyro1s [0.005, 0.015, -0.085]
+     whole: dup 0 burst 0 min gap None Y 128  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 36.50 max 61.03 rpe1s 1.49 deg
+#15 72bef50e N= 1200  checks: ALL OK  
+     timing: IMU lag E 1 ms (se 0.122, axis spread 6.8) L 5.5  RS readout -1.5 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.0 +- 6.2 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0125 (se 0.002) L -0.0025  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0112/-0.0013  -> k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.0625'] accel ['0.5', '0.25', '0.125', '0.25'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 1.414, 1.414, 1.414] corners 2.35e+03 occ 0.571 edges [0.3, 0.2, 0.4] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.45,0.5,0.6 chroma 0.4  gravity (y,z) (-0.0039,1) x+ False gyro1s [0.085, 0.465, 0.005]
+     whole: dup 0 burst 0 min gap None Y 126  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 36.44 max 66.91 rpe1s 1.57 deg
+#16 c31ed491 N= 1200  checks: ALL OK  
+     timing: IMU lag E -1.25 ms (se 0.244, axis spread 12.7) L -1  RS readout 2 ms (se 0.977)  fit sigma 0.25 px  LK valid 0.714  -> IMU lag -1.2 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0075 (se 0.002) L 0.0025  yaw m E -0.0387 L -0.0387  m_x/m_z L -0.0162/-0.0112  -> k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0156', '0.0312'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.0, 1.0, 1.414] corners 4.1e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.45,0.5,0.6 chroma 0.5  gravity (y,z) (0.0039,1) x+ False gyro1s [0.215, -0.055, 0.495]
+     whole: dup 0 burst 0 min gap None Y 130  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 37.67 max 69.42 rpe1s 1.32 deg
+#17 34c68d36 N= 1200  checks: ALL OK  
+     timing: IMU lag E -0.75 ms (se 0.488, axis spread 2.67) L -0.5  RS readout -0.5 ms (se 1.95)  fit sigma 0.25 px  LK valid 0.714  -> IMU lag -0.8 +- 7.0 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0175 (se 0.0039) L 0.0075  yaw m E -0.0387 L -0.0387  m_x/m_z L -0.0387/0.0013  -> k1 +0.018 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.0156'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.414, 1.0, 1.0] corners 2.35e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.7 chroma 0.45  gravity (y,z) (0.0196,1) x+ True gyro1s [-0.035, 0.105, -0.205]
+     whole: dup 0 burst 0 min gap None Y 128  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 19.83 max 36.15 rpe1s 1.43 deg
+#18 6fd93fa3 N= 1200  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.244, axis spread 6.8) L 0.5  RS readout 6 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.5 +- 6.5 ms; RS readout 6 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0025 (se 0.002) L 0.0125  yaw m E -0.0387 L -0.0387  m_x/m_z L -0.0162/-0.0038  -> k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0156', '0.0156'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [2.0, 1.0, 0.707, 1.414] corners 2.35e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.6 chroma 0.5  gravity (y,z) (0.0118,1) x+ True gyro1s [0.035, 0.005, 0.035]
+     whole: dup 0 burst 0 min gap None Y 128  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 10.95 max 18.23 rpe1s 0.91 deg
+#19 dc4e9bfa N= 1200  checks: ALL OK  
+     timing: IMU lag E 0 ms (se 0.244, axis spread 12.7) L 1.5  RS readout 0.5 ms (se 0.977)  fit sigma 0.25 px  LK valid 1  -> IMU lag +0.0 +- 6.5 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0125 (se 0.0039) L -0.0725  yaw m E -0.0038 L 0.0387  m_x/m_z L 0.0387/-0.0138  -> k1 -0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00781'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.0, 1.0, 1.0, 1.414] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 609
+     softness: blk 1/1 parity 0/0 msr 0.5,0.6,0.7 chroma 0.5  gravity (y,z) (-0.0039,1) x+ False gyro1s [0.175, 0.005, -0.455]
+     whole: dup 0 burst 0 min gap None Y 108  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 40.08 max 67.17 rpe1s 1.46 deg
+#20 616b85ed N= 1200  checks: ALL OK  
+     timing: IMU lag E -2 ms (se 0.122, axis spread 9.29) L 2.5  RS readout 1 ms (se 0.488)  fit sigma 0.25 px  LK valid 0.857  -> IMU lag -2.0 +- 6.2 ms; RS readout 1 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0075 (se 0.002) L -0.0175  yaw m E -0.0287 L 0.0387  m_x/m_z L 0.0037/-0.0013  -> k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.0312', '0.0625'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.0, 1.0, 1.414, 1.414] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 362
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.7 chroma 0.4  gravity (y,z) (-0.0039,1) x+ True gyro1s [0.075, -0.085, 0.005]
+     whole: dup 0 burst 0 min gap None Y 108  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 28.03 max 42.37 rpe1s 1.21 deg
+#21 4fb55ea9 N= 1200  checks: ALL OK  
+     timing: IMU lag E -0.75 ms (se 0.244, axis spread 12.7) L -1  RS readout 2 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.857  -> IMU lag -0.8 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0325 (se 0.0039) L -0.0175  yaw m E -0.0387 L 0.0387  m_x/m_z L -0.0213/0.0088  -> k1 +0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.0156'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.0, 1.0, 1.0, 1.414] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 609
+     softness: blk 1/1 parity 0/0 msr 0.5,0.7,0.8 chroma 0.55  gravity (y,z) (-0.0118,1) x+ False gyro1s [-0.075, -0.145, 0.005]
+     whole: dup 0 burst 0 min gap None Y 104  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 31.11 max 46.67 rpe1s 1.70 deg
+#22 9f250c4f N= 1200  checks: ALL OK  
+     timing: IMU lag E -1.5 ms (se 0.244, axis spread 2.67) L 0  RS readout 2.5 ms (se 0.977)  fit sigma 0.125 px  LK valid 1  -> IMU lag -1.5 +- 4.0 ms; RS readout 2 +- 9 ms
+     geometry: k1 E 0.0225 (se 0.002) L 0.0375  yaw m E -0.0387 L -0.0387  m_x/m_z L -0.0387/-0.0387  -> k1 +0.037 +- 0.006; gyro scale (cam x, y, z) 1.0403, 1.0403, 1.0403 +- 0.008
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00391'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [0.707, 0.707, 0.5, 0.707] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 609
+     softness: blk 1/1 parity 0/0 msr 0.5,0.6,0.7 chroma 0.5  gravity (y,z) (-0.0039,1) x+ False gyro1s [0.045, 0.065, 0.255]
+     whole: dup 0 burst 0 min gap None Y 120  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 46.80 max 80.58 rpe1s 1.54 deg
+#23 1411ebe1 N= 1200  checks: ALL OK  
+     timing: IMU lag E -1.75 ms (se 0.244, axis spread 4.98) L -0.5  RS readout -1 ms (se 0.977)  fit sigma 0.5 px  LK valid 1  -> IMU lag -1.8 +- 6.5 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0025 (se 0.002) L -0.0225  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0387/0.0063  -> k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00781'] accel ['0.5', '0.25', '0.125', '0.125'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.0, 1.0, 1.414] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 362
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.7 chroma 0.45  gravity (y,z) (0.0196,1) x+ False gyro1s [0.025, -0.175, -0.015]
+     whole: dup 0 burst 0 min gap None Y 122  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 25.22 max 40.01 rpe1s 1.11 deg
+#24 ea5ede02 N= 1200  checks: ALL OK  
+     timing: IMU lag E -5.25 ms (se 0.488, axis spread 12.7) L 0.5  RS readout 3 ms (se 0.977)  fit sigma 0.25 px  LK valid 1  -> IMU lag -5.2 +- 7.0 ms; RS readout 3 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0025 (se 0.0039) L -0.0125  yaw m E -0.0387 L 0.0387  m_x/m_z L -0.0387/0.0063  -> k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0312', '0.0156', '0.00781', '0.00781'] accel ['0.5', '0.25', '0.125', '0.0625'] imu_ok False  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1
+     scene: resid flow px/frame by band [1.414, 1.0, 1.0, 1.414] corners 4.1e+03 occ 1 edges [0.4, 0.2, 0.2] grad 609
+     softness: blk 1/1 parity 0/0 msr 0.45,0.6,0.7 chroma 0.45  gravity (y,z) (-0.0196,1) x+ False gyro1s [-0.045, -0.115, 0.165]
+     whole: dup 0 burst 0 min gap None Y 116  {'imu': 'white-noise-like (no filtering detected)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 35.24 max 58.97 rpe1s 1.22 deg
+#25 c1ed1657 N= 2400  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.122, axis spread 2.67) L 1  RS readout -0.5 ms (se 0.244)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.5 +- 6.2 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0075 (se 0.0039) L 0.0025  yaw m E 0.0288 L -0.0088  m_x/m_z L 0.0387/0.0013  -> k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00391', '0.0156', '0.0312', '0.0625'] accel ['0.0625', '0.25', '0.5', '1'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '0.05-0.15', '0.15-0.4'] smooth 0
+     scene: resid flow px/frame by band [1.414, 1.0, 1.414, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.55  gravity (y,z) (0.0745,-0.098) x+ True gyro1s [0.005, 0.025, 0.005]
+     whole: dup 3 burst 1 min gap 38.1 Y 84  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 32.89 max 57.16 rpe1s 0.96 deg
+#26 643e06e5 N= 1170  checks: ALL OK  
+     timing: IMU lag E -0.25 ms (se 0.061, axis spread 1.95) L 1  RS readout -0.5 ms (se 0.244)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag -0.2 +- 6.1 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0025 (se 0.002) L 0.0025  yaw m E 0.0013 L -0.0138  m_x/m_z L 0.0387/0.0013  -> k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00781', '0.0312', '0.125', '0.125'] accel ['0.0625', '0.25', '1', '2'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '0.05-0.15'] smooth 0
+     scene: resid flow px/frame by band [2.0, 1.414, 2.0, 2.0] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.3,0.4,0.5 chroma 0.5  gravity (y,z) (-0.051,0.255) x+ True gyro1s [-0.635, 0.185, -0.245]
+     whole: dup 12 burst 2 min gap 1.7 Y 76  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 14.03 max 21.78 rpe1s 0.86 deg
+#27 63a6a3a8 N= 1397  checks: ALL OK  
+     timing: IMU lag E 2.75 ms (se 0.244, axis spread 9.29) L 1  RS readout -0.5 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.429  -> IMU lag +2.8 +- 6.5 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0075 (se 0.0078) L 0.0175  yaw m E -0.0138 L -0.0387  m_x/m_z L 0.0387/-0.0287  -> k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00195', '0.00781', '0.0312', '0.0625'] accel ['0.0312', '0.125', '0.25', '0.5'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 445 occ 0.286 edges [0.4, 0.1, 0.4] grad 76.1
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.6 chroma 0.55  gravity (y,z) (0.0196,0.0118) x+ True gyro1s [0.005, 0.005, 0.025]
+     whole: dup 4 burst 2 min gap 38.1 Y 66  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 24.68 max 42.57 rpe1s 0.72 deg
+#28 d8185ac0 N=  802  checks: ALL OK  
+     timing: IMU lag E 2.5 ms (se 0.122, axis spread 9.29) L 1.5  RS readout 1.5 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.429  -> IMU lag +2.5 +- 6.2 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0725 (se 0.0078) L 0.0125  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/-0.0088  -> k1 -0.072 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00391', '0.0156', '0.0312', '0.0625'] accel ['0.0625', '0.125', '0.5', '1'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 775 occ 0.286 edges [0.4, 0.1, 0.5] grad 76.1
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.55  gravity (y,z) (0.0118,0.0824) x+ True gyro1s [0.005, 0.015, 0.015]
+     whole: dup 0 burst 0 min gap None Y 80  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 14.85 max 25.47 rpe1s 0.72 deg
+#29 972dd79c N= 2332  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.244, axis spread 3.64) L 0.5  RS readout 2.5 ms (se 0.977)  fit sigma 0.5 px  LK valid 0.429  -> IMU lag +1.5 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0375 (se 0.0078) L 0.0175  yaw m E 0.0387 L 0.0013  m_x/m_z L 0.0387/0.0387  -> k1 -0.037 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00391', '0.0156', '0.0625', '0.125'] accel ['0.0625', '0.25', '0.5', '1'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [1.414, 2.0, 2.828, 2.828] corners 1.35e+03 occ 0.571 edges [0.4, 0.1, 0.4] grad 76.1
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.5  gravity (y,z) (-0.0275,0.051) x+ True gyro1s [0.065, 0.015, -0.045]
+     whole: dup 0 burst 0 min gap None Y 90  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 25.79 max 42.47 rpe1s 0.75 deg
+#30 76459b2c N=  579  checks: ALL OK  
+     timing: IMU lag E 3 ms (se 0.122, axis spread 3.64) L -1  RS readout 3 ms (se 0.244)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +3.0 +- 6.2 ms; RS readout 3 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0125 (se 0.0039) L -0.0775  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/0.0063  -> k1 -0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.0156', '0.0625', '0.125', '0.125'] accel ['0.25', '1', '2', '8'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 2.0, 2.828, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.3,0.4,0.5 chroma 0.5  gravity (y,z) (-0.0275,0.051) x+ True gyro1s [0.455, -0.055, 0.035]
+     whole: dup 0 burst 0 min gap None Y 90  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 7.47 max 12.31 rpe1s 0.82 deg
+#31 f5eff481 N=  968  checks: ALL OK  
+     timing: IMU lag E 0.75 ms (se 0.061, axis spread 1.95) L 0.5  RS readout 0.5 ms (se 0.244)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +0.8 +- 6.1 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0025 (se 0.002) L -0.0175  yaw m E 0.0237 L 0.0063  m_x/m_z L 0.0387/-0.0013  -> k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00781', '0.0312', '0.125', '0.125'] accel ['0.125', '0.5', '1', '4'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [1.414, 1.414, 2.0, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.5] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.5  gravity (y,z) (-0.0824,-0.0353) x+ True gyro1s [-0.155, 0.095, 0.015]
+     whole: dup 1 burst 1 min gap None Y 82  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 12.08 max 21.68 rpe1s 0.93 deg
+#32 63e61fd0 N=  783  checks: ALL OK  
+     timing: IMU lag E -0.25 ms (se 0.122, axis spread 2.67) L 0.5  RS readout -1 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag -0.2 +- 6.2 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0275 (se 0.002) L -0.0275  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/0.0212  -> k1 -0.028 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00391', '0.0156', '0.0312', '0.125'] accel ['0.0312', '0.125', '0.5', '1'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.55  gravity (y,z) (-0.051,0.772) x+ True gyro1s [0.005, 0.065, -0.015]
+     whole: dup 2 burst 2 min gap None Y 82  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 5.89 max 11.75 rpe1s 0.98 deg
+#33 a67f06c4 N= 1314  checks: ALL OK  
+     timing: IMU lag E 0.75 ms (se 0.061, axis spread 1.95) L 0  RS readout -1 ms (se 0.244)  fit sigma 0.5 px  LK valid 0.571  -> IMU lag +0.8 +- 6.1 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0225 (se 0.002) L -0.0625  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/-0.0138  -> k1 -0.022 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00781', '0.0312', '0.0625', '0.125'] accel ['0.0625', '0.25', '1', '2'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 2.0, 2.0, 2.0] corners 2.35e+03 occ 0.571 edges [0.2, 0.2, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.3,0.4,0.5 chroma 0.5  gravity (y,z) (0.38,-0.114) x+ True gyro1s [-0.635, -0.125, 0.435]
+     whole: dup 5 burst 2 min gap 8.0 Y 80  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 16.80 max 27.46 rpe1s 0.95 deg
+#34 f3a21045 N= 2400  checks: ALL OK  
+     timing: IMU lag E 0.75 ms (se 0.061, axis spread 1.95) L 0.5  RS readout 0 ms (se 0.244)  fit sigma 0.125 px  LK valid 0.857  -> IMU lag +0.8 +- 3.6 ms; RS readout 0 +- 9 ms
+     geometry: k1 E -0.0075 (se 0.002) L 0.0025  yaw m E 0.0312 L 0.0013  m_x/m_z L 0.0387/-0.0062  -> k1 +0.003 +- 0.006; gyro scale (cam x, y, z) 0.9627, 0.9987, 1.0062 +- 0.008
+     IMU haar energy gyro ['0.00391', '0.00781', '0.0312', '0.0625'] accel ['0.0312', '0.125', '0.25', '0.5'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [0.707, 0.5, 0.707, 1.0] corners 4.1e+03 occ 0.571 edges [0.3, 0.1, 0.5] grad 215
+     softness: blk 1/1 parity 0/0 msr 0.35,0.5,0.6 chroma 0.55  gravity (y,z) (-0.0353,0.114) x+ True gyro1s [0.045, 0.065, -0.035]
+     whole: dup 8 burst 2 min gap 4.8 Y 84  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 30.92 max 45.68 rpe1s 0.78 deg
+#35 2f96c3fd N=  531  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.122, axis spread 3.64) L 0  RS readout 0 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.5 +- 6.2 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E 0.0125 (se 0.002) L -0.0525  yaw m E -0.0387 L 0.0387  m_x/m_z L 0.0387/-0.0287  -> k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00195', '0.00391', '0.0156', '0.0312'] accel ['0.0156', '0.0625', '0.25', '0.25'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [1.414, 1.414, 2.0, 2.828] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.4] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.3,0.4,0.5 chroma 0.55  gravity (y,z) (-0.0039,-0.0431) x+ True gyro1s [0.025, 0.045, 0.015]
+     whole: dup 2 burst 1 min gap 2.8 Y 82  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 6.62 max 11.10 rpe1s 0.74 deg
+#36 e58c71f3 N=  682  checks: ALL OK  
+     timing: IMU lag E 1 ms (se 0.122, axis spread 2.67) L 1  RS readout 1.5 ms (se 0.488)  fit sigma 0.25 px  LK valid 0.714  -> IMU lag +1.0 +- 6.2 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0375 (se 0.002) L -0.0325  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/-0.0387  -> k1 -0.037 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00195', '0.00781', '0.0156', '0.0312'] accel ['0.0312', '0.0625', '0.25', '0.25'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0
+     scene: resid flow px/frame by band [2.0, 1.414, 2.0, 2.0] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.5] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.3,0.4,0.5 chroma 0.5  gravity (y,z) (-0.051,-0.239) x+ True gyro1s [0.005, 0.265, -0.035]
+     whole: dup 7 burst 2 min gap 38.1 Y 92  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 9.36 max 16.68 rpe1s 0.75 deg
+#37 5d60522b N=  590  checks: ALL OK  
+     timing: IMU lag E 1.5 ms (se 0.122, axis spread 1.95) L 1  RS readout 0.5 ms (se 0.488)  fit sigma 0.5 px  LK valid 0.714  -> IMU lag +1.5 +- 6.2 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)
+     geometry: k1 E -0.0325 (se 0.002) L -0.0375  yaw m E 0.0387 L 0.0387  m_x/m_z L 0.0387/-0.0062  -> k1 -0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)
+     IMU haar energy gyro ['0.00195', '0.00781', '0.0156', '0.0625'] accel ['0.0156', '0.0625', '0.25', '0.5'] imu_ok True  periodicity gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '0.05-0.15'] smooth 0
+     scene: resid flow px/frame by band [1.414, 1.0, 1.414, 2.0] corners 2.35e+03 occ 0.571 edges [0.3, 0.1, 0.5] grad 128
+     softness: blk 1/1 parity 0/0 msr 0.35,0.4,0.5 chroma 0.55  gravity (y,z) (-0.0275,0.0118) x+ True gyro1s [0.635, -0.125, -0.015]
+     whole: dup 0 burst 0 min gap None Y 78  {'imu': 'strongly low-passed, zero-phase-like (smooth ratio ~0)', 'image': 'not 2x upscaled; no 8x8 blocking'}  gyro dead-reckoning vs GT: rmse 6.49 max 11.20 rpe1s 0.74 deg

@@ -1,0 +1,180 @@
+== timing / geometry (decoded fields; truth lag includes the causal low-pass group delay)
+episode             N lag inj       E       L spread   sig rs inj   rs E k1 inj   k1 E   k1 L  m inj   mY E   mY L  verdict
+r9_00_531         531   -15.0  -13.50    -6.5    1.9 0.500      0   -5.5  +0.00 +0.022 -0.028 +0.000 -0.029 +0.039  ok: IMU lag -13.5 +- 7.0 ms; RS readout -6 +- 25 ms (coarse; bia
+r9_01_1170       1170     0.0    2.25     8.0    5.0 0.500     15    2.0  -0.05 -0.072 -0.068 +0.000 +0.039 +0.039  ok: IMU lag +2.2 +- 7.0 ms; RS readout 2 +- 25 ms (coarse; biase
+r9_02_2400       2400     8.0    4.00    14.5    3.6 0.500     30   19.0  +0.00 +0.003 +0.003 +0.000 +0.011 +0.039  ok: IMU lag +4.0 +- 7.0 ms; RS readout 19 +- 25 ms (coarse; bias
+r9_03_802         802    25.0   21.50    27.5    1.9 0.500      0   -1.0  -0.05 -0.052 -0.058 -0.020 +0.009 +0.039  ok: IMU lag +21.5 +- 7.0 ms; RS readout -1 +- 25 ms (coarse; bia
+r9_04_579         579    -4.1   -5.75     1.5    2.7 0.500     30   23.0  +0.00 -0.018 +0.007 -0.020 -0.009 +0.039  ok: IMU lag -5.8 +- 7.0 ms; RS readout 23 +- 25 ms (coarse; bias
+r9_05_968         968     0.0   -2.00     6.5    6.8 0.500      0   -3.5  -0.05 -0.077 -0.048 -0.020 -0.004 +0.039  ok: IMU lag -2.0 +- 7.0 ms; RS readout -4 +- 25 ms (coarse; bias
+r9_06_1314       1314     8.0    6.00    13.5    1.9 0.250     15   15.0  +0.00 -0.007 -0.018 +0.000 +0.014 +0.039  ok: IMU lag +6.0 +- 6.5 ms; RS readout 15 +- 25 ms (coarse; bias
+r9_07_683         683    25.0   20.75    32.5    5.0 0.500     30   19.0  -0.05 -0.062 -0.098 +0.000 +0.024 +0.039  ok: IMU lag +20.8 +- 7.0 ms; RS readout 19 +- 25 ms (coarse; bia
+r9_08_531         531   -15.0    0.00     0.0    1.9 0.031     15    0.0  +0.00 +0.003 +0.003 +0.000 +0.001 +0.001  flagged: UNRELIABLE: too few trackable tiles
+r9_09_1170       1170    10.9    6.50    14.5    6.8 0.500     30   29.5  -0.05 -0.058 -0.083 -0.020 +0.039 +0.039  ok: IMU lag +6.5 +- 7.0 ms; RS readout 30 +- 25 ms (coarse; bias
+r9_10_2400       2400     8.0    4.50    13.5    2.7 0.500      0    6.0  +0.00 -0.003 +0.007 -0.020 -0.016 +0.039  ok: IMU lag +4.5 +- 8.0 ms; RS readout 6 +- 25 ms (coarse; biase
+r9_11_783         783    25.0   22.50    28.0    9.3 0.500     15    3.0  -0.05 -0.072 +0.003 -0.020 -0.004 +0.039  ok: IMU lag +22.5 +- 7.0 ms; RS readout 3 +- 25 ms (coarse; bias
+r9_12_590         590   -15.0  -16.00    -9.0    5.0 0.500      0    7.0  +0.00 +0.007 -0.003 +0.000 +0.004 +0.039  ok: IMU lag -16.0 +- 7.0 ms; RS readout 7 +- 25 ms (coarse; bias
+r9_13_1397       1397     0.0   -2.00     6.0    3.6 0.500     15   13.5  -0.05 -0.062 -0.087 +0.000 +0.004 +0.039  ok: IMU lag -2.0 +- 7.0 ms; RS readout 14 +- 25 ms (coarse; bias
+r9_14_531         531    18.9   15.50    33.0    6.8 0.500     30   26.0  +0.00 -0.003 -0.003 +0.000 -0.004 +0.039  ok: IMU lag +15.5 +- 8.0 ms; RS readout 26 +- 25 ms (coarse; bia
+r9_15_1200       1200    25.0   30.00    44.5   17.3 0.500      0  -32.0  -0.05 +0.013 -0.152 -0.020 -0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 17.34 ms (calibration:
+r9_16_2332       2332   -15.0  -11.75    -8.0    5.0 0.500     30   13.5  +0.00 -0.007 -0.048 -0.020 -0.019 +0.039  ok: IMU lag -11.8 +- 7.0 ms; RS readout 14 +- 25 ms (coarse; bia
+r9_17_682         682     0.0   -1.00     5.5    2.7 0.500      0   -6.5  -0.05 -0.037 -0.033 -0.020 -0.034 +0.039  ok: IMU lag -1.0 +- 8.0 ms; RS readout -6 +- 25 ms (coarse; bias
+r9_18_1200       1200     8.0    6.50    16.5   12.7 0.500     15   10.5  +0.00 -0.018 +0.092 +0.000 +0.036 +0.039  ok: IMU lag +6.5 +- 9.9 ms; RS readout 10 +- 25 ms (coarse; bias
+r9_19_600         600    35.9   37.50    42.5    9.3 0.500     30    8.0  -0.05 -0.062 -0.033 +0.000 -0.039 +0.039  ok: IMU lag +37.5 +- 8.0 ms; RS readout 8 +- 25 ms (coarse; bias
+r9_20_1170       1170     0.0   22.00    31.0   44.2 0.500      0   10.0  +0.05 -0.048 +0.043 +0.000 +0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 44.19 ms (calibration:
+r9_21_531         531    40.0   54.75    63.5   32.4 0.500      0  -18.0  +0.05 -0.158 +0.062 +0.000 +0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 32.35 ms (calibration:
+r9_22_802         802     0.0   17.25     8.5   32.4 0.500     20   13.0  +0.08 +0.048 +0.062 +0.000 +0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 32.35 ms (calibration:
+r9_23_2400       2400   -30.0  -15.25   -15.5   82.5 0.500      0  -11.0  +0.05 -0.033 +0.058 +0.010 +0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 82.47 ms (calibration:
+r9_24_683         683    12.0   55.25    36.5   60.4 0.500     10  -32.0  +0.00 -0.013 -0.068 +0.000 +0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 60.37 ms (calibration:
+r9_25_968         968    50.0   81.25    58.0   60.4 0.500      0    8.5  -0.08 -0.033 -0.013 -0.029 -0.039 +0.039  flagged: UNRELIABLE: per-axis lags disagree by 60.37 ms (calibration:
+r9_30_pr600       600     0.0    1.25     0.5    1.9 0.062      0   -2.5  +0.00 +0.003 +0.003 +0.000 -0.004 -0.001  ok: IMU lag +1.2 +- 4.0 ms; RS readout -2 +- 9 ms
+r9_31_pr600       600    25.0   22.50    24.0    5.0 0.062     30   22.0  -0.05 -0.043 -0.048 -0.020 -0.039 -0.026  ok: IMU lag +22.5 +- 4.0 ms; RS readout 22 +- 9 ms
+r9_32_pr600       600   -15.0  -14.50   -14.5    1.9 0.062     15   12.0  +0.05 +0.048 +0.048 +0.000 -0.006 -0.001  ok: IMU lag -14.5 +- 3.7 ms; RS readout 12 +- 9 ms
+r9_33_pr600       600     8.0    8.25     8.0    1.9 0.031      0   -0.5  +0.00 -0.003 -0.003 +0.010 +0.016 +0.009  ok: IMU lag +8.2 +- 3.6 ms; RS readout -0 +- 9 ms
+
+verdict outcomes: {'ok': 22, 'flagged': 8, 'WRONG': 0}  (ok = reported value within its stated uncertainty; WRONG = reported reliable but outside)
+  lag_ok       n=22 bias -1.297 rms 2.549 max|err| 4.381
+  lag_all      n=30 bias +4.491 rms 12.19 max|err| 43.25
+  rs_ok        n=22 bias -5.477 rms 8.658 max|err| 22
+  k1_ok        n=22 bias -0.005682 rms 0.01321 max|err| 0.0275
+  k1L_lowpar   n= 5 bias +0.0005 rms 0.0025 max|err| 0.0025
+  m_lowpar     n= 5 bias -0.001859 rms 0.003211 max|err| 0.006692
+
+== default-config synthetic flights (truth: no injected effect; sim timing unknown, nominally 0)
+  fast-102816009-50                checks OK  IMU lag -0.5 +- 8.0 ms; RS readout -13 +- 25 ms (coarse; biased low under parallax)
+  fast-108294846_176710506-50      checks OK  IMU lag +1.8 +- 8.0 ms; RS readout 1 +- 25 ms (coarse; biased low under parallax)
+  fast-ProcTHOR-Train-68-50        checks OK  IMU lag +0.2 +- 8.0 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)
+  fastmid-105515448_173104512-51   checks OK  IMU lag -1.5 +- 8.0 ms; RS readout -12 +- 25 ms (coarse; biased low under parallax)
+  fastmid-ProcTHOR-Train-184-52    checks OK  IMU lag +5.0 +- 7.0 ms; RS readout -8 +- 25 ms (coarse; biased low under parallax)
+  fastmid-ProcTHOR-Train-8-52      checks OK  IMU lag +6.5 +- 7.0 ms; RS readout -12 +- 25 ms (coarse; biased low under parallax)
+
+== IMU spectrum / interpolation (decoded)
+  r9_00_531       white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00098', '0.00098', '0.002', '0.0078']
+  r9_01_1170      lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_02_2400      interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00049', '0.00098', '0.002', '0.0078']
+  r9_03_802       interp62.5             gyro ['0.05-0.15', '>=0.4', '0.05-0.15'] accel ['<0.05', '>=0.4', '0.05-0.15'] smooth 0.2  gyro haar ['0.00024', '0.00098', '0.002', '0.0078']
+  r9_04_579       lp[20.0, 'causal']     gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.2  gyro haar ['6.1e-05', '0.00024', '0.00098', '0.0039']
+  r9_05_968       white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00049', '0.00098', '0.0039', '0.016']
+  r9_06_1314      lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_07_683       interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00024', '0.00098', '0.002', '0.0078']
+  r9_08_531       interp62.5             gyro ['0.05-0.15', '>=0.4', '0.05-0.15'] accel ['0.05-0.15', '>=0.4', '0.05-0.15'] smooth 0.2  gyro haar ['0.00024', '0.00049', '0.002', '0.0078']
+  r9_09_1170      lp[20.0, 'causal']     gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_10_2400      white                  gyro ['<0.05', '0.05-0.15', '0.05-0.15'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00098', '0.00098', '0.002', '0.0078']
+  r9_11_783       lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_12_590       interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00024', '0.00049', '0.002', '0.0078']
+  r9_13_1397      interp62.5             gyro ['<0.05', '>=0.4', '0.05-0.15'] accel ['0.05-0.15', '>=0.4', '0.05-0.15'] smooth 0.2  gyro haar ['0.00012', '0.00049', '0.002', '0.0039']
+  r9_14_531       lp[20.0, 'causal']     gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_15_1200      white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00049', '0.00049', '0.002', '0.0078']
+  r9_16_2332      lp[30.0, 'zero']       gyro ['<0.05', '>=0.4', '>=0.4'] accel ['<0.05', '0.15-0.4', '0.15-0.4'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_17_682       interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00024', '0.00098', '0.002', '0.0078']
+  r9_18_1200      interp62.5             gyro ['0.05-0.15', '>=0.4', '0.05-0.15'] accel ['<0.05', '>=0.4', '0.05-0.15'] smooth 0.2  gyro haar ['0.00012', '0.00049', '0.002', '0.0039']
+  r9_19_600       lp[20.0, 'causal']     gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_20_1170      lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['6.1e-05', '0.00024', '0.00098', '0.0039']
+  r9_21_531       interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00049', '0.00098', '0.0039', '0.0078']
+  r9_22_802       lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_23_2400      white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00098', '0.00098', '0.002', '0.0078']
+  r9_24_683       white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00049', '0.00098', '0.002', '0.0078']
+  r9_25_968       lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00024', '0.00098', '0.0039', '0.0078']
+  r9_30_pr600     white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.00098', '0.00049', '0.002', '0.0078']
+  r9_31_pr600     lp[30.0, 'zero']       gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 0.0  gyro haar ['0.00012', '0.00049', '0.002', '0.0078']
+  r9_32_pr600     interp100.0            gyro ['>=0.4', '<0.05', '<0.05'] accel ['>=0.4', '<0.05', '<0.05'] smooth 0.2  gyro haar ['0.00049', '0.00098', '0.00098', '0.0039']
+  r9_33_pr600     white                  gyro ['<0.05', '<0.05', '<0.05'] accel ['<0.05', '<0.05', '<0.05'] smooth 1.0  gyro haar ['0.002', '0.00098', '0.002', '0.0078']
+
+== image softness (decoded)
+  r9_00_531       plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.3
+  r9_01_1170      jpeg50       blk 1.682/1.414 parity -0.25/-0.25 msr 0.3,0.4,0.5 chroma 0.35
+  r9_02_2400      jpeg80       blk 1.189/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.45
+  r9_03_802       up2+         blk 1.189/1.189 parity -0.5/-0.5 msr 0.25,0.3,0.4 chroma 0.3
+  r9_04_579       up2+jpeg70   blk 1.414/1.414 parity -0.5/-0.5 msr 0.3,0.3,0.5 chroma 0.45
+  r9_05_968       jpeg50       blk 1.414/1.414 parity -0.25/-0.25 msr 0.3,0.4,0.5 chroma 0.35
+  r9_06_1314      jpeg80       blk 1.189/1.189 parity 0.0/0.0 msr 0.3,0.4,0.6 chroma 0.35
+  r9_07_683       up2+         blk 1.189/1.189 parity -0.5/-0.5 msr 0.25,0.3,0.4 chroma 0.3
+  r9_08_531       up2+jpeg70   blk 9.514/8.0 parity -2.0/-1.75 msr 0.45,0.5,0.6 chroma 0.5
+  r9_09_1170      plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.35
+  r9_10_2400      jpeg80       blk 1.414/1.189 parity -0.25/-0.25 msr 0.3,0.4,0.5 chroma 0.35
+  r9_11_783       up2+         blk 1.189/1.189 parity -0.5/-0.5 msr 0.25,0.3,0.4 chroma 0.35
+  r9_12_590       up2+jpeg70   blk 1.414/1.414 parity -0.5/-0.5 msr 0.3,0.3,0.4 chroma 0.4
+  r9_13_1397      plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.6 chroma 0.35
+  r9_14_531       jpeg50       blk 1.682/1.414 parity -0.25/-0.25 msr 0.3,0.4,0.6 chroma 0.3
+  r9_15_1200      up2+         blk 1.189/1.189 parity -0.5/-0.5 msr 0.25,0.3,0.4 chroma 0.3
+  r9_16_2332      up2+jpeg70   blk 1.414/1.414 parity -0.5/-0.5 msr 0.3,0.3,0.4 chroma 0.35
+  r9_17_682       plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.3
+  r9_18_1200      jpeg50       blk 1.414/1.414 parity -0.25/-0.25 msr 0.3,0.4,0.5 chroma 0.3
+  r9_19_600       jpeg80       blk 1.189/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.35
+  r9_20_1170      plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.5
+  r9_21_531       jpeg60       blk 1.682/1.682 parity -0.25/-0.25 msr 0.3,0.4,0.5 chroma 0.4
+  r9_22_802       plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.3
+  r9_23_2400      jpeg75       blk 1.189/1.189 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.4
+  r9_24_683       up2+         blk 1.189/1.189 parity -0.5/-0.5 msr 0.25,0.3,0.4 chroma 0.3
+  r9_25_968       plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.35
+  r9_30_pr600     plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.3
+  r9_31_pr600     plain        blk 1.0/1.0 parity 0.0/0.0 msr 0.3,0.4,0.5 chroma 0.3
+  r9_32_pr600     jpeg70       blk 1.414/1.414 parity -0.25/-0.25 msr 0.3,0.4,0.6 chroma 0.35
+  r9_33_pr600     up2+         blk 1.189/1.189 parity -0.75/-0.5 msr 0.3,0.3,0.5 chroma 0.3
+
+== dropped frames (decoded vs injected: count / longest burst / min gap between runs) and mean Y
+  r9_00_531       inj 0/0/None  dec 0/0/None  Y 104.0
+  r9_01_1170      inj 2/1/734  dec 2/1/861.1  Y 106.0
+  r9_02_2400      inj 0/0/None  dec 0/0/None  Y 102.0
+  r9_03_802       inj 0/0/None  dec 0/0/None  Y 122.0
+  r9_04_579       inj 5/1/10  dec 5/1/8.0  Y 126.0
+  r9_05_968       inj 0/0/None  dec 0/0/None  Y 96.0
+  r9_06_1314      inj 6/4/277  dec 6/4/304.4  Y 108.0
+  r9_07_683       inj 1/1/None  dec 1/1/None  Y 82.0
+  r9_08_531       inj 0/0/None  dec 0/0/None  Y 94.0
+  r9_09_1170      inj 0/0/None  dec 0/0/None  Y 126.0
+  r9_10_2400      inj 4/1/266  dec 4/1/304.4  Y 100.0
+  r9_11_783       inj 0/0/None  dec 0/0/None  Y 110.0
+  r9_12_590       inj 0/0/None  dec 0/0/None  Y 106.0
+  r9_13_1397      inj 7/1/106  dec 7/1/107.6  Y 122.0
+  r9_14_531       inj 0/0/None  dec 0/0/None  Y 102.0
+  r9_15_1200      inj 0/0/None  dec 11/7/None  Y 114.0
+  r9_16_2332      inj 3/1/33  dec 13/7/38.1  Y 142.0
+  r9_17_682       inj 0/0/None  dec 25/7/4.8  Y 192.0
+  r9_18_1200      inj 0/0/None  dec 122/7/38.1  Y 184.0
+  r9_19_600       inj 6/1/10  dec 28/7/4.8  Y 158.0
+  r9_20_1170      inj 0/0/None  dec 0/0/None  Y 128.0
+  r9_21_531       inj 0/0/None  dec 0/0/None  Y 100.0
+  r9_22_802       inj 0/0/None  dec 0/0/None  Y 118.0
+  r9_23_2400      inj 0/0/None  dec 0/0/None  Y 150.0
+  r9_24_683       inj 0/0/None  dec 0/0/None  Y 126.0
+  r9_25_968       inj 0/0/None  dec 0/0/None  Y 118.0
+  r9_30_pr600     inj 0/0/None  dec 0/0/None  Y 146.0
+  r9_31_pr600     inj 0/0/None  dec 0/0/None  Y 68.0
+  r9_32_pr600     inj 0/0/None  dec 0/0/None  Y 124.0
+  r9_33_pr600     inj 0/0/None  dec 0/0/None  Y 94.0
+
+== gravity direction / start gyro (decoded - truth)
+  gravity dir y/z: n=60 bias -0.0001583 rms 0.002289 max|err| 0.003914
+  gyro mean 0..19: n=90 bias -0.0004276 rms 0.006728 max|err| 0.0581
+
+== scene (decoded)
+  r9_00_531       resid flow px/frame [1.414, 1.414, 2.0, 2.0] corners 4095.0 occ 0.857 edges [0.3, 0.2, 0.4] grad 215.27
+  r9_01_1170      resid flow px/frame [2.0, 2.0, 1.414, 2.0] corners 2351.5 occ 0.714 edges [0.3, 0.1, 0.5] grad 215.27
+  r9_02_2400      resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 2351.5 occ 0.571 edges [0.6, 0.1, 0.2] grad 362.04
+  r9_03_802       resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 4095.0 occ 0.857 edges [0.3, 0.2, 0.4] grad 608.87
+  r9_04_579       resid flow px/frame [2.828, 1.414, 1.414, 2.0] corners 2351.5 occ 0.571 edges [0.5, 0.1, 0.3] grad 215.27
+  r9_05_968       resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 775.0 occ 0.286 edges [0.4, 0.1, 0.3] grad 45.25
+  r9_06_1314      resid flow px/frame [1.414, 1.414, 1.414, 2.0] corners 4095.0 occ 0.714 edges [0.4, 0.1, 0.3] grad 362.04
+  r9_07_683       resid flow px/frame [2.828, 2.0, 2.0, 2.828] corners 1350.2 occ 0.429 edges [0.4, 0.1, 0.4] grad 215.27
+  r9_08_531       resid flow px/frame [0.125, 0.125, 0.125, 0.125] corners 0.0 occ 0.0 edges [0.2, 0.3, 0.3] grad 0.42
+  r9_09_1170      resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 1350.2 occ 0.286 edges [0.4, 0.2, 0.3] grad 128.0
+  r9_10_2400      resid flow px/frame [2.0, 1.414, 1.414, 2.0] corners 775.0 occ 0.286 edges [0.3, 0.1, 0.4] grad 76.11
+  r9_11_783       resid flow px/frame [2.828, 2.0, 2.0, 2.0] corners 1350.2 occ 0.429 edges [0.3, 0.1, 0.4] grad 215.27
+  r9_12_590       resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 1350.2 occ 0.429 edges [0.4, 0.1, 0.4] grad 128.0
+  r9_13_1397      resid flow px/frame [2.0, 1.414, 1.414, 2.0] corners 2351.5 occ 0.429 edges [0.4, 0.1, 0.3] grad 128.0
+  r9_14_531       resid flow px/frame [2.0, 2.0, 2.0, 2.828] corners 2351.5 occ 0.429 edges [0.3, 0.2, 0.4] grad 128.0
+  r9_15_1200      resid flow px/frame [2.828, 2.828, 2.828, 2.828] corners 444.7 occ 0.143 edges [0.3, 0.0, 0.5] grad 76.11
+  r9_16_2332      resid flow px/frame [2.828, 2.0, 2.0, 2.0] corners 775.0 occ 0.286 edges [0.4, 0.1, 0.4] grad 128.0
+  r9_17_682       resid flow px/frame [2.828, 2.0, 2.0, 2.0] corners 775.0 occ 0.143 edges [0.4, 0.1, 0.4] grad 76.11
+  r9_18_1200      resid flow px/frame [2.0, 2.0, 2.0, 2.0] corners 444.7 occ 0.143 edges [0.4, 0.1, 0.3] grad 45.25
+  r9_19_600       resid flow px/frame [2.828, 2.0, 2.0, 2.0] corners 1350.2 occ 0.286 edges [0.4, 0.1, 0.4] grad 128.0
+  r9_20_1170      resid flow px/frame [2.0, 1.414, 2.0, 2.828] corners 2351.5 occ 0.429 edges [0.2, 0.1, 0.5] grad 76.11
+  r9_21_531       resid flow px/frame [2.828, 2.828, 2.828, 2.828] corners 146.0 occ 0.143 edges [0.3, 0.1, 0.3] grad 26.91
+  r9_22_802       resid flow px/frame [2.828, 2.0, 2.0, 2.0] corners 4095.0 occ 0.714 edges [0.5, 0.1, 0.2] grad 362.04
+  r9_23_2400      resid flow px/frame [2.0, 2.0, 2.0, 2.828] corners 1350.2 occ 0.429 edges [0.4, 0.1, 0.4] grad 215.27
+  r9_24_683       resid flow px/frame [2.828, 2.828, 2.828, 2.828] corners 775.0 occ 0.286 edges [0.5, 0.1, 0.3] grad 128.0
+  r9_25_968       resid flow px/frame [2.0, 2.0, 2.0, 2.828] corners 2351.5 occ 0.429 edges [0.4, 0.1, 0.4] grad 215.27
+  r9_30_pr600     resid flow px/frame [0.354, 0.177, 0.177, 0.177] corners 775.0 occ 0.286 edges [0.4, 0.1, 0.3] grad 76.11
+  r9_31_pr600     resid flow px/frame [0.5, 0.5, 0.707, 0.707] corners 775.0 occ 0.286 edges [0.3, 0.1, 0.4] grad 76.11
+  r9_32_pr600     resid flow px/frame [0.5, 0.354, 0.354, 0.354] corners 775.0 occ 0.286 edges [0.4, 0.1, 0.3] grad 76.11
+  r9_33_pr600     resid flow px/frame [0.25, 0.25, 0.25, 0.25] corners 1350.2 occ 0.429 edges [0.5, 0.1, 0.3] grad 128.0

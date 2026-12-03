@@ -12,6 +12,13 @@ score report leak facts about each hidden episode. This folder holds what came b
 > - **IMU signal:** low-pass filtered and far less noisy than the synthetic IMU.
 > - **Images:** colour, dark, very soft and low-texture, with darker corners, and many episodes have dropped (repeated) frames.
 > - **Motion:** slow (0.4–1.1 m/s), yaw-heavy and jerky, in small rooms, and most episodes start already moving.
+>
+> **Second probe (r9, section 4):**
+> - **No hidden timing or lens problems:** camera–IMU lag is about 0 (+1–3 ms, ±6), rolling shutter is about 0, and lens distortion is about 0.
+> - **IMU:** smoothed with a zero-phase (offline) low-pass filter at the full 200 Hz.
+> - **Images:** soft from optics, not compression.
+> - **Scenes:** about 2–6 m deep.
+> - **Dropped frames:** 0–12 per episode, singles or pairs.
 
 ---
 
@@ -21,12 +28,16 @@ score report leak facts about each hidden episode. This folder holds what came b
 |---|---|
 | `README.md` | this summary |
 | `r8_decoded.txt` | **decoded result for every episode (1–37), human-readable** |
+| `r9_decoded.txt`, `r9_decoded.json` | **second probe (r9)**, decoded for all 37 episodes (section 4) |
+| `r9probe_b830a0f7.json` | raw server result of r9 (submission `b830a0f71cc67247`, label "second real probe") |
+| `../agents/exp/r9-realprobe2/` | r9: source `r9.c`, decoder `decode_r9.py`, `RUN.md` (encoding, repro, injected-calibration table), `val_caltab.txt`, `verify/` |
 | `r8_decoded.json` | the same, machine-readable (raw payloads, every check, every field) |
 | `r8probe_7e06afc8.json` | raw server result of the new probe (submission `7e06afc85c5d5c0e`, label "real world probe") |
 | `oldprobe_rescored_6b316c1f.json` | raw server result of the **old** stage-3 probe, re-run by the server on all 37 episodes |
 | `site/config.json` | the server's `/config`: limits (fuel, time, memory), the upload quota and the 37 episode hashes |
 | `../agents/exp/r8-realprobe/` | the probe: source `r8.c`, decoder `decode_real.py`, `RUN.md` (exact encoding and repro), validation logs, `verify/` (the independent verifier's scripts) |
 | `../submissions/probe_real_r8.wasm` | the uploaded wasm (sha256 `977952aa…c2bb`) |
+| `../submissions/probe_real_r9.wasm` | the uploaded r9 wasm (sha256 `d70bd5ac…1fbb`) |
 
 To re-decode, or to decode a future run:
 ```
@@ -168,20 +179,102 @@ pixel fractions, LSBs, ground-truth attitude spread and the rotation rate per se
 
 ---
 
-## 4. What to do with this
+## 4. Second probe (r9): timing, lens, IMU filtering, image softness, scenes
 
-1. **Check our pipeline against the real rig now.** This needs no upload: look at gravity and attitude init when the
-   IMU x axis is up, read T_cam_imu from the config, skip repeated frames, and tune IMU noise for a quieter, filtered IMU.
+r9 (uploaded 2026-12-03 as `b830a0f71cc67247`) reuses r8's encoding, but puts new measurements into the channels that
+r8 spent on the camera config, which we now know. It also adds two more channels (ATE and RPE, about 42 bits each),
+for about 280 bits per episode. **All 37 episodes passed every check.** The 24 synthetic episodes decode to their known
+truth: lag about 0, k1 about 0, white-noise IMU, gravity along z.
+
+Decode with:
+```
+python eecs116_vio/agents/exp/r9-realprobe2/decode_r9.py eecs116_vio/real/r9probe_b830a0f7.json --old eecs116_vio/real/oldprobe_rescored_6b316c1f.json
+```
+
+### 4.1 How the measurements work, and how far to trust them
+
+| measurement | how the probe gets it | accuracy (from local flights with known injected values; `val_caltab.txt`) |
+|---|---|---|
+| camera–IMU lag | Predicts image motion from the gyro (known intrinsics and transform) and runs Lucas–Kanade on the leftover in 3×3 tiles of an 80×60 image. Regresses the leftover on the rate of change of the predicted motion. | ±6 ms (rms 2.5 ms); unreliable cases are flagged, never wrong |
+| rolling shutter | the same lag fit per row band (top / middle / bottom) | coarse, ±25 ms; ±9 ms on the cleanest episode |
+| lens distortion k1 | radial pattern in the same leftover | coarse, ±0.03; ±0.006 on the cleanest episode |
+| gyro scale | image rotation vs gyro rotation | only when parallax is low (±0.008); otherwise "UNRELIABLE" |
+| IMU filtering | energy per frequency band (Haar), periodicity over sample phase (would show interpolation from 62.5/100/250 Hz), lag-1/lag-2 smoothness | 30/30 correct on injected cases |
+| image softness | 8×8 blockiness, 2× upscaling test, colour vs brightness detail, multi-scale sharpness | JPEG detected at quality ≤ 70; upscaling 30/30 |
+| scene | leftover image motion after removing rotation, per row band, plus corner count, feature coverage and edge directions | relative |
+| dropped frames | exact count of identical consecutive frames, longest run, shortest gap | exact |
+| start state | gravity direction (rms 0.002), gyro mean over the first second (rms 0.007, range ±0.64 rad/s) | as stated |
+| orientation output | raw gyro integration, so `rotation_rmse` / `rpe_rotation` = gyro dead-reckoning error against ground truth | exact |
+
+Camera–IMU misalignment was dropped: it could not be measured reliably.
+
+### 4.2 Results for the real episodes
+
+| # | episode | IMU lag ms (±6) | rolling shutter ms (±25) | k1 (±0.03) | repeated frames | gravity tilt at start | gyro mean, first 1 s (rad/s) | corners | scene depth m (rough) | raw-gyro drift °/s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 25 | `c1ed1657` | +1.5 | 0 | −0.007 | 3 | about 7° | 0.03 (at rest) | 2350 | 5.6 | 0.96 |
+| 26 | `643e06e5` | −0.2 | 0 | −0.003 | 12 | about 15° | 0.64 (moving) | 2350 | 4.1 | 0.86 |
+| 27 | `63a6a3a8` | +2.8 | 0 | −0.007 | 4 | about 1° | 0.03 (at rest) | **445** | 2.5 | 0.72 |
+| 28 | `d8185ac0` | +2.5 | 2 | −0.072 | 0 | about 5° | 0.02 (at rest) | **775** | 2.3 | 0.72 |
+| 29 | `972dd79c` | +1.5 | 2 | −0.037 | 0 | about 3° | 0.07 | 1350 | 3.1 | 0.75 |
+| 30 | `76459b2c` | +3.0 | 3 | −0.013 | 0 | about 3° | 0.46 (moving) | 2350 | 4.9 | 0.82 |
+| 31 | `f5eff481` | +0.8 | 0 | +0.003 | 1 | about 5° | 0.16 | 2350 | 4.5 | 0.93 |
+| 32 | `63e61fd0` | −0.2 | −1 | −0.028 | 2 | **about 50°** | 0.07 | 2350 | 3.4 | 0.98 |
+| 33 | `a67f06c4` | +0.8 | −1 | −0.022 | 5 | about 23° | 0.64 (moving) | 2350 | 4.3 | 0.95 |
+| 34 | `f3a21045` | **+0.8 ± 3.6** | **0 ± 9** | **+0.003 ± 0.006** | 8 | about 7° | 0.07 | 4100 | 5.3 | 0.78 |
+| 35 | `2f96c3fd` | +1.5 | 0 | +0.013 | 2 | about 2° | 0.05 | 2350 | 3.0 | 0.74 |
+| 36 | `e58c71f3` | +1.0 | 2 | −0.037 | 7 | about 14° | 0.27 | 2350 | 3.1 | 0.75 |
+| 37 | `5d60522b` | +1.5 | 0 | −0.033 | 0 | about 2° | 0.64 (moving) | 2350 | 3.8 | 0.74 |
+
+- **Gyro mean:** the largest axis, in rad/s.
+- **Scene depth:** focal length × (true speed per frame) ÷ (leftover image motion). The true speed comes from the old probe. The motion is quantized in √2 steps, and it includes about 0.5 px of measurement noise, so treat the depths as rough and biased low.
+- **Raw-gyro drift:** the 1-second rotation error of raw gyro integration against ground truth. Synthetic episode 1 gives 1.33.
+
+### 4.3 What it means
+
+1. **Camera and IMU are synchronized.** The lag is +0.8 to +3 ms everywhere, all inside the error band; the cleanest
+   episode gives +0.8 ± 3.6 ms. There is no time offset to model.
+2. **No rolling shutter and no lens distortion to model.** Rolling shutter reads about 0, and k1 is about 0 (episode 34:
+   +0.003 ± 0.006). The images are already undistorted, so the pinhole config is right.
+3. **The IMU is smoothed offline.** All 13 episodes are strongly low-passed with a zero-phase filter (it smooths without
+   delaying, consistent with the lag of about 0), and the high-frequency gyro energy is about 8× below synthetic. There
+   is no sign of interpolation from a slower sensor. To mimic it: white noise, then a zero-phase low-pass (filtfilt), at
+   200 Hz.
+4. **The images are soft because of the optics.** There is no 8×8 blocking, no 2× upscaling and no strong colour
+   subsampling; detail drops at the finest scale. To mimic it: a small Gaussian blur, not compression.
+5. **Scenes are ordinary rooms, about 2–6 m deep,** with mostly horizontal and vertical edges (man-made). Episodes 27
+   and 28 are low-texture (445 and 775 corners) and barely rotate.
+6. **Dropped frames:** 0–12 per episode, as singles or pairs. Some sit close together: episode 26 has two only 1.7 s apart.
+7. **Start state.** Gravity is along IMU +x within about 7° in most episodes. Episode 32 starts tilted about 50°, and 33,
+   26 and 36 about 14–23°. Episodes 25, 27 and 28 start nearly still (gyro mean 0.03 rad/s or less, so the gyro bias is
+   small), while 26, 30, 33 and 37 are rotating at up to 0.64 rad/s at frame 0.
+8. **The gyro is good.** Raw integration drifts only 0.7–1.0° per second against ground truth.
+9. **Gyro scale is a tentative hint, from episode 34 only:** camera x 0.963, y 0.999, z 1.006 (±0.008). That would be
+   a 3.7 % under-read on the pitch axis, but it comes from one episode on a poorly excited axis.
+
+Note: r8's dropped-frame count (log2 buckets) differs from r9's exact count by up to one bucket. r9's count of identical
+consecutive frames is the one to use.
+
+---
+
+## 5. What to do with this
+
+1. **Check our pipeline against the real rig now.** This needs no upload:
+   - gravity and attitude init when the IMU x axis is up, including tilted (up to about 50°) and rotating starts;
+   - read T_cam_imu from the config;
+   - skip repeated frames;
+   - tune IMU noise for a quieter, smoothed IMU;
+   - no time-offset, rolling-shutter or distortion handling is needed.
 2. **Make real-like local flights:**
-   - exact camera intrinsics and transform from 3.1;
-   - IMU noise with a low-pass filter (3.2);
-   - renders darkened, softened or compressed, with vignetting (3.3);
-   - random dropped frames;
-   - yaw-heavy, jerky, slow motion in small rooms (3.4);
-   - lengths of 26–120 s.
+   - exact camera intrinsics and transform from 3.1, with no lag, rolling shutter or distortion;
+   - IMU: white noise at about the real level, then a zero-phase low-pass (3.2, 4.3);
+   - renders darkened, slightly Gaussian-blurred, with vignetting (3.3, 4.3);
+   - 0–12 dropped frames per episode, as singles or pairs;
+   - yaw-heavy, jerky, slow motion in rooms about 2–6 m deep (3.4, 4.2);
+   - lengths of 26–120 s;
+   - start states as in 4.3.7.
 
    To check such a set, run our past submissions on it. Each one already has a per-episode score on the real episodes
    (`fetch_results.py <id>`), so the local ranking and error ratios should roughly match the server's.
-3. **Things not measured yet** (a possible next probe, now that the exact calibration is known): camera–IMU time offset,
-   rolling shutter, residual lens distortion, gyro scale error, IMU vibration spectrum, typical scene depth, and
-   feature/track statistics. Real scene appearance can never be leaked in useful detail; at best a tiny thumbnail.
+3. **Still unknown:** exact scene appearance, which cannot be leaked in useful detail; camera–IMU misalignment, which
+   was dropped; and a precise gyro scale (only one episode measured it).

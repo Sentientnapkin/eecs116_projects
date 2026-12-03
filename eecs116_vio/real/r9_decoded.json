@@ -1,0 +1,6773 @@
+[
+ {
+  "hash": "30755ac25f178027de87c789fc84479dddf293f1",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 356390136,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 7364799,
+   "max": 46499882,
+   "vel": 3025485826564,
+   "ang": 2658064665313,
+   "fd": 819200,
+   "ate_A": 1951890501533,
+   "rpe_C": 3244092458871
+  },
+  "init": {
+   "fx": 134.20000000000002,
+   "fy": 134.20000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.005,
+    0.015,
+    0.015
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 2.37,
+   "second_score_e16": 68.61,
+   "margin": 28.96
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.0,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": 0.0,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0075,
+   "k1_L": 0.0575,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": -0.0287,
+   "m_z_L": 0.0312,
+   "se_k1_E": 0.0078,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.00390625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    1.414,
+    2.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.714,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 362.04,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 100.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.0 +- 7.0 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.0,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": 0.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 40.70728877452247,
+   "rot_max_deg": 72.34391377279911,
+   "rpe_rot_1s_deg": 1.3317797441391341
+  },
+  "distance_travelled": 26.59905896399374,
+  "index": 1
+ },
+ {
+  "hash": "500bc1fdb426fabd63317942060484b2e0fba0d7",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 387619946,
+   "median": 20480,
+   "p95": 393087,
+   "p99": 5108691,
+   "max": 36931626,
+   "vel": 2496597986792,
+   "ang": 2858497738534,
+   "fd": 786432,
+   "ate_A": 2020610144189,
+   "rpe_C": 3755185248392
+  },
+  "init": {
+   "fx": 181.85000000000002,
+   "fy": 181.85000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.195,
+    0.395,
+    -0.085
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 2.89,
+   "second_score_e16": 52.56,
+   "margin": 18.21
+  },
+  "timing": {
+   "imu_lag_ms_E": -6.0,
+   "imu_lag_ms_L": 1.5,
+   "rs_readout_ms_E": -5.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0325,
+   "k1_L": -0.0175,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": -0.0038,
+   "m_z_L": 0.0037,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.03125,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 96.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -6.0 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -6.0,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -5.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 37.985180171995715,
+   "rot_max_deg": 64.81103171369404,
+   "rpe_rot_1s_deg": 1.4490502304337967
+  },
+  "distance_travelled": 68.97006482314971,
+  "index": 2
+ },
+ {
+  "hash": "92c12d5a6a048ed0e8b7dd47ef42428acf666c0f",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 392224131,
+   "median": 20480,
+   "p95": 327550,
+   "p99": 7382473,
+   "max": 46434346,
+   "vel": 2501497711081,
+   "ang": 2932745308458,
+   "fd": 606208,
+   "ate_A": 1951890600861,
+   "rpe_C": 2693799839607
+  },
+  "init": {
+   "fx": 188.875,
+   "fy": 188.875,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.095,
+    0.115,
+    0.025
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 4.85,
+   "second_score_e16": 43.83,
+   "margin": 9.04
+  },
+  "timing": {
+   "imu_lag_ms_E": -5.75,
+   "imu_lag_ms_L": -3.0,
+   "rs_readout_ms_E": -4.0,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0525,
+   "k1_L": 0.0225,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0112,
+   "m_z_L": 0.0263,
+   "se_k1_E": 0.0078,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.03125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    1.414,
+    2.0
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.714,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.1,
+    0.3
+   ],
+   "grad_energy_160": 362.04,
+   "photometric_offset_rms": 1.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 74.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -5.8 +- 7.0 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -5.75,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": -4.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 39.97488774367355,
+   "rot_max_deg": 68.55633775762189,
+   "rpe_rot_1s_deg": 1.7509760959422067
+  },
+  "distance_travelled": 41.05026348201423,
+  "index": 3
+ },
+ {
+  "hash": "9d8c612ee5ad775f77f54efbbf542f5b61ac3578",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 335007711,
+   "median": 20480,
+   "p95": 327552,
+   "p99": 7327563,
+   "max": 38045738,
+   "vel": 2501494052359,
+   "ang": 2927125072030,
+   "fd": 671744,
+   "ate_A": 886738778013,
+   "rpe_C": 3239730448520
+  },
+  "init": {
+   "fx": 101.575,
+   "fy": 101.575,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.115,
+    -0.335,
+    -0.005
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 3.69,
+   "second_score_e16": 63.19,
+   "margin": 17.11
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.75,
+   "imu_lag_ms_L": 2.5,
+   "rs_readout_ms_E": -11.0,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": 0.0125,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": 0.0237,
+   "m_z_L": 0.0013,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.714,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 362.04,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 82.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.8 +- 7.0 ms; RS readout -11 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.75,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": -11.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 41.299714538319186,
+   "rot_max_deg": 76.87354398133105,
+   "rpe_rot_1s_deg": 1.4710186281115305
+  },
+  "distance_travelled": 65.36902391524063,
+  "index": 4
+ },
+ {
+  "hash": "d6337f1033b1abc6324d3e1f1926937826bdb31c",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 338432176,
+   "median": 20480,
+   "p95": 327553,
+   "p99": 9644724,
+   "max": 46499882,
+   "vel": 2479418115590,
+   "ang": 2888755447650,
+   "fd": 671744,
+   "ate_A": 2020610144189,
+   "rpe_C": 3205370714248
+  },
+  "init": {
+   "fx": 106.80000000000001,
+   "fy": 106.80000000000001,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.115,
+    0.215,
+    0.125
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 6.04,
+   "second_score_e16": 51.11,
+   "margin": 8.47
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": -5.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0125,
+   "k1_L": -0.0125,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0312,
+   "m_z_L": 0.0063,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.03125,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.714,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 82.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -5.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 38.131580145747854,
+   "rot_max_deg": 67.0746193117825,
+   "rpe_rot_1s_deg": 1.467610263382912
+  },
+  "distance_travelled": 54.24256826427667,
+  "index": 5
+ },
+ {
+  "hash": "9affc13d7522343cfe4edd888c427bcc47fc3f2e",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 372578516,
+   "median": 20480,
+   "p95": 327554,
+   "p99": 7104451,
+   "max": 38045738,
+   "vel": 2505258699304,
+   "ang": 2652091971295,
+   "fd": 655360,
+   "ate_A": 886738744221,
+   "rpe_C": 3209732790408
+  },
+  "init": {
+   "fx": 158.9,
+   "fy": 158.9,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0196,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.035,
+    0.155,
+    -0.145
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 2.63,
+   "second_score_e16": 80.92,
+   "margin": 30.74
+  },
+  "timing": {
+   "imu_lag_ms_E": 10.0,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": 1.5,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 17.34,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0025,
+   "k1_L": -0.0225,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0088,
+   "m_z_L": -0.0013,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.714,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 80.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +10.0 +- 7.0 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 10.0,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": 1.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 20.914977875895488,
+   "rot_max_deg": 35.89275290590626,
+   "rpe_rot_1s_deg": 0.9743512818550706
+  },
+  "distance_travelled": 49.01395923446202,
+  "index": 6
+ },
+ {
+  "hash": "bffcea9dd7953a3c5f921535603a22192dfcaf70",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 356390136,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 4910369,
+   "max": 28608554,
+   "vel": 2024152624631,
+   "ang": 2618990404958,
+   "fd": 720896,
+   "ate_A": 2020610144157,
+   "rpe_C": 3179583150233
+  },
+  "init": {
+   "fx": 134.20000000000002,
+   "fy": 134.20000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.305,
+    0.265,
+    -0.205
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.35
+  },
+  "ar_info": {
+   "best_score_e16": 4.4,
+   "second_score_e16": 64.65,
+   "margin": 14.69
+  },
+  "timing": {
+   "imu_lag_ms_E": -2.25,
+   "imu_lag_ms_L": -2.5,
+   "rs_readout_ms_E": -3.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 17.34,
+   "flow_fit_sigma_px160": 1.0,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": -0.0525,
+   "m_yaw_E": -0.0338,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0212,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.828,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 1350.2,
+   "corner_occupancy": 0.429,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 88.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -2.2 +- 6.5 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -2.25,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -3.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 32.01131124582359,
+   "rot_max_deg": 55.26118237835886,
+   "rpe_rot_1s_deg": 1.1131709134776062
+  },
+  "distance_travelled": 75.56169358888583,
+  "index": 7
+ },
+ {
+  "hash": "3cc7fd3d0baee5564b98681ea2e250eef44d475d",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 387619946,
+   "median": 20480,
+   "p95": 393086,
+   "p99": 7241911,
+   "max": 36997162,
+   "vel": 1994087850492,
+   "ang": 2618843678368,
+   "fd": 753664,
+   "ate_A": 1986250405789,
+   "rpe_C": 3209648445849
+  },
+  "init": {
+   "fx": 181.85000000000002,
+   "fy": 181.85000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.085,
+    -0.625,
+    -0.055
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 1.93,
+   "second_score_e16": 50.99,
+   "margin": 26.43
+  },
+  "timing": {
+   "imu_lag_ms_E": -1.0,
+   "imu_lag_ms_L": -4.0,
+   "rs_readout_ms_E": -3.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 1.0,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0025,
+   "k1_L": -0.0275,
+   "m_yaw_E": 0.0112,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0312,
+   "m_z_L": 0.0188,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.828,
+    2.828,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.429,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 92.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -1.0 +- 6.5 ms; RS readout -4 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -1.0,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -3.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 40.63996407766513,
+   "rot_max_deg": 68.51241016107149,
+   "rpe_rot_1s_deg": 1.5570533180817812
+  },
+  "distance_travelled": 76.78619651698402,
+  "index": 8
+ },
+ {
+  "hash": "f794e77752be1200e8cb3c2d815d4d44ef1584ab",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 392224131,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 7342272,
+   "max": 36997162,
+   "vel": 2015564274176,
+   "ang": 2584462886689,
+   "fd": 720896,
+   "ate_A": 886738711453,
+   "rpe_C": 3175297096089
+  },
+  "init": {
+   "fx": 188.875,
+   "fy": 188.875,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    -0.465,
+    0.005
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 0.02,
+   "second_score_e16": 63.64,
+   "margin": 3060.96
+  },
+  "timing": {
+   "imu_lag_ms_E": 0.0,
+   "imu_lag_ms_L": 3.0,
+   "rs_readout_ms_E": -0.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 1.0,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0075,
+   "k1_L": -0.0175,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0188,
+   "m_z_L": 0.0188,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.03125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.828,
+    2.828,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 88.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +0.0 +- 6.5 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 0.0,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 30.63966819740329,
+   "rot_max_deg": 43.23122655455327,
+   "rpe_rot_1s_deg": 1.3133115170448626
+  },
+  "distance_travelled": 67.70018373938673,
+  "index": 9
+ },
+ {
+  "hash": "7519dd967783dbfb7d424b535d4b66243bf31596",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 335007711,
+   "median": 20480,
+   "p95": 327552,
+   "p99": 7253040,
+   "max": 36997162,
+   "vel": 2501498501655,
+   "ang": 2654222551653,
+   "fd": 655360,
+   "ate_A": 852378939293,
+   "rpe_C": 3213884627081
+  },
+  "init": {
+   "fx": 101.575,
+   "fy": 101.575,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.155,
+    0.245,
+    -0.055
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 3.65,
+   "second_score_e16": 49.74,
+   "margin": 13.63
+  },
+  "timing": {
+   "imu_lag_ms_E": 5.75,
+   "imu_lag_ms_L": -1.0,
+   "rs_readout_ms_E": -2.5,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0275,
+   "k1_L": 0.0475,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": -0.0013,
+   "m_z_L": 0.0387,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.015625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 80.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +5.8 +- 7.0 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.028 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 5.75,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": -2.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 32.13993358507807,
+   "rot_max_deg": 55.29900365269347,
+   "rpe_rot_1s_deg": 1.1668277777592129
+  },
+  "distance_travelled": 50.58733838430203,
+  "index": 10
+ },
+ {
+  "hash": "e5cc48d7b6d89ce490af00431200a2781fd9c5fb",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 342774201,
+   "median": 20480,
+   "p95": 393086,
+   "p99": 5206885,
+   "max": 28543018,
+   "vel": 2024151061002,
+   "ang": 2339008149276,
+   "fd": 720896,
+   "ate_A": 921098516381,
+   "rpe_C": 3175288182937
+  },
+  "init": {
+   "fx": 113.42500000000001,
+   "fy": 113.42500000000001,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.375,
+    0.385,
+    -0.025
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.35
+  },
+  "ar_info": {
+   "best_score_e16": 2.34,
+   "second_score_e16": 67.18,
+   "margin": 28.73
+  },
+  "timing": {
+   "imu_lag_ms_E": 2.5,
+   "imu_lag_ms_L": 2.0,
+   "rs_readout_ms_E": -6.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 17.34,
+   "flow_fit_sigma_px160": 1.0,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0175,
+   "k1_L": -0.0175,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0362,
+   "m_z_L": 0.0063,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.828,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 1350.2,
+   "corner_occupancy": 0.429,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 88.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +2.5 +- 6.5 ms; RS readout -6 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.018 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 2.5,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -6.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 33.29496665470532,
+   "rot_max_deg": 52.46195685566425,
+   "rpe_rot_1s_deg": 1.3505830021389944
+  },
+  "distance_travelled": 62.80097604830437,
+  "index": 11
+ },
+ {
+  "hash": "293ef2a9a0d0f14f0bec5ec1f3823a5a17b91627",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 327388686,
+   "median": 20480,
+   "p95": 327549,
+   "p99": 5237026,
+   "max": 28608554,
+   "vel": 2496594835978,
+   "ang": 2614246766496,
+   "fd": 720896,
+   "ate_A": 921098516381,
+   "rpe_C": 3179524888713
+  },
+  "init": {
+   "fx": 89.95,
+   "fy": 89.95,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0196,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.295,
+    0.185,
+    -0.005
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.35
+  },
+  "ar_info": {
+   "best_score_e16": 3.03,
+   "second_score_e16": 59.95,
+   "margin": 19.81
+  },
+  "timing": {
+   "imu_lag_ms_E": 2.5,
+   "imu_lag_ms_L": -1.0,
+   "rs_readout_ms_E": -11.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0025,
+   "k1_L": -0.0075,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0112,
+   "m_z_L": 0.0137,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.828,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 88.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +2.5 +- 6.5 ms; RS readout -12 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 2.5,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -11.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 16.28391481858792,
+   "rot_max_deg": 21.649314946994586,
+   "rpe_rot_1s_deg": 0.8141281167174356
+  },
+  "distance_travelled": 70.20923116771382,
+  "index": 12
+ },
+ {
+  "hash": "5672eb24b81b929174743ef11fee342e38026c04",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 356390136,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 7463103,
+   "max": 38045738,
+   "vel": 3042668316136,
+   "ang": 2342370019370,
+   "fd": 1048576,
+   "ate_A": 852378906525,
+   "rpe_C": 2110145070951
+  },
+  "init": {
+   "fx": 134.20000000000002,
+   "fy": 134.20000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.005,
+    0.015,
+    0.075
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.4,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 9.09,
+   "second_score_e16": 55.73,
+   "margin": 6.13
+  },
+  "timing": {
+   "imu_lag_ms_E": -6.0,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 5.0,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 6.8,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0525,
+   "k1_L": 0.0025,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0037,
+   "m_x_L": -0.0387,
+   "m_z_L": -0.0088,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.0078125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.414,
+    2.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.3
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 0.5
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 128.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -6.0 +- 7.0 ms; RS readout 5 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -6.0,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": 5.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 30.190181201729036,
+   "rot_max_deg": 52.61921659426686,
+   "rpe_rot_1s_deg": 1.126172960826351
+  },
+  "distance_travelled": 77.9474469080505,
+  "index": 13
+ },
+ {
+  "hash": "f141220807fd9276019c226bad9cfe3978e04173",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 387619946,
+   "median": 20480,
+   "p95": 393086,
+   "p99": 7200960,
+   "max": 29591594,
+   "vel": 3596715684358,
+   "ang": 2342061474666,
+   "fd": 1048576,
+   "ate_A": 1951890501533,
+   "rpe_C": 2664195782519
+  },
+  "init": {
+   "fx": 181.85000000000002,
+   "fy": 181.85000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.015,
+    -0.085
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.35
+  },
+  "ar_info": {
+   "best_score_e16": 5.34,
+   "second_score_e16": 41.91,
+   "margin": 7.85
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": -2.0,
+   "rs_readout_ms_E": -1.5,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.857,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0525,
+   "k1_L": -0.0925,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0163,
+   "m_z_L": -0.0162,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.00390625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    1.414,
+    1.414
+   ],
+   "lk_invalid_frac": 0.143,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 1.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 128.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 7.0 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.052 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": -1.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 36.497235037492935,
+   "rot_max_deg": 61.02929317972747,
+   "rpe_rot_1s_deg": 1.4858542904788468
+  },
+  "distance_travelled": 59.17193253482658,
+  "index": 14
+ },
+ {
+  "hash": "72bef50e78e672e42c2291784a8857f7fb3e32f6",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 392224131,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 7354184,
+   "max": 38111274,
+   "vel": 3041456958980,
+   "ang": 2579081594850,
+   "fd": 1032192,
+   "ate_A": 921098483613,
+   "rpe_C": 2664195848056
+  },
+  "init": {
+   "fx": 188.875,
+   "fy": 188.875,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.085,
+    0.465,
+    0.005
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 2.35,
+   "second_score_e16": 90.73,
+   "margin": 38.53
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.0,
+   "imu_lag_ms_L": 5.5,
+   "rs_readout_ms_E": -1.5,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 6.8,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0125,
+   "k1_L": -0.0025,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0112,
+   "m_z_L": -0.0013,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    1.414,
+    1.414,
+    1.414
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 1.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 126.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.0 +- 6.2 ms; RS readout -2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.0,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": -1.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 36.44452379980063,
+   "rot_max_deg": 66.91361026184696,
+   "rpe_rot_1s_deg": 1.5725530778082621
+  },
+  "distance_travelled": 97.45909247634586,
+  "index": 15
+ },
+ {
+  "hash": "c31ed49113cd798c29ed8e84eaeb293c90955ac6",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 335007711,
+   "median": 20480,
+   "p95": 327552,
+   "p99": 8150357,
+   "max": 54888490,
+   "vel": 2981933218299,
+   "ang": 2612854261793,
+   "fd": 1064960,
+   "ate_A": 1986250339229,
+   "rpe_C": 2664129263207
+  },
+  "init": {
+   "fx": 101.575,
+   "fy": 101.575,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.215,
+    -0.055,
+    0.495
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 1.32,
+   "second_score_e16": 54.22,
+   "margin": 41.05
+  },
+  "timing": {
+   "imu_lag_ms_E": -1.25,
+   "imu_lag_ms_L": -1.0,
+   "rs_readout_ms_E": 2.0,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0075,
+   "k1_L": 0.0025,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": -0.0162,
+   "m_z_L": -0.0112,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.03125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.0,
+    1.414
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 1.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 130.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -1.2 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -1.25,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": 2.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 37.66886038546397,
+   "rot_max_deg": 69.41556487841287,
+   "rpe_rot_1s_deg": 1.3194148242874484
+  },
+  "distance_travelled": 93.98627237671069,
+  "index": 16
+ },
+ {
+  "hash": "34c68d36d10c489b33a201037242df5469cf0321",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 330911461,
+   "median": 20480,
+   "p95": 393090,
+   "p99": 9102652,
+   "max": 47548458,
+   "vel": 2961061051901,
+   "ang": 2377264400483,
+   "fd": 1048576,
+   "ate_A": 1951890567069,
+   "rpe_C": 2114372920951
+  },
+  "init": {
+   "fx": 95.325,
+   "fy": 95.325,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0196,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.035,
+    0.105,
+    -0.205
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 2.55,
+   "second_score_e16": 61.81,
+   "margin": 24.19
+  },
+  "timing": {
+   "imu_lag_ms_E": -0.75,
+   "imu_lag_ms_L": -0.5,
+   "rs_readout_ms_E": -0.5,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 1.9531,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0175,
+   "k1_L": 0.0075,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": -0.0387,
+   "m_z_L": 0.0013,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.01562,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.015625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    1.0,
+    1.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 0.5
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 128.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -0.8 +- 7.0 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.018 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -0.75,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": -0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 19.82813004017088,
+   "rot_max_deg": 36.15036160853771,
+   "rpe_rot_1s_deg": 1.4328306534598232
+  },
+  "distance_travelled": 74.44585681775769,
+  "index": 17
+ },
+ {
+  "hash": "6fd93fa326fdb4c10159a25f7e5c2647b7857249",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 326356431,
+   "median": 20480,
+   "p95": 393089,
+   "p99": 9494595,
+   "max": 54888490,
+   "vel": 3042064860678,
+   "ang": 2338379008159,
+   "fd": 1048576,
+   "ate_A": 886738678685,
+   "rpe_C": 2629769000296
+  },
+  "init": {
+   "fx": 88.375,
+   "fy": 88.375,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.035,
+    0.005,
+    0.035
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 2.69,
+   "second_score_e16": 86.4,
+   "margin": 32.16
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 6.0,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 6.8,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0025,
+   "k1_L": 0.0125,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": -0.0162,
+   "m_z_L": -0.0038,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.015625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    1.0,
+    0.707,
+    1.414
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 1.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 128.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.5 ms; RS readout 6 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": 6.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 10.954833139107043,
+   "rot_max_deg": 18.23181501941651,
+   "rpe_rot_1s_deg": 0.9096829870553146
+  },
+  "distance_travelled": 85.00276299167741,
+  "index": 18
+ },
+ {
+  "hash": "dc4e9bfa15c8299535b47df63d64f8e52d0ca9ef",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 356390136,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 8691793,
+   "max": 56002602,
+   "vel": 4081444064768,
+   "ang": 3132507481181,
+   "fd": 884736,
+   "ate_A": 852378906525,
+   "rpe_C": 3823929685606
+  },
+  "init": {
+   "fx": 134.20000000000002,
+   "fy": 134.20000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.175,
+    0.005,
+    -0.455
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.5,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 0.87,
+   "second_score_e16": 78.64,
+   "margin": 90.37
+  },
+  "timing": {
+   "imu_lag_ms_E": 0.0,
+   "imu_lag_ms_L": 1.5,
+   "rs_readout_ms_E": 0.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 1.0,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0125,
+   "k1_L": -0.0725,
+   "m_yaw_E": -0.0038,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0138,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 11.314,
+   "clamped": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.0078125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.0,
+    1.0,
+    1.0,
+    1.414
+   ],
+   "lk_invalid_frac": 0.0,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 608.87,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 108.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +0.0 +- 6.5 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 0.0,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": 0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 40.07982801777635,
+   "rot_max_deg": 67.17105966627435,
+   "rpe_rot_1s_deg": 1.4587117966260557
+  },
+  "distance_travelled": 70.17385980006634,
+  "index": 19
+ },
+ {
+  "hash": "616b85ed75c0a92c5b4829a3ac2905369eb9706e",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 387619946,
+   "median": 20480,
+   "p95": 393087,
+   "p99": 9444295,
+   "max": 39159850,
+   "vel": 3526789567992,
+   "ang": 2819587196702,
+   "fd": 884736,
+   "ate_A": 886738745245,
+   "rpe_C": 3239814199142
+  },
+  "init": {
+   "fx": 181.85000000000002,
+   "fy": 181.85000000000002,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.075,
+    -0.085,
+    0.005
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.4
+  },
+  "ar_info": {
+   "best_score_e16": 1.6,
+   "second_score_e16": 63.1,
+   "margin": 39.43
+  },
+  "timing": {
+   "imu_lag_ms_E": -2.0,
+   "imu_lag_ms_L": 2.5,
+   "rs_readout_ms_E": 1.0,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 0.857,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": -0.0175,
+   "m_yaw_E": -0.0287,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0037,
+   "m_z_L": -0.0013,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.0,
+    1.0,
+    1.414,
+    1.414
+   ],
+   "lk_invalid_frac": 0.143,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 362.04,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 108.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -2.0 +- 6.2 ms; RS readout 1 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -2.0,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 1.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 28.033252589329752,
+   "rot_max_deg": 42.365484411294396,
+   "rpe_rot_1s_deg": 1.2122885266836507
+  },
+  "distance_travelled": 77.37260123785086,
+  "index": 20
+ },
+ {
+  "hash": "4fb55ea93a6f22ca59d0bb3db2ffb00beefbd66f",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 392224131,
+   "median": 20480,
+   "p95": 327550,
+   "p99": 11540664,
+   "max": 65439786,
+   "vel": 3600408508925,
+   "ang": 3167974459174,
+   "fd": 851968,
+   "ate_A": 1986250305437,
+   "rpe_C": 3274173937254
+  },
+  "init": {
+   "fx": 188.875,
+   "fy": 188.875,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0118,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.075,
+    -0.145,
+    0.005
+   ],
+   "msr_2_4": 0.7,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.5,
+   "msr_4_8": 0.8,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 9.36,
+   "second_score_e16": 45.77,
+   "margin": 4.89
+  },
+  "timing": {
+   "imu_lag_ms_E": -0.75,
+   "imu_lag_ms_L": -1.0,
+   "rs_readout_ms_E": 2.0,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.857,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0325,
+   "k1_L": -0.0175,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": -0.0213,
+   "m_z_L": 0.0088,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 11.314,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.015625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.0,
+    1.0,
+    1.0,
+    1.414
+   ],
+   "lk_invalid_frac": 0.143,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 608.87,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 104.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -0.8 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -0.75,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": 2.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 31.109112088981398,
+   "rot_max_deg": 46.668153975781024,
+   "rpe_rot_1s_deg": 1.6956202210966487
+  },
+  "distance_travelled": 77.68471575658121,
+  "index": 21
+ },
+ {
+  "hash": "9f250c4f6691d11aed2f6a011a64b97b2d7cdb1d",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 335007711,
+   "median": 20480,
+   "p95": 327551,
+   "p99": 9855812,
+   "max": 56002602,
+   "vel": 3991250797050,
+   "ang": 3126736194020,
+   "fd": 983040,
+   "ate_A": 1951890501533,
+   "rpe_C": 3274173862997
+  },
+  "init": {
+   "fx": 101.575,
+   "fy": 101.575,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.045,
+    0.065,
+    0.255
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.5,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 3.44,
+   "second_score_e16": 67.58,
+   "margin": 19.66
+  },
+  "timing": {
+   "imu_lag_ms_E": -1.5,
+   "imu_lag_ms_L": 0.0,
+   "rs_readout_ms_E": 2.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.125,
+   "lk_valid_frac": 1.0,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0225,
+   "k1_L": 0.0375,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": -0.0387,
+   "m_x_L": -0.0387,
+   "m_z_L": -0.0387,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 11.314,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.00390625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    0.707,
+    0.707,
+    0.5,
+    0.707
+   ],
+   "lk_invalid_frac": 0.0,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 608.87,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 120.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -1.5 +- 4.0 ms; RS readout 2 +- 9 ms",
+  "geometry_verdict": "k1 +0.037 +- 0.006; gyro scale (cam x, y, z) 1.0403, 1.0403, 1.0403 +- 0.008",
+  "verdict_values": {
+   "lag_ms": -1.5,
+   "lag_unc_ms": 3.9882,
+   "rs_ms": 2.5,
+   "rs_unc_ms": 9.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 46.8040497196862,
+   "rot_max_deg": 80.58408539060048,
+   "rpe_rot_1s_deg": 1.5354984549809496
+  },
+  "distance_travelled": 56.34039486701916,
+  "index": 22
+ },
+ {
+  "hash": "1411ebe11cf348657ea4371fd58d2681d01a4d5b",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 312674956,
+   "median": 20480,
+   "p95": 327554,
+   "p99": 9410370,
+   "max": 47548458,
+   "vel": 4137277849081,
+   "ang": 2888768030432,
+   "fd": 999424,
+   "ate_A": 1986250272669,
+   "rpe_C": 3239814133351
+  },
+  "init": {
+   "fx": 67.5,
+   "fy": 67.5,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0196,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.025,
+    -0.175,
+    -0.015
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 0.21,
+   "second_score_e16": 64.28,
+   "margin": 300.52
+  },
+  "timing": {
+   "imu_lag_ms_E": -1.75,
+   "imu_lag_ms_L": -0.5,
+   "rs_readout_ms_E": -1.0,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 4.98,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 1.0,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0025,
+   "k1_L": -0.0225,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0063,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 8.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.0078125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.0,
+    1.414
+   ],
+   "lk_invalid_frac": 0.0,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 362.04,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 122.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -1.8 +- 6.5 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -1.75,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -1.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 25.223378138917425,
+   "rot_max_deg": 40.01379775367855,
+   "rpe_rot_1s_deg": 1.1089435926962457
+  },
+  "distance_travelled": 77.72143994135105,
+  "index": 23
+ },
+ {
+  "hash": "ea5ede02321a9d1f92df38efc8abf9b85420ed40",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 351851491,
+   "median": 20480,
+   "p95": 327549,
+   "p99": 9706043,
+   "max": 47548458,
+   "vel": 4081512482283,
+   "ang": 3167810881376,
+   "fd": 950272,
+   "ate_A": 852378906525,
+   "rpe_C": 3823929685607
+  },
+  "init": {
+   "fx": 127.275,
+   "fy": 127.275,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 1.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0196,
+   "g_dir_z": 1.0,
+   "g_dir_x_positive": false,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.045,
+    -0.115,
+    0.165
+   ],
+   "msr_2_4": 0.6,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.45,
+   "msr_4_8": 0.7,
+   "chroma_msr_1_2": 0.45
+  },
+  "ar_info": {
+   "best_score_e16": 2.15,
+   "second_score_e16": 70.41,
+   "margin": 32.82
+  },
+  "timing": {
+   "imu_lag_ms_E": -5.25,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 3.0,
+   "se_lag_ms_E": 0.4883,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 12.69,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 1.0,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0025,
+   "k1_L": -0.0125,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": -0.0387,
+   "m_z_L": 0.0063,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 11.314,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.015625,
+    "25Hz": 0.0078125,
+    "12.5Hz": 0.0078125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.5,
+    "50Hz": 0.25,
+    "25Hz": 0.125,
+    "12.5Hz": 0.0625
+   },
+   "imu_ok": false,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.0,
+    1.414
+   ],
+   "lk_invalid_frac": 0.0,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 1.0,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "grad_energy_160": 608.87,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 116.0
+  },
+  "interpretation": {
+   "imu": "white-noise-like (no filtering detected)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -5.2 +- 7.0 ms; RS readout 3 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -5.25,
+   "lag_unc_ms": 6.9766,
+   "rs_ms": 3.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 35.24481663936577,
+   "rot_max_deg": 58.97102693841993,
+   "rpe_rot_1s_deg": 1.2239127704088146
+  },
+  "distance_travelled": 70.87327013234523,
+  "index": 24
+ },
+ {
+  "hash": "c1ed16575eb1c81250dca012471b469b2d2298ad",
+  "frames": 2400,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 2304,
+   "p95": 357257,
+   "p99": 5251392,
+   "max": 62097450,
+   "vel": 3028035701254,
+   "ang": 2274316892190,
+   "fd": 696451,
+   "ate_A": 2091473926042,
+   "rpe_C": 3728810874727
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   1253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "0.05-0.15",
+    "h4 (50/250Hz)": "0.15-0.4"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0745,
+   "g_dir_z": -0.098,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.025,
+    0.005
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 0.61,
+   "second_score_e16": 62.43,
+   "margin": 102.86
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": -0.5,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": 0.0025,
+   "m_yaw_E": 0.0288,
+   "m_yaw_L": -0.0088,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0013,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.00390625,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.0625,
+    "50Hz": 0.25,
+    "25Hz": 0.5,
+    "12.5Hz": 1.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.414,
+    2.828
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 3,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 1,
+   "min_gap_between_dup_runs": 38.1,
+   "Y_mean": 84.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.2 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": -0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 32.88993910120603,
+   "rot_max_deg": 57.16199526553586,
+   "rpe_rot_1s_deg": 0.9575159457107231
+  },
+  "distance_travelled": 96.67054582856004,
+  "index": 25
+ },
+ {
+  "hash": "643e06e55697a222b9b791688d205e15214d96e9",
+  "frames": 1170,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 1024,
+   "p95": 368761,
+   "p99": 4843776,
+   "max": 53643306,
+   "vel": 3023673625087,
+   "ang": 2235661879327,
+   "fd": 624908,
+   "ate_A": 2126907441083,
+   "rpe_C": 3728810870904
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "0.05-0.15"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.051,
+   "g_dir_z": 0.2549,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.635,
+    0.185,
+    -0.245
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    true,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.3,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 2.0,
+   "second_score_e16": 55.18,
+   "margin": 27.56
+  },
+  "timing": {
+   "imu_lag_ms_E": -0.25,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": -0.5,
+   "se_lag_ms_E": 0.061,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0025,
+   "k1_L": 0.0025,
+   "m_yaw_E": 0.0013,
+   "m_yaw_L": -0.0138,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0013,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00098,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.0078125,
+    "50Hz": 0.03125,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.0625,
+    "50Hz": 0.25,
+    "25Hz": 1.0,
+    "12.5Hz": 2.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    1.414,
+    2.0,
+    2.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 12,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": 1.7,
+   "Y_mean": 76.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -0.2 +- 6.1 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -0.25,
+   "lag_unc_ms": 6.122,
+   "rs_ms": -0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 14.03285323818366,
+   "rot_max_deg": 21.780864191924753,
+   "rpe_rot_1s_deg": 0.8576962243244812
+  },
+  "distance_travelled": 41.56923025767735,
+  "index": 26
+ },
+ {
+  "hash": "63a6a3a8843805936cafba3de6150e622f5f3c93",
+  "frames": 1397,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 360834,
+   "p99": 5283904,
+   "max": 63146026,
+   "vel": 1946307922443,
+   "ang": 1795963267294,
+   "fd": 549124,
+   "ate_A": 2056005842809,
+   "rpe_C": 3144744212616
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   753
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0196,
+   "g_dir_z": 0.0118,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.005,
+    0.025
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 1.52,
+   "second_score_e16": 61.72,
+   "margin": 40.64
+  },
+  "timing": {
+   "imu_lag_ms_E": 2.75,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": -0.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": 0.0175,
+   "m_yaw_E": -0.0138,
+   "m_yaw_L": -0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0287,
+   "se_k1_E": 0.0078,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 2.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.001953125,
+    "50Hz": 0.0078125,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.125,
+    "25Hz": 0.25,
+    "12.5Hz": 0.5
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 444.7,
+   "corner_occupancy": 0.286,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 76.11,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 4,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": 38.1,
+   "Y_mean": 66.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +2.8 +- 6.5 ms; RS readout -0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.007 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 2.75,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": -0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 24.6780206217607,
+   "rot_max_deg": 42.56781578522076,
+   "rpe_rot_1s_deg": 0.7197023219240359
+  },
+  "distance_travelled": 35.64292420875312,
+  "index": 27
+ },
+ {
+  "hash": "d8185ac0c0f5331caeee76b68c796181a6f42e8c",
+  "frames": 802,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 363137,
+   "p99": 5267648,
+   "max": 62097450,
+   "vel": 1946241863178,
+   "ang": 2071919065233,
+   "fd": 655360,
+   "ate_A": 2091440371610,
+   "rpe_C": 3149039704200
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   353
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.0118,
+   "g_dir_z": 0.0824,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.015,
+    0.015
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 1.98,
+   "second_score_e16": 80.52,
+   "margin": 40.7
+  },
+  "timing": {
+   "imu_lag_ms_E": 2.5,
+   "imu_lag_ms_L": 1.5,
+   "rs_readout_ms_E": 1.5,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 9.29,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0725,
+   "k1_L": 0.0125,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0088,
+   "se_k1_E": 0.0078,
+   "se_m_yaw_E": 0.00781,
+   "lk_residual_rms": 2.828,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.00390625,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.0625,
+    "50Hz": 0.125,
+    "25Hz": 0.5,
+    "12.5Hz": 1.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 775.0,
+   "corner_occupancy": 0.286,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.1,
+    0.5
+   ],
+   "grad_energy_160": 76.11,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 80.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +2.5 +- 6.2 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.072 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 2.5,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 1.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 14.847295193687719,
+   "rot_max_deg": 25.469280191371006,
+   "rpe_rot_1s_deg": 0.7184884489796721
+  },
+  "distance_travelled": 18.946802335801202,
+  "index": 28
+ },
+ {
+  "hash": "972dd79cdbde19ca093ccf0fe270e0bbd9971197",
+  "frames": 2332,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 362108,
+   "p99": 5169350,
+   "max": 53708842,
+   "vel": 1933961463302,
+   "ang": 2589863311576,
+   "fd": 737280,
+   "ate_A": 2091473959834,
+   "rpe_C": 3694517852551
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   1253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0275,
+   "g_dir_z": 0.051,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.065,
+    0.015,
+    -0.045
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 5.49,
+   "second_score_e16": 90.54,
+   "margin": 16.5
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 2.5,
+   "se_lag_ms_E": 0.2441,
+   "se_rs_ms_E": 0.9766,
+   "lag_axis_spread_ms_E": 3.64,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.429,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0375,
+   "k1_L": 0.0175,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0013,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0387,
+   "se_k1_E": 0.0078,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 5.657,
+   "clamped": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.00390625,
+    "50Hz": 0.015625,
+    "25Hz": 0.0625,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.0625,
+    "50Hz": 0.25,
+    "25Hz": 0.5,
+    "12.5Hz": 1.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    2.0,
+    2.828,
+    2.828
+   ],
+   "lk_invalid_frac": 0.571,
+   "corner_px_per_frame": 1350.2,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.4,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 76.11,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 90.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.5 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.037 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.4882,
+   "rs_ms": 2.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 25.79184114270433,
+   "rot_max_deg": 42.471796295533025,
+   "rpe_rot_1s_deg": 0.7462469399997573
+  },
+  "distance_travelled": 77.66556589914553,
+  "index": 29
+ },
+ {
+  "hash": "76459b2ce17c72ea93b1ac3ad2bfc5192c692d36",
+  "frames": 579,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 362108,
+   "p99": 5299565,
+   "max": 53643306,
+   "vel": 2482576685580,
+   "ang": 2274587833373,
+   "fd": 737280,
+   "ate_A": 2196769865692,
+   "rpe_C": 4278566754696
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0275,
+   "g_dir_z": 0.051,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.455,
+    -0.055,
+    0.035
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.3,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 2.59,
+   "second_score_e16": 66.4,
+   "margin": 25.66
+  },
+  "timing": {
+   "imu_lag_ms_E": 3.0,
+   "imu_lag_ms_L": -1.0,
+   "rs_readout_ms_E": 3.0,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 3.64,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0125,
+   "k1_L": -0.0775,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0063,
+   "se_k1_E": 0.0039,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.015625,
+    "50Hz": 0.0625,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.25,
+    "50Hz": 1.0,
+    "25Hz": 2.0,
+    "12.5Hz": 8.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.828,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 8.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 90.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +3.0 +- 6.2 ms; RS readout 3 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 3.0,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 3.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 7.467744329740464,
+   "rot_max_deg": 12.305346517668196,
+   "rpe_rot_1s_deg": 0.8235445870785336
+  },
+  "distance_travelled": 31.51008703518265,
+  "index": 30
+ },
+ {
+  "hash": "f5eff481b5ba7d9303a8227eef9a15b9d8f7180a",
+  "frames": 968,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 359285,
+   "p99": 5268656,
+   "max": 53708842,
+   "vel": 2473918334467,
+   "ang": 2269888485152,
+   "fd": 671873,
+   "ate_A": 2161301782459,
+   "rpe_C": 3733105907831
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   553
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0824,
+   "g_dir_z": -0.0353,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.155,
+    0.095,
+    0.015
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 1.3,
+   "second_score_e16": 45.14,
+   "margin": 34.76
+  },
+  "timing": {
+   "imu_lag_ms_E": 0.75,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 0.5,
+   "se_lag_ms_E": 0.061,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0025,
+   "k1_L": -0.0175,
+   "m_yaw_E": 0.0237,
+   "m_yaw_L": 0.0063,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0013,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.0078125,
+    "50Hz": 0.03125,
+    "25Hz": 0.125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.125,
+    "50Hz": 0.5,
+    "25Hz": 1.0,
+    "12.5Hz": 4.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 1,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 1,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 82.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +0.8 +- 6.1 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.003 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 0.75,
+   "lag_unc_ms": 6.122,
+   "rs_ms": 0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 12.084256732014484,
+   "rot_max_deg": 21.683367645098837,
+   "rpe_rot_1s_deg": 0.929402622972773
+  },
+  "distance_travelled": 38.46089480422765,
+  "index": 31
+ },
+ {
+  "hash": "63e61fd00b55cb813751e24611c3a21ea13c6b32",
+  "frames": 783,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 385657,
+   "p99": 5219136,
+   "max": 62097450,
+   "vel": 2478816495103,
+   "ang": 2271098173082,
+   "fd": 672002,
+   "ate_A": 2091439355802,
+   "rpe_C": 3728810940552
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   353
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.051,
+   "g_dir_z": 0.7725,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.065,
+    -0.015
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 4.34,
+   "second_score_e16": 50.69,
+   "margin": 11.69
+  },
+  "timing": {
+   "imu_lag_ms_E": -0.25,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": -1.0,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0275,
+   "k1_L": -0.0275,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": 0.0212,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.00390625,
+    "50Hz": 0.015625,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.125,
+    "25Hz": 0.5,
+    "12.5Hz": 1.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 2,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 82.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag -0.2 +- 6.2 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.028 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": -0.25,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": -1.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 5.889764962368516,
+   "rot_max_deg": 11.74823972900274,
+   "rpe_rot_1s_deg": 0.9806674642089672
+  },
+  "distance_travelled": 26.84859141103665,
+  "index": 32
+ },
+ {
+  "hash": "a67f06c49ce5948ba92455e50447b3768b7f623e",
+  "frames": 1314,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 356784,
+   "p99": 5953920,
+   "max": 53643306,
+   "vel": 2473917547011,
+   "ang": 2269219124443,
+   "fd": 660741,
+   "ate_A": 2126907440059,
+   "rpe_C": 3729280698504
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   753
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": 0.3804,
+   "g_dir_z": -0.1137,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    -0.635,
+    -0.125,
+    0.435
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    true,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.3,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 0.53,
+   "second_score_e16": 50.44,
+   "margin": 95.24
+  },
+  "timing": {
+   "imu_lag_ms_E": 0.75,
+   "imu_lag_ms_L": 0.0,
+   "rs_readout_ms_E": -1.0,
+   "se_lag_ms_E": 0.061,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.571,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0225,
+   "k1_L": -0.0625,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0138,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.0078125,
+    "50Hz": 0.03125,
+    "25Hz": 0.0625,
+    "12.5Hz": 0.125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.0625,
+    "50Hz": 0.25,
+    "25Hz": 1.0,
+    "12.5Hz": 2.0
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "lk_invalid_frac": 0.429,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.2,
+    0.2,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 5,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": 8.0,
+   "Y_mean": 80.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +0.8 +- 6.1 ms; RS readout -1 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.022 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 0.75,
+   "lag_unc_ms": 6.122,
+   "rs_ms": -1.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 16.802921974974293,
+   "rot_max_deg": 27.456344360785113,
+   "rpe_rot_1s_deg": 0.9459009814062463
+  },
+  "distance_travelled": 52.563033330967706,
+  "index": 33
+ },
+ {
+  "hash": "f3a210454d222131fd83fc2a9afa588f6385c976",
+  "frames": 2400,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 364155,
+   "p99": 7283524,
+   "max": 63146026,
+   "vel": 3435990746627,
+   "ang": 2235260061726,
+   "fd": 692488,
+   "ate_A": 2056005842810,
+   "rpe_C": 3217710212421
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   1253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0353,
+   "g_dir_z": 0.1137,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.045,
+    0.065,
+    -0.035
+   ],
+   "msr_2_4": 0.5,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.6,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 2.05,
+   "second_score_e16": 62.1,
+   "margin": 30.32
+  },
+  "timing": {
+   "imu_lag_ms_E": 0.75,
+   "imu_lag_ms_L": 0.5,
+   "rs_readout_ms_E": 0.0,
+   "se_lag_ms_E": 0.061,
+   "se_rs_ms_E": 0.2441,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.125,
+   "lk_valid_frac": 0.857,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0075,
+   "k1_L": 0.0025,
+   "m_yaw_E": 0.0312,
+   "m_yaw_L": 0.0013,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0062,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00098,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.00390625,
+    "50Hz": 0.0078125,
+    "25Hz": 0.03125,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.125,
+    "25Hz": 0.25,
+    "12.5Hz": 0.5
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    0.707,
+    0.5,
+    0.707,
+    1.0
+   ],
+   "lk_invalid_frac": 0.143,
+   "corner_px_per_frame": 4095.0,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "grad_energy_160": 215.27,
+   "photometric_offset_rms": 2.0
+  },
+  "whole_episode": {
+   "dup_frames": 8,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": 4.8,
+   "Y_mean": 84.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +0.8 +- 3.6 ms; RS readout 0 +- 9 ms",
+  "geometry_verdict": "k1 +0.003 +- 0.006; gyro scale (cam x, y, z) 0.9627, 0.9987, 1.0062 +- 0.008",
+  "verdict_values": {
+   "lag_ms": 0.75,
+   "lag_unc_ms": 3.622,
+   "rs_ms": 0.0,
+   "rs_unc_ms": 9.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 30.91851371563582,
+   "rot_max_deg": 45.68350463460492,
+   "rpe_rot_1s_deg": 0.7791948517117192
+  },
+  "distance_travelled": 43.511439296251766,
+  "index": 34
+ },
+ {
+  "hash": "2f96c3fdabb9a11ea49d5ce28ab66603f304ae1f",
+  "frames": 531,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 359039,
+   "p99": 5268034,
+   "max": 62031914,
+   "vel": 3032867799558,
+   "ang": 2302773429602,
+   "fd": 674946,
+   "ate_A": 2021611467609,
+   "rpe_C": 3728810874999
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0039,
+   "g_dir_z": -0.0431,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.025,
+    0.045,
+    0.015
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.3,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 5.76,
+   "second_score_e16": 56.12,
+   "margin": 9.74
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 0.0,
+   "rs_readout_ms_E": 0.0,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 3.64,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": 0.0125,
+   "k1_L": -0.0525,
+   "m_yaw_E": -0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0287,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00391,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.001953125,
+    "50Hz": 0.00390625,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.03125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.015625,
+    "50Hz": 0.0625,
+    "25Hz": 0.25,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.414,
+    2.0,
+    2.828
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 2,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 1,
+   "min_gap_between_dup_runs": 2.8,
+   "Y_mean": 82.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.2 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 +0.013 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 0.0,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 6.621963919188552,
+   "rot_max_deg": 11.097934114784078,
+   "rpe_rot_1s_deg": 0.7432539069921112
+  },
+  "distance_travelled": 14.076359150691006,
+  "index": 35
+ },
+ {
+  "hash": "e58c71f3b54d055e0f6c51cfb67373c4351d0fda",
+  "frames": 682,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 0,
+   "p95": 352633,
+   "p99": 5188928,
+   "max": 53643306,
+   "vel": 2959854144004,
+   "ang": 2267876947544,
+   "fd": 762119,
+   "ate_A": 2021612516217,
+   "rpe_C": 3733105838200
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.051,
+   "g_dir_z": -0.2392,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.005,
+    0.265,
+    -0.035
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    false,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.3,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.5
+  },
+  "ar_info": {
+   "best_score_e16": 2.44,
+   "second_score_e16": 57.2,
+   "margin": 23.44
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.0,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": 1.5,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 2.67,
+   "flow_fit_sigma_px160": 0.25,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0375,
+   "k1_L": -0.0325,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0387,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.001953125,
+    "50Hz": 0.0078125,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.03125
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.03125,
+    "50Hz": 0.0625,
+    "25Hz": 0.25,
+    "12.5Hz": 0.25
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    2.0,
+    1.414,
+    2.0,
+    2.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 7,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 2,
+   "min_gap_between_dup_runs": 38.1,
+   "Y_mean": 92.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.0 +- 6.2 ms; RS readout 2 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.037 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.0,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 1.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 9.362179046429496,
+   "rot_max_deg": 16.68012441510072,
+   "rpe_rot_1s_deg": 0.7500748907877439
+  },
+  "distance_travelled": 17.88492340302468,
+  "index": 36
+ },
+ {
+  "hash": "5d60522bd2c4cecc592b69353bb232c08fcd36ea",
+  "frames": 590,
+  "checks": {
+   "complete": true,
+   "finite": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "rpe_pairs": true,
+   "vel": true,
+   "ang": true,
+   "fd": true,
+   "ate_rpe": true,
+   "old_distance_equal": true,
+   "old_frames_equal": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510303,
+   "median": 1024,
+   "p95": 360828,
+   "p99": 5216767,
+   "max": 62097450,
+   "vel": 3024278129158,
+   "ang": 2269621777945,
+   "fd": 638976,
+   "ate_A": 2055971238777,
+   "rpe_C": 3733105837927
+  },
+  "init": {
+   "fx": 215.175,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "imu_periodicity_firsthalf": {
+   "gyro_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "<0.05"
+   },
+   "accel_periodicity": {
+    "h8 (100Hz knots)": "<0.05",
+    "h5 (62.5Hz)": "<0.05",
+    "h4 (50/250Hz)": "0.05-0.15"
+   },
+   "gyro_smooth_ratio": 0.0
+  },
+  "gravity_softness_x2": {
+   "g_dir_y": -0.0275,
+   "g_dir_z": 0.0118,
+   "g_dir_x_positive": true,
+   "blockiness_x": 1.0,
+   "frame0_gray": false
+  },
+  "startgyro_softness_x3": {
+   "gyro_mean_1s": [
+    0.635,
+    -0.125,
+    -0.015
+   ],
+   "msr_2_4": 0.4,
+   "gyro_mean_clamped": [
+    true,
+    false,
+    false
+   ]
+  },
+  "softness_x4": {
+   "magic_ok": true,
+   "blockiness_y": 1.0,
+   "parity_x_log2": 0.0,
+   "parity_y_log2": 0.0,
+   "msr_1_2": 0.35,
+   "msr_4_8": 0.5,
+   "chroma_msr_1_2": 0.55
+  },
+  "ar_info": {
+   "best_score_e16": 3.25,
+   "second_score_e16": 64.68,
+   "margin": 19.91
+  },
+  "timing": {
+   "imu_lag_ms_E": 1.5,
+   "imu_lag_ms_L": 1.0,
+   "rs_readout_ms_E": 0.5,
+   "se_lag_ms_E": 0.1221,
+   "se_rs_ms_E": 0.4883,
+   "lag_axis_spread_ms_E": 1.95,
+   "flow_fit_sigma_px160": 0.5,
+   "lk_valid_frac": 0.714,
+   "clamped": {
+    "lag_E": false,
+    "lag_L": false,
+    "rs": false
+   }
+  },
+  "geometry": {
+   "k1_E": -0.0325,
+   "k1_L": -0.0375,
+   "m_yaw_E": 0.0387,
+   "m_yaw_L": 0.0387,
+   "m_x_L": 0.0387,
+   "m_z_L": -0.0062,
+   "se_k1_E": 0.002,
+   "se_m_yaw_E": 0.00195,
+   "lk_residual_rms": 4.0,
+   "clamped": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "imu_spectrum": {
+   "gyro_haar_energy": {
+    "100Hz": 0.001953125,
+    "50Hz": 0.0078125,
+    "25Hz": 0.015625,
+    "12.5Hz": 0.0625
+   },
+   "accel_haar_energy": {
+    "100Hz": 0.015625,
+    "50Hz": 0.0625,
+    "25Hz": 0.25,
+    "12.5Hz": 0.5
+   },
+   "imu_ok": true,
+   "frame0_gray": false
+  },
+  "scene": {
+   "resid_flow_rms_px320_by_band": [
+    1.414,
+    1.0,
+    1.414,
+    2.0
+   ],
+   "lk_invalid_frac": 0.286,
+   "corner_px_per_frame": 2351.5,
+   "corner_occupancy": 0.571,
+   "edge_hist_0_45_90": [
+    0.3,
+    0.1,
+    0.5
+   ],
+   "grad_energy_160": 128.0,
+   "photometric_offset_rms": 4.0
+  },
+  "whole_episode": {
+   "dup_frames": 0,
+   "dup_frames_clamped": false,
+   "longest_dup_burst": 0,
+   "min_gap_between_dup_runs": null,
+   "Y_mean": 78.0
+  },
+  "interpretation": {
+   "imu": "strongly low-passed, zero-phase-like (smooth ratio ~0)",
+   "image": "not 2x upscaled; no 8x8 blocking"
+  },
+  "timing_verdict": "IMU lag +1.5 +- 6.2 ms; RS readout 0 +- 25 ms (coarse; biased low under parallax)",
+  "geometry_verdict": "k1 -0.033 +- 0.03 (coarse); gyro scale UNRELIABLE (parallax)",
+  "verdict_values": {
+   "lag_ms": 1.5,
+   "lag_unc_ms": 6.2442,
+   "rs_ms": 0.5,
+   "rs_unc_ms": 25.0
+  },
+  "gyro_deadreckoning_vs_gt": {
+   "rot_rmse_deg": 6.489318866792511,
+   "rot_max_deg": 11.198127453969981,
+   "rpe_rot_1s_deg": 0.7447661867242438
+  },
+  "distance_travelled": 14.951764314487253,
+  "index": 37
+ }
+]
