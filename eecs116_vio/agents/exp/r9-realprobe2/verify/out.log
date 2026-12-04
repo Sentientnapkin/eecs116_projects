@@ -1,0 +1,23 @@
+waiting for the heavy-job lock...
+lock taken 01:29:42: bash /mnt/c/Users/alexa/AppData/Local/Temp/claude/24df673cbfed4a36/33e00014-21a3-4165-bac7-59261be3637b/scratchpad/ver/run.sh
+d70bd5acad6482da6296850fc84aaf43067a4478386bf0dfd43f861307ed1fbb  r9_release.wasm
+step 4: fuel     44,138,710 wall     2.74 ms pose [ 2.349e+09  0.000e+00  0.000e+00  1.702e-05  9.067e-04 -1.002e-03
+  1.000e+00] twist [0. 0. 0. 0. 0. 0.]
+check: ok (5 steps)
+v_683_lag12 /home/alexa/data/vertest/v_683_lag12.zip
+v_2400_lag12 /home/alexa/data/vertest/v_2400_lag12.zip
+9173e1ff7563a2bb79f776217fd7c11b3554713b: ok Sim(3) ATE 2.176 m  RPE 1763797850883694592.000 m/1 s  ATE 1471654775853688576.000 m  rot 3.1 deg  vel 49165205998847.758 m/s  filled 0  fuel/frame max 2,404,444,174 (p95 106,152,618)  wall/frame 3.5 ms
+report: /home/alexa/verout/v_683_lag12/report-r9_release/report.json
+summary: 1/1 episodes completed, raw ATE mean 1471654775853688576.000 m, fuel/frame max 2,404,444,174 (mean 82,616,126, median 49,365,206, p95 106,152,618, p99 644,281,814)
+wall 9.04
+21ee3bda8ae0d493f38e0615ca75966254d0709a: ok Sim(3) ATE 5.481 m  RPE 1327382957235640832.000 m/1 s  ATE 1164960976674937088.000 m  rot 48.3 deg  vel 72197427659483.438 m/s  filled 0  fuel/frame max 2,773,542,926 (p95 106,152,618)  wall/frame 5.2 ms
+report: /home/alexa/verout/v_2400_lag12/report-r9_release/report.json
+summary: 1/1 episodes completed, raw ATE mean 1164960976674937088.000 m, fuel/frame max 2,773,542,926 (mean 70,913,744, median 62,884,646, p95 106,152,618, p99 644,281,814)
+wall 23.70
+/home/alexa/verout/v_2400_lag12/report-r9_release/:
+logs
+report.json
+
+/home/alexa/verout/v_683_lag12/report-r9_release/:
+logs
+report.json

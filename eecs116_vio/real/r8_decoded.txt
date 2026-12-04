@@ -1,0 +1,185 @@
+# 1 30755ac2 N= 1200  checks: ALL OK  
+     cam fx 134.200 fy 134.200 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 101 grad 256 blur 0.44/- wy 0.0442 wxz 0.125 jerk 2.83 |w|max 0.5 |a|max 8 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/3.05e-05 imu_ok True colour >=0.1 | |a|1s 9.856 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0022, 0.017, 0.0155] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.72 sat 1e-4..1e-2 blk >=0.1 dY 0.5 (frames (0, 653))  GT rot rmse/max 48.2/82.8 deg, rpe_rot 5.6 deg/s
+# 2 500bc1fd N= 1200  checks: ALL OK  
+     cam fx 181.850 fy 181.850 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 97 grad 91 blur 0.387/0.333 wy 0.354 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.05e-05/3.05e-05 imu_ok True colour >=0.1 | |a|1s 10.300 gdir (0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0465, -0.0465] gstd 2.83 astd 2
+     half: noise 0.177 vign 0.72 sat <1e-4 blk >=0.1 dY 2 (frames (0, 653))  GT rot rmse/max 102.1/179.7 deg, rpe_rot 31.3 deg/s
+# 3 92c12d5a N= 1200  checks: ALL OK  
+     cam fx 188.875 fy 188.875 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 73 grad 181 blur 0.44/0.413 wy 0.25 wxz 0.707 jerk 2.83 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/6.1e-05 imu_ok True colour >=0.1 | |a|1s 10.300 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0465, 0.0214] gstd 0.354 astd 0.707
+     half: noise 1.41 vign 0.88 sat <1e-4 blk >=0.1 dY 2 (frames (0, 653))  GT rot rmse/max 108.5/180.0 deg, rpe_rot 18.6 deg/s
+# 4 9d8c612e N= 1200  checks: ALL OK  
+     cam fx 101.575 fy 101.575 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 81 grad 128 blur 0.413/0.333 wy 0.354 wxz 1 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/6.1e-05 imu_ok False colour >=0.1 | |a|1s 9.681 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, -0.0465, -0.0037] gstd 1 astd 0.707
+     half: noise 0.25 vign 0.96 sat 1e-4..1e-2 blk >=0.1 dY 2 (frames (0, 653))  GT rot rmse/max 96.2/179.8 deg, rpe_rot 27.4 deg/s
+# 5 d6337f10 N= 1200  checks: ALL OK  
+     cam fx 106.800 fy 106.800 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 81 grad 181 blur 0.44/0.387 wy 0.5 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/6.1e-05 imu_ok True colour >=0.1 | |a|1s 10.300 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, 0.0465, 0.0465] gstd 1 astd 0.707
+     half: noise 0.354 vign 1.12 sat <1e-4 blk 1e-2..0.1 dY 1 (frames (0, 653))  GT rot rmse/max 76.2/179.8 deg, rpe_rot 33.3 deg/s
+# 6 9affc13d N= 1200  checks: ALL OK  
+     cam fx 158.900 fy 158.900 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 81 grad 128 blur 0.413/0.333 wy 0.25 wxz 1 jerk 4 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/6.1e-05 imu_ok False colour >=0.1 | |a|1s 10.284 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0317, 0.0465, -0.0465] gstd 1 astd 0.707
+     half: noise 0.354 vign 1.12 sat <1e-4 blk 1e-2..0.1 dY 1 (frames (0, 653))  GT rot rmse/max 114.1/179.9 deg, rpe_rot 22.4 deg/s
+# 7 bffcea9d N= 1200  checks: ALL OK  
+     cam fx 134.200 fy 134.200 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 89 grad 64 blur 0.387/0.307 wy 0.354 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/6.1e-05 imu_ok True colour >=0.1 | |a|1s 9.697 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, 0.0465, -0.0465] gstd 1 astd 0.707
+     half: noise 0.125 vign 0.88 sat 1e-4..1e-2 blk 1e-2..0.1 dY 2 (frames (0, 653))  GT rot rmse/max 115.3/179.7 deg, rpe_rot 30.8 deg/s
+# 8 3cc7fd3d N= 1200  checks: ALL OK  
+     cam fx 181.850 fy 181.850 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 93 grad 64 blur 0.387/0.307 wy 0.354 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/0.000122 imu_ok True colour >=0.1 | |a|1s 9.808 gdir (0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, -0.0465, -0.0465] gstd 1 astd 0.707
+     half: noise 0.125 vign 0.8 sat 1e-4..1e-2 blk 1e-2..0.1 dY 1 (frames (0, 653))  GT rot rmse/max 118.4/179.9 deg, rpe_rot 29.4 deg/s
+# 9 f794e777 N= 1200  checks: ALL OK  
+     cam fx 188.875 fy 188.875 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 89 grad 64 blur 0.387/0.36 wy 0.25 wxz 1 jerk 4 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/6.1e-05 imu_ok False colour >=0.1 | |a|1s 9.300 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0081, -0.0465, 0.0007] gstd 1 astd 0.707
+     half: noise 0.125 vign 0.72 sat 1e-4..1e-2 blk 1e-2..0.1 dY 2 (frames (0, 653))  GT rot rmse/max 83.2/179.5 deg, rpe_rot 25.2 deg/s
+#10 7519dd96 N= 1200  checks: ALL OK  
+     cam fx 101.575 fy 101.575 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 81 grad 64 blur 0.387/- wy 0.125 wxz 0.5 jerk 2.83 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/1.53e-05 imu_ok False colour >=0.1 | |a|1s 9.744 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, 0.0465, -0.0465] gstd 1 astd 0.25
+     half: noise 0.125 vign 1.04 sat 1e-4..1e-2 blk 1e-2..0.1 dY 0.5 (frames (0, 653))  GT rot rmse/max 127.4/180.0 deg, rpe_rot 16.3 deg/s
+#11 e5cc48d7 N= 1200  checks: ALL OK  
+     cam fx 113.425 fy 113.425 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 89 grad 32 blur 0.36/0.333 wy 0.354 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 1.53e-05/0.000244 imu_ok False colour >=0.1 | |a|1s 10.157 gdir (0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0465, -0.0244] gstd 1 astd 0.707
+     half: noise 0.125 vign 1.04 sat <1e-4 blk 1e-2..0.1 dY 2 (frames (0, 653))  GT rot rmse/max 77.3/179.7 deg, rpe_rot 30.1 deg/s
+#12 293ef2a9 N= 1200  checks: ALL OK  
+     cam fx 89.950 fy 89.950 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 89 grad 64 blur 0.387/0.307 wy 0.25 wxz 1.41 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.05e-05/1.53e-05 imu_ok False colour >=0.1 | |a|1s 10.300 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, 0.0465, -0.0022] gstd 2.83 astd 2
+     half: noise 0.125 vign 0.96 sat 1e-4..1e-2 blk 1e-2..0.1 dY 1 (frames (0, 653))  GT rot rmse/max 116.6/179.7 deg, rpe_rot 26.9 deg/s
+#13 5672eb24 N= 1200  checks: ALL OK  
+     cam fx 134.200 fy 134.200 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 130 grad 91 blur 0.44/0.307 wy 0.25 wxz 0.25 jerk 2.83 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/0.000122 imu_ok False colour >=0.1 | |a|1s 9.903 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0037, 0.0111, 0.0465] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.96 sat 1e-4..1e-2 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 95.5/179.8 deg, rpe_rot 16.1 deg/s
+#14 f1412208 N= 1200  checks: ALL OK  
+     cam fx 181.850 fy 181.850 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 130 grad 91 blur 0.387/0.307 wy 0.25 wxz 0.177 jerk 2.83 |w|max 1 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/0.000122 imu_ok True colour >=0.1 | |a|1s 9.697 gdir (0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0096, 0.0125, -0.0465] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.96 sat 1e-4..1e-2 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 97.9/179.7 deg, rpe_rot 16.6 deg/s
+#15 72bef50e N= 1200  checks: ALL OK  
+     cam fx 188.875 fy 188.875 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 125 grad 128 blur 0.467/0.44 wy 0.25 wxz 1 jerk 5.66 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/6.1e-05 imu_ok False colour >=0.1 | |a|1s 9.506 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0465, 0.0052] gstd 0.354 astd 0.707
+     half: noise 0.125 vign 1.04 sat 1e-4..1e-2 blk <1e-4 dY 1 (frames (0, 653))  GT rot rmse/max 82.2/138.5 deg, rpe_rot 23.6 deg/s
+#16 c31ed491 N= 1200  checks: ALL OK  
+     cam fx 101.575 fy 101.575 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 130 grad 91 blur 0.44/0.36 wy 0.25 wxz 0.707 jerk 4 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/6.1e-05 imu_ok True colour >=0.1 | |a|1s 9.348 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, -0.0465, 0.0465] gstd 1 astd 0.25
+     half: noise 0.125 vign 1.04 sat 1e-4..1e-2 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 89.8/174.1 deg, rpe_rot 21.5 deg/s
+#17 34c68d36 N= 1200  checks: ALL OK  
+     cam fx 95.325 fy 95.325 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 125 grad 91 blur 0.44/0.36 wy 0.354 wxz 0.354 jerk 2.83 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/6.1e-05 imu_ok True colour >=0.1 | |a|1s 10.221 gdir (0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0347, 0.0465, -0.0465] gstd 0.354 astd 0.0884
+     half: noise 0.125 vign 1.04 sat 1e-4..1e-2 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 81.2/179.8 deg, rpe_rot 19.7 deg/s
+#18 6fd93fa3 N= 1200  checks: ALL OK  
+     cam fx 88.375 fy 88.375 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 130 grad 64 blur 0.413/- wy 0.25 wxz 0.707 jerk 4 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/6.1e-05 imu_ok False colour >=0.1 | |a|1s 9.935 gdir (0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0332, 0.0052, 0.0391] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.96 sat 1e-4..1e-2 blk <1e-4 dY 0.25 (frames (0, 653))  GT rot rmse/max 105.0/179.8 deg, rpe_rot 21.0 deg/s
+#19 dc4e9bfa N= 1200  checks: ALL OK  
+     cam fx 134.200 fy 134.200 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 105 grad 362 blur 0.467/0.333 wy 0.354 wxz 0.354 jerk 2.83 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/1.53e-05 imu_ok False colour >=0.1 | |a|1s 10.300 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0066, -0.0465] gstd 0.354 astd 0.25
+     half: noise 0.5 vign 1.2 sat 1e-2..0.1 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 89.4/180.0 deg, rpe_rot 20.7 deg/s
+#20 616b85ed N= 1200  checks: ALL OK  
+     cam fx 181.850 fy 181.850 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 109 grad 362 blur 0.44/0.36 wy 0.354 wxz 1 jerk 4 |w|max 4 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/3.05e-05 imu_ok False colour >=0.1 | |a|1s 9.490 gdir (0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, -0.0465, 0.0052] gstd 1 astd 0.707
+     half: noise 2 vign 1.2 sat 1e-4..1e-2 blk <1e-4 dY 1 (frames (0, 653))  GT rot rmse/max 92.6/179.8 deg, rpe_rot 25.9 deg/s
+#21 4fb55ea9 N= 1200  checks: ALL OK  
+     cam fx 188.875 fy 188.875 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 105 grad 724 blur 0.52/0.52 wy 0.25 wxz 0.5 jerk 4 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/3.05e-05 imu_ok True colour >=0.1 | |a|1s 10.237 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0465, -0.0465, 0.0066] gstd 0.125 astd 0.25
+     half: noise 2 vign 1.2 sat 1e-4..1e-2 blk <1e-4 dY 1 (frames (0, 653))  GT rot rmse/max 103.2/179.8 deg, rpe_rot 19.8 deg/s
+#22 9f250c4f N= 1200  checks: ALL OK  
+     cam fx 101.575 fy 101.575 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 121 grad 724 blur 0.52/- wy 0.177 wxz 0.354 jerk 2.83 |w|max 1 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.300 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0465, 0.0465, 0.0465] gstd 0.354 astd 0.707
+     half: noise 0.125 vign 1.28 sat 1e-2..0.1 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 136.5/179.9 deg, rpe_rot 13.3 deg/s
+#23 1411ebe1 N= 1200  checks: ALL OK  
+     cam fx 67.500 fy 67.500 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 121 grad 362 blur 0.44/- wy 0.25 wxz 0.354 jerk 2.83 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.522 gdir (-0.03,0.03,z+True) jit 5.96e-08 smooth 1 | g1s [0.0229, -0.0465, -0.0111] gstd 0.0442 astd 0.25
+     half: noise 0.354 vign 1.28 sat 1e-4..1e-2 blk <1e-4 dY 1 (frames (0, 653))  GT rot rmse/max 98.3/180.0 deg, rpe_rot 18.0 deg/s
+#24 ea5ede02 N= 1200  checks: ALL OK  
+     cam fx 127.275 fy 127.275 cx 159.50 cy 119.50 cfg_ok True agree True  t (0, 0, 0) rotvec [1.20984, -1.20984, 1.20984]
+     whole: Y 117 grad 512 blur 0.44/0.333 wy 0.177 wxz 0.25 jerk 2.83 |w|max 1 |a|max 16 dup 0
+     early: sig_g 0.0713 sig_a 0.285 lsb 7.63e-06/1.53e-05 imu_ok False colour >=0.1 | |a|1s 9.665 gdir (-0.03,-0.03,z+True) jit 5.96e-08 smooth 1 | g1s [-0.0421, -0.0465, 0.0465] gstd 0.354 astd 0.707
+     half: noise 1.41 vign 1.36 sat 1e-4..1e-2 blk <1e-4 dY 0.5 (frames (0, 653))  GT rot rmse/max 56.0/115.9 deg, rpe_rot 11.3 deg/s
+#25 c1ed1657 N= 2400  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 85 grad 32 blur 0.333/0.333 wy 0.707 wxz 0.354 jerk 11.3 |w|max 2 |a|max 16 dup ~4
+     early: sig_g 0.00662 sig_a 0.0762 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.871 gdir (1.00,0.10,z+False) jit 5.96e-08 smooth 0 | g1s [0.0022, 0.0303, 0.0052] gstd 0.0442 astd 0.0884
+     half: noise 0.25 vign 0.72 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 2 (frames (0, 1253))  GT rot rmse/max 93.3/179.9 deg, rpe_rot 43.1 deg/s
+#26 643e06e5 N= 1170  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 77 grad 32 blur 0.333/0.333 wy 0.707 wxz 0.354 jerk 16 |w|max 2 |a|max 16 dup ~16
+     early: sig_g 0.00756 sig_a 0.0345 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 10.046 gdir (0.94,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [-0.0465, 0.0465, -0.0465] gstd 1 astd 2
+     half: noise 0.177 vign 0.72 sat 1e-4..1e-2 blk 1e-2..0.1 dY 1 (frames (0, 653))  GT rot rmse/max 95.3/179.8 deg, rpe_rot 34.6 deg/s
+#27 63a6a3a8 N= 1397  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 65 grad 16 blur 0.333/0.333 wy 0.25 wxz 0.177 jerk 11.3 |w|max 1 |a|max 16 dup ~4
+     early: sig_g 0.00509 sig_a 0.0394 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.776 gdir (1.00,0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0066, 0.0066, 0.0288] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.72 sat <1e-4 blk 1e-2..0.1 dY 0.5 (frames (0, 753))  GT rot rmse/max 10.8/55.8 deg, rpe_rot 9.6 deg/s
+#28 d8185ac0 N=  802  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 81 grad 16 blur 0.333/0.333 wy 0.25 wxz 0.177 jerk 11.3 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.00509 sig_a 0.0345 lsb 3.81e-06/3.05e-05 imu_ok True colour >=0.1 | |a|1s 9.824 gdir (1.00,0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0022, 0.017, 0.014] gstd 0.125 astd 0.25
+     half: noise 0.125 vign 0.72 sat <1e-4 blk 1e-4..1e-2 dY 0.5 (frames (0, 353))  GT rot rmse/max 5.9/14.4 deg, rpe_rot 6.3 deg/s
+#29 972dd79c N= 2332  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 89 grad 32 blur 0.333/0.333 wy 0.707 wxz 0.354 jerk 16 |w|max 8 |a|max 16 dup 0
+     early: sig_g 0.0058 sig_a 0.0449 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.919 gdir (1.00,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0465, 0.0185, -0.0406] gstd 0.354 astd 0.25
+     half: noise 0.25 vign 0.72 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 1 (frames (0, 1253))  GT rot rmse/max 102.7/180.0 deg, rpe_rot 37.5 deg/s
+#30 76459b2c N=  579  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 89 grad 32 blur 0.333/0.333 wy 1 wxz 0.5 jerk 22.6 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.0112 sig_a 0.0585 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.998 gdir (1.00,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0465, -0.0465, 0.0347] gstd 0.354 astd 0.707
+     half: noise 0.25 vign 0.72 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 2 (frames (0, 253))  GT rot rmse/max 102.5/179.1 deg, rpe_rot 51.6 deg/s
+#31 f5eff481 N=  968  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 81 grad 32 blur 0.333/0.333 wy 0.707 wxz 0.354 jerk 16 |w|max 2 |a|max 16 dup ~1
+     early: sig_g 0.00863 sig_a 0.0449 lsb 3.81e-06/6.1e-05 imu_ok True colour >=0.1 | |a|1s 9.697 gdir (1.00,-0.10,z+False) jit 5.96e-08 smooth 0 | g1s [-0.0465, 0.0465, 0.0125] gstd 0.354 astd 0.707
+     half: noise 0.25 vign 0.64 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 2 (frames (0, 553))  GT rot rmse/max 95.8/179.9 deg, rpe_rot 40.8 deg/s
+#32 63e61fd0 N=  783  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 81 grad 23 blur 0.333/0.333 wy 0.707 wxz 0.5 jerk 11.3 |w|max 2 |a|max 16 dup ~2
+     early: sig_g 0.00446 sig_a 0.0265 lsb 7.63e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 10.300 gdir (0.61,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0037, 0.0465, -0.0096] gstd 1 astd 2
+     half: noise 0.177 vign 0.72 sat 1e-4..1e-2 blk 1e-2..0.1 dY 2 (frames (0, 353))  GT rot rmse/max 115.2/179.7 deg, rpe_rot 35.9 deg/s
+#33 a67f06c4 N= 1314  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 81 grad 32 blur 0.333/0.333 wy 1 wxz 0.354 jerk 16 |w|max 4 |a|max 16 dup ~4
+     early: sig_g 0.0058 sig_a 0.0345 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.919 gdir (0.94,0.35,z+False) jit 5.96e-08 smooth 0 | g1s [-0.0465, -0.0465, 0.0465] gstd 0.354 astd 0.707
+     half: noise 0.354 vign 0.64 sat 1e-4..1e-2 blk 1e-2..0.1 dY 2 (frames (0, 753))  GT rot rmse/max 95.5/180.0 deg, rpe_rot 46.3 deg/s
+#34 f3a21045 N= 2400  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 85 grad 45 blur 0.333/0.333 wy 0.25 wxz 0.177 jerk 8 |w|max 1 |a|max 16 dup ~8
+     early: sig_g 0.00509 sig_a 0.0265 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.903 gdir (1.00,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0465, 0.0465, -0.0317] gstd 0.354 astd 0.707
+     half: noise 0.25 vign 0.48 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 0.5 (frames (0, 1253))  GT rot rmse/max 77.8/179.9 deg, rpe_rot 14.2 deg/s
+#35 2f96c3fd N=  531  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 81 grad 32 blur 0.333/0.307 wy 0.5 wxz 0.177 jerk 8 |w|max 1 |a|max 16 dup ~2
+     early: sig_g 0.00391 sig_a 0.0265 lsb 7.63e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.824 gdir (1.00,-0.03,z+False) jit 5.96e-08 smooth 0 | g1s [0.0214, 0.0465, 0.0155] gstd 0.125 astd 0.25
+     half: noise 0.177 vign 0.8 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 1 (frames (0, 253))  GT rot rmse/max 108.2/179.9 deg, rpe_rot 33.2 deg/s
+#36 e58c71f3 N=  682  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 93 grad 45 blur 0.36/0.333 wy 0.5 wxz 0.354 jerk 8 |w|max 1 |a|max 16 dup ~8
+     early: sig_g 0.00509 sig_a 0.0302 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.490 gdir (1.00,-0.03,z+False) jit 5.96e-08 smooth 0 | g1s [0.0037, 0.0465, -0.0362] gstd 0.354 astd 0.25
+     half: noise 0.25 vign 0.72 sat 1e-4..1e-2 blk 1e-4..1e-2 dY 2 (frames (0, 253))  GT rot rmse/max 50.1/92.3 deg, rpe_rot 27.9 deg/s
+#37 5d60522b N=  590  checks: ALL OK  
+     cam fx 215.175 fy 215.250 cx 159.50 cy 115.80 cfg_ok True agree True  t (0, 0, -0.01) rotvec [2.20717, -2.22098, 0.01151]
+     whole: Y 77 grad 45 blur 0.333/0.333 wy 0.707 wxz 0.25 jerk 8 |w|max 2 |a|max 16 dup 0
+     early: sig_g 0.00391 sig_a 0.0265 lsb 3.81e-06/1.53e-05 imu_ok True colour >=0.1 | |a|1s 9.824 gdir (1.00,-0.03,z+True) jit 5.96e-08 smooth 0 | g1s [0.0465, -0.0465, -0.014] gstd 0.354 astd 0.25
+     half: noise 0.25 vign 0.88 sat 1e-4..1e-2 blk 1e-2..0.1 dY 1 (frames (0, 253))  GT rot rmse/max 131.4/179.9 deg, rpe_rot 33.2 deg/s

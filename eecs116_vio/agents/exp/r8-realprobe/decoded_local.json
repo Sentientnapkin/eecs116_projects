@@ -1,0 +1,1026 @@
+[
+ {
+  "hash": "aa413250ca8c44c70f1dadc0a08f6c7e49f5b49d",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 315280171,
+   "median": 23664,
+   "p95": 2196459,
+   "p99": 11708508,
+   "max": 117485242,
+   "vel": 1657955278631,
+   "ang": 2246608599828,
+   "fd": 303688604889
+  },
+  "init": {
+   "fx": 71.47500000000001,
+   "fy": 71.47500000000001,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 0.9600000000000001,
+   "saturated_frac": "<1e-4",
+   "black_frac": ">=0.1",
+   "dY_frame_rms": 2.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.982539682539683,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": 0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    -0.0052,
+    0.0022,
+    0.0155
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.7071067811865476
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 3.814697265625e-06,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 159.5,
+   "cy": 119.5,
+   "tx": 0.0,
+   "ty": 0.0,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": 0.3112040482191662,
+  "camera_ang": {
+   "rotvec": [
+    1.20984,
+    -1.20984,
+    1.20984
+   ],
+   "R_cam_imu": [
+    [
+     -0.0006,
+     -1.0,
+     0.0006
+    ],
+    [
+     -0.0006,
+     -0.0006,
+     -1.0
+    ],
+    [
+     1.0,
+     -0.0006,
+     -0.0006
+    ]
+   ],
+   "tz": 0.0,
+   "tz_clamped": false
+  },
+  "ang_residual": -0.13183335286260583,
+  "whole_episode": {
+   "Y_mean": 101.19047619047619,
+   "grad_energy": 181.01933598375618,
+   "blur_x_lt60": 0.4667,
+   "blur_x_60_200": null,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.5,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": 2.4999999999999987,
+  "gt_attitude": {
+   "rot_rmse_deg": 109.50576420328254,
+   "rot_max_deg": 179.99949366255873,
+   "rpe_rot_1s_deg": 30.58465560967042
+  },
+  "distance_travelled": 62.54371600269207,
+  "index": 1
+ },
+ {
+  "hash": "0b0a3ff2c6c71b2623297832bcf5f4ebc4947166",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 342086031,
+   "median": 18071,
+   "p95": 2194388,
+   "p99": 11606610,
+   "max": 120630970,
+   "vel": 1657955278631,
+   "ang": 2246608599828,
+   "fd": 295066445088
+  },
+  "init": {
+   "fx": 112.375,
+   "fy": 112.375,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "median_half": {
+   "noise_floor_std": 1.4142135623730951,
+   "vignetting_corner_over_centre": 1.12,
+   "saturated_frac": "1e-2..0.1",
+   "black_frac": "1e-4..1e-2",
+   "dY_frame_rms": 1.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.617460317460319,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": -0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    -0.0199,
+    0.014,
+    -0.0214
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.7071067811865476
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 3.814697265625e-06,
+   "accel_lsb": 0.0001220703125,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 159.5,
+   "cy": 119.5,
+   "tx": 0.0,
+   "ty": 0.0,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": 0.3112040482191662,
+  "camera_ang": {
+   "rotvec": [
+    1.20984,
+    -1.20984,
+    1.20984
+   ],
+   "R_cam_imu": [
+    [
+     -0.0006,
+     -1.0,
+     0.0006
+    ],
+    [
+     -0.0006,
+     -0.0006,
+     -1.0
+    ],
+    [
+     1.0,
+     -0.0006,
+     -0.0006
+    ]
+   ],
+   "tz": 0.0,
+   "tz_clamped": false
+  },
+  "ang_residual": -0.13183335286260583,
+  "whole_episode": {
+   "Y_mean": 129.52380952380952,
+   "grad_energy": 256.0,
+   "blur_x_lt60": 0.7067,
+   "blur_x_60_200": 0.7067,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.3535533905932738,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 1.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": -0.5000000000000001,
+  "gt_attitude": {
+   "rot_rmse_deg": 95.62496951652962,
+   "rot_max_deg": 179.874438174464,
+   "rpe_rot_1s_deg": 28.951506107631694
+  },
+  "distance_travelled": 49.213134136571995,
+  "index": 2
+ },
+ {
+  "hash": "bb1a3310df95301c86ffb13e94aad952c194d436",
+  "frames": 1200,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 320719991,
+   "median": 17824,
+   "p95": 2194474,
+   "p99": 9957439,
+   "max": 119582394,
+   "vel": 1657955278631,
+   "ang": 2246608599828,
+   "fd": 303689258204
+  },
+  "init": {
+   "fx": 79.775,
+   "fy": 79.775,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   653
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 1.2000000000000002,
+   "saturated_frac": "1e-4..1e-2",
+   "black_frac": "1e-4..1e-2",
+   "dY_frame_rms": 1.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.966666666666667,
+   "g_dir_x": 0.032258064516129004,
+   "g_dir_y": -0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    0.0465,
+    -0.0465,
+    0.0465
+   ],
+   "gyro_std_1s": 0.3535533905932738,
+   "accel_norm_std_1s": 0.25
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 3.814697265625e-06,
+   "accel_lsb": 6.103515625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 159.5,
+   "cy": 119.5,
+   "tx": 0.0,
+   "ty": 0.0,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": 0.3112040482191662,
+  "camera_ang": {
+   "rotvec": [
+    1.20984,
+    -1.20984,
+    1.20984
+   ],
+   "R_cam_imu": [
+    [
+     -0.0006,
+     -1.0,
+     0.0006
+    ],
+    [
+     -0.0006,
+     -0.0006,
+     -1.0
+    ],
+    [
+     1.0,
+     -0.0006,
+     -0.0006
+    ]
+   ],
+   "tz": 0.0,
+   "tz_clamped": false
+  },
+  "ang_residual": 0.13879958582003124,
+  "whole_episode": {
+   "Y_mean": 113.33333333333333,
+   "grad_energy": 181.01933598375618,
+   "blur_x_lt60": 0.44,
+   "blur_x_60_200": 0.44,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.5,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": -1.5000000000000002,
+  "gt_attitude": {
+   "rot_rmse_deg": 108.56792226771253,
+   "rot_max_deg": 179.69330983442381,
+   "rpe_rot_1s_deg": 32.80206765122703
+  },
+  "distance_travelled": 56.150433689656445,
+  "index": 3
+ },
+ {
+  "hash": "0ae9dc004110182f7c3d763ccb301d09ea47634b",
+  "frames": 1397,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 408691096,
+   "median": 21824,
+   "p95": 2194406,
+   "p99": 11728020,
+   "max": 117485242,
+   "vel": 1435415240772,
+   "ang": 2168877059473,
+   "fd": 1952952507620
+  },
+  "init": {
+   "fx": 215.0,
+   "fy": 214.0,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   753
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 0.7200000000000001,
+   "saturated_frac": "1e-4..1e-2",
+   "black_frac": "1e-4..1e-2",
+   "dY_frame_rms": 2.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.903174603174604,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": -0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    -0.017,
+    -0.0199,
+    0.0229
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.7071067811865476
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 3.814697265625e-06,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 165.20000000000002,
+   "cy": 110.9,
+   "tx": 0.03,
+   "ty": -0.13,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": -0.30689303256048117,
+  "camera_ang": {
+   "rotvec": [
+    2.18722,
+    -2.22098,
+    0.38589
+   ],
+   "R_cam_imu": [
+    [
+     -0.0302,
+     -0.9849,
+     0.1707
+    ],
+    [
+     -0.9847,
+     -0.0,
+     -0.1742
+    ],
+    [
+     0.1716,
+     -0.1733,
+     -0.9698
+    ]
+   ],
+   "tz": -0.01,
+   "tz_clamped": false
+  },
+  "ang_residual": 0.23577984213014358,
+  "whole_episode": {
+   "Y_mean": 145.7142857142857,
+   "grad_energy": 181.01933598375618,
+   "blur_x_lt60": 0.4667,
+   "blur_x_60_200": 0.44,
+   "w_cam_y_rms": 0.25,
+   "w_cam_xz_rms": 0.5,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": "~4"
+  },
+  "fd_residual": -1.750000000000001,
+  "gt_attitude": {
+   "rot_rmse_deg": 102.45940037549167,
+   "rot_max_deg": 179.98915908049054,
+   "rpe_rot_1s_deg": 30.18392620803165
+  },
+  "distance_travelled": 66.37916279161978,
+  "index": 4
+ },
+ {
+  "hash": "0d4934529eac1034621b756144582860b9a66b4f",
+  "frames": 2400,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 409510306,
+   "median": 17779,
+   "p95": 2196453,
+   "p99": 9695295,
+   "max": 117616314,
+   "vel": 1795395788513,
+   "ang": 2314556222279,
+   "fd": 303689393243
+  },
+  "init": {
+   "fx": 215.25,
+   "fy": 215.25,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   1253
+  ],
+  "median_half": {
+   "noise_floor_std": 0.3535533905932738,
+   "vignetting_corner_over_centre": 0.9600000000000001,
+   "saturated_frac": "1e-4..1e-2",
+   "black_frac": "1e-4..1e-2",
+   "dY_frame_rms": 1.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.887301587301588,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": 0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    0.0465,
+    -0.0465,
+    0.0465
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.25
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 1.52587890625e-05,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 158.1,
+   "cy": 121.4,
+   "tx": 0.0,
+   "ty": 0.08,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": -0.4663829167567201,
+  "camera_ang": {
+   "rotvec": [
+    1.28809,
+    -1.2482,
+    1.13926
+   ],
+   "R_cam_imu": [
+    [
+     0.0347,
+     -0.9994,
+     -0.0035
+    ],
+    [
+     -0.0875,
+     0.0005,
+     -0.9962
+    ],
+    [
+     0.9956,
+     0.0348,
+     -0.0874
+    ]
+   ],
+   "tz": 0.01,
+   "tz_clamped": false
+  },
+  "ang_residual": 0.6499140013752838,
+  "whole_episode": {
+   "Y_mean": 109.28571428571428,
+   "grad_energy": 90.50966799187809,
+   "blur_x_lt60": 0.4933,
+   "blur_x_60_200": 0.4933,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.5,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": -5.500000000000006,
+  "gt_attitude": {
+   "rot_rmse_deg": 109.24922672698143,
+   "rot_max_deg": 179.9095060863382,
+   "rpe_rot_1s_deg": 31.00388829599131
+  },
+  "distance_travelled": 161.75255650765067,
+  "index": 5
+ },
+ {
+  "hash": "d4389affa0b4cdc9b168449790c834dc5ce6b651",
+  "frames": 531,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 418718114,
+   "median": 22896,
+   "p95": 2196439,
+   "p99": 11676067,
+   "max": 117550778,
+   "vel": 1863586831707,
+   "ang": 2039745018730,
+   "fd": 226346425638
+  },
+  "init": {
+   "fx": 215.25,
+   "fy": 229.3,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 0.9600000000000001,
+   "saturated_frac": "1e-4..1e-2",
+   "black_frac": "1e-2..0.1",
+   "dY_frame_rms": 2.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.665079365079366,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": 0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    0.0052,
+    0.0096,
+    0.0037
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.7071067811865476
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 7.62939453125e-06,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 150.3,
+   "cy": 131.7,
+   "tx": -0.02,
+   "ty": 0.12,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": 0.14401322982432713,
+  "camera_ang": {
+   "rotvec": [
+    1.34179,
+    -1.4001,
+    1.1454
+   ],
+   "R_cam_imu": [
+    [
+     -0.0514,
+     -0.9986,
+     0.011
+    ],
+    [
+     -0.2087,
+     -0.0,
+     -0.978
+    ],
+    [
+     0.9766,
+     -0.0526,
+     -0.2084
+    ]
+   ],
+   "tz": -0.03,
+   "tz_clamped": false
+  },
+  "ang_residual": -0.2318305526634605,
+  "whole_episode": {
+   "Y_mean": 153.8095238095238,
+   "grad_energy": 256.0,
+   "blur_x_lt60": 0.4667,
+   "blur_x_60_200": 0.4933,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.3535533905932738,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 1.0,
+   "accel_max_abs": 8.0,
+   "dup_frames": 0
+  },
+  "fd_residual": -2.7500000000000044,
+  "gt_attitude": {
+   "rot_rmse_deg": 104.80298259846408,
+   "rot_max_deg": 179.82358156688701,
+   "rpe_rot_1s_deg": 29.084716172020777
+  },
+  "distance_travelled": 24.711923089309725,
+  "index": 6
+ },
+ {
+  "hash": "5198db559a840d188e0c58e983434cb49be1fdaa",
+  "frames": 600,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 392961456,
+   "median": 12400,
+   "p95": 2196448,
+   "p99": 9957394,
+   "max": 16887482,
+   "vel": 3856978534183,
+   "ang": 2246608599828,
+   "fd": 303655771052
+  },
+  "init": {
+   "fx": 190.0,
+   "fy": 190.0,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   253
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 0.9600000000000001,
+   "saturated_frac": "<1e-4",
+   "black_frac": "<1e-4",
+   "dY_frame_rms": 0.5
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.807936507936509,
+   "g_dir_x": -0.032258064516129004,
+   "g_dir_y": 0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    -0.0199,
+    -0.0465,
+    0.0465
+   ],
+   "gyro_std_1s": 0.3535533905932738,
+   "accel_norm_std_1s": 0.25
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 7.62939453125e-06,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": "0 (gray)"
+  },
+  "camera_vel": {
+   "cx": 159.5,
+   "cy": 119.5,
+   "tx": 0.0,
+   "ty": 0.0,
+   "parsers_agree": true,
+   "frame0_gray": true,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": 0.17067242800280255,
+  "camera_ang": {
+   "rotvec": [
+    1.20984,
+    -1.20984,
+    1.20984
+   ],
+   "R_cam_imu": [
+    [
+     -0.0006,
+     -1.0,
+     0.0006
+    ],
+    [
+     -0.0006,
+     -0.0006,
+     -1.0
+    ],
+    [
+     1.0,
+     -0.0006,
+     -0.0006
+    ]
+   ],
+   "tz": 0.0,
+   "tz_clamped": false
+  },
+  "ang_residual": -0.2868705317959929,
+  "whole_episode": {
+   "Y_mean": 178.09523809523807,
+   "grad_energy": 32.0,
+   "blur_x_lt60": 0.4667,
+   "blur_x_60_200": 0.4667,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.3535533905932738,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": 0.8749999999999993,
+  "gt_attitude": {
+   "rot_rmse_deg": 99.33123618363928,
+   "rot_max_deg": 179.50727178653116,
+   "rpe_rot_1s_deg": 33.38070307722819
+  },
+  "distance_travelled": 25.602582877331695,
+  "index": 7
+ },
+ {
+  "hash": "4317058cf41daec9c95465b25c60122af8a86044",
+  "frames": 790,
+  "checks": {
+   "complete": true,
+   "init": true,
+   "median": true,
+   "p95": true,
+   "p99": true,
+   "max": true,
+   "vel": true,
+   "ang": true,
+   "fd": true
+  },
+  "errors": {},
+  "payloads": {
+   "XI": 336744521,
+   "median": 18816,
+   "p95": 2194474,
+   "p99": 11639317,
+   "max": 117550778,
+   "vel": 1657955278631,
+   "ang": 2246608599828,
+   "fd": 303655769306
+  },
+  "init": {
+   "fx": 104.22500000000001,
+   "fy": 104.22500000000001,
+   "cfg_ok": true
+  },
+  "median_window_frames": [
+   0,
+   353
+  ],
+  "median_half": {
+   "noise_floor_std": 0.125,
+   "vignetting_corner_over_centre": 1.04,
+   "saturated_frac": "1e-4..1e-2",
+   "black_frac": "1e-2..0.1",
+   "dY_frame_rms": 1.0
+  },
+  "early_x2": {
+   "accel_norm_1s": 9.966666666666667,
+   "g_dir_x": 0.032258064516129004,
+   "g_dir_y": -0.032258064516129004,
+   "g_dir_z_positive": true,
+   "imu_dt_jitter_rms": 5.960464477539063e-08,
+   "imu_smooth_ratio": 1.0
+  },
+  "early_x3": {
+   "gyro_mean_1s": [
+    -0.0155,
+    0.0125,
+    -0.0096
+   ],
+   "gyro_std_1s": 0.125,
+   "accel_norm_std_1s": 0.7071067811865476
+  },
+  "early_x4": {
+   "magic_ok": true,
+   "gyro_sigma": 0.07132126937462577,
+   "accel_sigma": 0.28528507749850307,
+   "gyro_lsb": 7.62939453125e-06,
+   "accel_lsb": 1.52587890625e-05,
+   "imu_ok": true,
+   "colour_frac": ">=0.1"
+  },
+  "camera_vel": {
+   "cx": 159.5,
+   "cy": 119.5,
+   "tx": 0.0,
+   "ty": 0.0,
+   "parsers_agree": true,
+   "frame0_gray": false,
+   "t_clamped": [
+    false,
+    false
+   ]
+  },
+  "vel_residual": -0.05684537585352859,
+  "camera_ang": {
+   "rotvec": [
+    1.20984,
+    -1.20984,
+    1.20984
+   ],
+   "R_cam_imu": [
+    [
+     -0.0006,
+     -1.0,
+     0.0006
+    ],
+    [
+     -0.0006,
+     -0.0006,
+     -1.0
+    ],
+    [
+     1.0,
+     -0.0006,
+     -0.0006
+    ]
+   ],
+   "tz": 0.0,
+   "tz_clamped": false
+  },
+  "ang_residual": -0.14524923071872153,
+  "whole_episode": {
+   "Y_mean": 105.23809523809523,
+   "grad_energy": 181.01933598375618,
+   "blur_x_lt60": 0.44,
+   "blur_x_60_200": 0.4667,
+   "w_cam_y_rms": 0.5,
+   "w_cam_xz_rms": 0.3535533905932738,
+   "jerk_rms": 2.8284271247461903,
+   "gyro_max_abs": 2.0,
+   "accel_max_abs": 16.0,
+   "dup_frames": 0
+  },
+  "fd_residual": 0.49999999999999994,
+  "gt_attitude": {
+   "rot_rmse_deg": 109.99395536894478,
+   "rot_max_deg": 179.853162519597,
+   "rpe_rot_1s_deg": 29.31291769411071
+  },
+  "distance_travelled": 35.055591723901934,
+  "index": 8
+ }
+]

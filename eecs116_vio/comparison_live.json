@@ -538,6 +538,66 @@
    "is_baseline": false,
    "fuel_per_frame_max": 3825629,
    "ate_rmse_mean": 0.3908055891108293
+  },
+  {
+   "id": "50cde5f244602f63",
+   "label": "50cde5f244602f63",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 3803078,
+   "ate_rmse_mean": 0.4182162825837672
+  },
+  {
+   "id": "2cd71bc70722fe63",
+   "label": "2cd71bc70722fe63",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 2768446,
+   "ate_rmse_mean": 0.3908055891108293
+  },
+  {
+   "id": "eeb84f16dbda36cc",
+   "label": "Learned Translation As Fallback",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 16382406,
+   "ate_rmse_mean": 0.450470304194857
+  },
+  {
+   "id": "4ba9323ec19fda6e",
+   "label": "snace + bit kernels + klt cache + precompute (fuel test)",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 2751706,
+   "ate_rmse_mean": 0.3908055891108293
+  },
+  {
+   "id": "4effbd0483df4014",
+   "label": "snace higher governor budget",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 2802805,
+   "ate_rmse_mean": 0.406585819203696
+  },
+  {
+   "id": "1b7f595edcc107ca",
+   "label": "snace gov nudge",
+   "team_name": "Avengers",
+   "team_type": "participant",
+   "own": true,
+   "is_baseline": false,
+   "fuel_per_frame_max": 4332811,
+   "ate_rmse_mean": 0.372847335809213
   }
  ],
  "baseline_frontier": [
@@ -553,17 +613,18 @@
   "31608975d2ea752c",
   "ef0dae5daea84393",
   "f7bf64f06605a46d",
-  "f6b6a277d9108c72",
-  "0f8b0f10ccdc8038"
+  "4ba9323ec19fda6e",
+  "1b7f595edcc107ca"
  ],
- "best_submission_id": "0f8b0f10ccdc8038",
+ "best_submission_id": "1b7f595edcc107ca",
  "best_frontier": [
   "58f7a8a611ad4eca",
   "8f1d898887f73209",
   "ef0dae5daea84393",
   "f7bf64f06605a46d",
-  "0f8b0f10ccdc8038"
+  "2100f2718165346d",
+  "1b7f595edcc107ca"
  ],
  "error_reference": 10.553577833125203,
- "claimed_area": 3.9955884530294483
+ "claimed_area": 4.335569157943006
 }
