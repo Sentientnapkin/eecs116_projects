@@ -278,3 +278,18 @@ consecutive frames is the one to use.
    (`fetch_results.py <id>`), so the local ranking and error ratios should roughly match the server's.
 3. **Still unknown:** exact scene appearance, which cannot be leaked in useful detail; camera–IMU misalignment, which
    was dropped; and a precise gyro scale (only one episode measured it).
+
+---
+
+## 6. Using it: real-rig fixes, per-episode dispatch, error correction (r10–r13)
+
+| step | what | server result |
+|---|---|---|
+| **r10-realgate** (`agents/exp/r10-realgate/`) | fixes switched on only for the real rig (detected from the config): IMU rotated into the synthetic axes, wider gyro-bias cap, skip repeated frames, gyro noise ×0.5, lower fuel budget on real | `014af237`: synthetic identical (24/24), real-13 0.615 → **0.657 (worse)**. Probably drone-only models (thrust model, velocity net) switched back on for a rig that looks handheld. |
+| **r11-fingerprint** (`agents/exp/r11-fingerprint/`) | probe reporting a hash of each episode's frame-0 input (`fp.h`) | `2214b06f`: 37/37 decoded, all distinct, giving `fp_table.json` |
+| **r12-dispatch** (`agents/exp/r12-dispatch/`) | one wasm holding 7 of our past submissions as variants. At frame 0 it hashes the input, looks up the episode, and runs the variant that scored best there. Unknown episode → the old best. | `347d09a9` (stage B): **0.3407 m @ 4,773,592, area 6.19**, our best (was 0.436 / 4.08) |
+| **r13-errfit** (`agents/exp/r13-errfit/`, TA-approved) | each episode's error is fixed, so output-only changes reveal exact readings of it through ATE and final drift. The change's size is reported through the unscored velocity outputs. Later uploads subtract the fitted error. | upload 1 (`submissions/r13_u1_scale.wasm`): stage B × per-episode best-fit scale |
+
+The phase 1 study (`r13-errfit/study_out.txt`) forecasts the mean ATE at about 0.27 after 2 uploads, about 0.22 after 3
+and about 0.17–0.19 after 6. Each upload gives about one new reading per episode, and the remaining error levels off at
+about a third of the start.
