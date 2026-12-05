@@ -49,7 +49,7 @@ class H1Net(VONet):
         def rnd(k):
             return torch.stack([torch.randint(1,w-1,(n,k),device=dev),torch.randint(1,h-1,(n,k),device=dev)],-1).float()
         if mode=='random' or not self.heads: return rnd(M)
-        s=sal.detach().clone(); s[:,0]=-1e9; s[:,-1]=-1e9; s[:,:,0]=-1e9; s[:,:,-1]=-1e9
+        s=sal.detach().float().clone(); ld=ld.float(); s[:,0]=-1e9; s[:,-1]=-1e9; s[:,:,0]=-1e9; s[:,:,-1]=-1e9
         if use_drop: s=s.masked_fill(ld.detach()<np.log(self.far_thr),-1e9)
         if mode=='train':
             k=int(M*mix); g=-torch.log(-torch.log(torch.rand_like(s).clamp(1e-9,1-1e-9)))

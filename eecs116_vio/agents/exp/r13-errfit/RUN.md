@@ -41,3 +41,64 @@ Put each `tab13.h` in its own directory. A `tab13.h` next to `dispatch13.c` woul
 ```
 python decode13.py ../../../real/sub_347d09a9d1947113.json ../../../results_<id>.json scales_u1.json ../../../real/r13_u1_readings.json
 ```
+
+
+## Reproducible General Sequential Pipeline (`dispatch13g.c`, `u2 -> u5`) + Track 3 Bit-Exact Fuel Cuts
+
+The general multi-stage pipeline supersedes single-pass `u1` with signed arbitrary-axis payloads and exact Track 3 kernels:
+
+- **`dispatch13g.c` + `mktab13g.py` + `decode_u2.py` + `bundle13g.sh`**:
+  - Supports scale `m`, constant offsets `o0[3]`, ramp `o1[3]`, time-weighted `tw[3]`, Rodrigues rotation `rot[3]`, and signed payload reporting (`PAY_SCALE = 2^22`, `PAY_OFF = 65536.0`) across `pay_ax, probe_ax in {0..4}`.
+  - Validated end-to-end by `valcheck_g.py` (`ALL DISPATCH13G SEQUENTIAL TESTS PASSED EXACTLY!`, Upload 2->3 predictions within `9.1e-12`–`1.7e-8`).
+- **Track 3 Bit-Exact Kernels (`src_t3/{tav.c, tav_s1.c, ta.c, r10.c}` via `specB_t3.txt`)**:
+  - Adds `T3_QR` (`18/6/2/1`-col `R2_CHAIN` + exact zero-row skip `T3_QR_ZSKIP=1`), `T3_HP6`, `T3_S8`, `T3_KT`, `T3_CHOL`, `T3_ETEN`, plus `r4`/`r5` (`R4_VVP=1`, `R4_SOB=1`, `R5_KC=1`, `R5_PRE=0`).
+  - Verified **0/13** diffs on `tav.c` (`-182k` to `-367k` peak fuel) and **0/4** diffs each on `s1b149`, `r10`, and `tg7` (`-105k` to `-478k` peak fuel).
+
+### Reproducing Upload 2 & Running Upload 3 -> Upload 4 -> Upload 5 (`r13_u3_y.wasm`)
+
+Upload 2 (`sub_a84c21ee2e744b0a.json`, `"second attempt z error/avg"`, `0.327724 m @ 4,773,702`) has been decoded and bundled into `r13_u3_y.wasm` (`0bb5c0e491081ab7`, `4,792,119` bytes, Track 3 fuel cuts `-275k` to `-367k`, projected ATE `0.30748 m`):
+
+```bash
+# 1. Decode Bet's Upload 2 (S-encoded scale + 1mm z probe) -> state_u2.json:
+python3 eecs116_vio/agents/exp/r13-errfit/decode_u2.py \
+  eecs116_vio/real/sub_347d09a9d1947113.json \
+  eecs116_vio/real/sub_c38329ccdf3e46f4.json \
+  eecs116_vio/agents/exp/r13-errfit/scales_u1.json \
+  eecs116_vio/real/sub_a84c21ee2e744b0a.json \
+  /data/backups/rganapa/Sebastian/tmp/state_u2.json --legacy-s
+
+# 2. Emit Upload 3 (r13_u3_y.wasm: applies joint m + o0_z, probes +1mm y with signed sum(p_y) payload):
+python3 eecs116_vio/agents/exp/r13-errfit/mktab13g.py u3 \
+  /data/backups/rganapa/Sebastian/tmp/state_u2.json \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u3.h
+SPEC=eecs116_vio/agents/exp/r13-errfit/specB_t3.txt OBJ_DIR=/data/backups/rganapa/Sebastian/tmp/r13g_t3_objs \
+  bash eecs116_vio/agents/exp/r13-errfit/bundle13g.sh \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u3.h \
+  eecs116_vio/agents/exp/r13-errfit/r13_u3_y.wasm
+
+# 3. After Upload 3 completes on server (sub_<u3>.json, with or without final_drift) -> emit Upload 4 (x probe):
+python3 eecs116_vio/agents/exp/r13-errfit/decode_u2.py next \
+  /data/backups/rganapa/Sebastian/tmp/state_u2.json \
+  eecs116_vio/real/sub_<u3>.json y \
+  /data/backups/rganapa/Sebastian/tmp/state_u3.json
+python3 eecs116_vio/agents/exp/r13-errfit/mktab13g.py u4 \
+  /data/backups/rganapa/Sebastian/tmp/state_u3.json \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u4.h
+SPEC=eecs116_vio/agents/exp/r13-errfit/specB_t3.txt OBJ_DIR=/data/backups/rganapa/Sebastian/tmp/r13g_t3_objs \
+  bash eecs116_vio/agents/exp/r13-errfit/bundle13g.sh \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u4.h \
+  eecs116_vio/agents/exp/r13-errfit/r13_u4_x.wasm
+
+# 4. After Upload 4 completes on server -> emit Upload 5 (full m + o0_x + o0_y + o0_z, probing u*e_z):
+python3 eecs116_vio/agents/exp/r13-errfit/decode_u2.py next \
+  /data/backups/rganapa/Sebastian/tmp/state_u3.json \
+  eecs116_vio/real/sub_<u4>.json x \
+  /data/backups/rganapa/Sebastian/tmp/state_u4.json
+python3 eecs116_vio/agents/exp/r13-errfit/mktab13g.py u5 \
+  /data/backups/rganapa/Sebastian/tmp/state_u4.json \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u5.h
+SPEC=eecs116_vio/agents/exp/r13-errfit/specB_t3.txt OBJ_DIR=/data/backups/rganapa/Sebastian/tmp/r13g_t3_objs \
+  bash eecs116_vio/agents/exp/r13-errfit/bundle13g.sh \
+  /data/backups/rganapa/Sebastian/tmp/tab13g_u5.h \
+  eecs116_vio/agents/exp/r13-errfit/r13_u5_rampz.wasm
+```

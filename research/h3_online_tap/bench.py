@@ -7,6 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'shi
 from e2lib import load_flight, gt_proj, seed_world, Maps, klt
 CK = '/data/backups/rganapa/Sebastian/tmp/k1cache/'
 H = 100
+FS = int(os.environ.get('FS', 1)); HS = H // FS  # frame step (FS=5 -> 4 Hz); HS = steps in 5 s
 tn, setname, out = sys.argv[1:4]; dev = torch.device(sys.argv[4] if len(sys.argv) > 4 else 'cuda:0')
 HD = os.path.dirname(os.path.abspath(__file__))
 NA = int(os.environ.get('NA', 12)); NS = int(os.environ.get('NS', 50)); STRIDE = int(os.environ.get('ASTRIDE', 100)); MAXF = int(os.environ.get('MAXF', 999))
@@ -19,12 +20,12 @@ class KLT:
     def track(s, fl, k, uv0, Gf):
         n = uv0.shape[0]; Kd = fl['K']; Ki = torch.linalg.inv(Kd); maps = Maps(Gf, 1, 0.0, 2)
         x = uv0.float().clone(); alive = torch.ones(n, dtype=torch.bool, device=dev)
-        P = torch.zeros(n, H + 1, 2, device=dev); V = torch.zeros(n, H + 1, device=dev); P[:, 0] = x; V[:, 0] = 1
-        for st in range(1, H + 1):
-            t = k + st; Rrel = fl['R'][t].transpose(0, 1) @ fl['R'][t - 1]
+        P = torch.zeros(n, HS + 1, 2, device=dev); V = torch.zeros(n, HS + 1, device=dev); P[:, 0] = x; V[:, 0] = 1
+        for st in range(1, HS + 1):
+            t = k + st * FS; Rrel = fl['R'][t].transpose(0, 1) @ fl['R'][t - FS]
             xh = torch.cat([x.double(), torch.ones(n, 1, device=dev, dtype=torch.double)], 1); d2 = xh @ (Kd @ Rrel @ Ki).T; pred = (d2[:, :2] / d2[:, 2:3]).float()
             tt = torch.full((n,), t, device=dev, dtype=torch.long)
-            q, ok, rel = klt(maps, tt - 1, x, maps, tt, pred); ok &= rel < 0.6
+            q, ok, rel = klt(maps, tt - FS, x, maps, tt, pred, maxdisp=8.0 * FS); ok &= rel < 0.6
             ok &= (q[:, 0] > 8) & (q[:, 0] < 311) & (q[:, 1] > 8) & (q[:, 1] < 231)
             alive &= ok; x = torch.where(alive[:, None], q, x); P[:, st] = x; V[:, st] = alive.float()
         return P.cpu().numpy(), V.cpu().numpy()
@@ -37,11 +38,11 @@ class TrackOn:
         s.params = sum(p.numel() for p in s.m.model.parameters())
     @torch.no_grad()
     def track(s, fl, k, uv0, Gf):
-        n = uv0.shape[0]; P = np.zeros((n, H + 1, 2), np.float32); V = np.zeros((n, H + 1), np.float32)
+        n = uv0.shape[0]; P = np.zeros((n, HS + 1, 2), np.float32); V = np.zeros((n, HS + 1), np.float32)
         m = s.m; m.reset(); extra = None
         from utils.coord_utils import get_points_on_a_grid
-        for st in range(H + 1):
-            fr = fl['G'][k + st].float().unsqueeze(0).repeat(3, 1, 1)[None]  # (1,3,240,320) gray->RGB, 0..255
+        for st in range(HS + 1):
+            fr = fl['G'][k + st * FS].float().unsqueeze(0).repeat(3, 1, 1)[None]  # (1,3,240,320) gray->RGB, 0..255
             nq = None
             if st == 0:
                 fr = fr; g = get_points_on_a_grid(m.support_grid_size, (240, 320), dev).squeeze(0) if m.support_grid_size > 0 else uv0[:0]
@@ -62,14 +63,14 @@ class AllT:
     @torch.no_grad()
     def track(s, fl, k, uv0, Gf):
         m = s.m; S = s.S; n = uv0.shape[0]; Hh, Ww = 240, 320
-        imgs = fl['G'][k:k + H + 1].float().unsqueeze(1).repeat(1, 3, 1, 1) / 255.0; imgs = (imgs - s.mean) / s.std  # (T,3,H,W)
+        imgs = fl['G'][k:k + H + 1:FS].float().unsqueeze(1).repeat(1, 3, 1, 1) / 255.0; imgs = (imgs - s.mean) / s.std  # (T,3,H,W)
         fm = []  # fmaps per frame (computed once, strictly in order)
-        P = np.zeros((n, H + 1, 2), np.float32); V = np.zeros((n, H + 1), np.float32); P[:, 0] = uv0.cpu().numpy(); V[:, 0] = 1
+        P = np.zeros((n, HS + 1, 2), np.float32); V = np.zeros((n, HS + 1), np.float32); P[:, 0] = uv0.cpu().numpy(); V[:, 0] = 1
         C = m.dim if m.no_split else m.dim * 2
         grid = torch.stack([uv0[:, 0], uv0[:, 1]], 1).float()
         gx = (grid[:, 0] / (Ww - 1) * 2 - 1); gy = (grid[:, 1] / (Hh - 1) * 2 - 1)
         flows8 = None; vis8 = None
-        for t in range(H + 1):
+        for t in range(HS + 1):
             fm.append(m.get_fmaps(imgs[t:t + 1], 1, 1, None, False).reshape(1, C, Hh // 8, Ww // 8))
             if t == 0: continue
             lo = max(0, t - S + 1); idx = list(range(lo, t + 1)); Sw = len(idx)
@@ -108,10 +109,10 @@ for name in sets[:MAXF]:
         uv0 = torch.from_numpy(pts[ii, :2]).double().to(dev); Z = torch.from_numpy(pts[ii, 2]).double().to(dev)
         X = seed_world(fl, torch.full((len(ii),), int(k), device=dev, dtype=torch.long), uv0, Z)
         torch.cuda.synchronize(); t0 = time.time()
-        Pp, Vv = T.track(fl, int(k), uv0.float() if tn != 'klt' else uv0, Gf); torch.cuda.synchronize(); tms.append((time.time() - t0) / (H + 1))
+        Pp, Vv = T.track(fl, int(k), uv0.float() if tn != 'klt' else uv0, Gf); torch.cuda.synchronize(); tms.append((time.time() - t0) / (HS + 1))
         gt = []; gz = []
-        for st in range(H + 1):
-            u, z = gt_proj(fl, None, X, torch.full((len(ii),), int(k) + st, device=dev, dtype=torch.long)); gt.append(u.cpu().numpy()); gz.append(z.cpu().numpy())
+        for st in range(HS + 1):
+            u, z = gt_proj(fl, None, X, torch.full((len(ii),), int(k) + st * FS, device=dev, dtype=torch.long)); gt.append(u.cpu().numpy()); gz.append(z.cpu().numpy())
         sc = np.array([cv2.cornerMinEigenVal(G8[k], 3)[int(round(pts[i, 1])), int(round(pts[i, 0]))] for i in ii])
         R_[int(k)] = dict(pos=Pp, vis=Vv, gt=np.stack(gt, 1), gz=np.stack(gz, 1), sc=sc)
     np.savez_compressed(of, **{f'{k}_{a}': v[a] for k, v in R_.items() for a in v}, ks=np.array(list(R_)))

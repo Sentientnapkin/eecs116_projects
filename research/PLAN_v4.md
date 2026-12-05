@@ -36,3 +36,23 @@ Pick the lowest-ATE architecture that fits 128 MiB and safe wall-clock (per H4).
 ## C-first (user, 2026-12-01 late)
 Everything that ships must be C (wasm32 SIMD128), with numbers matching the prototype. Training stays in PyTorch on GPU. Inference, BA/VI harnesses and filters move to C as soon as a prototype shows signal, with Python-vs-C parity < 1e-5 on poses (as in PLAN_v2). Run CPU-heavy eval loops as native C, not numpy, both to save cores and because that is the shipping code.
 CPU limit: machine load < 200 (user, raised from 150). Use GPUs as much as possible (batched eval, GPU training) instead of CPU. Set OMP/MKL/OPENBLAS_NUM_THREADS=1 per worker.
+
+## H-track results (2026-12-02 early)
+sf80 pool61: R .257 w13 .965 r26 .575 W .481. H1 stock+gyro DPVO via M1-Y: W .380 (R .216 w13 .676 r26 .479), 2 Hz INT8-sim .399, 0 div. H1 v1 DPVO-VI + F1_SF>0.9 gate (Forest v1, Rooms M1-Y): W .353. Heads/fine-tunes no gain. H2 epipolar VI-BA failed -> sf80 track-cache bed. H3 no tracker >=2.5x KLT at 20 Hz; AllTracker-Tiny 4 Hz best deployable. H4: INT8 only, ~2 Hz KF, fuel/KF ~1.2xMAC. H5 nothing shippable; GT start oracle -7.6%. H6 = C port of stock+gyro DPVO (INT8, 2 Hz).
+- H3: Track-On-R AUGMENT (sigC per-track sigma, S1_GRID_Y=12) in sf80: pool61 W .3966 vs .4808 (-8.4 cm, 3 reps, 0 div); w13 -27 cm, Rooms -2.1 cm. AllTracker-Tiny augment .447. Track-On-R 52M params, ViT-S path ~2 Hz in wasm -> rate test + distillation next.
+
+## Server wall calibration (measured 2026-12-02; replaces earlier guess)
+The server 'Wall/frame' figure is a MEDIAN. Same wasm run locally on one flight:
+- probe: local median 2.08 ms (median fuel 13.5 M/frame) vs server 3.25 ms;
+- B149: local 0.34 ms vs server 0.91 ms.
+So the server is about 1.5-2.7x SLOWER than this host per frame, roughly 4-7 G/s. viobench limits: step_wall_seconds 60 s per frame, init_wall_seconds 300 s. Any total-episode time limit is unknown.
+Budget: peak ≤ ~10 G/frame (proven on the server) → about 2-3 s worst frame on the server, far under the 60 s step cap. Mean fuel sets total runtime: 5 G/frame mean ≈ 1 s/frame ≈ 20 min per 1200-frame episode. Keep the mean ≤ ~3-5 G/frame until we know whether a total time limit exists.
+Server note: submissions are paused while real-world data is added to the eval set; expect the episode set to change.
+
+## Real-world guardrails (user, 2026-12-02)
+Real-world episodes are being added to VIOBench. Targets: peak ≤10 G/frame, mean ~1.5-3.0 G/frame.
+- Prefer pretrained real-world weights. Main path: pretrained Track-On-R, downscaled 224/160 inputs at clone-aligned 2-5 Hz. Backup: pretrained AllTracker-Tiny at 4-5 Hz.
+- Any distilled student needs heavy sim-to-real augmentation (exposure, gain, gamma, blur, noise, contrast), plus real video if available.
+- Learned startup priors (A2): conservative σ cap plus an innovation/consistency check; never raise their trust blindly.
+- After the current sweeps and before finalizing the port: a sanity check on 3-5 public real-world VIO sequences (EuRoC/TUM-VI) for catastrophic failures only (A2 blowups, KLT under auto-exposure, strong_corner_share gate misfires).
+- H7 research/h7_trackon_c: C/INT8 port of pretrained Track-On-R into sf80's augment path.

@@ -63,6 +63,7 @@ class VBA:
             Mb = np.zeros((3, nu)); Mb[:, -3:] = np.eye(3) / 0.15; rows.append(Mb); rhs.append(np.zeros(3))
             sol = np.linalg.lstsq(np.vstack(rows), np.concatenate(rhs), rcond=None)[0]
             if stage == 0: gfix = sol[gi:gi + 3]; gfix = gfix / np.linalg.norm(gfix) * c['grav']
+        if c.get('g_override') is not None: gfix = np.array(c['g_override'], float)
         s.g = gfix; s.g_prior = gfix.copy(); ba = sol[-3:]; vs = sol[:3 * n].reshape(n, 3)
         s.win = [KF(f, fl.tcam[f], Rs[f].copy(), P[f].copy(), vs[i].copy(), bg.copy(), ba.copy()) for i, f in enumerate(frames)]
         s.pre = {}; s.epi = []; s.prior = None; s.anch = {}

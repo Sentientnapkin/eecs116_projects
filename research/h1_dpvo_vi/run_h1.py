@@ -10,6 +10,7 @@ from dpvo.lietorch import SE3
 from dpvo import altcorr, fastba
 import torch.nn.functional as F
 from h1net import H1Net, gyro_init
+STRIDE=int(os.environ.get('STRIDE','1')); INT8=int(os.environ.get('INT8','0'))
 tag,ckpt,heads,gyro,drop=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),float(sys.argv[5]); flights=sys.argv[6:]
 O=H+f'win_{tag}/'; os.makedirs(O,exist_ok=True)
 def gyro_dR(f):
@@ -34,7 +35,7 @@ class H1DPVO(DPVO):
                 clr=torch.zeros(1,coords.shape[1],3,device='cuda')
             else:
                 fmap,gmap,imap,patches,_,clr=self.network.patchify(image,patches_per_image=self.cfg.PATCHES_PER_FRAME,centroid_sel_strat=self.cfg.CENTROID_SEL_STRAT,return_color=True)
-        self.tlist.append(tstamp); self.pg.tstamps_[self.n]=self.counter; self.pg.intrinsics_[self.n]=intrinsics/self.RES
+        self.tlist.append(tstamp); self.pg.tstamps_[self.n]=tstamp; self.pg.intrinsics_[self.n]=intrinsics/self.RES
         clr=(clr[0,:,[2,1,0]]+0.5)*(255.0/2); self.pg.colors_[self.n]=clr.to(torch.uint8)
         self.pg.index_[self.n+1]=self.n+1; self.pg.index_map_[self.n+1]=self.m+self.M
         if self.n>1:
@@ -79,9 +80,15 @@ for f in flights:
     if ckpt=='stock': net.load_base(C+'ext/weights/dpvo.pth')
     else: net.load_state_dict(torch.load(ckpt,map_location='cpu'),strict=False)
     if drop>0: net.far_thr=drop
+    if INT8:   # fake-quant: per-output-channel symmetric int8 on all weight tensors
+        for n_,p_ in net.named_parameters():
+            if p_.dim()>1:
+                sc=p_.detach().abs().flatten(1).max(1).values.clamp(min=1e-8)/127; shp=[-1]+[1]*(p_.dim()-1); p_.data=(torch.round(p_.data/sc.view(shp)).clamp(-127,127)*sc.view(shp))
     slam=DPVO.__new__(H1DPVO); H1DPVO.__init__(slam,cfg,net,ht=480,wd=640,viz=False); slam.set_flight(gyro_dR(f) if gyro else None)
     W=24; out=np.full((len(T),W,8),np.nan,np.float32); init=np.zeros(len(T),np.int8); ms=np.zeros(len(T),np.float32)
     for i in range(len(T)):
+        if STRIDE>1 and i%STRIDE:
+            out[i]=out[i-1]; init[i]=init[i-1]; continue
         g=cv2.imread(C+f'data/{f}/images/{i:04d}.png',0); im=torch.from_numpy(np.repeat(g[None],3,0)).cuda()
         torch.cuda.synchronize(); t0=time.time()
         try: slam(i,im,intr)

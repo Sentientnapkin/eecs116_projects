@@ -5,7 +5,7 @@ sys.path.insert(0,H);
 from h1net import *
 ap=argparse.ArgumentParser(); ap.add_argument('name'); ap.add_argument('--heads',type=int,default=1); ap.add_argument('--gyro',type=int,default=1)
 ap.add_argument('--freeze_base',type=int,default=0); ap.add_argument('--steps',type=int,default=6000); ap.add_argument('--lr',type=float,default=2e-5)
-ap.add_argument('--nf',type=int,default=15); ap.add_argument('--warm',type=int,default=1500); ap.add_argument('--hw',type=float,default=0.3); ap.add_argument('--threads',type=int,default=6)
+ap.add_argument('--nf',type=int,default=15); ap.add_argument('--warm',type=int,default=1500); ap.add_argument('--strides',default='1,1,1,2'); ap.add_argument('--init',default=''); ap.add_argument('--hw',type=float,default=0.3); ap.add_argument('--threads',type=int,default=6)
 a=ap.parse_args()
 fl=json.load(open(H+'train_list.json')); random.seed(0)
 D={}; 
@@ -17,10 +17,10 @@ def meta(n):
     return D[n]
 def sample():
     while True:
-        n=random.choice(fl); m=meta(n); st=random.choice([1,1,1,2]); N=len(m['gt']); L=a.nf*st
+        n=random.choice(fl); m=meta(n); st=random.choice([int(x) for x in a.strides.split(',')]); N=len(m['gt']); L=a.nf*st
         s=random.randint(0,N-L); idx=s+st*np.arange(a.nf); g=m['gt'][idx]
         span=np.linalg.norm(g[:,:3].max(0)-g[:,:3].min(0))
-        if span<0.4: continue
+        if span<0.4*max(1,st/2): continue
         dR=[np.eye(3)]
         for k in range(1,a.nf):
             Q=np.eye(3)
@@ -35,7 +35,9 @@ def work():
     while True: Q.put(sample())
 for _ in range(a.threads): threading.Thread(target=work,daemon=True).start()
 torch.cuda.set_per_process_memory_fraction(0.42)
-net=H1Net(heads=bool(a.heads)); net.load_base(C+'ext/weights/dpvo.pth'); net.cuda().train()
+net=H1Net(heads=bool(a.heads)); net.load_base(C+'ext/weights/dpvo.pth')
+if a.init: print(net.load_state_dict(torch.load(a.init,map_location='cpu'),strict=False))
+net.cuda().train()
 if a.freeze_base:
     for n_,p_ in net.named_parameters():
         if not n_.startswith('head'): p_.requires_grad=False

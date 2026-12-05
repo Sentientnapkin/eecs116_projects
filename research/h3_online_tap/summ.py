@@ -1,6 +1,6 @@
 """summ.py RESDIR_KLT TAG=RESDIR[:VISTHR] ...  -> survival table (1/2/5 s), err at survivors, strong-corner 1 s loss (3cc7 twins)"""
 import sys, json, glob, os, numpy as np
-sets = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sets.json'))); GR = sets['groups']
+sets = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sets.json'))); GR = sets['groups']; FS = int(os.environ.get('FS', 1)); T1, T2, T5 = 20 // FS, 40 // FS, 100 // FS
 def load(d, thr, eg):
     rows = []
     for f in sorted(glob.glob(d + '/*.npz')):
@@ -22,12 +22,12 @@ def stats(rows, names, th_strong=None):
     if not sel: return None
     fu = np.concatenate([r['fu'] for r in sel]); au = np.concatenate([r['au'] for r in sel]); ca = np.concatenate([r['cause'] for r in sel]); sc = np.concatenate([r['sc'] for r in sel]); E = np.concatenate([r['e'] for r in sel])
     o = {}
-    for T in (20, 40, 100):
-        den = fu >= T; o[f's{T}'] = (den & (au >= T)).sum() / max(den.sum(), 1); o[f'n{T}'] = int(den.sum())
-    den = fu >= 100; sv = den & (au >= 100); ee = E[sv, 99]
+    for T, nm in ((T1, 20), (T2, 40), (T5, 100)):
+        den = fu >= T; o[f's{nm}'] = (den & (au >= T)).sum() / max(den.sum(), 1); o[f'n{nm}'] = int(den.sum())
+    den = fu >= T5; sv = den & (au >= T5); ee = E[sv, T5 - 1]
     o['med_err5'] = float(np.median(ee)) if len(ee) else np.nan; o['lt1px5'] = float((ee < 1).mean()) if len(ee) else np.nan
     if th_strong is not None:
-        st = (sc >= th_strong) & (fu >= 20); lost = st & (au < 20)
+        st = (sc >= th_strong) & (fu >= T1); lost = st & (au < T1)
         o['strong_n'] = int(st.sum()); o['strong_self'] = float((lost & (ca == 1)).sum() / max(st.sum(), 1)); o['strong_err'] = float((lost & (ca == 2)).sum() / max(st.sum(), 1))
     return o
 if __name__ == '__main__':
