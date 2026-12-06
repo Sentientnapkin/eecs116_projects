@@ -3,9 +3,9 @@
  * For episode matching FP1 top 42 bits in tab13g.h (CT_N rows):
  *   u = fr / (double)(nf > 1 ? nf - 1 : 1)    in [0, 1]
  *   First, optional small-angle rotation R(rot) around origin (or centroid) if rot != 0.
- *   Then position_out[a] = m * p_rot[a] + o0[a] + o1[a] * u + tw[a] * u * (u - 1.0)
- *                        + (a == probe_axis ? probe_eps : 0.0)
- *   Note: if probe_axis == 3, probe adds probe_eps * u (measures <u, e_z> or time-weighted drift).
+ *   Then position_out[a] = m * p_rot[a] + (yaw * J_z p_rot)[a] + o0[a] + o1[a] * u + tw[a] * u * (u - 1.0)
+ *                        + probe_delta[a]
+ *   Note: if probe_axis == 3/5/6, probe adds probe_eps * u on axis z/x/y respectively.
  *   If probe_axis == 4, probe rotates around z by probe_eps radians: d_x = -eps * p_y, d_y = +eps * p_x.
  *
  * Signed payloads at frame N-1 (never fed back to filter; twist outputs zeroed on all corrected frames):
@@ -81,17 +81,64 @@ VIOBENCH_EXPORT(step) int32_t step(double t, const uint8_t *frame, const double 
         }
     }
 
+#ifdef HAS_CT_YAW
+    double yaw = CT_YAW[ct];
+#else
+    double yaw = 0.0;
+#endif
+#ifdef HAS_CT_UYAW
+    double uyaw = CT_UYAW[ct];
+#else
+    double uyaw = 0.0;
+#endif
+#ifdef HAS_CT_UPC
+    double upc = CT_UPC[ct];
+#else
+    double upc = 0.0;
+#endif
     double m = CT_M[ct];
     double p[3] = {
-        m * px + CT_O0[ct][0] + CT_O1[ct][0] * u + CT_TW[ct][0] * u * (u - 1.0),
-        m * py + CT_O0[ct][1] + CT_O1[ct][1] * u + CT_TW[ct][1] * u * (u - 1.0),
-        m * pz + CT_O0[ct][2] + CT_O1[ct][2] * u + CT_TW[ct][2] * u * (u - 1.0),
+        m * px - yaw * py + CT_O0[ct][0] + CT_O1[ct][0] * u + CT_TW[ct][0] * u * (u - 1.0),
+        m * py + yaw * px + CT_O0[ct][1] + CT_O1[ct][1] * u + CT_TW[ct][1] * u * (u - 1.0),
+        m * pz            + CT_O0[ct][2] + CT_O1[ct][2] * u + CT_TW[ct][2] * u * (u - 1.0),
     };
+    if (uyaw != 0.0 || upc != 0.0) {
+        double bx = p[0], by = p[1], bz = p[2];
+        double uc = u - 0.5;
+        p[0] += -uyaw * u * by + upc * uc * bx;
+        p[1] +=  uyaw * u * bx + upc * uc * by;
+        p[2] +=                  upc * uc * bz;
+    }
 
-    /* Accumulate probe basis signal BEFORE adding probe perturbation */
-    int pax = CT_PAY_AX[ct]; /* 0,1,2 -> sum p[pax], last p[pax]; 3 -> sum u*p[2], p_last[2] */
-    double val0 = (pax >= 0 && pax <= 2) ? p[pax] : (pax == 3 ? u * p[2] : (p[0]*p[0] + p[1]*p[1]));
-    double val1 = (pax >= 0 && pax <= 2) ? p[pax] : p[2];
+    /* Accumulate probe basis signal BEFORE adding probe perturbation:
+     *   pax == 0,1,2 : sum p[pax], last p[pax]                                 (constant offset probe)
+     *   pax == 3     : sum u*p[2], last p[2]                                   (u*e_z time-drift probe)
+     *   pax == 4     : sum (p[0]^2+p[1]^2), last (p[0]^2+p[1]^2)               (linearized yaw probe)
+     *   pax == 5     : sum u*p[0], last p[0]                                   (u*e_x time-drift probe)
+     *   pax == 6     : sum u*p[1], last p[1]                                   (u*e_y time-drift probe)
+     *   pax == 7     : sum u^2*(p[0]^2+p[1]^2), last u^2*(p[0]^2+p[1]^2)       (linear yaw drift u*J_z*p probe)
+     *   pax == 8     : sum (u-0.5)^2*|p|^2, last (u-0.5)^2*|p|^2               (centered time-scale (u-0.5)*p probe)
+     */
+    int pax = CT_PAY_AX[ct];
+    double val0 = 0.0, val1 = 0.0;
+    if (pax >= 0 && pax <= 2) {
+        val0 = p[pax];
+        val1 = p[pax];
+    } else if (pax == 4) {
+        val0 = p[0] * p[0] + p[1] * p[1];
+        val1 = val0;
+    } else if (pax == 3 || pax == 5 || pax == 6) {
+        int a = (pax == 3) ? 2 : (pax - 5);
+        val0 = u * p[a];
+        val1 = p[a];
+    } else if (pax == 7) {
+        val0 = u * u * (p[0] * p[0] + p[1] * p[1]);
+        val1 = val0;
+    } else if (pax == 8) {
+        double uc = u - 0.5;
+        val0 = uc * uc * (p[0] * p[0] + p[1] * p[1] + p[2] * p[2]);
+        val1 = val0;
+    }
     pay0 += val0;
 
     int pr_ax = CT_PROBE_AX[ct];
@@ -99,6 +146,9 @@ VIOBENCH_EXPORT(step) int32_t step(double t, const uint8_t *frame, const double 
     if (pr_ax >= 0 && pr_ax <= 2) p[pr_ax] += eps;
     else if (pr_ax == 3) p[2] += eps * u;
     else if (pr_ax == 4) { double dx = -eps * p[1], dy = eps * p[0]; p[0] += dx; p[1] += dy; }
+    else if (pr_ax == 5 || pr_ax == 6) p[pr_ax - 5] += eps * u;
+    else if (pr_ax == 7) { double dx = -eps * u * p[1], dy = eps * u * p[0]; p[0] += dx; p[1] += dy; }
+    else if (pr_ax == 8) { double uc = u - 0.5; p[0] += eps * uc * p[0]; p[1] += eps * uc * p[1]; p[2] += eps * uc * p[2]; }
 
     out[0] = p[0]; out[1] = p[1]; out[2] = p[2];
     for (int i = 7; i < 13; i++) out[i] = 0.0;

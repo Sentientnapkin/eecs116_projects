@@ -22,7 +22,7 @@ while IFS='|' read -r k src fl; do
   obj="$OBJ_DIR/v${k}.o"
   # Reuse precompiled 0..6 Track-3 objects if flags match
   if [ "$k" -le 6 ] && [ -f "$SEB/tmp/r13g_t3_objs/v${k}.o" ] && [ ! -f "$obj" ]; then
-    cp "$SEB/tmp/r13g_t3_objs/v${k}.o" "$obj"
+    cp -p "$SEB/tmp/r13g_t3_objs/v${k}.o" "$obj"
   fi
   if [ ! -f "$obj" ] || [ "$src" -nt "$obj" ]; then
     DF=""; SH=""; prev=""
