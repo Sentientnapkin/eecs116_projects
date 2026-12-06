@@ -1,0 +1,4 @@
+static double chi2_quantile(int dof) { /* Wilson-Hilferty */
+    double a = 2.0 / (9.0 * dof), b = 1 - a + chi2_z * sqrt(a);
+    return dof * b * b * b;
+}

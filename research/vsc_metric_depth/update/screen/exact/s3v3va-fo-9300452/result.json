@@ -1,0 +1,32 @@
+{
+  "episode": "s3v3va-fo-9300452",
+  "frames": 1200,
+  "depth": "exact",
+  "archive_sha256": "9d2cff31fcba1141021994bbb67e1ccc80f91a3b195711bd3145f44e310393ba",
+  "cache_sha256": "d38c8a0c5a3b8d6974c7f868fbb01ca190200619d3b9b5cf123689eb08fe8a9d",
+  "wasm_sha256": {
+    "off": "d349f1b61625273d50e28071836db15376ad2a5c60d3bdb3804efd7e916bb413",
+    "seed": "b417676922657085f53c6b76c9d0aee4f762b45018dd1fb4805bc319b3a6efde",
+    "weak": "ac9a026e0925c064df82978a1ad1758d12038657ef318bf826165733a858dfee",
+    "row": "d349f1b61625273d50e28071836db15376ad2a5c60d3bdb3804efd7e916bb413"
+  },
+  "scores": {
+    "off": {
+      "rmse_unaligned_m": 1.441686326464264,
+      "peak_fuel": 3578839
+    },
+    "seed": {
+      "rmse_unaligned_m": 0.9339416971665695,
+      "peak_fuel": 3663154
+    },
+    "weak": {
+      "rmse_unaligned_m": 1.441686326464264,
+      "peak_fuel": 3627999
+    },
+    "row": {
+      "rmse_unaligned_m": 0.92278640406503,
+      "peak_fuel": 3580647
+    }
+  },
+  "scoring": "unaligned position RMSE; no ground truth read until playback completed; no inference/render fuel"
+}

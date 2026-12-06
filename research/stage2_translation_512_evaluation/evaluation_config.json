@@ -1,0 +1,35 @@
+{
+  "schema": "stage2-scaling-evaluation-v1",
+  "python": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python",
+  "project_root": "/data/backups/rganapa/Sebastian/eecs116_projects",
+  "pilot_manifest": "research/stage2_translation_pilot/fixed_manifest.json",
+  "cal24_manifest": "research/measurement_calibration_round2/cal24_manifest.json",
+  "cal24_data_root": "research/measurement_calibration_round2/data",
+  "models": {
+    "512": {
+      "model_root": "research/stage2_translation_512",
+      "model_source_root": "research/stage2_translation_512",
+      "training_status": "research/stage2_translation_512/artifacts/training_status.json",
+      "checkpoint": "research/stage2_translation_512/artifacts/checkpoint_best.pt",
+      "data_manifest": "research/stage2_translation_512/data_manifest.json",
+      "data_root": "research/stage2_translation_512"
+    },
+    "full": {
+      "model_root": "research/stage2_translation_full",
+      "model_source_root": "research/stage2_translation_full",
+      "training_status": "research/stage2_translation_full/artifacts/training_status.json",
+      "checkpoint": "research/stage2_translation_full/artifacts/checkpoint_best.pt",
+      "data_manifest": "research/stage2_translation_full/data_manifest.json",
+      "data_root": "research/stage2_translation_full"
+    }
+  },
+  "watch": {
+    "poll_seconds": 60,
+    "max_wait_seconds_per_model": 172800,
+    "max_artifact_bytes": 1000000000,
+    "max_cpu_threads": 2,
+    "prediction_batch_size": 24,
+    "fusion_workers": 1,
+    "fixed_fusion_sigma_m": 0.35
+  }
+}

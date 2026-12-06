@@ -1,0 +1,271 @@
+{
+  "version": 3,
+  "F": 53,
+  "global_features": [
+    {
+      "index": 0,
+      "name": "duration_s"
+    },
+    {
+      "index": 1,
+      "name": "pre_vision_x"
+    },
+    {
+      "index": 2,
+      "name": "pre_vision_y"
+    },
+    {
+      "index": 3,
+      "name": "pre_vision_z"
+    },
+    {
+      "index": 4,
+      "name": "cv_x"
+    },
+    {
+      "index": 5,
+      "name": "cv_y"
+    },
+    {
+      "index": 6,
+      "name": "cv_z"
+    },
+    {
+      "index": 7,
+      "name": "velocity_world_x"
+    },
+    {
+      "index": 8,
+      "name": "velocity_world_y"
+    },
+    {
+      "index": 9,
+      "name": "velocity_world_z"
+    },
+    {
+      "index": 10,
+      "name": "gyro_bias_x"
+    },
+    {
+      "index": 11,
+      "name": "gyro_bias_y"
+    },
+    {
+      "index": 12,
+      "name": "gyro_bias_z"
+    },
+    {
+      "index": 13,
+      "name": "accel_bias_x"
+    },
+    {
+      "index": 14,
+      "name": "accel_bias_y"
+    },
+    {
+      "index": 15,
+      "name": "accel_bias_z"
+    },
+    {
+      "index": 16,
+      "name": "clone_count"
+    },
+    {
+      "index": 17,
+      "name": "vision_rows"
+    },
+    {
+      "index": 18,
+      "name": "anchor_clone_matches"
+    },
+    {
+      "index": 19,
+      "name": "imu_summary_0"
+    },
+    {
+      "index": 20,
+      "name": "imu_summary_1"
+    },
+    {
+      "index": 21,
+      "name": "imu_summary_2"
+    },
+    {
+      "index": 22,
+      "name": "imu_summary_3"
+    },
+    {
+      "index": 23,
+      "name": "imu_summary_4"
+    },
+    {
+      "index": 24,
+      "name": "imu_summary_5"
+    },
+    {
+      "index": 25,
+      "name": "imu_summary_6"
+    },
+    {
+      "index": 26,
+      "name": "imu_summary_7"
+    },
+    {
+      "index": 27,
+      "name": "imu_summary_8"
+    },
+    {
+      "index": 28,
+      "name": "imu_summary_9"
+    },
+    {
+      "index": 29,
+      "name": "imu_summary_10"
+    },
+    {
+      "index": 30,
+      "name": "imu_summary_11"
+    },
+    {
+      "index": 31,
+      "name": "log1p_win_att"
+    },
+    {
+      "index": 32,
+      "name": "log1p_win_used"
+    },
+    {
+      "index": 33,
+      "name": "log1p_win_gate"
+    },
+    {
+      "index": 34,
+      "name": "log1p_win_tri_success"
+    },
+    {
+      "index": 35,
+      "name": "win_acceptance_rate"
+    },
+    {
+      "index": 36,
+      "name": "win_gate_rejection_rate"
+    },
+    {
+      "index": 37,
+      "name": "win_tri_success_rate"
+    },
+    {
+      "index": 38,
+      "name": "win_nis_mean"
+    },
+    {
+      "index": 39,
+      "name": "win_nis_p90"
+    },
+    {
+      "index": 40,
+      "name": "pm_pos_sd_x"
+    },
+    {
+      "index": 41,
+      "name": "pm_pos_sd_y"
+    },
+    {
+      "index": 42,
+      "name": "pm_pos_sd_z"
+    },
+    {
+      "index": 43,
+      "name": "pm_pos_sd_norm"
+    },
+    {
+      "index": 44,
+      "name": "pm_vel_sd_x"
+    },
+    {
+      "index": 45,
+      "name": "pm_vel_sd_y"
+    },
+    {
+      "index": 46,
+      "name": "pm_vel_sd_z"
+    },
+    {
+      "index": 47,
+      "name": "pm_vel_sd_norm"
+    },
+    {
+      "index": 48,
+      "name": "gyro_norm_mean"
+    },
+    {
+      "index": 49,
+      "name": "gyro_norm_max"
+    },
+    {
+      "index": 50,
+      "name": "post_speed"
+    },
+    {
+      "index": 51,
+      "name": "a2_disagreement_m"
+    },
+    {
+      "index": 52,
+      "name": "cv_disagreement_m"
+    }
+  ],
+  "track_features": [
+    {
+      "index": 0,
+      "name": "endpoint_x_normalized"
+    },
+    {
+      "index": 1,
+      "name": "endpoint_y_normalized"
+    },
+    {
+      "index": 2,
+      "name": "age_vision_cycles"
+    },
+    {
+      "index": 3,
+      "name": "observation_count"
+    },
+    {
+      "index": 4,
+      "name": "first_observation_x"
+    },
+    {
+      "index": 5,
+      "name": "first_observation_y"
+    },
+    {
+      "index": 6,
+      "name": "last_observation_x"
+    },
+    {
+      "index": 7,
+      "name": "last_observation_y"
+    },
+    {
+      "index": 8,
+      "name": "gyro_comp_flow_du"
+    },
+    {
+      "index": 9,
+      "name": "gyro_comp_flow_dv"
+    },
+    {
+      "index": 10,
+      "name": "gyro_comp_flow_magnitude"
+    }
+  ],
+  "track_slots": 60,
+  "set_16_policy": "first 16 live slots in production order",
+  "placement": "DS_ROW and DS_TRACK after vision; DS_POST immediately before write_state after lc_step",
+  "triangulation": "successes / max(first-pass point triangulation attempts, 1)",
+  "visual_acceptance": "first-pass features that add rows to the MSCKF batch",
+  "track_flow": "last successful KLT update gyro prediction residual normalized by focal length; zero on new detections",
+  "normalization": "mean/std computed on training shards only; standard deviation floor 1e-6"
+}

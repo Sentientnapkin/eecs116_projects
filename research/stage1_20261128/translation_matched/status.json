@@ -1,0 +1,11 @@
+{
+  "status": "design_gate_pending",
+  "scope": "matched fixed schedule translation delay comparison",
+  "source_baseline_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "prior_jacobian_max_abs_error": 6.626663662245846e-10,
+  "prior_pilot": "../translation_delay/RESULTS.md",
+  "schedule_frozen": false,
+  "arms_run": [],
+  "next_gate": "instrument immutable baseline clone raw-frame schedule; freeze schedule before intervention builds",
+  "reason_not_launched": "No fixed baseline schedule exporter and shared exact-pair coverage audit are available; prior event schedules are intervention-dependent."
+}

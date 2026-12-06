@@ -1,0 +1,446 @@
+{
+  "horizons": {
+    "5.0": {
+      "zero": 0.27940005909738247,
+      "model": 0.2791957686357861,
+      "n": 902
+    },
+    "10.0": {
+      "zero": 0.33174877493846705,
+      "model": 0.3318133103411372,
+      "n": 410
+    },
+    "20.0": {
+      "zero": 0.426670805710118,
+      "model": 0.4286362285294184,
+      "n": 164
+    }
+  },
+  "offline_pass": false,
+  "mean_residual_m_by_environment": {
+    "room": 0.0003774000156574652,
+    "forest": 0.00035755124323535753,
+    "warehouse": 0.00046490314028713864
+  },
+  "health_feature": "log1p_win_used",
+  "health_median": 2.1972246170043945,
+  "low_health_mean_m": 0.0004256834061003975,
+  "high_health_mean_m": 0.0003679714575867771,
+  "sensitivity_requires_review": true,
+  "per_flight": [
+    {
+      "flight": "s3v3va-ro-9300035",
+      "environment": "room",
+      "mean_residual_m": 0.000316724122967571
+    },
+    {
+      "flight": "s3v3va-ro-9300282",
+      "environment": "room",
+      "mean_residual_m": 0.00013539787323679775
+    },
+    {
+      "flight": "s3v3va-ro-9300166",
+      "environment": "room",
+      "mean_residual_m": 0.0001605060533620417
+    },
+    {
+      "flight": "s3v3va-ro-9300097",
+      "environment": "room",
+      "mean_residual_m": 0.0006540707545354962
+    },
+    {
+      "flight": "s3v3va-ro-9300191",
+      "environment": "room",
+      "mean_residual_m": 0.0004003180074505508
+    },
+    {
+      "flight": "s3v3va-ro-9300242",
+      "environment": "room",
+      "mean_residual_m": 0.0004804040363524109
+    },
+    {
+      "flight": "s3v3va-ro-9300148",
+      "environment": "room",
+      "mean_residual_m": 0.00014920470130164176
+    },
+    {
+      "flight": "s3v3va-ro-9300082",
+      "environment": "room",
+      "mean_residual_m": 0.0005602116580121219
+    },
+    {
+      "flight": "s3v3va-ro-9300168",
+      "environment": "room",
+      "mean_residual_m": 0.00020690608653239906
+    },
+    {
+      "flight": "s3v3va-ro-9300157",
+      "environment": "room",
+      "mean_residual_m": 9.86455925158225e-05
+    },
+    {
+      "flight": "s3v3va-ro-9300179",
+      "environment": "room",
+      "mean_residual_m": 0.00035415214370004833
+    },
+    {
+      "flight": "s3v3va-ro-9300297",
+      "environment": "room",
+      "mean_residual_m": 0.0001197778110508807
+    },
+    {
+      "flight": "s3v3va-ro-9300095",
+      "environment": "room",
+      "mean_residual_m": 0.00020902433607261628
+    },
+    {
+      "flight": "s3v3va-ro-9300176",
+      "environment": "room",
+      "mean_residual_m": 0.0006372894858941436
+    },
+    {
+      "flight": "s3v3va-ro-9300197",
+      "environment": "room",
+      "mean_residual_m": 0.00029392234864644706
+    },
+    {
+      "flight": "s3v3va-ro-9300099",
+      "environment": "room",
+      "mean_residual_m": 0.0008425616542808712
+    },
+    {
+      "flight": "s3v3va-ro-9300228",
+      "environment": "room",
+      "mean_residual_m": 0.0002392569585936144
+    },
+    {
+      "flight": "s3v3va-ro-9300037",
+      "environment": "room",
+      "mean_residual_m": 0.0007494463352486491
+    },
+    {
+      "flight": "s3v3va-ro-9300250",
+      "environment": "room",
+      "mean_residual_m": 0.0005174408433958888
+    },
+    {
+      "flight": "s3v3va-ro-9300201",
+      "environment": "room",
+      "mean_residual_m": 0.000156631285790354
+    },
+    {
+      "flight": "s3v3va-ro-9300183",
+      "environment": "room",
+      "mean_residual_m": 0.0006219637580215931
+    },
+    {
+      "flight": "s3v3va-ro-9300134",
+      "environment": "room",
+      "mean_residual_m": 0.00039894459769129753
+    },
+    {
+      "flight": "s3v3va-fo-h9500130",
+      "environment": "forest",
+      "mean_residual_m": 0.00042228869278915226
+    },
+    {
+      "flight": "s3v3va-fo-9300496",
+      "environment": "forest",
+      "mean_residual_m": 0.00042957704863511026
+    },
+    {
+      "flight": "s3v3va-fo-9300558",
+      "environment": "forest",
+      "mean_residual_m": 0.00024949468206614256
+    },
+    {
+      "flight": "s3v3va-fo-9300486",
+      "environment": "forest",
+      "mean_residual_m": 0.00018444590386934578
+    },
+    {
+      "flight": "s3v3va-fo-9300476",
+      "environment": "forest",
+      "mean_residual_m": 0.0005275040748529136
+    },
+    {
+      "flight": "s3v3va-fo-9300538",
+      "environment": "forest",
+      "mean_residual_m": 0.0006567568052560091
+    },
+    {
+      "flight": "s3v3va-fo-9300510",
+      "environment": "forest",
+      "mean_residual_m": 0.00022372892999555916
+    },
+    {
+      "flight": "s3v3va-fo-9300512",
+      "environment": "forest",
+      "mean_residual_m": 0.00023167821927927434
+    },
+    {
+      "flight": "s3v3va-fo-9300596",
+      "environment": "forest",
+      "mean_residual_m": 0.0002249154931632802
+    },
+    {
+      "flight": "s3v3va-fo-9300564",
+      "environment": "forest",
+      "mean_residual_m": 0.00036993518006056547
+    },
+    {
+      "flight": "s3v3va-fo-9300461",
+      "environment": "forest",
+      "mean_residual_m": 0.0007294347160495818
+    },
+    {
+      "flight": "s3v3va-fo-h9500121",
+      "environment": "forest",
+      "mean_residual_m": 0.00041723568574525416
+    },
+    {
+      "flight": "s3v3va-fo-h9500117",
+      "environment": "forest",
+      "mean_residual_m": 0.00012663824600167572
+    },
+    {
+      "flight": "s3v3va-fo-9300549",
+      "environment": "forest",
+      "mean_residual_m": 0.0004999127704650164
+    },
+    {
+      "flight": "s3v3va-fo-9300451",
+      "environment": "forest",
+      "mean_residual_m": 0.00024326938728336245
+    },
+    {
+      "flight": "s3v3va-fo-9300509",
+      "environment": "forest",
+      "mean_residual_m": 0.0004502798255998641
+    },
+    {
+      "flight": "s3v3va-fo-9300501",
+      "environment": "forest",
+      "mean_residual_m": 0.0006840296555310488
+    },
+    {
+      "flight": "s3v3va-fo-9300457",
+      "environment": "forest",
+      "mean_residual_m": 0.000689702748786658
+    },
+    {
+      "flight": "s3v3va-fo-9300577",
+      "environment": "forest",
+      "mean_residual_m": 0.00010633643978508189
+    },
+    {
+      "flight": "s3v3va-fo-9300551",
+      "environment": "forest",
+      "mean_residual_m": 0.00035194747033528984
+    },
+    {
+      "flight": "s3v3va-fo-h9500135",
+      "environment": "forest",
+      "mean_residual_m": 0.000406783539801836
+    },
+    {
+      "flight": "s3v3va-fo-9300487",
+      "environment": "forest",
+      "mean_residual_m": 0.00021512180683203042
+    },
+    {
+      "flight": "s3v3va-fo-h9500103",
+      "environment": "forest",
+      "mean_residual_m": 0.0001502756349509582
+    },
+    {
+      "flight": "s3v3va-fo-9300499",
+      "environment": "forest",
+      "mean_residual_m": 0.0002685877843759954
+    },
+    {
+      "flight": "s3v3va-fo-9300515",
+      "environment": "forest",
+      "mean_residual_m": 0.0007708381745032966
+    },
+    {
+      "flight": "s3v3va-fo-9300497",
+      "environment": "forest",
+      "mean_residual_m": 0.0002866916183847934
+    },
+    {
+      "flight": "s3v3va-fo-9300505",
+      "environment": "forest",
+      "mean_residual_m": 0.0002913351636379957
+    },
+    {
+      "flight": "s3v3va-fo-9300587",
+      "environment": "forest",
+      "mean_residual_m": 0.00013105396647006273
+    },
+    {
+      "flight": "s3v3va-fo-h9500111",
+      "environment": "forest",
+      "mean_residual_m": 0.00023053780023474246
+    },
+    {
+      "flight": "s3v3va-fo-9300463",
+      "environment": "forest",
+      "mean_residual_m": 0.00015619983605574816
+    },
+    {
+      "flight": "s3v3va-wa-h9500014",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00035026526893489063
+    },
+    {
+      "flight": "s3v3va-wa-h9500058",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00020571818458847702
+    },
+    {
+      "flight": "s3v3va-wa-h9500094",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00012082377361366525
+    },
+    {
+      "flight": "s3v3va-wa-h9500068",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00016075684106908739
+    },
+    {
+      "flight": "s3v3va-wa-h9500036",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00039913912769407034
+    },
+    {
+      "flight": "s3v3va-wa-9300402",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005897859809920192
+    },
+    {
+      "flight": "s3v3va-wa-9300362",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005479329265654087
+    },
+    {
+      "flight": "s3v3va-wa-9300336",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005576563416980207
+    },
+    {
+      "flight": "s3v3va-wa-9300396",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0004921592772006989
+    },
+    {
+      "flight": "s3v3va-wa-h9500098",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0006746304570697248
+    },
+    {
+      "flight": "s3v3va-wa-h9500021",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005340204806998372
+    },
+    {
+      "flight": "s3v3va-wa-9300437",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0006821716669946909
+    },
+    {
+      "flight": "s3v3va-wa-h9500005",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005165547481738031
+    },
+    {
+      "flight": "s3v3va-wa-h9500025",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0004082959203515202
+    },
+    {
+      "flight": "s3v3va-wa-h9500065",
+      "environment": "warehouse",
+      "mean_residual_m": 0.000244026945438236
+    },
+    {
+      "flight": "s3v3va-wa-9300329",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0008801825460977852
+    },
+    {
+      "flight": "s3v3va-wa-h9500017",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00030308813438750803
+    },
+    {
+      "flight": "s3v3va-wa-h9500041",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0004968572175130248
+    },
+    {
+      "flight": "s3v3va-wa-h9500037",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0003300176467746496
+    },
+    {
+      "flight": "s3v3va-wa-9300327",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0006607002578675747
+    },
+    {
+      "flight": "s3v3va-wa-9300385",
+      "environment": "warehouse",
+      "mean_residual_m": 0.000472348794573918
+    },
+    {
+      "flight": "s3v3va-wa-9300375",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0007068353588692844
+    },
+    {
+      "flight": "s3v3va-wa-h9500015",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00019916535529773682
+    },
+    {
+      "flight": "s3v3va-wa-9300417",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00032815479789860547
+    },
+    {
+      "flight": "s3v3va-wa-9300439",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005355335306376219
+    },
+    {
+      "flight": "s3v3va-wa-h9500039",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0002893837809097022
+    },
+    {
+      "flight": "s3v3va-wa-h9500059",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0005074156215414405
+    },
+    {
+      "flight": "s3v3va-wa-h9500019",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0006308003212325275
+    },
+    {
+      "flight": "s3v3va-wa-9300415",
+      "environment": "warehouse",
+      "mean_residual_m": 0.0009729901212267578
+    },
+    {
+      "flight": "s3v3va-wa-h9500031",
+      "environment": "warehouse",
+      "mean_residual_m": 0.00014968284813221544
+    }
+  ],
+  "mean_residual_m": 0.00040215160792852583,
+  "flat_collapse": true,
+  "qualitative_weak_exceeds_room": true,
+  "qualitative_low_exceeds_high": true
+}

@@ -1,0 +1,37 @@
+{
+ "guest": {
+  "name": "forced",
+  "wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/submission_gated_depth/snace_vsc_gated_depth_forced.wasm",
+  "sha256": "dd28283c21fac3bce81d91ca6abae91e7a7636676b40cd79b1bed8f2a34e7c97",
+  "archives": [
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/submission_gated_depth/forced_pool/s3v3va-wa-9300365.zip"
+  ],
+  "evaluator_src": "/dev/shm/sebastian-vio/viobench",
+  "shared_cache": "/dev/shm/sebastian-vio/guard-cache/dd28283c21fac3bce81d91ca6abae91e7a7636676b40cd79b1bed8f2a34e7c97",
+  "compile_lock": "/dev/shm/sebastian-vio/guard-cache/dd28283c21fac3bce81d91ca6abae91e7a7636676b40cd79b1bed8f2a34e7c97/compile.lock",
+  "video": false
+ },
+ "rows": [
+  {
+   "episode": "s3v3va-wa-9300365",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 2726196188,
+   "median_fuel_per_frame": 2575836.0,
+   "p95_fuel_per_frame": 3078045.5,
+   "scene": "warehouse-021",
+   "duration_s": 59.95,
+   "ate_30s": 0.3354121732016656,
+   "filled_30s": 0,
+   "ate_60s": 0.5440002624952761,
+   "filled_60s": 0,
+   "ate_full": 0.5440002624952761,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.5440002629206909
+  }
+ ]
+}

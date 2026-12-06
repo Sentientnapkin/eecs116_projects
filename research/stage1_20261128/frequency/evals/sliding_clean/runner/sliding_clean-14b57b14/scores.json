@@ -1,0 +1,37 @@
+{
+ "guest": {
+  "name": "sliding_clean",
+  "wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/frequency/builds/s1freq_slide_p1_c1_clean/solution.wasm",
+  "sha256": "14b57b14e43d54bff6f948956edee12044e5432d50cecf7b6f5fa83abc857660",
+  "archives": [
+   "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/frequency/evals/sliding_clean/pool/s3v3va-fo-9300457.zip"
+  ],
+  "evaluator_src": "/dev/shm/sebastian-vio/viobench",
+  "shared_cache": "/dev/shm/sebastian-vio/guard-cache/14b57b14e43d54bff6f948956edee12044e5432d50cecf7b6f5fa83abc857660",
+  "compile_lock": "/dev/shm/sebastian-vio/guard-cache/14b57b14e43d54bff6f948956edee12044e5432d50cecf7b6f5fa83abc857660/compile.lock",
+  "video": false
+ },
+ "rows": [
+  {
+   "episode": "s3v3va-fo-9300457",
+   "frames": 1200,
+   "frames_attempted": 1200,
+   "completed": true,
+   "failure": null,
+   "peak_fuel_per_frame": 4878510,
+   "median_fuel_per_frame": 3090705.0,
+   "p95_fuel_per_frame": 4464200.3,
+   "scene": "forest-021",
+   "duration_s": 59.949999999999996,
+   "ate_30s": 0.3661008033609086,
+   "filled_30s": 0,
+   "ate_60s": 0.43628829467488767,
+   "filled_60s": 0,
+   "ate_full": 0.43628829467488767,
+   "filled_full": 0,
+   "initialized_at_s": null,
+   "full_vio_at_s": null,
+   "ate_reported_full": 0.4362882946381753
+  }
+ ]
+}

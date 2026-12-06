@@ -1,0 +1,122 @@
+{
+  "status": "sliding_pilot_complete_trigger_refined",
+  "baseline_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "implementation": {
+    "sliding_k": 5,
+    "grayscale_ring_entries": 6,
+    "per_frame_cumulative_imu_snapshots": true,
+    "sync_microsteps_per_window": 9,
+    "serialized_inference_state": true,
+    "apply_timing": "same step/input timestamp as measurement target",
+    "per_window_velocity_updates": 1
+  },
+  "acceptance": {
+    "all_first_window_prefixes_match_pinned_baseline": true,
+    "telemetry_vs_clean_trace_free_full_trajectory_equal": true,
+    "no_failed_or_incomplete_windows": true,
+    "all_flights_complete_after_trigger_refinement": true,
+    "first_window_parity_after_trigger_refinement": "not rechecked; prior pre-refinement check not carried forward",
+    "tc_monitor_triggers_preserved": true
+  },
+  "arms": {
+    "p1_c1": {
+      "mean_ate_m": 0.49110310449115674,
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.43628829467488767,
+          "peak_fuel": 4915995,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.21794423344322045,
+          "peak_fuel": 5012029,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.8190767853553622,
+          "peak_fuel": 4949560,
+          "completed": true
+        }
+      ],
+      "wasm_sha256": "ccf28406c7f37129cdb38dbc33343161e49cfe49c2cf4fa25dd6bd72c7f08bf9"
+    },
+    "p5_c1": {
+      "mean_ate_m": 0.3957649366295408,
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.3669116423774927,
+          "peak_fuel": 4861935,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.1843593162705784,
+          "peak_fuel": 4867247,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.6360238512405513,
+          "peak_fuel": 4788535,
+          "completed": true
+        }
+      ],
+      "wasm_sha256": "fed18ea58b320908779d9b7ba95dd19b958adf11256400b638a68128f4a72a09"
+    },
+    "p10_c1": {
+      "mean_ate_m": 0.3725368047971074,
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.31749288137866444,
+          "peak_fuel": 4612900,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.2509112065164376,
+          "peak_fuel": 4677716,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.54920632649622,
+          "peak_fuel": 4628922,
+          "completed": true
+        }
+      ],
+      "wasm_sha256": "5459061b574ff8fa66daa4432b62637566bdfcccb4bc2909966eb76861916781"
+    },
+    "p1_c2.23607": {
+      "mean_ate_m": 0.32186538508797274,
+      "flights": [
+        {
+          "episode": "s3v3va-fo-9300457",
+          "ate_m": 0.3037140080374913,
+          "peak_fuel": 4900626,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-ro-9300005",
+          "ate_m": 0.1662556390971358,
+          "peak_fuel": 5071574,
+          "completed": true
+        },
+        {
+          "episode": "s3v3va-wa-9300305",
+          "ate_m": 0.4956265081292912,
+          "peak_fuel": 4914973,
+          "completed": true
+        }
+      ],
+      "wasm_sha256": "91075a819629c5e650201b1619e4d8dfc32d87063236fbebeba80f4fa1f5e95c"
+    }
+  },
+  "screen_expanded": false,
+  "holdout_used": false,
+  "pid": null
+}

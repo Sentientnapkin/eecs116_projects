@@ -1,0 +1,7 @@
+Command (read-only):
+/data/backups/rganapa/Sebastian/venv-teacher/bin/python research/stage1_20261128/storage/capacity_gate.py check
+
+Captured stdout at 2026-11-28 UTC during round-2 audit:
+OK: occupied=333383860224 reserved=124100000000 cap=600000000000 safety_headroom=20000000000
+
+Cross-check: research/stage1_20261128/infrastructure_status.json and storage/accounting_receipt.json report dataset_storage_audit.complete=true, stat_errors=0, unaccounted_current_partitions=0, and inventory snapshot recorded_utc=2026-11-28T06:24:37Z. The measured occupied figure is a conservative path-classified upper bound including cache/temp and unknown allocations; recognizable experiment outputs/weights were excluded. It is a point-in-time scan of listed roots.

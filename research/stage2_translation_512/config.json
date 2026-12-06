@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "output_dir": "artifacts",
+  "control_dir": ".",
+  "python": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python",
+  "training": {
+    "epochs": 200,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 116,
+    "device": "cuda",
+    "gpu_index": 7,
+    "workers": 2,
+    "shard_cache_size": 8,
+    "validate_every": 1,
+    "early_stopping": false,
+    "checkpoint_every_steps": 100,
+    "log_every_steps": 20,
+    "model": "gyro_spatial",
+    "image_size": [
+      64,
+      48
+    ],
+    "amp": true,
+    "resume": true,
+    "gpu_min_free_mib": 40960,
+    "gpu_max_utilization_percent": 10,
+    "gpu_wait_seconds": 30
+  },
+  "evaluation": {
+    "scope": "balanced 512 train / original fixed 24 validation",
+    "test745_accessed": false,
+    "scene_independence": "unknown; no unseen-scene claim",
+    "hidden_submission": false
+  },
+  "orchestration": {
+    "gpu_lock": "/tmp/vio_translation_full_gpu7.lock",
+    "max_walltime_seconds": 14400
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "checkpoint": "/data/backups/rganapa/Sebastian/gen3/agents/smallnet/runs/A2_L2/best.pt",
+  "source_hash": "b09f81004e37646f32df6f5ba9f0e802ee2a1b9a9caa6b94caf2164c0a37a777",
+  "anchor_hash": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "steps": [
+    "A2_kd generated block exactly matches baseline source",
+    "baseline rebuilt with immutable source and exact flags",
+    "single generated SN block/cost table swap; host flags and scheduler unchanged"
+  ],
+  "rebuild_hash": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+  "baseline_binary_identity": true,
+  "sn_steps": 9,
+  "snbench": "gray 213k | steps 9 total 1.014M max 193k | prep 193k norm 50k conv0 215k conv1 154k conv2 178k conv3 83k head 140k\nper step [193, 50, 108, 108, 77, 77, 178, 83, 140]",
+  "gray_charge": 234300,
+  "variant_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/s1cnn_A2_L2.c",
+  "variant_source_sha256": "8bb69a8271ac371616b073767a738bd522e35037a961960ab48120dd77d85cb1",
+  "variant_wasm": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/builds/s1cnn_A2_L2/solution.wasm",
+  "variant_wasm_sha256": "b8a90b008c9e73f728ee5f4670b82714512338e8dd464eff98b22799700007dd",
+  "variant_differs_from_baseline": true,
+  "parity": {
+    "float_log": "logs/parity_float.log",
+    "float_max_abs_mu": 3.67e-06,
+    "float_max_abs_lv": 9.06e-06,
+    "q16_log": "logs/parity_q16.log",
+    "q16_max_abs_mu": 0.0136,
+    "q16_max_abs_lv": 0.0159,
+    "q16_gate": 0.02,
+    "passed": true
+  },
+  "pilot_baseline": {
+    "score": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/evals/pilot/baseline-1a169f28/scores.json",
+    "n": 3,
+    "ate": {
+      "s3v3va-fo-9300457": 0.31793105061083277,
+      "s3v3va-ro-9300005": 0.25119342545661555,
+      "s3v3va-wa-9300305": 0.3862578264722624
+    }
+  },
+  "pilot_variant": {
+    "score": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/evals/pilot/A2_L2-b8a90b00/scores.json",
+    "n": 3,
+    "ate": {
+      "s3v3va-fo-9300457": 0.5688767775278966,
+      "s3v3va-ro-9300005": 0.26034477183846283,
+      "s3v3va-wa-9300305": 0.3762799718082581
+    }
+  },
+  "pilot_complete": true,
+  "pilot_passed": true,
+  "screen_baseline": {
+    "score": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/evals/screen/baseline-1a169f28/scores.json",
+    "n": 24,
+    "mean_ate_full": 0.45003024876880987
+  },
+  "screen_variant": {
+    "score": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/small_cnn/evals/screen/A2_L2-b8a90b00/scores.json",
+    "n": 24,
+    "mean_ate_full": 0.4674078627115934,
+    "mean_delta": 0.01737761394278359
+  },
+  "screen_summary": {
+    "n": 24,
+    "baseline_mean": 0.45003024876880987,
+    "variant_mean": 0.4674078627115934,
+    "paired_delta": 0.01737761394278359,
+    "paired_sd": 0.17749778243481906,
+    "class": {
+      "forest": {
+        "n": 8,
+        "baseline_mean": 0.6812237387463039,
+        "variant_mean": 0.7399563459418634,
+        "paired_delta": 0.05873260719555957,
+        "baseline_peak_max": 3621235,
+        "variant_peak_max": 3650540,
+        "baseline_p95_mean": 3087641.1625,
+        "variant_p95_mean": 3086483.43125
+      },
+      "room": {
+        "n": 8,
+        "baseline_mean": 0.241056777888609,
+        "variant_mean": 0.28455898208576635,
+        "paired_delta": 0.043502204197157376,
+        "baseline_peak_max": 3819458,
+        "variant_peak_max": 3826185,
+        "baseline_p95_mean": 3033386.7562499996,
+        "variant_p95_mean": 3022503.93125
+      },
+      "warehouse": {
+        "n": 8,
+        "baseline_mean": 0.4278102296715166,
+        "variant_mean": 0.3777082601071504,
+        "paired_delta": -0.050101969564366175,
+        "baseline_peak_max": 3852083,
+        "variant_peak_max": 3824011,
+        "baseline_p95_mean": 2956328.6125,
+        "variant_p95_mean": 2956089.575
+      }
+    },
+    "complete": true
+  },
+  "eval_pid": 1929430,
+  "finished_utc": "2026-11-28",
+  "prior_l2_ate_search": "No prior in-filter ATE report found; training validation only"
+}

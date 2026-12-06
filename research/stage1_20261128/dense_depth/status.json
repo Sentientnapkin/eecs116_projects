@@ -1,0 +1,63 @@
+{
+  "status": "local_dense_query_math_passed_transport_and_filter_gate_pending",
+  "diagnostic_only": true,
+  "updated_utc": "2026-11-28T06:23:49Z",
+  "implementation": "query_dense_depth.py",
+  "output_files": [
+    "RESULTS.md",
+    "room.json",
+    "warehouse.json",
+    "forest.json",
+    "warehouse_changed.json"
+  ],
+  "random_math_check": {
+    "queries_per_flight": 10000,
+    "reference": "independent scalar implementation",
+    "max_value_mismatch": 0,
+    "acceptance_mismatches": 0
+  },
+  "changed_trajectory_query": {
+    "episode": "s3v3va-wa-9300300",
+    "trace": "../depth/measurement_runs/finite10-07af9f54/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt",
+    "lookups": 9379,
+    "hits": 6043,
+    "invalid": 0,
+    "discontinuity": 3336,
+    "bounds": 0
+  },
+  "screen_three_baseline_trace_coverage": {
+    "s3v3va-ro-9300005": {"lookups": 7717, "hits": 6057, "invalid": 0, "discontinuity": 1660, "bounds": 0},
+    "s3v3va-wa-9300305": {"lookups": 11294, "hits": 2672, "invalid": 0, "discontinuity": 8622, "bounds": 0},
+    "s3v3va-fo-9300457": {"lookups": 7889, "hits": 1264, "invalid": 870, "discontinuity": 5755, "bounds": 0}
+  },
+  "float16_precision": {
+    "max_relative_half_ulp_bound": 0.00048828125,
+    "direct_float32_label_comparison": "unavailable; renderer pre-quantization labels were not saved",
+    "exactness_claim": false
+  },
+  "prior_math_and_source": {
+    "covariance_aware_qr_depth_row": "unchanged",
+    "production_input_api_changed": false,
+    "native_wasm_parity": "not run",
+    "OR0_parity_after_transport": "not applicable; no transport was added",
+    "active_off_parity_after_transport": "not applicable; no transport was added"
+  },
+  "cost": {
+    "compressed_maps_bytes": 240921420,
+    "dense_pixel_bytes_float16": 184320000,
+    "local_sidecar_wasm_fuel": "not applicable; no Wasm transport or execution",
+    "upload_cost": "not applicable; maps remain local"
+  },
+  "storage_capacity_gate": {
+    "requested_path": "../storage/capacity_gate.py",
+    "found": false,
+    "note": "not found under workspace or searched Sebastian directory; prior stated conservative inventory ~579 GB not independently rechecked"
+  },
+  "process": {
+    "execution": "synchronous one-shot shell commands; complete",
+    "active_pid": null,
+    "detached_work": false,
+    "exact_command_pattern": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python research/stage1_20261128/dense_depth/query_dense_depth.py --map <NPZ> --trace <trace-or-stderr.txt> --out <JSON>"
+  },
+  "next_gate": "Provide full per-frame depth to an isolated native and Wasm diagnostic path, establish parity and OR0/active-off identity, then run one warehouse experiment before considering the three-class replay. Do not interpret ATE until lookup correctness and coverage are demonstrated."
+}

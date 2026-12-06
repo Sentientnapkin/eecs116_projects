@@ -1,0 +1,32 @@
+{
+  "jacobian": {
+    "samples": 64,
+    "max_abs_error": 6.626663662245846e-10,
+    "measurement": "z = R_reference.T @ (p_current - p_reference)",
+    "state_columns": [
+      "reference_right_dtheta",
+      "reference_dp_world",
+      "current_dp_world"
+    ],
+    "residual_convention": "z - h; Jacobian is -dh/dstate",
+    "current_orientation_column": "zero; translation measurement does not depend on current orientation"
+  },
+  "source": {
+    "path": "/data/backups/rganapa/Sebastian/tmp/stage1_relative_translation.c",
+    "sha256": "8e946e63bf7c9e008bf3e3e68d43978bbada3041c24c3f02d067074e43df8537",
+    "matches_expected": true
+  },
+  "baseline": {
+    "path": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/snace6e1/solution.wasm",
+    "sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "matches_expected": true
+  },
+  "existing_retention": {
+    "baseline_MAX_CLONES": 8,
+    "anchor_AN_ACE": 1,
+    "clone_spacing_nominal": "4 frames, dynamically 4 or 6 frames via depth policy",
+    "delivery_proof_required": "both exact raw-frame IDs still present as filter clones at delivery"
+  },
+  "off_identity_required": "OR=0 built artifact must byte-match fixed baseline before any experiment",
+  "ground_truth": "labels used only by local diagnostic and measurement synthesis"
+}

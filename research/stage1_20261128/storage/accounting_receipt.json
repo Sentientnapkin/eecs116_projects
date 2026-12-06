@@ -1,0 +1,36 @@
+{
+  "active_private_outputs": "Included in listed roots and mixed total; classified by documented path rules.",
+  "authorization_note": "Reservation gate now permits bounded materialization after this complete audit; no materialization was initiated by the inventory task.",
+  "cap_bytes": 600000000000,
+  "complete": true,
+  "conservative_components_bytes": {
+    "cache_or_temporary": 140934373376,
+    "dataset_or_supervision": 141707329536,
+    "unknown_conservatively_counted": 50742157312
+  },
+  "currently_unaccounted_partitions": 0,
+  "dataset_only_total_bytes": 333383860224,
+  "dataset_only_total_interpretation": "Conservative path-classified upper bound including all cache/temp and unknown allocations; recognizable experiment outputs/weights excluded per manifest rules.",
+  "deduplication": "Global (device,inode) hardlink deduplication across roots. No symlinks followed.",
+  "excluded_experiment_output_or_weight_bytes": 264081047552,
+  "inventory_manifest": "../storage_inventory/accounting_manifest.json",
+  "inventory_state": "complete_at_scan_close",
+  "inventory_status": "../storage_inventory/status.json",
+  "known_root_allocated_bytes": {
+    "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128": 1994489856,
+    "/data/backups/rganapa/Sebastian/gen": 166405799936,
+    "/data/backups/rganapa/Sebastian/gen3": 346469408768,
+    "/data/backups/rganapa/Sebastian/hf": 660561920,
+    "/data/backups/rganapa/Sebastian/tmp": 81934647296
+  },
+  "known_root_sum_bytes": 597464907776,
+  "measurement_method": "Allocated st_blocks*512 from stat; exact listed roots only; deduplicated hardlinks globally by (st_dev, st_ino).",
+  "new_materialization_allowed": true,
+  "next_audit": "Rerun the resumable explicit-root inventory before reservation if materialization/cache/output files changed since recorded_utc; do not traverse arbitrary user paths or count filesystem free space as cap headroom.",
+  "notes": "Mixed-root occupancy is 597,464,907,776 bytes; do not represent it as dataset-only. No downloads, deletions, or reservations occurred. A later new materialization must use the capacity gate and refreshed accounting.",
+  "recorded_utc": "2026-11-28T06:24:37Z",
+  "scope": "Allocated-byte inventory of gen, gen3, hf, tmp and Stage-1 experiment storage; global hardlink dedup; no symlink traversal; no content reads or mutations",
+  "smallest_local_candidate": "Stage-1 depth label CSV is 1,121,845 bytes; related trace and reprojection artifacts are derived outputs, not raw datasets.",
+  "stat_errors": 0,
+  "unresolved_roots": {}
+}

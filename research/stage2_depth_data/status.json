@@ -1,0 +1,201 @@
+{
+  "asset_membership_audit": {
+    "asset_disjoint": false,
+    "asset_overlap": [
+      "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+      "sha256:9d0c32f316c66352c3a10f6623428c182df60fab5b1dee15dc169ce181d98fd0"
+    ],
+    "asset_overlap_count": 2,
+    "metadata_range_bytes_train_only": 80272425,
+    "test745_opened": false,
+    "train_asset_count": 32,
+    "train_count": 32,
+    "val_asset_count": 5,
+    "val_count": 8
+  },
+  "asset_membership_audit_v1": {
+    "evidence": "scene_membership_audit.json; retained as v1",
+    "status": "failed",
+    "train_val_asset_overlap_count": 2
+  },
+  "asset_membership_audit_v2": {
+    "candidate_val_cache_count": 227,
+    "candidate_val_metadata_joined": 227,
+    "class_counts": {
+      "forest": 2,
+      "room": 4,
+      "warehouse": 2
+    },
+    "eligible_val_assets_by_class": {
+      "forest": 2,
+      "room": 29,
+      "warehouse": 2
+    },
+    "selected_val_count": 8,
+    "test745_opened": false,
+    "train_asset_count": 32,
+    "train_val_asset_overlap": [],
+    "unique_val_assets": 8,
+    "val_asset_disjoint": true
+  },
+  "batch": {
+    "capacity_reservation_bytes": 512000000,
+    "capacity_reservation_released": true,
+    "max_float16_abs_error_m": 0.030975341796875,
+    "max_renderer_focal_abs_error_px": 5.984246335799526e-06,
+    "model_training": false,
+    "new_train_metadata_ranges_bytes": 12501944,
+    "pid": 2789645,
+    "results": "research/stage2_depth_data/batch_results.json",
+    "returncode": 0,
+    "status": "complete",
+    "test745_opened": false,
+    "train_count": 6,
+    "unique_train_metadata_ranges_bytes": 15006587,
+    "val_count": 3,
+    "val_metadata_hf_range_bytes": 0,
+    "valid_fraction_min": 0.9247965494791667
+  },
+  "capacity_gate": "OK: occupied=333383860224 reserved=80368435456 cap=600000000000 safety_headroom=20000000000",
+  "expansion_authorized": false,
+  "finished_unix": 1795888150.9066913,
+  "manifest": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/manifest.json",
+  "manifest_v2": "research/stage2_depth_data/manifest_v2.json",
+  "model_training": false,
+  "overall_gate": "asset_disjoint_small_render_batch_complete",
+  "pid": 2746718,
+  "planned_train": 32,
+  "planned_val": 8,
+  "range_bytes": 2504643,
+  "range_caps": {
+    "global": 128000000,
+    "per_archive": 8000000
+  },
+  "render_limit": 1,
+  "rendered": [
+    {
+      "K_128x96": [
+        [
+          41.89700074525173,
+          0.0,
+          63.5
+        ],
+        [
+          0.0,
+          41.89700074525173,
+          47.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cache_frames": [
+        10,
+        21,
+        33,
+        44,
+        56,
+        67,
+        79,
+        90,
+        102,
+        113,
+        125,
+        136,
+        148,
+        159,
+        171,
+        182,
+        194,
+        205,
+        217,
+        229
+      ],
+      "cached_rgb_sha256": "b23007b78397cd5f9ec9ccb2b108e1ce423b462f3344dfdbf3320755a69462f7",
+      "cached_rgb_source": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache/train/s3v3tr-fo-9308700.npz",
+      "class": "forest",
+      "depth_dtype": "float16",
+      "depth_shape": [
+        20,
+        96,
+        128
+      ],
+      "depth_units": "meters, optical-axis Z",
+      "edge_flag_definition": "4-neighbor depth jump > max(0.02m, 2% of nearer Z), or valid/invalid boundary",
+      "float16_quantization_abs_error_m": {
+        "max": 0.030975341796875,
+        "p99": 0.01287841796875
+      },
+      "id": "s3v3tr-fo-9308700",
+      "image_modality": "cached grayscale from blurred RGB",
+      "image_shape": [
+        20,
+        96,
+        128
+      ],
+      "invalid_encoding": "depth=0 with valid=false",
+      "label_sha256": "e4924d9918844f10cf44afc20a501db611ee4420bd8ff32f0c833c40f8dadb90",
+      "labels": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_depth_data/out/s3v3tr-fo-9308700.npz",
+      "metadata_source": {
+        "archive_size": 641084955,
+        "hf_lfs_sha256": "47ad008b013af43f5bc3409d9ba8cdddc8d06f16088a86d8159c30207228ec28",
+        "manifest_sha256": "47ad008b013af43f5bc3409d9ba8cdddc8d06f16088a86d8159c30207228ec28",
+        "metadata_uncompressed_bytes": 2391158,
+        "path": "raw/train/forest/s3v3tr-fo-9308700.zip",
+        "range_bytes": 2504643,
+        "range_bytes_total": 2504643,
+        "source": "HF ZIP byte ranges, metadata members only"
+      },
+      "renderer_focal_check_px": 41.89699935913086,
+      "renderer_output": "Depth only; no regenerated RGB",
+      "scene": "Forest",
+      "scene_geometry": "/data/backups/rganapa/Sebastian/gen/conta/edc4844529111a92755b95b3d845d61bb1faa04c",
+      "scene_truth": {
+        "cross_split_scene_disjointness": "not established; compare resolved asset keys",
+        "episode_scene": "edc4844529111a92755b95b3d845d61bb1faa04c",
+        "name_mapping_verified": false,
+        "render_asset_source": "episode flight.glb or spawn.scene",
+        "roster_scene": "Forest",
+        "scene_translation": [
+          -0.4428573250770569,
+          -5.763291358947754,
+          2.551226854324341
+        ],
+        "scene_yaw": [
+          -0.9000670313835144,
+          0.4357514977455139
+        ],
+        "source": "TRAIN roster display name + episode asset identity"
+      },
+      "source_camera_indices": [
+        50,
+        105,
+        165,
+        220,
+        280,
+        335,
+        395,
+        450,
+        510,
+        565,
+        625,
+        680,
+        740,
+        795,
+        855,
+        910,
+        970,
+        1025,
+        1085,
+        1145
+      ],
+      "split": "train",
+      "valid_fraction": 0.9247965494791667
+    }
+  ],
+  "started_unix": 1795888139.5152645,
+  "status": "complete",
+  "test745_opened": false
+}

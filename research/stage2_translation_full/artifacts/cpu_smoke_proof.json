@@ -1,0 +1,36 @@
+{
+  "aux_shape": [
+    256,
+    19
+  ],
+  "device": "cuda:0",
+  "examples": 256,
+  "finite_gradients": true,
+  "finite_loss": 0.1648336499929428,
+  "geometry_check": {
+    "expected_source_x_px": 29.999533157265954,
+    "finite_synthetic_warp": true,
+    "image_size": [
+      64,
+      48
+    ],
+    "passed": true,
+    "principal_ray_source_x_px": 29.99953269958496,
+    "valid_fraction": 0.93359375,
+    "yaw_rad": 0.04
+  },
+  "image_tensor_shape": [
+    256,
+    5,
+    48,
+    64
+  ],
+  "parameter_count": 683475,
+  "shard_cache_capacity": 8,
+  "status": "passed",
+  "target_shape": [
+    256,
+    3
+  ],
+  "train_only_normalization_count": 4618314
+}

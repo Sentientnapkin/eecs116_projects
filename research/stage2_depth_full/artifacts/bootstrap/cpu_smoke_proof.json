@@ -1,0 +1,147 @@
+{
+  "device": "cpu",
+  "examples": 4,
+  "finite_gradients": true,
+  "initial_loss": 0.5750859975814819,
+  "input_shape": [
+    4,
+    3,
+    96,
+    128
+  ],
+  "manifest_sha256": "6ddb411213b96407d468a22ecb2809d627945e7d7da4360597c7e86fa11602f2",
+  "normalization": "fixed input units; no target scale alignment; K-derived calibrated ray channels",
+  "overfit_one_batch": {
+    "final_loss": 0.29115232825279236,
+    "finite": true,
+    "initial_loss": 0.5388758182525635,
+    "steps": 8
+  },
+  "parameter_count": 227265,
+  "stage": "bootstrap",
+  "status": "passed",
+  "target_shape": [
+    4,
+    48,
+    64
+  ],
+  "train_asset_keys": [
+    "sha256:105d442758e8fad1a6e8082021ca584f21e5f3913352d9774ac5f7af113ceaa1",
+    "sha256:16b1289ab35c1cb0f21dad09bfaea59f3083ac48bda9c6591a6e3a7cc7b4e17e",
+    "sha256:1ebd17607308abb4c1087af934b0865291cdf663bc35c167754862e4bc379a03",
+    "sha256:224cd166d1100fbf41e912b455261f1ac8a899ea715e673a72c1087672a61c1d",
+    "sha256:29deeaca1a49ec0c9a68dbde3ff6cd22e9c677428bf15c876fd10fc593f380e2",
+    "sha256:2be1872cd99eb86fa459621116f59ed107d03ea54aaeaf10db3b643e129c1fbd",
+    "sha256:3a6373086ee05ef426ef2fd45fcd5347c46233dcc9d3c24ee5a190b2571ab4ce",
+    "sha256:3ab0d2b106fd2d8831a9161665d288df1fefa0543f2169052e44e8521de6db0a",
+    "sha256:3e1327bc6eb731315b7240fca72d6d560b3923475189873e0b3cfcfc17166e03",
+    "sha256:470c44246b6eb43492377d45614f00d5708331c79ebf04d0e084b206085082a7",
+    "sha256:4959f9d097b9a6ca158222b3ec1e0b3dd3cd72b2deb25e82f9821b5bb7ca4430",
+    "sha256:59255d0beeef4650e281cf454c94fd834e0e2151d5dbb8b77b387e5d9c730989",
+    "sha256:5eb66f40e287d53d8c7fac42cc06aad9814c9922c4beadbd295cc5c34f555288",
+    "sha256:6033253647ad6c5f9babbb631c4d7dc2a587de8a318aa78ef623e6669287237a",
+    "sha256:7e4db3ee308e87b6d8c4521abe9d677a5284a960db4d2e4ac3c5b5325682b1bd",
+    "sha256:8b6f1d87b9629154dac073f236f3ab5dc17b027879e2f7a12dda42a5882b2d5f",
+    "sha256:91ed61d5505dc29967669697addc8368302479fc342d70ac9a992ddea1db6f40",
+    "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+    "sha256:9508bb6dd9bd9d14ba25893566ba30537f3dbf45482842518a7e4026c6e9b964",
+    "sha256:951ac17574a6d232440f7bc7aeba347b4a34c400e62a3f0814b184a204d7e46f",
+    "sha256:9819ab60a79e073810cf5a54b2f3c1d017629ef6ea1d789a5df61a87ce8b14cf",
+    "sha256:99cb00166350ae400c3a8e4c516b30ffb66b0bed1c9175978746c2af37f32502",
+    "sha256:9ca003c5d8ff548afdcebba65a4e566122cc38c668e2547814cd7d3f6f2e8c69",
+    "sha256:9d0c32f316c66352c3a10f6623428c182df60fab5b1dee15dc169ce181d98fd0",
+    "sha256:cb6b3b5c9f9c934411e408b9188d1376948912517d6be64195020cb3a7025871",
+    "sha256:d6f780f4137d03c400121ec99d4dcac46d277657f206c5863c33ff48bec1fe48",
+    "sha256:d954bd3395121f2986c82ae7a61daf942d0c56b20a9ce7e130c4be654e01dc38",
+    "sha256:dde6a176b775d8ea4b5d76a67e45eb75f6bf4baaacf464f3bc8ceccc190496a5",
+    "sha256:dfb97541ec9c5df52bd14757ef539870f22d57ee50f1cd77016bb349ea4bd237",
+    "sha256:e01ebfcb1686a9269eb9f4c427b9a4d56fdd532d0e86ccbee95ed9d6c335adb0",
+    "sha256:e3e18225c633754b24dd1e0bb7d24ef8657430404e3d035a2d0d3ed08a90eaad",
+    "sha256:ebaeb5eac30f013d5b78d388345408bb27a94ae50567855f2d0d0a8e1827862c"
+  ],
+  "train_assets": 32,
+  "val_asset_keys": [
+    "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+    "sha256:183a26759c0e5b6ff01c1050657fb39624f9b4e5afd679577b68d481c6877517",
+    "sha256:27220df597e3420826bda77ecbf15ad2a8bfb4b98960a747ba02bb8bc8c3a783",
+    "sha256:48e280b316fcb8b12381fc51830234da6b76e0b3e9bca06cb98c711131a5c221",
+    "sha256:49321c7e8ff44eb4755ee721dc958f76ffc8249a03e8e0af812e3fb55b489444",
+    "sha256:71ae51c6f5411387e1babe85a16b6fe68f0cb6b427753155520e83c581712a9e",
+    "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+    "sha256:f9ff3978964e4298c8175b6f94092eb966fc391cfc968f71f339e62e8e8cf97c"
+  ],
+  "val_assets": 8,
+  "valid_target_pixels": 769,
+  "validity_audit": {
+    "pixel_center_convention": "integer pixel coordinates are centers; ray=(u-cx)/fx,(v-cy)/fy on cached 128x96 grid",
+    "subset_only": true,
+    "train": {
+      "all": {
+        "edge_pixels": 328772,
+        "excluded_fraction": 0.6904378255208333,
+        "excluded_pixels_any_reason": 339364,
+        "finite_in_range_pixels": 473038,
+        "pixels_total": 491520,
+        "usable_fraction": 0.3095621744791667,
+        "usable_pixels": 152156,
+        "valid_flag_pixels": 473038
+      },
+      "edge_mask_policy": "exclude all input pixels marked edge before mask-aware 2x2 area pooling; output cells require >=50% support",
+      "loss_depth_range_m": [
+        0.1,
+        100.0
+      ],
+      "per_setting_class": {
+        "forest": {
+          "edge_pixels": 221319,
+          "excluded_fraction": 0.9436482747395833,
+          "excluded_pixels_any_reason": 231911,
+          "finite_in_range_pixels": 227278,
+          "pixels_total": 245760,
+          "usable_fraction": 0.056351725260416666,
+          "usable_pixels": 13849,
+          "valid_flag_pixels": 227278
+        },
+        "room": {
+          "edge_pixels": 107453,
+          "excluded_fraction": 0.4372273763020833,
+          "excluded_pixels_any_reason": 107453,
+          "finite_in_range_pixels": 245760,
+          "pixels_total": 245760,
+          "usable_fraction": 0.5627726236979167,
+          "usable_pixels": 138307,
+          "valid_flag_pixels": 245760
+        }
+      }
+    },
+    "validation": {
+      "all": {
+        "edge_pixels": 220413,
+        "excluded_fraction": 0.9060139973958333,
+        "excluded_pixels_any_reason": 222662,
+        "finite_in_range_pixels": 239883,
+        "pixels_total": 245760,
+        "usable_fraction": 0.09398600260416666,
+        "usable_pixels": 23098,
+        "valid_flag_pixels": 239883
+      },
+      "edge_mask_policy": "exclude all input pixels marked edge before mask-aware 2x2 area pooling; output cells require >=50% support",
+      "loss_depth_range_m": [
+        0.1,
+        100.0
+      ],
+      "per_setting_class": {
+        "forest": {
+          "edge_pixels": 220413,
+          "excluded_fraction": 0.9060139973958333,
+          "excluded_pixels_any_reason": 222662,
+          "finite_in_range_pixels": 239883,
+          "pixels_total": 245760,
+          "usable_fraction": 0.09398600260416666,
+          "usable_pixels": 23098,
+          "valid_flag_pixels": 239883
+        }
+      }
+    }
+  }
+}

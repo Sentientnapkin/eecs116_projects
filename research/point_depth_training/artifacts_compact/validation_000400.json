@@ -1,0 +1,58 @@
+{
+  "metrics": {
+    "all": {
+      "base_log": {
+        "median_abs_log": 0.22533524878390887,
+        "median_abs_m": 1.2839160482645706,
+        "median_abs_rel": 0.21690491880707025
+      },
+      "point_log": {
+        "median_abs_log": 0.9558480115709578,
+        "median_abs_m": 4.847577197249314,
+        "median_abs_rel": 0.6551198903264689
+      },
+      "points": 3378
+    },
+    "forest": {
+      "base_log": {
+        "median_abs_log": 0.496238372184873,
+        "median_abs_m": 3.9102482132485097,
+        "median_abs_rel": 0.4286237848748958
+      },
+      "point_log": {
+        "median_abs_log": 1.0842565500632853,
+        "median_abs_m": 6.263211322052447,
+        "median_abs_rel": 0.6674691585596871
+      },
+      "points": 1499
+    },
+    "room": {
+      "base_log": {
+        "median_abs_log": 0.33473679057728956,
+        "median_abs_m": 0.6596393810233792,
+        "median_abs_rel": 0.29605519506252514
+      },
+      "point_log": {
+        "median_abs_log": 0.37799554417139514,
+        "median_abs_m": 1.0564676313208015,
+        "median_abs_rel": 0.42791210187335804
+      },
+      "points": 525
+    },
+    "warehouse": {
+      "base_log": {
+        "median_abs_log": 0.09318150766487232,
+        "median_abs_m": 0.8531612461912434,
+        "median_abs_rel": 0.09261614579076587
+      },
+      "point_log": {
+        "median_abs_log": 1.0548864596680445,
+        "median_abs_m": 6.382603819364171,
+        "median_abs_rel": 0.671997255742826
+      },
+      "points": 1354
+    }
+  },
+  "selection": "VAL8 exact source-track rays; validation used for depth selection",
+  "step": 400
+}

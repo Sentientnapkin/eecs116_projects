@@ -1,0 +1,94 @@
+{
+  "status": "complete",
+  "scope": "local same-pair GT displacement backend controls; not model predictions or deployment inputs",
+  "oracle_label_artifact": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_adapter/artifacts/local_oracle/gt_k10_labels.json",
+  "flight_ids": [
+    "s3v3va-fo-9300553",
+    "s3v3va-ro-9300205",
+    "s3v3va-wa-h9500095"
+  ],
+  "sigma_results": {
+    "sigma_0p35": {
+      "sigma_m": 0.35,
+      "flight_results": {
+        "s3v3va-fo-9300553": {
+          "same_policy_no_measurement_ate_m": 0.6525306319988196,
+          "oracle_gt_ate_m": 0.8896511265546102,
+          "oracle_delta_m": 0.23712049455579065,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-ro-9300205": {
+          "same_policy_no_measurement_ate_m": 0.36780758789547136,
+          "oracle_gt_ate_m": 0.2568763815916098,
+          "oracle_delta_m": -0.11093120630386155,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-wa-h9500095": {
+          "same_policy_no_measurement_ate_m": 0.3294767381385143,
+          "oracle_gt_ate_m": 0.449711637768869,
+          "oracle_delta_m": 0.12023489963035472,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        }
+      },
+      "mean_ate_control_m": 0.44993831934426837,
+      "mean_ate_oracle_m": 0.5320797153050297,
+      "mean_oracle_delta_m": 0.08214139596076127
+    },
+    "sigma_0p02": {
+      "sigma_m": 0.02,
+      "flight_results": {
+        "s3v3va-fo-9300553": {
+          "same_policy_no_measurement_ate_m": 0.6525306319988196,
+          "oracle_gt_ate_m": 0.1138884783397702,
+          "oracle_delta_m": -0.5386421536590493,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-ro-9300205": {
+          "same_policy_no_measurement_ate_m": 0.36780758789547136,
+          "oracle_gt_ate_m": 0.18711023274623087,
+          "oracle_delta_m": -0.18069735514924049,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-wa-h9500095": {
+          "same_policy_no_measurement_ate_m": 0.3294767381385143,
+          "oracle_gt_ate_m": 0.14872797514298827,
+          "oracle_delta_m": -0.18074876299552603,
+          "same_pair_events_control": true,
+          "events": 119,
+          "skips": 0
+        }
+      },
+      "mean_ate_control_m": 0.44993831934426837,
+      "mean_ate_oracle_m": 0.14990889540966312,
+      "mean_oracle_delta_m": -0.3000294239346053
+    }
+  },
+  "model_fusion_sigma_0p35": {
+    "s3v3va-fo-9300553": {
+      "same_policy_no_measurement_ate_m": 0.6525306319988196,
+      "learned_prediction_ate_m": 0.6570180684737471,
+      "learned_delta_m": 0.004487436474927553
+    },
+    "s3v3va-ro-9300205": {
+      "same_policy_no_measurement_ate_m": 0.36780758789547136,
+      "learned_prediction_ate_m": 0.3249026753413343,
+      "learned_delta_m": -0.04290491255413703
+    },
+    "s3v3va-wa-h9500095": {
+      "same_policy_no_measurement_ate_m": 0.3294767381385143,
+      "learned_prediction_ate_m": 0.620206818113941,
+      "learned_delta_m": 0.29073007997542666
+    }
+  },
+  "oracle_artifact_sha256": "1d273364bb8a0fc2bd18eb9d9200b2c9cf5b76597ebbde3ae22938ceda124f12"
+}

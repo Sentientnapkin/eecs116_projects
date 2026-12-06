@@ -1,0 +1,538 @@
+{
+  "schema": "k5-cheap-motion-regimes-v1",
+  "source": "../../next/information/{matched.npz,receipt.json}",
+  "population": "K5 cached diagnostic flights; split by scene asset; test excludes forest",
+  "timing_axes": "Source asserts exposure timestamps and estimate/twist timestamps within 1 ns; anchor body CV = R_bc * camera-axis output velocity * exact exposure interval. GT labels use nearest sample <=2.501 ms, checked against direct GT displacement within 2 cm.",
+  "warning": "Offline post endpoint includes visual and other updates, CV uses anchor velocity; shared inputs and history preclude independent sensor interpretation. IMU acceleration norm includes gravity and is not translational acceleration. Angular norm is norm of window mean gyro, not direct trajectory turn angle.",
+  "weights": {
+    "post+cv": [
+      0.4307043254822486,
+      0.5692956745177514
+    ],
+    "post+cv+net": [
+      0.2918182513297901,
+      0.3868641392240741,
+      0.3213176094461358
+    ]
+  },
+  "heldout": {
+    "n": 5258,
+    "flights": 22,
+    "assets": 8,
+    "cv": {
+      "mean_m": 0.05382643488077617,
+      "vector_rmse_m": 0.06790828392504449
+    },
+    "post": {
+      "mean_m": 0.05903141036066738,
+      "vector_rmse_m": 0.07793352724825775
+    },
+    "net": {
+      "mean_m": 0.06719357506221721,
+      "vector_rmse_m": 0.08121207862205015
+    },
+    "post+cv": {
+      "mean_m": 0.0424365052102685,
+      "vector_rmse_m": 0.05159532370556259
+    },
+    "post+cv+net": {
+      "mean_m": 0.03756402539014074,
+      "vector_rmse_m": 0.044191206071675385
+    },
+    "cv_better_than_post_fraction": 0.5174971472042602
+  },
+  "regimes_test": {
+    "ang": {
+      "bins": [
+        {
+          "train_cut": [
+            0.008075869642198086,
+            0.5186179876327515
+          ],
+          "test": {
+            "n": 2780,
+            "flights": 22,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.046373753366995264,
+              "vector_rmse_m": 0.05829211799433805
+            },
+            "post": {
+              "mean_m": 0.06308895941117568,
+              "vector_rmse_m": 0.08124683264338813
+            },
+            "net": {
+              "mean_m": 0.06907265958325719,
+              "vector_rmse_m": 0.08220945625946659
+            },
+            "post+cv": {
+              "mean_m": 0.04035669761118975,
+              "vector_rmse_m": 0.04878553959927957
+            },
+            "post+cv+net": {
+              "mean_m": 0.03696536711999636,
+              "vector_rmse_m": 0.04292488213120638
+            },
+            "cv_better_than_post_fraction": 0.6100719424460431
+          }
+        },
+        {
+          "train_cut": [
+            0.5186179876327515,
+            1.0820825576782225
+          ],
+          "test": {
+            "n": 1978,
+            "flights": 22,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.05689896037517534,
+              "vector_rmse_m": 0.07077678097983096
+            },
+            "post": {
+              "mean_m": 0.054045011630053284,
+              "vector_rmse_m": 0.07261875094581184
+            },
+            "net": {
+              "mean_m": 0.06256412617558729,
+              "vector_rmse_m": 0.07680822472744467
+            },
+            "post+cv": {
+              "mean_m": 0.04202936764915938,
+              "vector_rmse_m": 0.05090893787088772
+            },
+            "post+cv+net": {
+              "mean_m": 0.03623106361351303,
+              "vector_rmse_m": 0.043119628043521846
+            },
+            "cv_better_than_post_fraction": 0.4413549039433772
+          }
+        },
+        {
+          "train_cut": [
+            1.0820825576782225,
+            3.9777474403381348
+          ],
+          "test": {
+            "n": 500,
+            "flights": 18,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.0831084332415548,
+              "vector_rmse_m": 0.09892008933209363
+            },
+            "post": {
+              "mean_m": 0.05619763101815052,
+              "vector_rmse_m": 0.07941421553884463
+            },
+            "net": {
+              "mean_m": 0.07505996492074274,
+              "vector_rmse_m": 0.09188108895707685
+            },
+            "post+cv": {
+              "mean_m": 0.05561087165289413,
+              "vector_rmse_m": 0.06714612091453631
+            },
+            "post+cv+net": {
+              "mean_m": 0.04616576216048271,
+              "vector_rmse_m": 0.05418810837576167
+            },
+            "cv_better_than_post_fraction": 0.304
+          }
+        }
+      ],
+      "outside_train_range": 0
+    },
+    "acc": {
+      "bins": [
+        {
+          "train_cut": [
+            2.6681203842163086,
+            9.9081392288208
+          ],
+          "test": {
+            "n": 2878,
+            "flights": 22,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.04496033281342125,
+              "vector_rmse_m": 0.05608293233911309
+            },
+            "post": {
+              "mean_m": 0.059332029519775106,
+              "vector_rmse_m": 0.07784431128245445
+            },
+            "net": {
+              "mean_m": 0.06505845281930248,
+              "vector_rmse_m": 0.07872689761262687
+            },
+            "post+cv": {
+              "mean_m": 0.03855930807236091,
+              "vector_rmse_m": 0.04745847747142318
+            },
+            "post+cv+net": {
+              "mean_m": 0.034890932611672615,
+              "vector_rmse_m": 0.04137131348547141
+            },
+            "cv_better_than_post_fraction": 0.5868658790826963
+          }
+        },
+        {
+          "train_cut": [
+            9.9081392288208,
+            11.003275203704835
+          ],
+          "test": {
+            "n": 1971,
+            "flights": 22,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.05580419883245926,
+              "vector_rmse_m": 0.06881255204696628
+            },
+            "post": {
+              "mean_m": 0.05841973541033218,
+              "vector_rmse_m": 0.0772224988713385
+            },
+            "net": {
+              "mean_m": 0.06876787776065742,
+              "vector_rmse_m": 0.08265321364095439
+            },
+            "post+cv": {
+              "mean_m": 0.04289887377803357,
+              "vector_rmse_m": 0.051087897740574754
+            },
+            "post+cv+net": {
+              "mean_m": 0.03813728107760519,
+              "vector_rmse_m": 0.04410913847137493
+            },
+            "cv_better_than_post_fraction": 0.487062404870624
+          }
+        },
+        {
+          "train_cut": [
+            11.003275203704835,
+            17.36384391784668
+          ],
+          "test": {
+            "n": 409,
+            "flights": 18,
+            "assets": 8,
+            "cv": {
+              "mean_m": 0.10668332730395473,
+              "vector_rmse_m": 0.11972131970175666
+            },
+            "post": {
+              "mean_m": 0.059863756050639594,
+              "vector_rmse_m": 0.08187228463688778
+            },
+            "net": {
+              "mean_m": 0.0746310596501949,
+              "vector_rmse_m": 0.09085310660999107
+            },
+            "post+cv": {
+              "mean_m": 0.06749089375753771,
+              "vector_rmse_m": 0.0761353505357838
+            },
+            "post+cv+net": {
+              "mean_m": 0.05361115022250952,
+              "vector_rmse_m": 0.06070892155604098
+            },
+            "cv_better_than_post_fraction": 0.17603911980440098
+          }
+        }
+      ],
+      "outside_train_range": 0
+    }
+  },
+  "environment_all": {
+    "forest": {
+      "n": 3824,
+      "flights": 16,
+      "assets": 3,
+      "cv": {
+        "mean_m": 0.057707109428253536,
+        "vector_rmse_m": 0.07143061623534948
+      },
+      "post": {
+        "mean_m": 0.07320908117107391,
+        "vector_rmse_m": 0.09738690827694396
+      },
+      "net": {
+        "mean_m": 0.06965085160743938,
+        "vector_rmse_m": 0.08005699211583642
+      },
+      "post+cv": {
+        "mean_m": 0.04807676777984786,
+        "vector_rmse_m": 0.059235947050654804
+      },
+      "post+cv+net": {
+        "mean_m": 0.041664797200316336,
+        "vector_rmse_m": 0.04913836006543991
+      },
+      "cv_better_than_post_fraction": 0.580805439330544
+    },
+    "room": {
+      "n": 3824,
+      "flights": 16,
+      "assets": 11,
+      "cv": {
+        "mean_m": 0.06608078657652017,
+        "vector_rmse_m": 0.08405680585091482
+      },
+      "post": {
+        "mean_m": 0.044431773418868406,
+        "vector_rmse_m": 0.0659758165331463
+      },
+      "net": {
+        "mean_m": 0.06197002318300975,
+        "vector_rmse_m": 0.08331487411261157
+      },
+      "post+cv": {
+        "mean_m": 0.04448251779637347,
+        "vector_rmse_m": 0.056275671542813856
+      },
+      "post+cv+net": {
+        "mean_m": 0.03841574980436565,
+        "vector_rmse_m": 0.048296767887942
+      },
+      "cv_better_than_post_fraction": 0.3247907949790795
+    },
+    "warehouse": {
+      "n": 3824,
+      "flights": 16,
+      "assets": 3,
+      "cv": {
+        "mean_m": 0.04907522875287614,
+        "vector_rmse_m": 0.06053866877461585
+      },
+      "post": {
+        "mean_m": 0.06547884907233434,
+        "vector_rmse_m": 0.08343859030394614
+      },
+      "net": {
+        "mean_m": 0.0695918450950245,
+        "vector_rmse_m": 0.08175022256389751
+      },
+      "post+cv": {
+        "mean_m": 0.042027770747432434,
+        "vector_rmse_m": 0.05020016311902509
+      },
+      "post+cv+net": {
+        "mean_m": 0.037842954945541574,
+        "vector_rmse_m": 0.043646474661818785
+      },
+      "cv_better_than_post_fraction": 0.5996338912133892
+    }
+  },
+  "per_test_asset": {
+    "hssd-train:102816729": {
+      "n": 239,
+      "flights": 1,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.07986163083026614,
+        "vector_rmse_m": 0.10310829976885161
+      },
+      "post": {
+        "mean_m": 0.04631499440757079,
+        "vector_rmse_m": 0.08619491802458455
+      },
+      "net": {
+        "mean_m": 0.06897601350725258,
+        "vector_rmse_m": 0.09270889689732255
+      },
+      "post+cv": {
+        "mean_m": 0.04998723375169484,
+        "vector_rmse_m": 0.06894936011989891
+      },
+      "post+cv+net": {
+        "mean_m": 0.04175613721923131,
+        "vector_rmse_m": 0.05411041398131871
+      },
+      "cv_better_than_post_fraction": 0.18828451882845187
+    },
+    "hssd-train:102816852": {
+      "n": 239,
+      "flights": 1,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.051219928480361214,
+        "vector_rmse_m": 0.06266321843759233
+      },
+      "post": {
+        "mean_m": 0.02606775127210474,
+        "vector_rmse_m": 0.03037075116757704
+      },
+      "net": {
+        "mean_m": 0.03700743075957092,
+        "vector_rmse_m": 0.04660372441310306
+      },
+      "post+cv": {
+        "mean_m": 0.03188966898122363,
+        "vector_rmse_m": 0.038504081705030724
+      },
+      "post+cv+net": {
+        "mean_m": 0.024307243232793166,
+        "vector_rmse_m": 0.029233042193440136
+      },
+      "cv_better_than_post_fraction": 0.26359832635983266
+    },
+    "hssd-train:104862681_172226874": {
+      "n": 478,
+      "flights": 2,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.06802555294081916,
+        "vector_rmse_m": 0.08519681293976453
+      },
+      "post": {
+        "mean_m": 0.0466125345039332,
+        "vector_rmse_m": 0.0601574420482508
+      },
+      "net": {
+        "mean_m": 0.05954113172316538,
+        "vector_rmse_m": 0.07501446311785308
+      },
+      "post+cv": {
+        "mean_m": 0.04578492073515227,
+        "vector_rmse_m": 0.0557400178972321
+      },
+      "post+cv+net": {
+        "mean_m": 0.03868361112573997,
+        "vector_rmse_m": 0.04695330938711594
+      },
+      "cv_better_than_post_fraction": 0.35564853556485354
+    },
+    "hssd-train:108294897_176710602": {
+      "n": 239,
+      "flights": 1,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.0635166454943697,
+        "vector_rmse_m": 0.08275525175112483
+      },
+      "post": {
+        "mean_m": 0.050133770591461686,
+        "vector_rmse_m": 0.06611751749831415
+      },
+      "net": {
+        "mean_m": 0.06957885731374724,
+        "vector_rmse_m": 0.08639756997184887
+      },
+      "post+cv": {
+        "mean_m": 0.04465321227156332,
+        "vector_rmse_m": 0.0552422579262272
+      },
+      "post+cv+net": {
+        "mean_m": 0.039946455613315605,
+        "vector_rmse_m": 0.04696487092262565
+      },
+      "cv_better_than_post_fraction": 0.4351464435146444
+    },
+    "hssd-val:107734056_175999839": {
+      "n": 239,
+      "flights": 1,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.06832859664442201,
+        "vector_rmse_m": 0.0830148053263777
+      },
+      "post": {
+        "mean_m": 0.03528785749832922,
+        "vector_rmse_m": 0.047609672208356685
+      },
+      "net": {
+        "mean_m": 0.0701445648214848,
+        "vector_rmse_m": 0.09318545669099834
+      },
+      "post+cv": {
+        "mean_m": 0.04305882619220174,
+        "vector_rmse_m": 0.05236999682380388
+      },
+      "post+cv+net": {
+        "mean_m": 0.03754422113761106,
+        "vector_rmse_m": 0.04566519440833493
+      },
+      "cv_better_than_post_fraction": 0.19246861924686193
+    },
+    "orig:Warehouse": {
+      "n": 1673,
+      "flights": 7,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.04672342942639417,
+        "vector_rmse_m": 0.05785075158124196
+      },
+      "post": {
+        "mean_m": 0.06357876695976304,
+        "vector_rmse_m": 0.08127567731837496
+      },
+      "net": {
+        "mean_m": 0.06919820143875488,
+        "vector_rmse_m": 0.0806944931421606
+      },
+      "post+cv": {
+        "mean_m": 0.04055617551824651,
+        "vector_rmse_m": 0.04823390005118618
+      },
+      "post+cv+net": {
+        "mean_m": 0.036639714334599394,
+        "vector_rmse_m": 0.04213820627614059
+      },
+      "cv_better_than_post_fraction": 0.6001195457262403
+    },
+    "variant:warehouse-021": {
+      "n": 478,
+      "flights": 2,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.03936074541343975,
+        "vector_rmse_m": 0.046557592666667404
+      },
+      "post": {
+        "mean_m": 0.06544263466378651,
+        "vector_rmse_m": 0.08364109741052993
+      },
+      "net": {
+        "mean_m": 0.07838669394644171,
+        "vector_rmse_m": 0.0928601277685038
+      },
+      "post+cv": {
+        "mean_m": 0.037519031040828286,
+        "vector_rmse_m": 0.0447163962121552
+      },
+      "post+cv+net": {
+        "mean_m": 0.038054126179949924,
+        "vector_rmse_m": 0.04356711458546343
+      },
+      "cv_better_than_post_fraction": 0.6820083682008368
+    },
+    "variant:warehouse-022": {
+      "n": 1673,
+      "flights": 7,
+      "assets": 1,
+      "cv": {
+        "mean_m": 0.05420259474776851,
+        "vector_rmse_m": 0.06641503873651523
+      },
+      "post": {
+        "mean_m": 0.06738927815877643,
+        "vector_rmse_m": 0.08549031458388107
+      },
+      "net": {
+        "mean_m": 0.06747267479374636,
+        "vector_rmse_m": 0.07937466940789768
+      },
+      "post+cv": {
+        "mean_m": 0.04478757732136242,
+        "vector_rmse_m": 0.05350063558419256
+      },
+      "post+cv+net": {
+        "mean_m": 0.038985860918081365,
+        "vector_rmse_m": 0.045126251565828085
+      },
+      "cv_better_than_post_fraction": 0.5756126718469815
+    }
+  }
+}

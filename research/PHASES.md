@@ -1,0 +1,19 @@
+# Phase plan (user, 2026-12-01) — base for ALL phases: fc2_trackage_g7 = research/r2_trackage/builds/ta_g7_m3_r0
+(src/ + flags.txt, build with research/r2_trackage/mk2.py; sha 092c404d; val90 3-rep 0.4807 / weighted 0.4184, local peak 6.07M).
+Replicates: per-rep sources research/r2_trackage/builds/ta_g7_m3_r{1,2}/src (PIXEL_STD hard-coded at line 25; -D does not change it).
+Rules: research/paradigm_diag/BRIEF.md (token-light, detached scripts, never test split, 16–40 workers, load cap 170, no git push).
+Score: research/wscore.py (server-weighted), research/final_accum/score_live.py gain(peak*0.95, ate*0.733). Confirm winners on gen3/pools/val749.
+All changes behind default-off switches (default build sha unchanged). Put winners in <workdir>/best/ (wasm + .c + sha + flags).
+- P0 (research/p0_forensics): base parity + worst-30 val749 forensics (kick vs gradual; bucket A drift vs B high-RPE).
+- P1A (research/p1a_spikes): peak-frame profiling; de-sync heavy steps; MSCKF burst cap; refill saturation cap. Gate: peak −20%, weighted ≤ +0.002.
+- P1B (research/p1b_boost): conditional starved-frame boost (only when tracks < floor or gyro spikes: lower FAST thr, wider KLT search / extra pyramid level, tighter A2 cadence for that window). Gate: val749 weighted −1.5 cm, Rooms flat, max fuel ≤ 5.9M local-equivalent.
+- P2A (research/p2a_forest): gyro-aided 2-pt (or 1-pt) RANSAC outlier rejection before MSCKF update; low-observability guardrails if P0 finds kicks; conditional A2 gating. Gate: val749 Forest −3 cm, no scene regresses.
+- P2B (research/p2b_rotation): verify/add exact gyro-homography KLT initialisation (K R K^-1); high-|ω| coarse pyramid fallback. Gate: val749 top-10%-RPE flights −4 cm, max fuel unchanged.
+- P3 (research/p3_slam): only if P0–P2 leave gradual drift: 1-day oracle of 10–15 persistent SLAM landmarks; gate −3–4 cm weighted.
+
+## Overnight additions (user, 2026-12-01) — CLOSED: P1B, P2B. P3 held until P2A + P0B finish.
+- P0B (research/p0b_forest_oracle): on the 13 worst forest flights of val749 (list in research/p0_forensics/REPORT.md) + val90 forest, closed-loop oracles via the stage-1 injection harness (research/paradigm_diag/stage1: mk_or.py, or_block2.c): (a) GT gyro bias, (b) GT accel bias (GT biases are not stored — estimate offline by LS from GT poses + IMU, see gen3/research/i5/REPORT.md / stage1b gtlib.py), (c) GT orientation/yaw, (d) prune far-field / low-parallax tracks (depth > 20–30 m or low baseline/depth). Report which factor explains forest gradual drift.
+- P0C (research/p0c_base): compile research/r2_trackage/r6ta.c with TA_MODE=0 using the F2 flags (-mllvm -disable-lsr -mllvm -unroll-threshold=3000 -mllvm -unroll-max-count=16 -mllvm -inline-threshold=1000 VVP_DEFER=1 VVP_DEFER2=1; check size ~687 KiB) and compare to fc2 g7 TA_MODE=0 (research/r2_trackage/builds/base_g7_r0) and fc2_trackage_g7; GOV_B sweep 5/6/7/9e6 on val90 (3 reps), confirm top 2 on val749; report peak/p95 fuel and score_live. Pick the final packaging base.
+- P2C (research/p2c_startup): first 90 frames of P0's 11 mid-flight kick flights (velocity/tilt seed, A2 startup cadence, early low-parallax MSCKF updates, clone window filling); causal startup fixes. Gate: val749 weighted −1.5 cm, zero fuel increase. (Prior negative evidence to avoid repeating: research/startup_room/REPORT.md.)
+- P2D (research/p2d_marg): check if the clone window is pure FIFO; test marginalising the second-newest clone during low parallax or track collapse (6 clones kept). Gate: val90 weighted −1.5 cm, flat max fuel, confirm val749.
+- P2E (research/p2e_grid): audit spatial/depth clumping of active tracks on the 13 worst forest flights vs median flights; if clumped, 4x3 grid-bucketed refill + spread/parallax-prioritised MSCKF selection. Gate: zero fuel increase, val749 forest −2 cm, room/warehouse flat.

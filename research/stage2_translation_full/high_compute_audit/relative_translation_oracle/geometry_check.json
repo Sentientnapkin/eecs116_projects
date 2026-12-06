@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "samples": 256,
+  "max_abs_jacobian_error": 6.166189780998366e-10,
+  "finite_measurement": "h = R_reference.T @ (p_current - p_reference)",
+  "derivative_blocks": [
+    "right_dtheta_reference = skew(h)",
+    "dp_reference_world = -R_reference.T",
+    "dp_current_world = +R_reference.T",
+    "current_orientation = zero"
+  ],
+  "declared_schedule": "20 Hz camera rows; event at raw frame k=10,20,...; exact pair (k-10,k), 0.5 s; no nearest-age substitution",
+  "synthetic_round_trip_max_abs_m": 8.881784197001252e-16,
+  "cross_covariance_effect_frobenius": 38.80152585193081,
+  "update_note": "EKF update must apply H over the full joint covariance, retaining reference/current clone cross-covariance."
+}

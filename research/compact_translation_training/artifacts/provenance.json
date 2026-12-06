@@ -1,0 +1,70 @@
+{
+  "manifest_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/data_manifest.json",
+  "manifest_sha256": "43c079b74a843cb0a5d0030af97976b403c7b425d8252390fc20fbe0bfef5fa9",
+  "model_sha256": "f71fccf1e2c5f79ec7a0f7135702afb6b929f1811b72380d225e9b435764691a",
+  "model_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/compact_measurement_cnn/model.py",
+  "normalization": {
+    "aux_mean": [
+      -0.0004439924960024655,
+      -0.009676857851445675,
+      9.936775207519531,
+      0.0009036464616656303,
+      -0.006641229148954153,
+      -0.0005287814419716597,
+      0.2769380807876587,
+      0.2769099473953247,
+      0.4172123372554779,
+      0.16225793957710266,
+      0.19253931939601898,
+      0.07814635336399078,
+      0.374737948179245,
+      0.50104820728302,
+      0.49895179271698,
+      0.3913896679878235,
+      0.5218528509140015,
+      0.49609375,
+      0.4947916567325592
+    ],
+    "aux_std": [
+      0.1184900775551796,
+      0.12148190289735794,
+      0.8035210967063904,
+      0.3272663652896881,
+      0.4152432680130005,
+      0.3756740093231201,
+      0.024161236360669136,
+      0.024165166541934013,
+      0.2860490679740906,
+      0.1916913390159607,
+      0.23607590794563293,
+      0.024627411738038063,
+      0.12499972432851791,
+      0.49999889731407166,
+      0.49999889731407166,
+      0.12176147103309631,
+      0.16234862804412842,
+      9.999999974752427e-07,
+      9.999999974752427e-07
+    ],
+    "count": 244224,
+    "label_mean": [
+      0.1766665279865265,
+      -0.0010165278799831867,
+      0.015254035592079163
+    ],
+    "label_std": [
+      0.3935030698776245,
+      0.28136998414993286,
+      0.2708157002925873
+    ]
+  },
+  "normalization_fitted_on": "512 train flights only",
+  "normalization_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/artifacts/checkpoint_best.pt",
+  "normalization_source_sha256": "69ffceb359c933d353aa9f888e16e0ae1b90bf87fdcb2d6007a6f85678181cce",
+  "output_units": "normalized body displacement; multiply by label_std and add label_mean for meters",
+  "preprocessing_sha256": "ed725dd2a45835af8930105a39fc8ceafc3bd1d6d1336e3694a62a620e940e8e",
+  "preprocessing_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/training.py",
+  "test_accessed": false,
+  "train_flights": 512,
+  "validation_flights": 24
+}

@@ -1,0 +1,32 @@
+{
+  "three_flight_pilot": "correctness/debug only, no efficacy claims",
+  "screen": {
+    "episodes": 24,
+    "class_counts": {
+      "room": 8,
+      "warehouse": 8,
+      "forest": 8
+    },
+    "manifest": "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/screen_manifest.json",
+    "advance": "correctness passes; do not use favorable three-flight ATE as gate"
+  },
+  "confirmation": {
+    "episodes": 24,
+    "manifest": "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/confirm_manifest.json",
+    "caveat": "episode-disjoint, some scenes shared"
+  },
+  "finalists": [
+    "twin120 (secondary server-proxy diagnostic)",
+    "full stage3 validation358 (broad regression test)"
+  ],
+  "protected": "stage3 TEST745 excluded from development",
+  "report": [
+    "equal-episode mean, median,worst",
+    "per-class mean",
+    "paired deltas and actual-scene cluster uncertainty",
+    "failed and filled frames",
+    "measured max frame fuel",
+    "timing,noise and covariance definitions"
+  ],
+  "twin_caveat": "not demonstrated to predict server better than scene-weighted ordinary validation; includes development/training-source candidates; never claim scene-held-out generalization without auditing membership"
+}

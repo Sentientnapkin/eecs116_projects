@@ -1,0 +1,81 @@
+{
+ "baseline": {
+  "ate": 0.5334,
+  "wate": 0.453,
+  "R": 0.28,
+  "F": 0.7,
+  "W": 0.552
+ },
+ "headroom_at_0p5px": {
+  "plain": 0.20166192415958972,
+  "weighted": 0.1538478757944834
+ },
+ "note": "GT-triangulate each MSCKF point track from GT camera poses (>=2 obs, no rms rejection), replace its normalised coords by exact reprojection + N(0,px^2) per coord; KLT track counts/lifespans/selection unchanged; edge/line features, map-mode, VVP and ZUPT pixel uses untouched; PIXEL_STD/FC_RMAX stay 0.6 except c_0.5_ps35 (0.35); c_0.5_drop3 drops tracks with GT rms>3px (changes counts).",
+ "c_0p5_feature_stats": {
+  "nfeat": 131971,
+  "nrep": 126663,
+  "mean_gt_tri_rms_px": 5.859557754355124
+ },
+ "rows": [
+  {
+   "name": "oracle_tracks_c_0.0",
+   "ate": 0.24697396658842277,
+   "wate": 0.22614690742478366,
+   "R": 0.18120430607166765,
+   "F": 0.23140346324378436,
+   "W": 0.310775554312015,
+   "reps": 1,
+   "peak": 3.988547
+  },
+  {
+   "name": "oracle_tracks_c_0.2",
+   "ate": 0.26500518458059924,
+   "wate": 0.24703902395506133,
+   "R": 0.20826994049995323,
+   "F": 0.2666692374563961,
+   "W": 0.30494697736394283,
+   "reps": 1,
+   "peak": 3.988547
+  },
+  {
+   "name": "oracle_tracks_c_0.5",
+   "ate": 0.33173807584041026,
+   "wate": 0.2991521242055166,
+   "R": 0.22883507067758824,
+   "F": 0.32727297877525036,
+   "W": 0.4116653766916397,
+   "reps": 3,
+   "peak": 4.023317333333333
+  },
+  {
+   "name": "oracle_tracks_c_0.5_drop3",
+   "ate": 0.39008654152287486,
+   "wate": 0.3464320866156549,
+   "R": 0.25223036813165395,
+   "F": 0.42820240756101313,
+   "W": 0.4530652026382985,
+   "reps": 1,
+   "peak": 3.988547
+  },
+  {
+   "name": "oracle_tracks_c_0.5_ps35",
+   "ate": 0.32916913101500417,
+   "wate": 0.29208237182388774,
+   "R": 0.212053049358847,
+   "F": 0.3144230454461009,
+   "W": 0.429800343131756,
+   "reps": 1,
+   "peak": 4.13176
+  },
+  {
+   "name": "oracle_tracks_c_1.0",
+   "ate": 0.49128188597699,
+   "wate": 0.42469348850699973,
+   "R": 0.28100273607175774,
+   "F": 0.5318065869904381,
+   "W": 0.6049618948940455,
+   "reps": 1,
+   "peak": 4.245295
+  }
+ ]
+}

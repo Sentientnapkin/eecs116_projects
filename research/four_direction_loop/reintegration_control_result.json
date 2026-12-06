@@ -1,0 +1,607 @@
+{
+  "status": "complete",
+  "n": 12,
+  "method": "Oracle camera-k velocity rotated into camera0 and integrated with past/current samples; 20Hz trapezoidal integration or 2Hz endpoint correction with constant-velocity propagation between updates.",
+  "limitations": [
+    "Not an MSCKF measurement intervention or deployable estimator.",
+    "No IMU between velocity observations; do not equate period10 result to the existing .185m MSCKF oracle.",
+    "True tilt is minimal world-gravity alignment, with no extra yaw-axis rotation, rather than an Euler-angle overwrite.",
+    "This uses existing baseline rotations without estimator feedback."
+  ],
+  "summary_mean_episode_ate_m": {
+    "estimated_rotation_period1": {
+      "ro": 0.14455483254758222,
+      "wa": 0.5203063700784225,
+      "fo": 0.24001106423113241
+    },
+    "estimated_rotation_period10": {
+      "ro": 0.36022223090516237,
+      "wa": 0.5222123876494429,
+      "fo": 0.2533883413645982
+    },
+    "true_heading_preserve_estimated_tilt_period1": {
+      "ro": 0.06957934258053758,
+      "wa": 0.12131455530429879,
+      "fo": 0.10358736828963286
+    },
+    "true_heading_preserve_estimated_tilt_period10": {
+      "ro": 0.3394794220333231,
+      "wa": 0.13609102150234317,
+      "fo": 0.12902991434883213
+    },
+    "true_rotation_period1": {
+      "ro": 0.000790795186715088,
+      "wa": 0.00039979003436179517,
+      "fo": 0.00039709392663442897
+    },
+    "true_rotation_period10": {
+      "ro": 0.30234402692323337,
+      "wa": 0.08131913142991919,
+      "fo": 0.08815864295697887
+    },
+    "true_tilt_minimal_correction_period1": {
+      "ro": 0.11977983606690745,
+      "wa": 0.4626398443025953,
+      "fo": 0.23933842377656964
+    },
+    "true_tilt_minimal_correction_period10": {
+      "ro": 0.3251646525732223,
+      "wa": 0.4821978947365717,
+      "fo": 0.2715622592865166
+    }
+  },
+  "rows": [
+    {
+      "id": "s3v3va-ro-9300005",
+      "scene": "ro",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0009992645929468513,
+          "vertical_rms_m": 0.0004171509846823627,
+          "horizontal_vector_rms_m": 0.0009080279636089251
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.536523289628454,
+          "vertical_rms_m": 0.44627369326976996,
+          "horizontal_vector_rms_m": 0.2978204677470929
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.10045125136376283,
+          "vertical_rms_m": 0.08576544488233502,
+          "horizontal_vector_rms_m": 0.05229476421861961
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.6082452917891336,
+          "vertical_rms_m": 0.5344964387614821,
+          "horizontal_vector_rms_m": 0.29030310355719846
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.04884947012793136,
+          "vertical_rms_m": 0.00041715098468235603,
+          "horizontal_vector_rms_m": 0.048847688961051544
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.527309813022867,
+          "vertical_rms_m": 0.44627369326976934,
+          "horizontal_vector_rms_m": 0.2808833024684284
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.08739205013375358,
+          "vertical_rms_m": 0.08576544488233588,
+          "horizontal_vector_rms_m": 0.01678269616943309
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.6170151672698846,
+          "vertical_rms_m": 0.5344964387614823,
+          "horizontal_vector_rms_m": 0.30825520854054816
+        }
+      }
+    },
+    {
+      "id": "s3v3va-ro-9300009",
+      "scene": "ro",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0007410781163564862,
+          "vertical_rms_m": 0.0003568451170741276,
+          "horizontal_vector_rms_m": 0.0006495062254996715
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.29703266848222515,
+          "vertical_rms_m": 0.09099208319403718,
+          "horizontal_vector_rms_m": 0.28275227132895125
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.10471402218983931,
+          "vertical_rms_m": 0.06969775569889124,
+          "horizontal_vector_rms_m": 0.07814889182651177
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.31937203676500536,
+          "vertical_rms_m": 0.07771801931179828,
+          "horizontal_vector_rms_m": 0.3097715405612318
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.08342269078845019,
+          "vertical_rms_m": 0.0003568451170741123,
+          "horizontal_vector_rms_m": 0.08342192757271791
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.3178059658000354,
+          "vertical_rms_m": 0.09099208319403751,
+          "horizontal_vector_rms_m": 0.3045013508904396
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.07214424113289819,
+          "vertical_rms_m": 0.06969775569889095,
+          "horizontal_vector_rms_m": 0.0186283219635982
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.3001693363576372,
+          "vertical_rms_m": 0.07771801931179807,
+          "horizontal_vector_rms_m": 0.28993368200958525
+        }
+      }
+    },
+    {
+      "id": "s3v3va-ro-9300014",
+      "scene": "ro",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0008909542629564193,
+          "vertical_rms_m": 0.0006906634678376783,
+          "horizontal_vector_rms_m": 0.0005628352093416411
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.2782910872473547,
+          "vertical_rms_m": 0.24307444698796063,
+          "horizontal_vector_rms_m": 0.1355018171937629
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.206690794015686,
+          "vertical_rms_m": 0.06094262256935865,
+          "horizontal_vector_rms_m": 0.19750210400196608
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.3409530788791768,
+          "vertical_rms_m": 0.2962001751034827,
+          "horizontal_vector_rms_m": 0.16886224641954864
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.1864589130118445,
+          "vertical_rms_m": 0.0006906634678377692,
+          "horizontal_vector_rms_m": 0.18645763386231412
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.29204819260345755,
+          "vertical_rms_m": 0.24307444698796057,
+          "horizontal_vector_rms_m": 0.16188563872204173
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.06366454559842558,
+          "vertical_rms_m": 0.06094262256935884,
+          "horizontal_vector_rms_m": 0.018416599051472183
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.3242043388651802,
+          "vertical_rms_m": 0.2962001751034827,
+          "horizontal_vector_rms_m": 0.131810127105905
+        }
+      }
+    },
+    {
+      "id": "s3v3va-ro-9300016",
+      "scene": "ro",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.000531883774600595,
+          "vertical_rms_m": 0.00011847183611612042,
+          "horizontal_vector_rms_m": 0.0005185217196325063
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.09752906233489977,
+          "vertical_rms_m": 0.051820331505941036,
+          "horizontal_vector_rms_m": 0.08262306725448494
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.16636326262104079,
+          "vertical_rms_m": 0.05153495623829062,
+          "horizontal_vector_rms_m": 0.15817990844426122
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.17231851618733363,
+          "vertical_rms_m": 0.07378376930119221,
+          "horizontal_vector_rms_m": 0.15572291549002287
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.1603882703394037,
+          "vertical_rms_m": 0.00011847183611551324,
+          "horizontal_vector_rms_m": 0.16038822658440266
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.1634946388665292,
+          "vertical_rms_m": 0.05182033150594089,
+          "horizontal_vector_rms_m": 0.15506498695937518
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.05511653345707296,
+          "vertical_rms_m": 0.0515349562382906,
+          "horizontal_vector_rms_m": 0.01954432259870153
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.11652884564059034,
+          "vertical_rms_m": 0.07378376930119174,
+          "horizontal_vector_rms_m": 0.09019383157421047
+        }
+      }
+    },
+    {
+      "id": "s3v3va-wa-9300300",
+      "scene": "wa",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.00039909865389667955,
+          "vertical_rms_m": 0.00020801381219497697,
+          "horizontal_vector_rms_m": 0.00034060239206185045
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.07877045616579863,
+          "vertical_rms_m": 0.05433065376826039,
+          "horizontal_vector_rms_m": 0.05703476856866711
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.312571710213277,
+          "vertical_rms_m": 0.0935257565398799,
+          "horizontal_vector_rms_m": 0.29825158321339373
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.3091230316969143,
+          "vertical_rms_m": 0.07375546051315399,
+          "horizontal_vector_rms_m": 0.3001952377536727
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.30420880656164245,
+          "vertical_rms_m": 0.00020801381219678132,
+          "horizontal_vector_rms_m": 0.3042087354431373
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.304525732887781,
+          "vertical_rms_m": 0.05433065376826078,
+          "horizontal_vector_rms_m": 0.2996399540314234
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.10996618907729558,
+          "vertical_rms_m": 0.09352575653988891,
+          "horizontal_vector_rms_m": 0.057840259368583016
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.12345893373359056,
+          "vertical_rms_m": 0.07375546051315737,
+          "horizontal_vector_rms_m": 0.09900626426205159
+        }
+      }
+    },
+    {
+      "id": "s3v3va-wa-9300305",
+      "scene": "wa",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.00045271346482486863,
+          "vertical_rms_m": 0.0003496144332250815,
+          "horizontal_vector_rms_m": 0.0002876095083867059
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.15176796839392426,
+          "vertical_rms_m": 0.14339031440526617,
+          "horizontal_vector_rms_m": 0.04972659213316465
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.294136374874075,
+          "vertical_rms_m": 0.1389232371728701,
+          "horizontal_vector_rms_m": 0.2592615305005216
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.299387571521358,
+          "vertical_rms_m": 0.12161512078736691,
+          "horizontal_vector_rms_m": 0.27357390295371814
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.14205163562370193,
+          "vertical_rms_m": 0.0003496144332205366,
+          "horizontal_vector_rms_m": 0.14205120539128507
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.21072534048084296,
+          "vertical_rms_m": 0.14339031440526512,
+          "horizontal_vector_rms_m": 0.15441627781916778
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.19918538932922236,
+          "vertical_rms_m": 0.13892323717287072,
+          "horizontal_vector_rms_m": 0.14274156190697995
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.20483948752043793,
+          "vertical_rms_m": 0.12161512078736621,
+          "horizontal_vector_rms_m": 0.16483014907325047
+        }
+      }
+    },
+    {
+      "id": "s3v3va-wa-9300306",
+      "scene": "wa",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0003557660581406791,
+          "vertical_rms_m": 0.00018786098069875222,
+          "horizontal_vector_rms_m": 0.0003021220615179568
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.05685758909749923,
+          "vertical_rms_m": 0.03053255656930727,
+          "horizontal_vector_rms_m": 0.0479640326424094
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.22845020192104898,
+          "vertical_rms_m": 0.06750671088510402,
+          "horizontal_vector_rms_m": 0.2182483419026202
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.2411337623243603,
+          "vertical_rms_m": 0.06666372406419072,
+          "horizontal_vector_rms_m": 0.23173570986491168
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.16078756501430697,
+          "vertical_rms_m": 0.00018786098069956643,
+          "horizontal_vector_rms_m": 0.16078745526776
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.17660888061568444,
+          "vertical_rms_m": 0.030532556569306982,
+          "horizontal_vector_rms_m": 0.1739495895415311
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.11307266536624598,
+          "vertical_rms_m": 0.0675067108851054,
+          "horizontal_vector_rms_m": 0.09070982106972669
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.13048866526192365,
+          "vertical_rms_m": 0.06666372406418998,
+          "horizontal_vector_rms_m": 0.11217504025286508
+        }
+      }
+    },
+    {
+      "id": "s3v3va-wa-9300313",
+      "scene": "wa",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0003915819605849534,
+          "vertical_rms_m": 0.00013691084818807738,
+          "horizontal_vector_rms_m": 0.00036686762122593647
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.03788051206245461,
+          "vertical_rms_m": 0.022987487704674785,
+          "horizontal_vector_rms_m": 0.030108281305003023
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 1.2460671933052887,
+          "vertical_rms_m": 0.05866752158381793,
+          "horizontal_vector_rms_m": 1.2446853305727241
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 1.2392051850551389,
+          "vertical_rms_m": 0.07834995534315406,
+          "horizontal_vector_rms_m": 1.236725828615731
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 1.2435113700107299,
+          "vertical_rms_m": 0.00013691084819355474,
+          "horizontal_vector_rms_m": 1.2435113624737741
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 1.2369316249619784,
+          "vertical_rms_m": 0.022987487704673976,
+          "horizontal_vector_rms_m": 1.2367180035238865
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.06303397744443118,
+          "vertical_rms_m": 0.058667521583810535,
+          "horizontal_vector_rms_m": 0.023052206481770542
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.0855769994934206,
+          "vertical_rms_m": 0.07834995534315375,
+          "horizontal_vector_rms_m": 0.03441957785944971
+        }
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300452",
+      "scene": "fo",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.000306178843212454,
+          "vertical_rms_m": 0.0001988267847402229,
+          "horizontal_vector_rms_m": 0.00023283769819507658
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.046382655819058996,
+          "vertical_rms_m": 0.03092817670034798,
+          "horizontal_vector_rms_m": 0.034565859555656074
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.2962084309630049,
+          "vertical_rms_m": 0.11802192038224055,
+          "horizontal_vector_rms_m": 0.2716804389036011
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.2919416746173703,
+          "vertical_rms_m": 0.09576160782874087,
+          "horizontal_vector_rms_m": 0.2757891510637229
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.283512059659876,
+          "vertical_rms_m": 0.00019882678474249864,
+          "horizontal_vector_rms_m": 0.2835119899413335
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.28402553763275973,
+          "vertical_rms_m": 0.03092817670034759,
+          "horizontal_vector_rms_m": 0.2823365968371268
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.12105313660982041,
+          "vertical_rms_m": 0.11802192038224338,
+          "horizontal_vector_rms_m": 0.026920033290530117
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.1042986013707057,
+          "vertical_rms_m": 0.09576160782874119,
+          "horizontal_vector_rms_m": 0.04132690060892242
+        }
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300457",
+      "scene": "fo",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0007021811386073353,
+          "vertical_rms_m": 0.0004140110284756482,
+          "horizontal_vector_rms_m": 0.0005671447960763018
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.19694938585514593,
+          "vertical_rms_m": 0.11903415768049329,
+          "horizontal_vector_rms_m": 0.15690739273219292
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.14305429095616046,
+          "vertical_rms_m": 0.11560044551609969,
+          "horizontal_vector_rms_m": 0.08426782990826974
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.17758275562912632,
+          "vertical_rms_m": 0.07833785952075994,
+          "horizontal_vector_rms_m": 0.15937005635482368
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.0891823613198167,
+          "vertical_rms_m": 0.0004140110284754396,
+          "horizontal_vector_rms_m": 0.08918140033351483
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.20603211988846437,
+          "vertical_rms_m": 0.11903415768049229,
+          "horizontal_vector_rms_m": 0.16816689249382663
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.12499714657719126,
+          "vertical_rms_m": 0.11560044551609681,
+          "horizontal_vector_rms_m": 0.047548119299502985
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.17580137056245715,
+          "vertical_rms_m": 0.07833785952075993,
+          "horizontal_vector_rms_m": 0.15738265996400005
+        }
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300460",
+      "scene": "fo",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0003404421170386394,
+          "vertical_rms_m": 0.00013642042244629607,
+          "horizontal_vector_rms_m": 0.00031191393587546673
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.06510077021229287,
+          "vertical_rms_m": 0.04426826495689013,
+          "horizontal_vector_rms_m": 0.04773291317257237
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.3064710150413618,
+          "vertical_rms_m": 0.05565490273836636,
+          "horizontal_vector_rms_m": 0.3013752061163386
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.32354227563414667,
+          "vertical_rms_m": 0.10079738421957901,
+          "horizontal_vector_rms_m": 0.3074402242014091
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.36848141209572777,
+          "vertical_rms_m": 0.00013642042244658872,
+          "horizontal_vector_rms_m": 0.3684813868427141
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.3758890077045827,
+          "vertical_rms_m": 0.04426826495689189,
+          "horizontal_vector_rms_m": 0.37327317989756814
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.095747775128638,
+          "vertical_rms_m": 0.055654902738368345,
+          "horizontal_vector_rms_m": 0.07791128444113209
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.13905967896968843,
+          "vertical_rms_m": 0.1007973842195793,
+          "horizontal_vector_rms_m": 0.09579917353319554
+        }
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300463",
+      "scene": "fo",
+      "arms": {
+        "true_rotation_period1": {
+          "ate_m": 0.0002395736076792869,
+          "vertical_rms_m": 9.526628358924899e-05,
+          "horizontal_vector_rms_m": 0.00021981776249330184
+        },
+        "true_rotation_period10": {
+          "ate_m": 0.044201759941417694,
+          "vertical_rms_m": 0.0319389098345921,
+          "horizontal_vector_rms_m": 0.030556531552133233
+        },
+        "estimated_rotation_period1": {
+          "ate_m": 0.21431051996400244,
+          "vertical_rms_m": 0.063792919499243,
+          "horizontal_vector_rms_m": 0.20459585134846747
+        },
+        "estimated_rotation_period10": {
+          "ate_m": 0.22048665957774938,
+          "vertical_rms_m": 0.08658375090302978,
+          "horizontal_vector_rms_m": 0.2027748039853976
+        },
+        "true_tilt_minimal_correction_period1": {
+          "ate_m": 0.216177862030858,
+          "vertical_rms_m": 9.526628358947298e-05,
+          "horizontal_vector_rms_m": 0.2161778410396586
+        },
+        "true_tilt_minimal_correction_period10": {
+          "ate_m": 0.2203023719202597,
+          "vertical_rms_m": 0.031938909834591904,
+          "horizontal_vector_rms_m": 0.21797486348721554
+        },
+        "true_heading_preserve_estimated_tilt_period1": {
+          "ate_m": 0.07255141484288176,
+          "vertical_rms_m": 0.06379291949924162,
+          "horizontal_vector_rms_m": 0.03455678251034377
+        },
+        "true_heading_preserve_estimated_tilt_period10": {
+          "ate_m": 0.09696000649247727,
+          "vertical_rms_m": 0.08658375090302844,
+          "horizontal_vector_rms_m": 0.043640542372701485
+        }
+      }
+    }
+  ]
+}

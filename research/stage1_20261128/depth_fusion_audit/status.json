@@ -1,0 +1,72 @@
+{
+  "status": "independent_frame_handshake_and_continuity_gate_audit_complete_single_warehouse_pilot_improved",
+  "episode": "s3v3va-wa-9300300",
+  "capacity_gate": "OK: occupied=333383860224 reserved=0 cap=600000000000 safety_headroom=20000000000",
+  "transport": {
+    "bytes": 184320000,
+    "wasm_size": 212297270,
+    "map_shape": [
+      1200,
+      240,
+      320
+    ],
+    "format": "embedded float16 little-endian via WASM assembler .incbin",
+    "staging": "/dev/shm only",
+    "memory_bound_bytes": "184320000 blob plus small memory"
+  },
+  "parity": {
+    "or0_hash": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "or0_expected": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "or0_identical": true,
+    "or1_off_hash": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "or1_off_expected": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "or1_off_identical": true,
+    "off_ate": 0.8866927699066314,
+    "anchor_ate": 0.8866927699066314,
+    "off_ate_identical": true
+  },
+  "active": {
+    "sha256": "9e51b2bd5a9e0e0ab68e31820f7fa8c2f7ae362d964fe1d235b3e422bcce1c4e",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+    "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_fusion_audit/runs/warehouse_dense_finite10-9e51b2bd/scores.json",
+    "ate_full": 0.41072327030321637,
+    "filled_full": 0,
+    "drow": [
+      1596,
+      806,
+      790,
+      806,
+      794,
+      12,
+      12
+    ],
+    "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_fusion_audit/runs/warehouse_dense_finite10-9e51b2bd/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt"
+  },
+  "ate_delta_vs_anchor": -0.475969499603415,
+  "baseline_anchor_score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/runs/anchor-1a169f28/scores.json",
+  "process": {
+    "status": "complete"
+  },
+  "audit": {
+    "image_handshake": "episode stored 640x480; runtime guest 320x240; input intrinsics center-preserving scaled to guest domain; source C feature pixel reconstruction is already guest-native",
+    "demonstrated_defects": [
+      "depth query applied a second 640-to-320 transform to guest-native pixels",
+      "dense C continuity threshold used endpoint midpoint instead of four-value median"
+    ],
+    "corrected_query_parity": "10,000 random plus 8,811 baseline and 9,379 changed observations; 0 acceptance/value mismatch",
+    "physical_toy": "true optical-Z residual 0; analytic Jacobian max FD error 8.1e-10",
+    "gt_pose_track_proxy": "<=3px-median-reprojection subset: direct query median absolute Z difference 0.174m baseline / 0.239m changed; extra-halved query 1.828m / 1.769m; proxy only, not exact renderer correspondences",
+    "pre_update_residual_changed_trace": "4,733 native query hits; renderer Z minus filter predicted Z median 0.152m, median absolute 0.623m, p90 absolute 3.768m",
+    "whitening_covariance_qr": "source review finds separate sigma_z scaling before landmark QR and full P update; no demonstrated defect",
+    "sigma_assumption": "sigma_z=max(0.10*z, 5mm) is assumed; renderer labels have no injected sensor noise",
+    "noise_scale_arms": "not run",
+    "hidden_eval_training_downloads_production_edits": false,
+    "artifacts": [
+      "frame_query_audit.json",
+      "direct_query_parity.json",
+      "physical_toy.json",
+      "gt_pose_track_proxy.json",
+      "RESULTS.md"
+    ]
+  }
+}

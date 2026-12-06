@@ -1,0 +1,76 @@
+{
+  "config": {
+    "amp": true,
+    "batch_size": 128,
+    "checkpoint_every_steps": 100,
+    "config_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/config.json",
+    "control_dir": ".",
+    "data_root": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512",
+    "device": "cuda",
+    "early_stopping": false,
+    "epochs": 200,
+    "gpu_index": 7,
+    "gpu_max_utilization_percent": 10,
+    "gpu_min_free_mib": 40960,
+    "gpu_wait_seconds": 30,
+    "image_size": [
+      64,
+      48
+    ],
+    "learning_rate": 0.001,
+    "learning_rate_schedule": "5pct_warmup_cosine",
+    "log_every_steps": 20,
+    "model": "gyro_spatial",
+    "output_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/artifacts",
+    "resume": true,
+    "seed": 116,
+    "shard_cache_size": 8,
+    "validate_every": 1,
+    "weight_decay": 0.0001,
+    "workers": 2
+  },
+  "full_training_started": false,
+  "manifest_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512/data_manifest.json",
+  "manifest_sha256": "43c079b74a843cb0a5d0030af97976b403c7b425d8252390fc20fbe0bfef5fa9",
+  "normalization_train_examples": 244224,
+  "real_minibatch_smoke": {
+    "aux_shape": [
+      128,
+      19
+    ],
+    "device": "cuda:0",
+    "examples": 128,
+    "finite_gradients": true,
+    "finite_loss": 0.23744945228099823,
+    "geometry_check": {
+      "expected_source_x_px": 29.999533157265954,
+      "finite_synthetic_warp": true,
+      "image_size": [
+        64,
+        48
+      ],
+      "passed": true,
+      "principal_ray_source_x_px": 29.99953269958496,
+      "valid_fraction": 0.93359375,
+      "yaw_rad": 0.04
+    },
+    "image_tensor_shape": [
+      128,
+      5,
+      48,
+      64
+    ],
+    "parameter_count": 683475,
+    "shard_cache_capacity": 8,
+    "status": "passed",
+    "target_shape": [
+      128,
+      3
+    ],
+    "train_only_normalization_count": 244224
+  },
+  "status": "preflight_passed",
+  "train_flights": 512,
+  "training_scope": "balanced_512_train_24_val_translation_scaling",
+  "val_flights": 24
+}

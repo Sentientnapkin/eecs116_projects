@@ -1,0 +1,80 @@
+{
+  "completion_fraction": 0.07181,
+  "data_pid": 2734746,
+  "data_status": "building",
+  "expected": {
+    "train": 9682,
+    "val": 749
+  },
+  "metadata_only": true,
+  "observed_utc": "2026-11-28T18:52:37.061737+00:00",
+  "phase": "data",
+  "processed": {
+    "train": 749,
+    "val": 0
+  },
+  "range_budget_bytes": 40000000000,
+  "recent_log_completed_events": 749,
+  "remote_range_bytes": 1886783657,
+  "retryable_failed_ids": [],
+  "scene_eval": {
+    "asset_subset_report": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/asset_eval_audit.json",
+    "final_usable_only_after_full_metadata_and_data_ready": true
+  },
+  "storage": {
+    "current_data_npz_bytes": 2162380288,
+    "current_data_npz_count": 751,
+    "current_metadata_zip_bytes": 1802492602,
+    "current_metadata_zip_count": 751,
+    "dataset_cap_bytes": 600000000000,
+    "dataset_gate_remaining_after_headroom_bytes": 123516139776,
+    "dataset_known_occupied_bytes": 333383860224,
+    "dataset_reserved_bytes": 123100000000,
+    "filesystem_free_bytes": 2349956333568,
+    "filesystem_total_bytes": 29788633825280,
+    "required_headroom_bytes": 20000000000,
+    "reservation_entries": {
+      "depth_full_pipeline": {
+        "bytes": 40000000000,
+        "created_utc": "2026-11-28T18:35:29.939540+00:00",
+        "owner_pid": 2848072
+      },
+      "imported_r2_check": {
+        "bytes": 1000000000,
+        "created_utc": "2026-11-28T18:43:26.431538+00:00",
+        "owner_pid": 2860436
+      },
+      "r4_msckf_split_20261128": {
+        "bytes": 2000000000,
+        "created_utc": "2026-11-28T18:06:36.953630+00:00",
+        "owner_pid": 2769289
+      },
+      "stage2_depth_data": {
+        "bytes": 100000000,
+        "created_utc": "2026-11-28T07:34:12.133003+00:00",
+        "owner_pid": 2381785
+      },
+      "translation_full_pipeline": {
+        "bytes": 80000000000,
+        "created_utc": "2026-11-28T17:29:16.986301+00:00",
+        "owner_pid": 2731370
+      }
+    }
+  },
+  "supervisor_pid": 2734491,
+  "supervisor_status": "running",
+  "test745_opened": false,
+  "throughput": {
+    "eta": {
+      "basis": "constant observed flight throughput; network stalls/retries can extend this",
+      "conservative_hours": 17.1,
+      "optimistic_hours": 17.1
+    },
+    "lifetime_flights_per_minute": 9.41,
+    "recent_sample": {
+      "flights": 397,
+      "flights_per_minute": 9.43,
+      "window_seconds": 2526.3
+    }
+  }
+}

@@ -1,0 +1,20 @@
+NEES/dof (1.0 = consistent; mean, median, % above the 95% chi2 bound, expected 5%)
+ALL        n= 24518 | pos  4.74 (med 2.98, >95%:  55%) | vel  2.22 (med 1.46, >95%:  28%) | tilt  1.81 (med 1.08, >95%:  18%) | yaw  8.64 (med 2.69, >95%:  42%) | ba  2.90 (med 1.92, >95%:  40%) | bg  1.98 (med 1.33, >95%:  25%) | joint  3.24 (med 2.59, >95%:  77%) 
+env ro     n=  6578 | pos  4.80 (med 2.96, >95%:  55%) | vel  1.80 (med 1.20, >95%:  21%) | tilt  1.74 (med 1.05, >95%:  17%) | yaw 13.97 (med 3.74, >95%:  49%) | ba  2.88 (med 1.94, >95%:  40%) | bg  2.06 (med 1.44, >95%:  28%) | joint  3.73 (med 2.66, >95%:  80%) 
+env fo     n=  8970 | pos  5.79 (med 4.33, >95%:  66%) | vel  3.05 (med 2.08, >95%:  40%) | tilt  2.36 (med 1.42, >95%:  26%) | yaw  5.39 (med 2.29, >95%:  38%) | ba  3.04 (med 2.01, >95%:  41%) | bg  2.20 (med 1.41, >95%:  29%) | joint  3.43 (med 2.99, >95%:  84%) 
+env wa     n=  8970 | pos  3.65 (med 2.24, >95%:  44%) | vel  1.70 (med 1.25, >95%:  20%) | tilt  1.32 (med 0.85, >95%:  11%) | yaw  7.98 (med 2.48, >95%:  41%) | ba  2.78 (med 1.84, >95%:  38%) | bg  1.69 (med 1.20, >95%:  21%) | joint  2.70 (med 2.21, >95%:  69%) 
+t 0-3s     n=  1230 | pos  3.23 (med 1.29, >95%:  31%) | vel  1.93 (med 1.05, >95%:  19%) | tilt  1.34 (med 0.72, >95%:  10%) | yaw  2.10 (med 0.41, >95%:  14%) | ba  1.01 (med 0.68, >95%:   6%) | bg  1.26 (med 0.91, >95%:  11%) | joint  2.27 (med 1.33, >95%:  40%) 
+t 3-10s    n=  2870 | pos  4.51 (med 2.64, >95%:  51%) | vel  2.51 (med 1.61, >95%:  31%) | tilt  1.88 (med 1.15, >95%:  19%) | yaw  4.24 (med 1.45, >95%:  29%) | ba  1.78 (med 1.12, >95%:  20%) | bg  1.55 (med 1.10, >95%:  17%) | joint  2.54 (med 2.03, >95%:  64%) 
+t 10-30s   n=  8200 | pos  4.47 (med 2.78, >95%:  52%) | vel  2.14 (med 1.45, >95%:  27%) | tilt  1.77 (med 1.07, >95%:  18%) | yaw  9.19 (med 3.06, >95%:  45%) | ba  2.68 (med 1.86, >95%:  38%) | bg  2.08 (med 1.45, >95%:  28%) | joint  3.10 (med 2.51, >95%:  78%) 
+t 30-61s   n= 12218 | pos  5.13 (med 3.51, >95%:  60%) | vel  2.25 (med 1.50, >95%:  29%) | tilt  1.87 (med 1.13, >95%:  19%) | yaw  9.97 (med 3.22, >95%:  46%) | ba  3.50 (med 2.53, >95%:  49%) | bg  2.08 (med 1.40, >95%:  27%) | joint  3.61 (med 2.90, >95%:  84%) 
+error rms vs predicted sigma (rms over samples, all)
+  pos   err rms 0.6051  pred sigma rms 0.2761  ratio 2.19
+  vel   err rms 0.1691  pred sigma rms 0.1459  ratio 1.16
+  tilt  err rms 0.0160  pred sigma rms 0.0157  ratio 1.02
+  yaw   err rms 0.0272  pred sigma rms 0.0113  ratio 2.41
+  ba    err rms 0.0286  pred sigma rms 0.0199  ratio 1.44
+  bg    err rms 0.0064  pred sigma rms 0.0043  ratio 1.48
+NIS msckf batches: n=68350 mean m2/k (pooled) 0.484; per-batch median m2/k 0.415; mean dof 20.8; frac m2 > chi2 95% 0.0%; frac < 5% quantile 57.3%
+   ro: n=15541 pooled m2/k 0.558
+   fo: n=25513 pooled m2/k 0.620
+   wa: n=27296 pooled m2/k 0.343

@@ -1,0 +1,63 @@
+{
+  "status": "passed_debug_only",
+  "role": "loader/model wiring diagnostic; not Stage2 training, tuning, model selection, or generalization evidence",
+  "stage1_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/translation_pose_labels",
+  "train_flights": [
+    "s3v3tr-fo-9308700",
+    "s3v3tr-ro-9301288",
+    "s3v3tr-wa-9306200"
+  ],
+  "val_flights": [
+    "s3v3va-fo-9300452",
+    "s3v3va-ro-9300009",
+    "s3v3va-wa-9300300"
+  ],
+  "updates": 8,
+  "seed": 116,
+  "loss_by_update": [
+    0.07058076560497284,
+    0.06725818663835526,
+    0.10848484188318253,
+    0.046393584460020065,
+    0.025391453877091408,
+    0.07495564222335815,
+    0.033851493149995804,
+    0.04965658485889435
+  ],
+  "validation_forward_only": [
+    {
+      "flight": "s3v3va-fo-9300452",
+      "index": 0,
+      "finite": true
+    },
+    {
+      "flight": "s3v3va-fo-9300452",
+      "index": 100,
+      "finite": true
+    },
+    {
+      "flight": "s3v3va-ro-9300009",
+      "index": 0,
+      "finite": true
+    },
+    {
+      "flight": "s3v3va-ro-9300009",
+      "index": 100,
+      "finite": true
+    },
+    {
+      "flight": "s3v3va-wa-9300300",
+      "index": 0,
+      "finite": true
+    },
+    {
+      "flight": "s3v3va-wa-9300300",
+      "index": 100,
+      "finite": true
+    }
+  ],
+  "parameter_count": 8579,
+  "loader_input_contract": "images0 endpoints + IMU mean/std + duration + K5/K10 + normalized K intrinsics; GT body displacement target only",
+  "training_source_hash": "d1db3bd799a14aee48928471311440b31d0476184fdcb4800781cf7650c10153",
+  "output_checkpoint": "none"
+}

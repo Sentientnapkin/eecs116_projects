@@ -1,0 +1,48 @@
+{
+  "updated_utc": "2026-11-28T01:32:19Z",
+  "mode": "Luna reviews; detached bounded scripts; no polling agents",
+  "tracks": [
+    {
+      "agent": "r4_rotation_learning",
+      "gate": "Standalone rotation residual pilot: gyro vs IMU-only vs images+IMU",
+      "prerequisite": "local rotation oracle QA passed; 128 train-label files ready",
+      "promotion_requires": [
+        "causal/extrinsic/index parity",
+        "validation improvement beyond IMU-only",
+        "per-flight bias and temporal correlation checks",
+        "matched downstream ATE",
+        "actual WASM fuel"
+      ]
+    },
+    {
+      "agent": "r4_strong_oracles",
+      "gate": "Exact fixed 0.25-second measurement/clone alignment",
+      "prerequisite": "audit clone cadence flags; preserve matched baseline",
+      "promotion_requires": [
+        "actual exact reference timestamps",
+        "matched cadence control vs current baseline",
+        "no missing/failed rows",
+        "conditional confirmation"
+      ]
+    },
+    {
+      "agent": "r5_speed_direction",
+      "gate": "Ongoing speed-only vs direction-only oracle headroom; conditional cached speed replay",
+      "prerequisite": "existing current-harness controls and scene-balanced manifests",
+      "promotion_requires": [
+        "units/low-speed and acceptance audit",
+        "headroom on screen",
+        "episode-disjoint confirmation",
+        "causal cached prediction timing and native prior semantics"
+      ]
+    }
+  ],
+  "constraints": {
+    "current_best_untouched": true,
+    "hidden_evaluation": false,
+    "heldout_test_access": false,
+    "git_data_or_binary_uploads": false,
+    "local_dataset_limit_bytes": 600000000000,
+    "no_live_model_waiting": true
+  }
+}

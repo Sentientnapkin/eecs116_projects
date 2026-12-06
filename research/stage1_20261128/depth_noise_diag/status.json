@@ -1,0 +1,301 @@
+{
+  "arms": [
+    "perfect_control",
+    "landmark_iid10",
+    "shared_scale_plus10",
+    "shared_scale_minus10"
+  ],
+  "completed_utc": "2026-11-28T17:57:15Z",
+  "current_episode": null,
+  "depth_assets_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/out",
+  "episodes": [
+    "s3v3va-ro-9300005",
+    "s3v3va-wa-9300305",
+    "s3v3va-fo-9300457"
+  ],
+  "injection": "iid Gaussian per accepted landmark query OR one episode-persistent multiplicative +/-10% scale",
+  "max_active_map_bytes": 184320000,
+  "results": {
+    "s3v3va-fo-9300457": {
+      "landmark_iid10": {
+        "ate_full_m": 0.5887669045348153,
+        "drow": [
+          1499,
+          186,
+          1313,
+          186,
+          158,
+          28,
+          28
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.13244540900000001,
+        "nis_n": 186,
+        "nis_p95": 3.3629028575,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-fo-9300457-d35b4307/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-fo-9300457-d35b4307/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt",
+        "wasm_sha256": "d35b4307c2c5129f88be3f9e3e2722e3e3f2c54abf48793c06b65e134fdcbd81"
+      },
+      "perfect_control": {
+        "ate_full_m": 0.3396524429769103,
+        "drow": [
+          1517,
+          188,
+          1329,
+          188,
+          159,
+          29,
+          29
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": false,
+        "matched_baseline_abs_delta_m": 0.0,
+        "matched_corrected_depth24_ate_m": 0.3396524429769103,
+        "nis_median": 0.09146950635000001,
+        "nis_n": 188,
+        "nis_p95": 3.5505216690000014,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-fo-9300457-0b9073ca/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-fo-9300457-0b9073ca/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt",
+        "wasm_sha256": "0b9073cab511b1f7950ec93ad29c19d92e6f9b7d903c4c814b08a20057c4a8c0"
+      },
+      "shared_scale_minus10": {
+        "ate_full_m": 0.8297870780051977,
+        "drow": [
+          1552,
+          191,
+          1361,
+          191,
+          162,
+          29,
+          29
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.176530051,
+        "nis_n": 191,
+        "nis_p95": 2.9269198750000003,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-fo-9300457-60ee6d36/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-fo-9300457-60ee6d36/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt",
+        "wasm_sha256": "60ee6d36cf1e635c8d315ad579b7882214b8042a637c705360e651d3cf703a6b"
+      },
+      "shared_scale_plus10": {
+        "ate_full_m": 0.4335264958921772,
+        "drow": [
+          1511,
+          170,
+          1341,
+          170,
+          145,
+          25,
+          25
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.13846554249999998,
+        "nis_n": 170,
+        "nis_p95": 3.416980624499996,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-fo-9300457-b7e49a6b/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-fo-9300457-b7e49a6b/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt",
+        "wasm_sha256": "b7e49a6bb9867a39db66d849a3545cfa78f99fc3f6c31549e48c9d433fac012d"
+      }
+    },
+    "s3v3va-ro-9300005": {
+      "landmark_iid10": {
+        "ate_full_m": 0.21958199450445107,
+        "drow": [
+          1263,
+          627,
+          636,
+          627,
+          604,
+          23,
+          23
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.147047111,
+        "nis_n": 627,
+        "nis_p95": 0.8284640111999988,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-ro-9300005-ad813c22/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-ro-9300005-ad813c22/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt",
+        "wasm_sha256": "ad813c22c40380d9ca4594f34d25cdebd043559076161a1053e444ee8fa0cd1b"
+      },
+      "perfect_control": {
+        "ate_full_m": 0.22502079822382431,
+        "drow": [
+          1254,
+          592,
+          662,
+          592,
+          566,
+          26,
+          26
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": false,
+        "matched_baseline_abs_delta_m": 0.0,
+        "matched_corrected_depth24_ate_m": 0.22502079822382431,
+        "nis_median": 0.126192168,
+        "nis_n": 592,
+        "nis_p95": 0.9077958476999995,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-ro-9300005-0595bb7e/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-ro-9300005-0595bb7e/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt",
+        "wasm_sha256": "0595bb7ebaf20572daaa57f9489c1fc2a11d1eb5e599070fa5e482ad1da85fb9"
+      },
+      "shared_scale_minus10": {
+        "ate_full_m": 0.24039007620004071,
+        "drow": [
+          1244,
+          591,
+          653,
+          591,
+          566,
+          25,
+          25
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.169874578,
+        "nis_n": 591,
+        "nis_p95": 0.8496072775,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-ro-9300005-9bf01f4a/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-ro-9300005-9bf01f4a/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt",
+        "wasm_sha256": "9bf01f4a9a2484705014f48fa3132300658067d8621095c78abfdb255433791e"
+      },
+      "shared_scale_plus10": {
+        "ate_full_m": 0.24208680697996576,
+        "drow": [
+          1246,
+          621,
+          625,
+          621,
+          596,
+          25,
+          25
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.149616692,
+        "nis_n": 621,
+        "nis_p95": 0.852444949,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-ro-9300005-7feaf929/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-ro-9300005-7feaf929/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt",
+        "wasm_sha256": "7feaf9298734ab0902f81b1df7454c54020cb319dffbac47599480141717c533"
+      }
+    },
+    "s3v3va-wa-9300305": {
+      "landmark_iid10": {
+        "ate_full_m": 0.48226047455615156,
+        "drow": [
+          1773,
+          507,
+          1266,
+          507,
+          500,
+          7,
+          7
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.0383981631,
+        "nis_n": 507,
+        "nis_p95": 0.34026078169999996,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-wa-9300305-170a62db/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_landmark_iid10_s3v3va-wa-9300305-170a62db/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt",
+        "wasm_sha256": "170a62dbe5a70a06cbff65c263bbe16b9d7ce7263c9b754291f47f66b4768655"
+      },
+      "perfect_control": {
+        "ate_full_m": 0.3557361824287469,
+        "drow": [
+          1779,
+          509,
+          1270,
+          509,
+          499,
+          10,
+          10
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": false,
+        "matched_baseline_abs_delta_m": 0.0,
+        "matched_corrected_depth24_ate_m": 0.3557361824287469,
+        "nis_median": 0.0266357451,
+        "nis_n": 509,
+        "nis_p95": 0.28079443939999893,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-wa-9300305-287176d2/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_perfect_control_s3v3va-wa-9300305-287176d2/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt",
+        "wasm_sha256": "287176d2c279f9cfdee19ed4d911f4a7eaa9f761970fc91da122a9cb32ebdcd5"
+      },
+      "shared_scale_minus10": {
+        "ate_full_m": 0.6931404468822596,
+        "drow": [
+          1777,
+          500,
+          1277,
+          500,
+          492,
+          8,
+          8
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.0363299379,
+        "nis_n": 500,
+        "nis_p95": 0.2683733557999999,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-wa-9300305-3dfa2dd8/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_minus10_s3v3va-wa-9300305-3dfa2dd8/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt",
+        "wasm_sha256": "3dfa2dd80dbbdd9b1ab3575ff8239b07937f9f0ec2d51f811110f57bdd434297"
+      },
+      "shared_scale_plus10": {
+        "ate_full_m": 0.8523207235333679,
+        "drow": [
+          1806,
+          478,
+          1328,
+          478,
+          471,
+          7,
+          7
+        ],
+        "filled_full": 0,
+        "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10 DEPTH_SIGMA_MIN=0.005 DENSE_DEPTH_TRANSPORT=1",
+        "injected_measurements": true,
+        "nis_median": 0.03044859865,
+        "nis_n": 478,
+        "nis_p95": 0.26506278304999975,
+        "scores": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-wa-9300305-31410dfd/scores.json",
+        "status": "complete",
+        "stderr": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth_noise_diag/runs/depthdiag_shared_scale_plus10_s3v3va-wa-9300305-31410dfd/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt",
+        "wasm_sha256": "31410dfdcc504434d09cc4fdafb3157e2a606344411de4ef3188813cc47f6457"
+      }
+    }
+  },
+  "scope": "3 existing validation episodes, one per class; 4 matched arms; no downloads or submission evaluator",
+  "seed": "fixed xorshift32 seed 0x71a2c39d; each episode Wasm process restarts same sequence",
+  "sigma_frac_covariance_all_arms": 0.1,
+  "started_utc": "2026-11-28T17:53:17Z",
+  "status": "complete"
+}

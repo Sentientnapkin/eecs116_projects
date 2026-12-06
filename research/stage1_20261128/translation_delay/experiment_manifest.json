@@ -1,0 +1,53 @@
+{
+  "status": "pilot_complete_limited_feasibility",
+  "created_utc": "2026-11-28",
+  "baseline": {
+    "wasm": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/snace6e1/solution.wasm",
+    "sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "source_input": "/data/backups/rganapa/Sebastian/tmp/stage1_relative_translation.c",
+    "source_sha256": "8e946e63bf7c9e008bf3e3e68d43978bbada3041c24c3f02d067074e43df8537",
+    "or0_final_wasm_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8"
+  },
+  "episode": {
+    "id": "s3v3va-wa-9300305",
+    "class": "warehouse",
+    "archive": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300305.zip",
+    "source": "screen_manifest.json"
+  },
+  "policy": {
+    "evaluation_policy": "../evaluation_policy.json",
+    "ground_truth": "local measurement synthesis and diagnostics only",
+    "hidden_test": "not used",
+    "worker_limit": 2,
+    "new_downloads": false,
+    "baseline_and_inert_control_exact_ate_identity": true
+  },
+  "measurement": {
+    "definition": "R_reference.T @ (p_current-p_reference)",
+    "pair_selection": "oldest and newest exact retained clones at clone-add event",
+    "event_cadence": "one measurement attempt per clone-add event after an endpoint pair exists",
+    "delay_frames": [0, 1, 2, 4],
+    "frame_period_seconds": 0.05,
+    "relative_sigma": [0.0, 0.05],
+    "absolute_sigma_m": 0.002,
+    "ar_tau_seconds": [1.0, 2.0],
+    "persistent_common_scale_std": 0.10,
+    "filter_assumed_covariance": "diag((relative_sigma*norm(displacement)+0.002)^2 I) per event; assumes independent events",
+    "generated_noise_covariance": "per-axis AR(1), rho=exp(-event_dt_seconds/tau), unit process rescaled by current event sigma; shared episode-scale multiplier"
+  },
+  "delivery_rules": {
+    "causal": true,
+    "generation_at_event_time": true,
+    "endpoint_lookup": "exact clone IDs and exact mapped raw frame IDs at delivery",
+    "nearest_age_substitution": false,
+    "missing_endpoint": "drop and count",
+    "episode_end_before_due": "pending and count separately"
+  },
+  "artifacts": {
+    "generator": "generate_source.py",
+    "pilot_runner": "run_pilot.py",
+    "status": "status.json",
+    "audit": "pilot_audit.json",
+    "math_provenance": "math_provenance.json"
+  }
+}

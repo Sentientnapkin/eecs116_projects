@@ -1,0 +1,227 @@
+{
+  "or0_compileout": {
+    "sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "expected_baseline_sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "hash_identical": true,
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/variants/or0_depth_compileout/solution.wasm",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10"
+  },
+  "or1_depth_off_build": {
+    "sha256": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "expected_fixedclone_control_sha256": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "hash_identical": true,
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/variants/or1_off_depth/solution.wasm",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=0 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10"
+  },
+  "or1_depth_off": {
+    "name": "or1_off_depth",
+    "sha256": "f8131669518475085cb72bf185b83a405810eed66e244950f6fd56f0773f9aa0",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=0 DEPTH_TRACE=0 DEPTH_SIGMA_FRAC=0.10",
+    "ate_full": 0.8866927699066314,
+    "filled_full": 0,
+    "completed": true,
+    "DROW_try_hit_miss_added_applied_gate_reject_fallback": null,
+    "DTR_observation_rows": 0,
+    "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/or1_off_depth-f8131669/scores.json",
+    "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/or1_off_depth-f8131669/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt",
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/variants/or1_off_depth/solution.wasm",
+    "anchor_ate_full": 0.8866927699066314,
+    "active_off_ate_identity": true
+  },
+  "finite10": {
+    "name": "finite10",
+    "sha256": "07af9f54f652f6a6df087371c4847b40b43d6cfdedf0c3932061e57f2710255d",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=1 DEPTH_SIGMA_FRAC=0.1 DEPTH_SIGMA_MIN=0.005",
+    "ate_full": 0.9407732051171948,
+    "filled_full": 0,
+    "completed": true,
+    "DROW_try_hit_miss_added_applied_gate_reject_fallback": [
+      1591,
+      682,
+      909,
+      682,
+      571,
+      111,
+      111
+    ],
+    "DTR_observation_rows": 9379,
+    "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/finite10-07af9f54/scores.json",
+    "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/finite10-07af9f54/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt",
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/variants/finite10/solution.wasm"
+  },
+  "nearhard1": {
+    "name": "nearhard1",
+    "sha256": "9cee0a21a1ec96ec124cdba1c153cb2ef7165fae9fc48d6459e2557296078afc",
+    "flags": "PRIOR_MODE=1 START_STD=2.0 SPEED_STD=1.0 AB_ZUPT=0 ITER_UPD=1 INV_LAT=0 INV_VZ=0 EDGE=0 SN=1 NS_GCOST=1 MAX_CLONES=8 MAX_OBS=10 AN_ACE=1 AN_DTH=4.0 AN_CEF=6 EDGE=1 EDGE_MYTH=10.0 OR=1 DEPTH_ORACLE_ON=1 DEPTH_USE=1 DEPTH_TRACE=1 DEPTH_SIGMA_FRAC=0.01 DEPTH_SIGMA_MIN=0.005",
+    "ate_full": 0.9206592700965041,
+    "filled_full": 0,
+    "completed": true,
+    "DROW_try_hit_miss_added_applied_gate_reject_fallback": [
+      1618,
+      656,
+      962,
+      656,
+      446,
+      210,
+      210
+    ],
+    "DTR_observation_rows": 10071,
+    "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/nearhard1-9cee0a21/scores.json",
+    "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs/nearhard1-9cee0a21/s3v3va-wa-9300300/report/logs/dc7e1f94d9607a595e7d8468dab5ea0eeaae273b/stderr.txt",
+    "wasm_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/builds/variants/nearhard1/solution.wasm"
+  },
+  "episode": "s3v3va-wa-9300300.zip",
+  "status": "renderer_measurement_integrated_bounded_3class_diagnostic_ate_gate_failed",
+  "screen3_active_off_trace": {
+    "source_sha256": "5d888d4d72f478d3620d50a78b64c689c8fb7019815fb9406d3defa32a0bac83",
+    "episodes": [
+      {
+        "episode": "s3v3va-ro-9300005",
+        "trace_ate": 0.25119342545661555,
+        "anchor_ate": 0.25119342545661555,
+        "identity": true,
+        "obs_rows": 7717,
+        "trace_file": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/track_depth_trace_s3v3va-ro-9300005.txt",
+        "trace_log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/runs/r4_depth_trace_screen3_s3v3va-ro-9300005-5d888d4d/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt"
+      },
+      {
+        "episode": "s3v3va-wa-9300305",
+        "trace_ate": 0.3862578264722624,
+        "anchor_ate": 0.3862578264722624,
+        "identity": true,
+        "obs_rows": 11294,
+        "trace_file": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/track_depth_trace_s3v3va-wa-9300305.txt",
+        "trace_log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/runs/r4_depth_trace_screen3_s3v3va-wa-9300305-5d888d4d/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt"
+      },
+      {
+        "episode": "s3v3va-fo-9300457",
+        "trace_ate": 0.31793105061083277,
+        "anchor_ate": 0.31793105061083277,
+        "identity": true,
+        "obs_rows": 7889,
+        "trace_file": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/track_depth_trace_s3v3va-fo-9300457.txt",
+        "trace_log": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/runs/r4_depth_trace_screen3_s3v3va-fo-9300457-5d888d4d/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt"
+      }
+    ]
+  },
+  "screen3_finite10": {
+    "status": "gate_failed_stop",
+    "episodes": [
+      {
+        "episode": "s3v3va-ro-9300005",
+        "baseline_ate_full": 0.25119342545661555,
+        "finite10_ate_full": 0.4470481404920065,
+        "ate_delta": 0.19585471503539092,
+        "header_entries": 115515,
+        "sha256": "712952e48e0a8847325b81e31f791dbc1b8eeb9e1d7220c98b22682d1754d4e3",
+        "DROW_try_hit_miss_added_applied_gate_reject_fallback": [
+          1240,
+          789,
+          451,
+          789,
+          500,
+          289,
+          289
+        ],
+        "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-ro-9300005-712952e4/scores.json",
+        "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-ro-9300005-712952e4/s3v3va-ro-9300005/report/logs/d28533248b06770712d2101fc8c6126f43cae360/stderr.txt"
+      },
+      {
+        "episode": "s3v3va-wa-9300305",
+        "baseline_ate_full": 0.3862578264722624,
+        "finite10_ate_full": 1.054401603523419,
+        "ate_delta": 0.6681437770511565,
+        "header_entries": 48399,
+        "sha256": "9fce8d13b422b49e4f60bb2085302db3876733dc08923f8c5ec7f58c88de32e2",
+        "DROW_try_hit_miss_added_applied_gate_reject_fallback": [
+          1802,
+          12,
+          1790,
+          12,
+          6,
+          6,
+          6
+        ],
+        "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-wa-9300305-9fce8d13/scores.json",
+        "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-wa-9300305-9fce8d13/s3v3va-wa-9300305/report/logs/dddc4d5624833bc1611a39575d520256ec5b6d67/stderr.txt"
+      },
+      {
+        "episode": "s3v3va-fo-9300457",
+        "baseline_ate_full": 0.31793105061083277,
+        "finite10_ate_full": 0.4991465822968078,
+        "ate_delta": 0.18121553168597504,
+        "header_entries": 29216,
+        "sha256": "b6c04afe7c1830c14cc37a722dd0d3f15003da567e67496d94af7c76d76fd194",
+        "DROW_try_hit_miss_added_applied_gate_reject_fallback": [
+          1510,
+          95,
+          1415,
+          95,
+          41,
+          54,
+          54
+        ],
+        "scores_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-fo-9300457-b6c04afe/scores.json",
+        "stderr_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/depth/measurement_runs_screen3/screen3_finite10_s3v3va-fo-9300457-b6c04afe/s3v3va-fo-9300457/report/logs/e517211bb9718442ff029c57887a31b5a4ee2ef1/stderr.txt"
+      }
+    ],
+    "selection": "one frozen screen episode per class (room, warehouse, forest)",
+    "variance_assumption": "sigma_z=max(0.10*z, 5 mm); whitened scalar optical-Z residual row added to visual feature rows before feature nuisance QR; scalar row was not treated as independent after any shared scale perturbation because no scale perturbation was run",
+    "ATE_gate_passed": false,
+    "why_stopped": "All three finite-variance renderer-depth runs regressed ATE; warehouse/forest lookup overlap with baseline atlas also collapsed after filter divergence. No near-hard, injected independent error, shared-scale, or 24-flight screen was run."
+  },
+  "screen3_cost": {
+    "depth_outputs_bytes": 240921420,
+    "per_flight_bytes": {
+      "s3v3va-ro-9300005": 55599466,
+      "s3v3va-wa-9300305": 60493969,
+      "s3v3va-fo-9300457": 124827985
+    },
+    "screen24_linear_storage_estimate_bytes": 1927371360.0,
+    "bulk_screen_authorized_or_run": false
+  },
+  "screen3_render_validity": {
+    "s3v3va-ro-9300005": {
+      "shape": [
+        1200,
+        240,
+        320
+      ],
+      "dtype": "float16",
+      "valid_fraction": 0.9999985134548611,
+      "valid_fraction_min": 0.9997135416666667,
+      "valid_fraction_max": 1.0,
+      "bytes": 55599466,
+      "depth_units": "meters; optical-axis z; invalid=inf",
+      "timing": "sharp mid-exposure at episode camera timestamps"
+    },
+    "s3v3va-wa-9300305": {
+      "shape": [
+        1200,
+        240,
+        320
+      ],
+      "dtype": "float16",
+      "valid_fraction": 1.0,
+      "valid_fraction_min": 1.0,
+      "valid_fraction_max": 1.0,
+      "bytes": 60493969,
+      "depth_units": "meters; optical-axis z; invalid=inf",
+      "timing": "sharp mid-exposure at episode camera timestamps"
+    },
+    "s3v3va-fo-9300457": {
+      "shape": [
+        1200,
+        240,
+        320
+      ],
+      "dtype": "float16",
+      "valid_fraction": 0.9405564344618056,
+      "valid_fraction_min": 0.6301822916666666,
+      "valid_fraction_max": 1.0,
+      "bytes": 124827985,
+      "depth_units": "meters; optical-axis z; invalid=inf",
+      "timing": "sharp mid-exposure at episode camera timestamps"
+    }
+  }
+}

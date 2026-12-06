@@ -1,0 +1,110 @@
+{
+  "status": "complete",
+  "scope": "local cached predictions and GT-only oracle; no neural inference fuel, no TEST/server",
+  "checkpoint_sha256": "69ffceb359c933d353aa9f888e16e0ae1b90bf87fdcb2d6007a6f85678181cce",
+  "pred_sha256": "c1b7ea2355b97075c857406c8a8720d867b80b0cec00ee249aa3db4ba92625f5",
+  "cal_pred_sha256": "c675d5821796f73fc026233010f40b4a3bb085056b7b71109d895a5f589ab601",
+  "reference_pred_sha256": "62d22244846ed19befecdf290821cc19733e9757bc54d406997bb1e7e69c1c11",
+  "exact_pair_input_hash_parity": 11448,
+  "parity_mismatches": 0,
+  "cal24": {
+    "flights": 24,
+    "pairs": 5736,
+    "isotropic_uncentered_residual_rms_sigma_m": 0.06858536044372686,
+    "bias_pred_minus_gt_m": [
+      0.007453864830361326,
+      0.0008885225360929726,
+      -0.008606645269417585
+    ],
+    "adjacent_nonoverlap_residual_component_correlation": [
+      0.5865647455921847,
+      0.6307381113896927,
+      0.5445413703046331
+    ],
+    "lag_pairs": 5712
+  },
+  "predeclared": "clone every 5, max 8; every 5 frame exact K5 factors; same covariance and schedule in model and oracle, no bias correction; no tuning on panel",
+  "arms": {
+    "s3v3va-fo-9300553/same_policy_no_measurement": {
+      "class": "forest",
+      "ate_full_m": 0.4482881201841895,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "bcf552a139e7f1700efa5d505da004d3c8e6cd1a220b1904191efcd7eab4902e",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-fo-9300553_same_policy_no_measurement-bcf552a1/scores.json"
+    },
+    "s3v3va-fo-9300553/cached_translation": {
+      "class": "forest",
+      "ate_full_m": 0.8241575328896432,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "7f3e14742831f03f8c576f4b2354948e2c7d5bb14230cb068caceb4870dba124",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-fo-9300553_cached_translation-7f3e1474/scores.json"
+    },
+    "s3v3va-fo-9300553/oracle_translation": {
+      "class": "forest",
+      "ate_full_m": 0.5934791207982143,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "b7398951ac652a440fe93a4af71a6ec8e5fe463621d822558f51a1172bbdd735",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-fo-9300553_oracle_translation-b7398951/scores.json"
+    },
+    "s3v3va-ro-9300205/same_policy_no_measurement": {
+      "class": "room",
+      "ate_full_m": 1.1095375592764076,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "bcf552a139e7f1700efa5d505da004d3c8e6cd1a220b1904191efcd7eab4902e",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-ro-9300205_same_policy_no_measurement-bcf552a1/scores.json"
+    },
+    "s3v3va-ro-9300205/cached_translation": {
+      "class": "room",
+      "ate_full_m": 0.3691790671056417,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "a71ebc15196a4c72624d1f0a7aa1c018ccf50426d835e1c316afd822426ec356",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-ro-9300205_cached_translation-a71ebc15/scores.json"
+    },
+    "s3v3va-ro-9300205/oracle_translation": {
+      "class": "room",
+      "ate_full_m": 0.2601917102095643,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "f0246beb5d63b8e937103f5aeb86a82d454504c22652877f32701b06589e6fb8",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-ro-9300205_oracle_translation-f0246beb/scores.json"
+    },
+    "s3v3va-wa-h9500095/same_policy_no_measurement": {
+      "class": "warehouse",
+      "ate_full_m": 0.5759392990597865,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "bcf552a139e7f1700efa5d505da004d3c8e6cd1a220b1904191efcd7eab4902e",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-wa-h9500095_same_policy_no_measurement-bcf552a1/scores.json"
+    },
+    "s3v3va-wa-h9500095/cached_translation": {
+      "class": "warehouse",
+      "ate_full_m": 0.8615709720773707,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "616f20cd1b8cf5b2b393d9c69c0110b062f184cb02056e3679cf9e0461943d5a",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-wa-h9500095_cached_translation-616f20cd/scores.json"
+    },
+    "s3v3va-wa-h9500095/oracle_translation": {
+      "class": "warehouse",
+      "ate_full_m": 0.527555385137467,
+      "pairs": 239,
+      "skips": 0,
+      "event_pair_sha256": "40a04a17c55be35b94f6f3a982146b2cac191efee82b88fe43a70b5fb4168e66",
+      "wasm_sha256": "51b50d2bd97d52f34259128c7d33dc8452e6c35961771caff892cfa4026fbf0d",
+      "score_path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_512_evaluation/k5_fusion/artifacts/runs/s3v3va-wa-h9500095_oracle_translation-51b50d2b/scores.json"
+    }
+  }
+}

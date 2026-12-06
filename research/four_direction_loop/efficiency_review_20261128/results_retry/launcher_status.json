@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "pid": 2835798,
+  "exec_session_id": 11416,
+  "launched_utc": "2026-11-28T18:26:52Z",
+  "phase": "complete",
+  "source_revision": "v2: production ITER_UPD=1 compact preprocessor branch",
+  "source_sha256": "368673b5e21ed4172927f7dc18d7c397ad8fe3ddd620dcf5e18b301e01b6d443",
+  "previous_identity_proof_reused": false,
+  "reason": "instrumented source changed; identity must be rerun",
+  "workers": 2,
+  "profile_flights": 6,
+  "frames_per_flight": 1200,
+  "capacity_reservation_name": "r4_msckf_split_20261128",
+  "capacity_reservation_bytes": 2000000000,
+  "invalid_previous_result": "../results/result.json",
+  "logs": [
+    "results_retry/launcher.log",
+    "results_retry/build.log",
+    "results_retry/identity.log",
+    "results_retry/profile.log"
+  ],
+  "fuel_measurement_valid": true
+}

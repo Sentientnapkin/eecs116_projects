@@ -1,0 +1,54 @@
+{
+  "created_utc": "2026-11-28T04:23:02.987607+00:00",
+  "status": "active",
+  "baseline": {
+    "artifact": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/snace6e1/solution.wasm",
+    "sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "source": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/base_sn.c",
+    "flags": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/snace6e1/flags.txt"
+  },
+  "evaluation": {
+    "screen": "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/screen_manifest.json",
+    "confirmation": "/data/backups/rganapa/Sebastian/gen3/research/round4_20261127/strong/confirm_manifest.json",
+    "holdout": "stage3 TEST 745 flights - forbidden during development",
+    "caveat": "screen and confirmation are episode-disjoint but share scenes; do not claim unseen-scene generalization"
+  },
+  "rules": {
+    "dataset_storage_cap_bytes": 600000000000,
+    "stream_hf": true,
+    "max_eval_workers_per_task": 2,
+    "no_hidden_submissions": true,
+    "no_current_best_mutations": true,
+    "no_git_data_or_weights": true,
+    "one_intervention_at_a_time": true,
+    "ground_truth": "local diagnostics only, never deployment inputs",
+    "compute": "bounded scripts, atomic status, resumable outputs, stop on failed parity"
+  },
+  "tasks": {
+    "small_cnn": {
+      "status": "screen_complete_no_promotion",
+      "model": "gpt-6-luna",
+      "baseline_ate": 0.4500300853760925,
+      "variant_ate": 0.4674
+    },
+    "frequency": {
+      "status": "sliding_inference_implementation_resumed",
+      "model": "gpt-6-luna"
+    },
+    "depth": {
+      "status": "renderer_track_integration_resumed",
+      "model": "gpt-6-luna"
+    },
+    "relative_translation": {
+      "status": "pilot_complete_screen_pending",
+      "pid": 1908602,
+      "status_path": "relative_translation/status.json"
+    },
+    "infrastructure": {
+      "status": "partial_storage_audit_gen3_timeout_downloads_blocked",
+      "pid": 1908601,
+      "status_path": "infrastructure_status.json"
+    }
+  },
+  "updated_utc": "2026-11-28T04:44:00.169142+00:00"
+}

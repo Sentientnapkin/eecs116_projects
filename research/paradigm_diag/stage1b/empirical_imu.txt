@@ -1,0 +1,13 @@
+a: empirical white-noise std per axis [0.2818082  0.28174867 0.28042275] (config 0.28);  initial |bias| mean 0.0983 max 0.2180
+   T= 1s windowdiff var 8.626e-04 (noise part 7.91e-04) -> q = 0.01033 /sqrt(s)
+   T= 2s windowdiff var 4.193e-04 (noise part 3.96e-04) -> q = 0.00420 /sqrt(s)
+   T= 4s windowdiff var 2.127e-04 (noise part 1.98e-04) -> q = 0.00236 /sqrt(s)
+   T= 8s windowdiff var 1.012e-04 (noise part 9.89e-05) -> q = 0.00066 /sqrt(s)
+   T=16s windowdiff var 6.044e-05 (noise part 4.95e-05) -> q = 0.00101 /sqrt(s)
+g: empirical white-noise std per axis [0.07007852 0.07007376 0.07000066] (config 0.07);  initial |bias| mean 0.0100 max 0.0282
+   T= 1s windowdiff var 7.204e-05 (noise part 4.91e-05) -> q = 0.00587 /sqrt(s)
+   T= 2s windowdiff var 3.143e-05 (noise part 2.45e-05) -> q = 0.00227 /sqrt(s)
+   T= 4s windowdiff var 1.592e-05 (noise part 1.23e-05) -> q = 0.00117 /sqrt(s)
+   T= 8s windowdiff var 8.642e-06 (noise part 6.13e-06) -> q = 0.00069 /sqrt(s)
+   T=16s windowdiff var 7.627e-06 (noise part 3.07e-06) -> q = 0.00065 /sqrt(s)
+filter assumption: ACCEL_BIAS_WALK 0.001, GYRO_BIAS_WALK 0.0006 per sqrt(s); config per-sample 0.001/0.0006 => per sqrt(s) = x sqrt(200): 0.01414 / 0.00849

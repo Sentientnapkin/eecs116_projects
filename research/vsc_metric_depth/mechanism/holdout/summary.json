@@ -1,0 +1,1200 @@
+{
+  "completed": 12,
+  "expected": 12,
+  "summary": {
+    "off": {
+      "mean_ate_m": 0.5474662998687035,
+      "median_ate_m": 0.4918251932542669,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7111224042175084,
+      "mean_delta_m": 0.0,
+      "paired_95_ci_m": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "degraded": 0,
+      "mean_fuel": 2324432.599930556,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.5530137938326779,
+          "mean_delta_m": 0.0
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5419188059047291,
+          "mean_delta_m": 0.0
+        }
+      }
+    },
+    "cnn": {
+      "mean_ate_m": 0.5805645576173047,
+      "median_ate_m": 0.613119188944472,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7508188249493576,
+      "mean_delta_m": 0.03309825774860132,
+      "paired_95_ci_m": [
+        -0.020894177364074017,
+        0.08712592879516162
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2321367.054097222,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.6238089558795101,
+          "mean_delta_m": 0.07079516204683213
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5373201593550996,
+          "mean_delta_m": -0.004598646549629502
+        }
+      }
+    },
+    "exact": {
+      "mean_ate_m": 0.5721775070016597,
+      "median_ate_m": 0.5152549294976805,
+      "worst_ate_m": 1.0122120961960654,
+      "hard_top6_baseline_mean_ate_m": 0.7422765314810018,
+      "mean_delta_m": 0.02471120713295619,
+      "paired_95_ci_m": [
+        -0.033658819835523233,
+        0.09762046274988294
+      ],
+      "improved": 3,
+      "degraded": 2,
+      "mean_fuel": 2320801.482291667,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.570531566202379,
+          "mean_delta_m": 0.017517772369700924
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5738234478009405,
+          "mean_delta_m": 0.03190464189621145
+        }
+      }
+    },
+    "cnn_8x6": {
+      "mean_ate_m": 0.6412957632145363,
+      "median_ate_m": 0.667234392034409,
+      "worst_ate_m": 0.9938573907395475,
+      "hard_top6_baseline_mean_ate_m": 0.8100545667327057,
+      "mean_delta_m": 0.09382946334583271,
+      "paired_95_ci_m": [
+        0.020500800601967007,
+        0.18106887967218804
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2324658.433194444,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.7112295022430226,
+          "mean_delta_m": 0.15821570841034469
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5713620241860498,
+          "mean_delta_m": 0.029443218281320738
+        }
+      }
+    },
+    "cheap_a2": {
+      "mean_ate_m": 0.5992645715617486,
+      "median_ate_m": 0.5675578028612178,
+      "worst_ate_m": 0.8907946674146457,
+      "hard_top6_baseline_mean_ate_m": 0.7111037116168117,
+      "mean_delta_m": 0.05179827169304509,
+      "paired_95_ci_m": [
+        0.00028468323266420126,
+        0.1344111208053775
+      ],
+      "improved": 1,
+      "degraded": 4,
+      "mean_fuel": 2323531.8558333335,
+      "peak_fuel": 3878695,
+      "by_scene": {
+        "forest": {
+          "n": 6,
+          "mean_ate_m": 0.6237572790996956,
+          "mean_delta_m": 0.0707434852670175
+        },
+        "warehouse": {
+          "n": 6,
+          "mean_ate_m": 0.5747718640238018,
+          "mean_delta_m": 0.03285305811907269
+        }
+      }
+    }
+  },
+  "flights": [
+    {
+      "episode": "vsc-depth-val-fo-711-00",
+      "cache_sha256": "636dfa4956a7121d196d769bbdcd366bb9fa9c45f055b673e9507ad06eacd47e",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.42690201201867967,
+          "mean_fuel": 2281792.2958333334,
+          "p95_fuel": 3077940.65,
+          "peak_fuel": 3376089
+        },
+        "cnn": {
+          "ate_m": 0.42690201201867967,
+          "mean_fuel": 2281792.2958333334,
+          "p95_fuel": 3077940.65,
+          "peak_fuel": 3376089
+        },
+        "exact": {
+          "ate_m": 0.42690201201867967,
+          "mean_fuel": 2281792.2958333334,
+          "p95_fuel": 3077940.65,
+          "peak_fuel": 3376089
+        },
+        "cnn_8x6": {
+          "ate_m": 0.42690201201867967,
+          "mean_fuel": 2281792.2958333334,
+          "p95_fuel": 3077940.65,
+          "peak_fuel": 3376089
+        },
+        "cheap_a2": {
+          "ate_m": 0.42690201201867967,
+          "mean_fuel": 2281792.2958333334,
+          "p95_fuel": 3077940.65,
+          "peak_fuel": 3376089
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.00783859238431454,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-711-00",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-711",
+        "scene_variant": "forest-711",
+        "seed": 9907110,
+        "motion_style": "K",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 3.0,
+          "CRUISE_SPEED_MAX": 4.5,
+          "MAX_ACCELERATION": 6.0,
+          "MAX_JERK": 30.0,
+          "MAX_YAW_RATE": 2.0,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0
+        },
+        "regime": "benchmark",
+        "start": "hover",
+        "exposure_s": 0.01744,
+        "blur_space": "linear",
+        "gain": 1.765,
+        "roster_version": 3,
+        "hover_supplement": true,
+        "seconds": 60.0,
+        "hold_seconds": 1.0,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-711.glb",
+        "asset_key": "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf",
+        "source_template_id": "s3v3va-fo-h9500141"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-fo-711-01",
+      "cache_sha256": "d414505da35bbafd3680f45526d865be43963ca5a12a81e909c11f4b23367706",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.547536095928765,
+          "mean_fuel": 2121120.7533333334,
+          "p95_fuel": 3028142.3,
+          "peak_fuel": 3576017
+        },
+        "cnn": {
+          "ate_m": 0.7482707930309452,
+          "mean_fuel": 2099643.285833333,
+          "p95_fuel": 3041632.55,
+          "peak_fuel": 3374470,
+          "depth_residual": {
+            "attempted_rows": 34,
+            "mean_log_error": -0.00027515026871315155,
+            "rms_log_error": 0.5568741653359318,
+            "fraction_beyond_3sigma": 0.08823529411764706
+          }
+        },
+        "exact": {
+          "ate_m": 0.47009654682960317,
+          "mean_fuel": 2090074.895,
+          "p95_fuel": 3029668.05,
+          "peak_fuel": 3582761,
+          "depth_residual": {
+            "attempted_rows": 30,
+            "mean_log_error": 0.051303835683580094,
+            "rms_log_error": 0.535907898182,
+            "fraction_beyond_3sigma": 0.13333333333333333
+          }
+        },
+        "cnn_8x6": {
+          "ate_m": 0.8951194637963443,
+          "mean_fuel": 2115699.9991666665,
+          "p95_fuel": 3043533.85,
+          "peak_fuel": 3385482,
+          "depth_residual": {
+            "attempted_rows": 35,
+            "mean_log_error": -0.04826172132251135,
+            "rms_log_error": 0.4486753165318523,
+            "fraction_beyond_3sigma": 0.02857142857142857
+          }
+        },
+        "cheap_a2": {
+          "ate_m": 0.5315839663031581,
+          "mean_fuel": 2117220.685,
+          "p95_fuel": 3043335.1,
+          "peak_fuel": 3456940
+        }
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 48,
+        "supported": 42,
+        "displacement_m": 0.7114689424662942,
+        "estimated_depth_m": 12.193809150730681
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-711-01",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-711",
+        "scene_variant": "forest-711",
+        "seed": 9907111,
+        "motion_style": "D5",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 3.0,
+          "CRUISE_SPEED_MAX": 4.5,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.5,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "mid-flight",
+        "exposure_s": 0.0386,
+        "blur_space": "linear",
+        "gain": 1.543,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-711.glb",
+        "seconds": 85.95,
+        "hold_seconds": 0.2,
+        "crop_start_s": 25.95,
+        "asset_key": "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf",
+        "source_template_id": "s3v3va-fo-9300587"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-fo-711-02",
+      "cache_sha256": "dfd879215cfcad0cba75a43523f52adfdba0d9b3759534558606eefe8bf7f0af",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.7478477835159434,
+          "mean_fuel": 2459620.3066666666,
+          "p95_fuel": 3166941.55,
+          "peak_fuel": 3725588
+        },
+        "cnn": {
+          "ate_m": 0.785291610804858,
+          "mean_fuel": 2450759.7741666664,
+          "p95_fuel": 3164925.05,
+          "peak_fuel": 3620937,
+          "depth_residual": {
+            "attempted_rows": 48,
+            "mean_log_error": -0.028402723545021907,
+            "rms_log_error": 0.43552089457542964,
+            "fraction_beyond_3sigma": 0.041666666666666664
+          }
+        },
+        "exact": {
+          "ate_m": 1.0122120961960654,
+          "mean_fuel": 2473114.71,
+          "p95_fuel": 3181338.2,
+          "peak_fuel": 3438470,
+          "depth_residual": {
+            "attempted_rows": 45,
+            "mean_log_error": 0.05922774511131098,
+            "rms_log_error": 0.3587720336815595,
+            "fraction_beyond_3sigma": 0.044444444444444446
+          }
+        },
+        "cnn_8x6": {
+          "ate_m": 0.9938573907395475,
+          "mean_fuel": 2451031.4766666666,
+          "p95_fuel": 3158935.35,
+          "peak_fuel": 3570065,
+          "depth_residual": {
+            "attempted_rows": 48,
+            "mean_log_error": -0.02095717832102573,
+            "rms_log_error": 0.5360814686827976,
+            "fraction_beyond_3sigma": 0.08333333333333333
+          }
+        },
+        "cheap_a2": {
+          "ate_m": 0.7636877575373707,
+          "mean_fuel": 2449908.6675,
+          "p95_fuel": 3176948.65,
+          "peak_fuel": 3487638
+        }
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 64,
+        "supported": 51,
+        "displacement_m": 0.38752746984019243,
+        "estimated_depth_m": 11.811975836020688
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-711-02",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-711",
+        "scene_variant": "forest-711",
+        "seed": 9907112,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "free-yaw",
+        "start": "mid-flight",
+        "exposure_s": 0.00586,
+        "blur_space": "linear",
+        "gain": 1.715,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-711.glb",
+        "seconds": 87.95,
+        "hold_seconds": 0.2,
+        "crop_start_s": 27.95,
+        "asset_key": "sha256:6574f9751053135aa0881c159265914a544997cfe0d832422e52298becc1e1bf",
+        "source_template_id": "s3v3va-fo-9300569"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-711-07",
+      "cache_sha256": "c14495e66715d1f2ba7fb4209472e324a2dfacfc570246df6658f74e297ba1ea",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.2853811555558889,
+          "mean_fuel": 2404837.99,
+          "p95_fuel": 2975026.7,
+          "peak_fuel": 3569974
+        },
+        "cnn": {
+          "ate_m": 0.4205981677314706,
+          "mean_fuel": 2398073.5833333335,
+          "p95_fuel": 3001556.7,
+          "peak_fuel": 3516472,
+          "depth_residual": {
+            "attempted_rows": 56,
+            "mean_log_error": 0.09452437805086189,
+            "rms_log_error": 0.7122043447432098,
+            "fraction_beyond_3sigma": 0.17857142857142858
+          }
+        },
+        "exact": {
+          "ate_m": 0.5604133121657578,
+          "mean_fuel": 2371646.3633333333,
+          "p95_fuel": 2974810.3,
+          "peak_fuel": 3485620,
+          "depth_residual": {
+            "attempted_rows": 53,
+            "mean_log_error": 0.13453942044012376,
+            "rms_log_error": 0.6931326739741902,
+            "fraction_beyond_3sigma": 0.16981132075471697
+          }
+        },
+        "cnn_8x6": {
+          "ate_m": 0.46607560157064604,
+          "mean_fuel": 2409965.0925,
+          "p95_fuel": 2965868.5,
+          "peak_fuel": 3612179,
+          "depth_residual": {
+            "attempted_rows": 58,
+            "mean_log_error": -0.009173634770516956,
+            "rms_log_error": 0.735444813301819,
+            "fraction_beyond_3sigma": 0.1896551724137931
+          }
+        },
+        "cheap_a2": {
+          "ate_m": 0.3048616395776457,
+          "mean_fuel": 2394746.7558333334,
+          "p95_fuel": 2943443.95,
+          "peak_fuel": 3799330
+        }
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 65,
+        "supported": 62,
+        "displacement_m": 0.5257117136952913,
+        "estimated_depth_m": 14.596217746902184
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-711-07",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-711",
+        "scene_variant": "warehouse-711",
+        "seed": 9907117,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "mid-flight",
+        "exposure_s": 0.00657,
+        "blur_space": "linear",
+        "gain": 1.102,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-711.glb",
+        "seconds": 76.5,
+        "hold_seconds": 0.2,
+        "crop_start_s": 16.5,
+        "asset_key": "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c",
+        "source_template_id": "s3v3va-wa-9300301"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-fo-712-03",
+      "cache_sha256": "636dfa4956a7121d196d769bbdcd366bb9fa9c45f055b673e9507ad06eacd47e",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.413595486576033,
+          "mean_fuel": 2299305.9408333334,
+          "p95_fuel": 3089387.55,
+          "peak_fuel": 3379588
+        },
+        "cnn": {
+          "ate_m": 0.413595486576033,
+          "mean_fuel": 2299305.9408333334,
+          "p95_fuel": 3089387.55,
+          "peak_fuel": 3379588
+        },
+        "exact": {
+          "ate_m": 0.413595486576033,
+          "mean_fuel": 2299305.9408333334,
+          "p95_fuel": 3089387.55,
+          "peak_fuel": 3379588
+        },
+        "cnn_8x6": {
+          "ate_m": 0.413595486576033,
+          "mean_fuel": 2299305.9408333334,
+          "p95_fuel": 3089387.55,
+          "peak_fuel": 3379588
+        },
+        "cheap_a2": {
+          "ate_m": 0.413595486576033,
+          "mean_fuel": 2299305.9408333334,
+          "p95_fuel": 3089387.55,
+          "peak_fuel": 3379588
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 72,
+        "supported": 3,
+        "displacement_m": 0.033237637797651626,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-712-03",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-712",
+        "scene_variant": "forest-712",
+        "seed": 9907113,
+        "motion_style": "K",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 3.0,
+          "CRUISE_SPEED_MAX": 4.5,
+          "MAX_ACCELERATION": 6.0,
+          "MAX_JERK": 30.0,
+          "MAX_YAW_RATE": 2.0,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0
+        },
+        "regime": "benchmark",
+        "start": "hover",
+        "exposure_s": 0.01744,
+        "blur_space": "linear",
+        "gain": 1.765,
+        "roster_version": 3,
+        "hover_supplement": true,
+        "seconds": 60.0,
+        "hold_seconds": 1.0,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-712.glb",
+        "asset_key": "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d",
+        "source_template_id": "s3v3va-fo-h9500141"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-fo-712-05",
+      "cache_sha256": "503a93d1b96debef1643a669c8995a8d7836f7d17d7f82859398789546b39ef5",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.43611429057976875,
+          "mean_fuel": 2354882.8666666667,
+          "p95_fuel": 3093617.85,
+          "peak_fuel": 3497798
+        },
+        "cnn": {
+          "ate_m": 0.6227067384696666,
+          "mean_fuel": 2343371.9483333332,
+          "p95_fuel": 3086879.55,
+          "peak_fuel": 3534987,
+          "depth_residual": {
+            "attempted_rows": 54,
+            "mean_log_error": 0.004345842148150155,
+            "rms_log_error": 0.416868696672331,
+            "fraction_beyond_3sigma": 0.018518518518518517
+          }
+        },
+        "exact": {
+          "ate_m": 0.354296161217014,
+          "mean_fuel": 2338539.9358333335,
+          "p95_fuel": 3079207.6,
+          "peak_fuel": 3623568,
+          "depth_residual": {
+            "attempted_rows": 53,
+            "mean_log_error": 0.11071287572901914,
+            "rms_log_error": 0.3110595033666157,
+            "fraction_beyond_3sigma": 0.018867924528301886
+          }
+        },
+        "cnn_8x6": {
+          "ate_m": 0.7918155659506534,
+          "mean_fuel": 2351736.075,
+          "p95_fuel": 3097868.6,
+          "peak_fuel": 3633814,
+          "depth_residual": {
+            "attempted_rows": 56,
+            "mean_log_error": 0.009149182004419415,
+            "rms_log_error": 0.4971504827619995,
+            "fraction_beyond_3sigma": 0.07142857142857142
+          }
+        },
+        "cheap_a2": {
+          "ate_m": 0.8606873577860533,
+          "mean_fuel": 2348445.0658333334,
+          "p95_fuel": 3089766.6,
+          "peak_fuel": 3497401
+        }
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 17,
+        "supported": 13,
+        "displacement_m": 0.4700551750973264,
+        "estimated_depth_m": 12.571963335567798
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-712-05",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-712",
+        "scene_variant": "forest-712",
+        "seed": 9907115,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "free-yaw",
+        "start": "mid-flight",
+        "exposure_s": 0.00586,
+        "blur_space": "linear",
+        "gain": 1.715,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-712.glb",
+        "seconds": 87.95,
+        "hold_seconds": 0.2,
+        "crop_start_s": 27.95,
+        "asset_key": "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d",
+        "source_template_id": "s3v3va-fo-9300569"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-711-06",
+      "cache_sha256": "09403d71407f5fd866023f67f9da202785c75a0ee4ddfc190eb6dd9e3a1b0e08",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.6035316394192776,
+          "mean_fuel": 2330511.5016666665,
+          "p95_fuel": 2940504.15,
+          "peak_fuel": 3449539
+        },
+        "cnn": {
+          "ate_m": 0.6035316394192776,
+          "mean_fuel": 2330511.5016666665,
+          "p95_fuel": 2940504.15,
+          "peak_fuel": 3449539
+        },
+        "exact": {
+          "ate_m": 0.6035316394192776,
+          "mean_fuel": 2330511.5016666665,
+          "p95_fuel": 2940504.15,
+          "peak_fuel": 3449539
+        },
+        "cnn_8x6": {
+          "ate_m": 0.6035316394192776,
+          "mean_fuel": 2330511.5016666665,
+          "p95_fuel": 2940504.15,
+          "peak_fuel": 3449539
+        },
+        "cheap_a2": {
+          "ate_m": 0.6035316394192776,
+          "mean_fuel": 2330511.5016666665,
+          "p95_fuel": 2940504.15,
+          "peak_fuel": 3449539
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.02031860801478042,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-711-06",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-711",
+        "scene_variant": "warehouse-711",
+        "seed": 9907116,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "hover",
+        "exposure_s": 0.04203,
+        "blur_space": "linear",
+        "gain": 1.152,
+        "roster_version": 3,
+        "hover_supplement": true,
+        "seconds": 60.0,
+        "hold_seconds": 1.0,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-711.glb",
+        "asset_key": "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c",
+        "source_template_id": "s3v3va-wa-h9500008"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-711-08",
+      "cache_sha256": "636dfa4956a7121d196d769bbdcd366bb9fa9c45f055b673e9507ad06eacd47e",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3957056180514874,
+          "mean_fuel": 2257050.6866666665,
+          "p95_fuel": 2859582.1999999997,
+          "peak_fuel": 3457181
+        },
+        "cnn": {
+          "ate_m": 0.3957056180514874,
+          "mean_fuel": 2257050.6866666665,
+          "p95_fuel": 2859582.1999999997,
+          "peak_fuel": 3457181
+        },
+        "exact": {
+          "ate_m": 0.3957056180514874,
+          "mean_fuel": 2257050.6866666665,
+          "p95_fuel": 2859582.1999999997,
+          "peak_fuel": 3457181
+        },
+        "cnn_8x6": {
+          "ate_m": 0.3957056180514874,
+          "mean_fuel": 2257050.6866666665,
+          "p95_fuel": 2859582.1999999997,
+          "peak_fuel": 3457181
+        },
+        "cheap_a2": {
+          "ate_m": 0.3957056180514874,
+          "mean_fuel": 2257050.6866666665,
+          "p95_fuel": 2859582.1999999997,
+          "peak_fuel": 3457181
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 1,
+        "supported": 0,
+        "displacement_m": 0.5911799106769493,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-711-08",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-711",
+        "scene_variant": "warehouse-711",
+        "seed": 9907118,
+        "motion_style": "DE",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 1.0,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "free-yaw",
+        "start": "mid-flight",
+        "exposure_s": 0.01697,
+        "blur_space": "srgb",
+        "gain": 1.151,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-711.glb",
+        "seconds": 85.5,
+        "hold_seconds": 0.2,
+        "crop_start_s": 25.5,
+        "asset_key": "sha256:a20c88320539c50da804c20a016883f46a604f96c162e532129b267dacef1c9c",
+        "source_template_id": "s3v3va-wa-9300329"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-fo-712-04",
+      "cache_sha256": "e6d58e5d9ddfc9f270897c8115f8d85ba610395c4d8e35ce3fea9d5199a674de",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.7460870943768783,
+          "mean_fuel": 2261938.555,
+          "p95_fuel": 3041732.8,
+          "peak_fuel": 3600808
+        },
+        "cnn": {
+          "ate_m": 0.7460870943768783,
+          "mean_fuel": 2261938.555,
+          "p95_fuel": 3041732.8,
+          "peak_fuel": 3600808
+        },
+        "exact": {
+          "ate_m": 0.7460870943768783,
+          "mean_fuel": 2261938.555,
+          "p95_fuel": 3041732.8,
+          "peak_fuel": 3600808
+        },
+        "cnn_8x6": {
+          "ate_m": 0.7460870943768783,
+          "mean_fuel": 2261938.555,
+          "p95_fuel": 3041732.8,
+          "peak_fuel": 3600808
+        },
+        "cheap_a2": {
+          "ate_m": 0.7460870943768783,
+          "mean_fuel": 2261938.555,
+          "p95_fuel": 3041732.8,
+          "peak_fuel": 3600808
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 9,
+        "supported": 0,
+        "displacement_m": 0.6110583969350851,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-fo-712-04",
+        "split": "val",
+        "setting_class": "forest",
+        "catalog": "variant",
+        "scene": "forest-712",
+        "scene_variant": "forest-712",
+        "seed": 9907114,
+        "motion_style": "D5",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 3.0,
+          "CRUISE_SPEED_MAX": 4.5,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.5,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "mid-flight",
+        "exposure_s": 0.0386,
+        "blur_space": "linear",
+        "gain": 1.543,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/forest-712.glb",
+        "seconds": 85.95,
+        "hold_seconds": 0.2,
+        "crop_start_s": 25.95,
+        "asset_key": "sha256:361c96179a8bc3fd556cd46070ca3b0e55cb9fe188b6b632f98299c95dfe1c4d",
+        "source_template_id": "s3v3va-fo-9300587"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-712-09",
+      "cache_sha256": "09403d71407f5fd866023f67f9da202785c75a0ee4ddfc190eb6dd9e3a1b0e08",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.7309371446495404,
+          "mean_fuel": 2456568.9833333334,
+          "p95_fuel": 3042272.15,
+          "peak_fuel": 3878695
+        },
+        "cnn": {
+          "ate_m": 0.7309371446495404,
+          "mean_fuel": 2456568.9833333334,
+          "p95_fuel": 3042272.15,
+          "peak_fuel": 3878695
+        },
+        "exact": {
+          "ate_m": 0.7309371446495404,
+          "mean_fuel": 2456568.9833333334,
+          "p95_fuel": 3042272.15,
+          "peak_fuel": 3878695
+        },
+        "cnn_8x6": {
+          "ate_m": 0.7309371446495404,
+          "mean_fuel": 2456568.9833333334,
+          "p95_fuel": 3042272.15,
+          "peak_fuel": 3878695
+        },
+        "cheap_a2": {
+          "ate_m": 0.7309371446495404,
+          "mean_fuel": 2456568.9833333334,
+          "p95_fuel": 3042272.15,
+          "peak_fuel": 3878695
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.014112364646112565,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-712-09",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-712",
+        "scene_variant": "warehouse-712",
+        "seed": 9907119,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "hover",
+        "exposure_s": 0.04203,
+        "blur_space": "linear",
+        "gain": 1.152,
+        "roster_version": 3,
+        "hover_supplement": true,
+        "seconds": 60.0,
+        "hold_seconds": 1.0,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-712.glb",
+        "asset_key": "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c",
+        "source_template_id": "s3v3va-wa-h9500008"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-712-11",
+      "cache_sha256": "636dfa4956a7121d196d769bbdcd366bb9fa9c45f055b673e9507ad06eacd47e",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.8907946674146457,
+          "mean_fuel": 2253417.1175,
+          "p95_fuel": 2856549.5,
+          "peak_fuel": 3502252
+        },
+        "cnn": {
+          "ate_m": 0.8907946674146457,
+          "mean_fuel": 2253417.1175,
+          "p95_fuel": 2856549.5,
+          "peak_fuel": 3502252
+        },
+        "exact": {
+          "ate_m": 0.8907946674146457,
+          "mean_fuel": 2253417.1175,
+          "p95_fuel": 2856549.5,
+          "peak_fuel": 3502252
+        },
+        "cnn_8x6": {
+          "ate_m": 0.8907946674146457,
+          "mean_fuel": 2253417.1175,
+          "p95_fuel": 2856549.5,
+          "peak_fuel": 3502252
+        },
+        "cheap_a2": {
+          "ate_m": 0.8907946674146457,
+          "mean_fuel": 2253417.1175,
+          "p95_fuel": 2856549.5,
+          "peak_fuel": 3502252
+        }
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.5026730712446392,
+        "estimated_depth_m": null
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-712-11",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-712",
+        "scene_variant": "warehouse-712",
+        "seed": 9907121,
+        "motion_style": "DE",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 1.0,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "free-yaw",
+        "start": "mid-flight",
+        "exposure_s": 0.01697,
+        "blur_space": "srgb",
+        "gain": 1.151,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-712.glb",
+        "seconds": 85.5,
+        "hold_seconds": 0.2,
+        "crop_start_s": 25.5,
+        "asset_key": "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c",
+        "source_template_id": "s3v3va-wa-9300329"
+      }
+    },
+    {
+      "episode": "vsc-depth-val-wa-712-10",
+      "cache_sha256": "c996238463a67e75379fc26f0ade1ff68f464faa6f1ff497177c49204c2bf2d1",
+      "wasm_sha256": {
+        "row30": "c2f767bf7a6649cb19fb1a0155fbe473b728c9f4f7a3cdde5bbbdf4fc7f165b3",
+        "mech": "74a3e10af7ede6310c5c34e74c02eba1539be158f97139c5d815568aee1a2676"
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.34516261033753426,
+          "mean_fuel": 2412144.2016666667,
+          "p95_fuel": 2998055.5,
+          "peak_fuel": 3517420
+        },
+        "cnn": {
+          "ate_m": 0.18235371886417556,
+          "mean_fuel": 2423970.9766666666,
+          "p95_fuel": 2967412.7,
+          "peak_fuel": 3523802,
+          "depth_residual": {
+            "attempted_rows": 62,
+            "mean_log_error": 0.06739182907809203,
+            "rms_log_error": 0.11413841749736066,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "exact": {
+          "ate_m": 0.261558305104934,
+          "mean_fuel": 2435656.8025,
+          "p95_fuel": 3026434.1,
+          "peak_fuel": 3536738,
+          "depth_residual": {
+            "attempted_rows": 62,
+            "mean_log_error": 0.06615389669600615,
+            "rms_log_error": 0.10884258128362406,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cnn_8x6": {
+          "ate_m": 0.34112747401070154,
+          "mean_fuel": 2426883.4741666666,
+          "p95_fuel": 2966378.35,
+          "peak_fuel": 3542329,
+          "depth_residual": {
+            "attempted_rows": 62,
+            "mean_log_error": 0.02121073365547494,
+            "rms_log_error": 0.16501538777466204,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "cheap_a2": {
+          "ate_m": 0.5228004750302135,
+          "mean_fuel": 2431476.015,
+          "p95_fuel": 2966206.1999999997,
+          "peak_fuel": 3604494
+        }
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 45,
+        "supported": 33,
+        "displacement_m": 0.5102001976558522,
+        "estimated_depth_m": 17.074310875905333
+      },
+      "cohort": {
+        "id": "vsc-depth-val-wa-712-10",
+        "split": "val",
+        "setting_class": "warehouse",
+        "catalog": "variant",
+        "scene": "warehouse-712",
+        "scene_variant": "warehouse-712",
+        "seed": 9907120,
+        "motion_style": "EH",
+        "task_overrides": {
+          "CRUISE_SPEED_MIN": 2.0,
+          "CRUISE_SPEED_MAX": 3.0,
+          "MAX_ACCELERATION": 15.0,
+          "MAX_JERK": 120.0,
+          "MAX_YAW_RATE": 0.7,
+          "ROADMAP_SPACING": 1.0,
+          "CONNECTION_DISTANCE": 6.0,
+          "PHASE_ACCELERATION": 1.0,
+          "PHASE_JERK": 6.0,
+          "TARGET_POSITION_ERROR_CLIP": 2.5
+        },
+        "regime": "benchmark",
+        "start": "mid-flight",
+        "exposure_s": 0.00657,
+        "blur_space": "linear",
+        "gain": 1.102,
+        "roster_version": 3,
+        "glb": "/data/backups/rganapa/Sebastian/eecs116_projects/research/vsc_metric_depth/mechanism/holdout/assets/warehouse-712.glb",
+        "seconds": 76.5,
+        "hold_seconds": 0.2,
+        "crop_start_s": 16.5,
+        "asset_key": "sha256:b17489b36e2d188ed81a11f3e82bb2c5c86c3d82987b9630542f6cc0f3a5491c",
+        "source_template_id": "s3v3va-wa-9300301"
+      }
+    }
+  ],
+  "fuel_scope": "WASM filter with residual counters, host inference excluded"
+}

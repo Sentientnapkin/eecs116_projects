@@ -1,0 +1,209 @@
+{
+  "status": "complete_actual_finite_displacement_labels_and_real_batch_smoke",
+  "split_membership": "net/cache/train (9682) and net/cache/val (749); selected IDs verified present in correct split",
+  "train_val_id_overlap_count": 0,
+  "frozen_screen_confirmation_ids_excluded_from_both": true,
+  "protected_test745_opened": false,
+  "selected_flights": {
+    "train": [
+      "s3v3tr-fo-9308700",
+      "s3v3tr-ro-9301288",
+      "s3v3tr-wa-9306200"
+    ],
+    "val": [
+      "s3v3va-fo-9300452",
+      "s3v3va-ro-9300009",
+      "s3v3va-wa-9300300"
+    ]
+  },
+  "actual_examples_written": {
+    "train": 1431,
+    "val": 1431
+  },
+  "dropped_examples_by_reason": {
+    "train": {
+      "timestamp_interval_outside_5ms": 0,
+      "fewer_than_2_causal_imu_samples": 0
+    },
+    "val": {
+      "timestamp_interval_outside_5ms": 0,
+      "fewer_than_2_causal_imu_samples": 0
+    }
+  },
+  "finite_horizons_frames": {
+    "5": {
+      "seconds": 0.25,
+      "count_per_flight": 239
+    },
+    "10": {
+      "seconds": 0.5,
+      "count_per_flight": 238
+    }
+  },
+  "remote_range_bytes": 7512192,
+  "max_remote_range_bytes": 21000000,
+  "materialized_bytes": 14565727,
+  "materialized_cap_bytes": 100000000,
+  "all_output_bytes_under_100MB": true,
+  "capacity_reservation_released": true,
+  "metadata_joins": {
+    "s3v3tr-fo-9308700": {
+      "id": "s3v3tr-fo-9308700",
+      "source": "HF byte-range metadata members only",
+      "path": "raw/train/forest/s3v3tr-fo-9308700.zip",
+      "expected_sha256": "47ad008b013af43f5bc3409d9ba8cdddc8d06f16088a86d8159c30207228ec28",
+      "hf_lfs_sha256": "47ad008b013af43f5bc3409d9ba8cdddc8d06f16088a86d8159c30207228ec28",
+      "archive_bytes": 641084955,
+      "range_bytes": 2504643,
+      "metadata_uncompressed_bytes": 2391158,
+      "cache_sha256": "b23007b78397cd5f9ec9ccb2b108e1ce423b462f3344dfdbf3320755a69462f7",
+      "split": "train",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.002500000000001279
+    },
+    "s3v3tr-ro-9301288": {
+      "id": "s3v3tr-ro-9301288",
+      "source": "HF byte-range metadata members only",
+      "path": "raw/train/room/s3v3tr-ro-9301288.zip",
+      "expected_sha256": "15d92915ef4f51a5c716dd6f66d2c7de296d01f18394a878c1cc1a317f992b03",
+      "hf_lfs_sha256": "15d92915ef4f51a5c716dd6f66d2c7de296d01f18394a878c1cc1a317f992b03",
+      "archive_bytes": 285937708,
+      "range_bytes": 2497114,
+      "metadata_uncompressed_bytes": 2383629,
+      "cache_sha256": "03aa4158d76cdb9b7e7192c2118df698eea63716dabb595d44babdb7fde5cf12",
+      "split": "train",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.0
+    },
+    "s3v3tr-wa-9306200": {
+      "id": "s3v3tr-wa-9306200",
+      "source": "HF byte-range metadata members only",
+      "path": "raw/train/warehouse/s3v3tr-wa-9306200.zip",
+      "expected_sha256": "82cb07f5bd7a54131f3739ed79c9cb43e8dfdcacc9334c1ac6be508724c13147",
+      "hf_lfs_sha256": "82cb07f5bd7a54131f3739ed79c9cb43e8dfdcacc9334c1ac6be508724c13147",
+      "archive_bytes": 270657985,
+      "range_bytes": 2510435,
+      "metadata_uncompressed_bytes": 2396950,
+      "cache_sha256": "cf10a880e943c7be59d8bc1f7534ab513ae0ec0aa67124de7431200d10020bb6",
+      "split": "train",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.0
+    },
+    "s3v3va-fo-9300452": {
+      "id": "s3v3va-fo-9300452",
+      "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300452.zip",
+      "archive_sha256": "9d2cff31fcba1141021994bbb67e1ccc80f91a3b195711bd3145f44e310393ba",
+      "metadata_uncompressed_bytes": 2397929,
+      "cache_sha256": "b5c0fbefb48ac1aef0943a19805e1ab63248595bb79ee8447a9e28812e0b8f64",
+      "split": "val",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.002500000000001279
+    },
+    "s3v3va-ro-9300009": {
+      "id": "s3v3va-ro-9300009",
+      "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300009.zip",
+      "archive_sha256": "4b2bf41a2d3401c7c74b738bf983f674dc51d81581adf73dbca9ca0a595282c7",
+      "metadata_uncompressed_bytes": 2375580,
+      "cache_sha256": "83a741cf331437d23f8a99934dd42a434302809b0cd2995297bab77f69c2dcfa",
+      "split": "val",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.0
+    },
+    "s3v3va-wa-9300300": {
+      "id": "s3v3va-wa-9300300",
+      "source": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300300.zip",
+      "archive_sha256": "95e734764e5dc260cf0cbf51e1de689476ffe6a7cd5a66450016bc514a535980",
+      "metadata_uncompressed_bytes": 2392974,
+      "cache_sha256": "93662e9f1be1cfa54767274d3b351a16b5f9906f9955cb76103da734248da1a7",
+      "split": "val",
+      "frames": 240,
+      "examples": 477,
+      "dropped_counts": {
+        "timestamp_interval_outside_5ms": 0,
+        "fewer_than_2_causal_imu_samples": 0
+      },
+      "cache_endpoint_mapping": "phase0 anchor j -> source camera frame 5*j; K5=+1 anchor, K10=+2 anchors",
+      "pose_nearest_sample_max_offset_s": 0.0
+    }
+  },
+  "cache_endpoint_mapping": "frames0 index j maps to source camera frame 5*j; K5 endpoint j+1; K10 endpoint j+2",
+  "timestamp_alignment": "source camera frame_times are mid-exposure; interpolated world-from-body GT evaluated at both exact frame timestamps; max nearest stored GT sample offset per flight is in metadata_join_receipt.json",
+  "label_geometry": "finite body displacement R_world_body(t0).T @ delta_p; camera-center alternative applies T_body_camera lever arm at both endpoints",
+  "no_label_input_leak": "verified model batch assembled only from images0 and input_imu_summary_mean_std; GT body target used only in loss",
+  "geometry_checks": "identity and rotated-body displacement coordinate checks passed",
+  "loader_smoke": {
+    "status": "passed_actual_data",
+    "examples": 4,
+    "input_pair_shape": [
+      4,
+      2,
+      96,
+      128
+    ],
+    "imu_shape": [
+      4,
+      12
+    ],
+    "target_shape": [
+      4,
+      3
+    ]
+  },
+  "model_smoke": {
+    "status": "passed_actual_cpu_forward_backward",
+    "model_source": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/translation_model_data/build_pilot.py",
+    "output_shape": [
+      4,
+      3
+    ],
+    "loss": 0.012978958897292614,
+    "all_gradients_finite": true
+  },
+  "model_training": "none; single forward/backward smoke only",
+  "test745_accessed": false,
+  "source_hashes": {
+    "builder_sha256": "fbaa8f1356d36b28ab44c2d0d8f2107f2cee3072ae832bede705137e345206f9",
+    "loader_smoke_sha256": "e141794a7654e6aeac37879c4fc1a973dd83d157847089098ef4e59081b9bf8d",
+    "model_prototype_sha256": "9972bd63b39797d0077ea351030438ae2b02ced337c8443a7eff1207fadc6ade",
+    "pilot_npz_sha256": {
+      "train_s3v3tr-fo-9308700.npz": "5598d2a1776749cbbb410f5c7e9b11283eec23661a156a83fb9f43e72c48c219",
+      "train_s3v3tr-ro-9301288.npz": "cd78a5bcf26634d96d01dbab3f901d2593c753029b2d0850601d39068424a42f",
+      "train_s3v3tr-wa-9306200.npz": "1ed02370b430a188fabea99e88bed2c131c16e276e3350f57e3216bfb1478aa8",
+      "val_s3v3va-fo-9300452.npz": "30b3cc0dc9c276455a9cd67e5af8b6cb069f49e326e25744b56ccb079f1a8b7c",
+      "val_s3v3va-ro-9300009.npz": "7c3fa48ef49caf7a1d403b974e04a57eb6cd9ac9e58c35d6e5b39697959320b2",
+      "val_s3v3va-wa-9300300.npz": "df5a2de818ba9a5190b869600fe81aefc403f803e22c1c8a5f7749516b61680a"
+    },
+    "metadata_receipt_sha256": "c51887513e8b96e6eb4d28b10db001b96df305bf3aad89d833137e58930012dd"
+  },
+  "ground_truth_convention_verified_from": "viobench/tools/datasets/storage.py and Episode docstring: p_world_body, q_body_to_world; T_body_camera maps camera coordinates into body; frame_times are camera timestamps; source ABI pose timestamp is mid-exposure"
+}

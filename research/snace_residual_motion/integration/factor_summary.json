@@ -1,0 +1,860 @@
+{
+  "description": "cached epoch74 host factor on fixed K5 grid, not closed-loop inference; asset bootstrap paired difference CNN minus off",
+  "all": {
+    "flights": 48,
+    "assets": 17,
+    "off_mean": 0.562873441395837,
+    "cnn_mean": 0.5655824553375642,
+    "off_median": 0.4827109384345618,
+    "cnn_median": 0.4870144657733113,
+    "off_p90": 1.0626285189426394,
+    "cnn_p90": 0.931604190514412,
+    "improved_count": 20,
+    "mean_difference_asset_bootstrap_95ci": [
+      -0.037409502411231574,
+      0.05039069577777754
+    ],
+    "accepted": 2285,
+    "missing": 9173
+  },
+  "without_warehouse": {
+    "flights": 47,
+    "assets": 17,
+    "off_mean": 0.5331139731517315,
+    "cnn_mean": 0.5503303443068455,
+    "off_median": 0.4713984143000498,
+    "cnn_median": 0.4857031945883047,
+    "off_p90": 0.9644329266407036,
+    "cnn_p90": 0.9002572199119849,
+    "improved_count": 19,
+    "mean_difference_asset_bootstrap_95ci": [
+      -0.017811993700609527,
+      0.05700250911510342
+    ],
+    "accepted": 2242,
+    "missing": 8977
+  },
+  "environments": {
+    "forest": {
+      "flights": 16,
+      "assets": 3,
+      "off_mean": 0.6994460723613376,
+      "cnn_mean": 0.7077983267954897,
+      "off_median": 0.5288324808438049,
+      "cnn_median": 0.5484088044008746,
+      "off_p90": 1.1047102400963151,
+      "cnn_p90": 1.2460052465799403,
+      "improved_count": 7,
+      "mean_difference_asset_bootstrap_95ci": [
+        -0.06692880601030522,
+        0.06940137523327941
+      ],
+      "accepted": 658,
+      "missing": 3164
+    },
+    "room": {
+      "flights": 16,
+      "assets": 11,
+      "off_mean": 0.293184916060141,
+      "cnn_mean": 0.28737720890602414,
+      "off_median": 0.21734202445315182,
+      "cnn_median": 0.27648628561226607,
+      "off_p90": 0.5471231844650033,
+      "cnn_p90": 0.5149757757230874,
+      "improved_count": 6,
+      "mean_difference_asset_bootstrap_95ci": [
+        -0.05058486764491075,
+        0.03717960280901866
+      ],
+      "accepted": 945,
+      "missing": 2868
+    },
+    "warehouse": {
+      "flights": 16,
+      "assets": 3,
+      "off_mean": 0.6959893357660325,
+      "cnn_mean": 0.7015718303111789,
+      "off_median": 0.6393993006721593,
+      "cnn_median": 0.6012229538210591,
+      "off_p90": 1.0537314940520608,
+      "cnn_p90": 1.110283732595769,
+      "improved_count": 7,
+      "mean_difference_asset_bootstrap_95ci": [
+        -0.08132349899270892,
+        0.2928725910890348
+      ],
+      "accepted": 682,
+      "missing": 3141
+    }
+  },
+  "rows": [
+    {
+      "flight": "s3v3va-wa-h9500042",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.5201484653229284,
+      "cnn": 0.3676723992389911,
+      "events": 239,
+      "status_counts": {
+        "2": 40,
+        "3": 1,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-h9500140",
+      "asset": "orig:Forest",
+      "environment": "forest",
+      "off": 0.37657074237485355,
+      "cnn": 0.3181687677043066,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-h9500147",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.42220153816091144,
+      "cnn": 0.6309969520798931,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300129",
+      "asset": "procthor-train:ProcTHOR-Train-136",
+      "environment": "room",
+      "off": 0.1538958873541681,
+      "cnn": 0.14935126821757402,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300205",
+      "asset": "hssd-train:102816729",
+      "environment": "room",
+      "off": 0.5493443152145003,
+      "cnn": 0.36927022599918086,
+      "events": 239,
+      "status_counts": {
+        "2": 57,
+        "3": 3,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500015",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.33710740921281446,
+      "cnn": 0.7200588380781276,
+      "events": 239,
+      "status_counts": {
+        "2": 45,
+        "3": 0,
+        "4": 194,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300201",
+      "asset": "hssd-train:102816852",
+      "environment": "room",
+      "off": 0.09927995189989298,
+      "cnn": 0.10456930242595279,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300441",
+      "asset": "variant:warehouse-021",
+      "environment": "warehouse",
+      "off": 0.34930180228909363,
+      "cnn": 0.45132106637232666,
+      "events": 239,
+      "status_counts": {
+        "2": 46,
+        "3": 0,
+        "4": 193,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500056",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.5607983375185448,
+      "cnn": 0.42108796733515297,
+      "events": 239,
+      "status_counts": {
+        "2": 45,
+        "3": 0,
+        "4": 194,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300586",
+      "asset": "orig:Forest",
+      "environment": "forest",
+      "off": 1.0525865470962974,
+      "cnn": 0.8812254111948769,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300429",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.35062874020018664,
+      "cnn": 0.40640479659937,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300485",
+      "asset": "variant:forest-021",
+      "environment": "forest",
+      "off": 0.3028446530857697,
+      "cnn": 0.4857031945883047,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300561",
+      "asset": "variant:forest-021",
+      "environment": "forest",
+      "off": 0.49402346256907376,
+      "cnn": 0.4471956084787648,
+      "events": 239,
+      "status_counts": {
+        "2": 40,
+        "3": 0,
+        "4": 199,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300559",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.4713984143000498,
+      "cnn": 0.5082147648080282,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300230",
+      "asset": "procthor-train:ProcTHOR-Train-77",
+      "environment": "room",
+      "off": 0.34229955108456445,
+      "cnn": 0.16066056567035156,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300030",
+      "asset": "procthor-train:ProcTHOR-Train-25",
+      "environment": "room",
+      "off": 0.14333814301215608,
+      "cnn": 0.1491651047844612,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300321",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.9056638463369747,
+      "cnn": 0.6866344731721505,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300472",
+      "asset": "orig:Forest",
+      "environment": "forest",
+      "off": 0.5099976060063357,
+      "cnn": 0.5244438167299325,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300380",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.8624107201441289,
+      "cnn": 0.8484504140934329,
+      "events": 239,
+      "status_counts": {
+        "2": 43,
+        "3": 0,
+        "4": 196,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300285",
+      "asset": "procthor-train:ProcTHOR-Train-77",
+      "environment": "room",
+      "off": 0.15540779117304382,
+      "cnn": 0.1231938740341436,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500019",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.6846014328850232,
+      "cnn": 0.7238876670604124,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300341",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.6345074634705651,
+      "cnn": 0.8311298200855359,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300529",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.5814381987334055,
+      "cnn": 0.4883257369583179,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500090",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.6442911378737536,
+      "cnn": 0.5158114344699676,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300277",
+      "asset": "hssd-train:104862681_172226874",
+      "environment": "room",
+      "off": 0.22115091382359958,
+      "cnn": 0.3277428871707759,
+      "events": 239,
+      "status_counts": {
+        "2": 59,
+        "3": 1,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-h9500133",
+      "asset": "variant:forest-021",
+      "environment": "forest",
+      "off": 0.7220199321738574,
+      "cnn": 0.9288049329876472,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300532",
+      "asset": "orig:Forest",
+      "environment": "forest",
+      "off": 1.1233606936085268,
+      "cnn": 1.6182236507330603,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300050",
+      "asset": "procthor-train:ProcTHOR-Train-132",
+      "environment": "room",
+      "off": 0.6616153514022185,
+      "cnn": 0.7427458619972326,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300117",
+      "asset": "hssd-train:104862681_172226874",
+      "environment": "room",
+      "off": 0.43675336971260587,
+      "cnn": 0.2892070225465055,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300527",
+      "asset": "variant:forest-021",
+      "environment": "forest",
+      "off": 1.0860597865841037,
+      "cnn": 0.7194540434206499,
+      "events": 239,
+      "status_counts": {
+        "2": 40,
+        "3": 1,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300423",
+      "asset": "variant:warehouse-021",
+      "environment": "warehouse",
+      "off": 1.2017991417671468,
+      "cnn": 1.6855250598619833,
+      "events": 239,
+      "status_counts": {
+        "2": 44,
+        "3": 0,
+        "4": 195,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300538",
+      "asset": "orig:Forest",
+      "environment": "forest",
+      "off": 2.1773956474999223,
+      "cnn": 1.5632055601722334,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300184",
+      "asset": "hssd-train:108294897_176710602",
+      "environment": "room",
+      "off": 0.21353313508270408,
+      "cnn": 0.2859524828905031,
+      "events": 239,
+      "status_counts": {
+        "2": 56,
+        "3": 0,
+        "4": 183,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300406",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.40961506151684646,
+      "cnn": 0.46318907761409905,
+      "events": 239,
+      "status_counts": {
+        "2": 45,
+        "3": 0,
+        "4": 194,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500050",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.704700459573337,
+      "cnn": 0.9381357914101965,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300166",
+      "asset": "hssd-train:106366302_174226617",
+      "environment": "room",
+      "off": 0.11736286629510029,
+      "cnn": 0.1397749883536518,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300155",
+      "asset": "procthor-train:ProcTHOR-Train-25",
+      "environment": "room",
+      "off": 0.5449020537155062,
+      "cnn": 0.5504156260194853,
+      "events": 239,
+      "status_counts": {
+        "2": 54,
+        "3": 6,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300278",
+      "asset": "procthor-train:ProcTHOR-Train-25",
+      "environment": "room",
+      "off": 0.2965681782954138,
+      "cnn": 0.28902192869692744,
+      "events": 239,
+      "status_counts": {
+        "2": 59,
+        "3": 1,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300313",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 1.9615684488687928,
+      "cnn": 1.2824316737813417,
+      "events": 239,
+      "status_counts": {
+        "2": 43,
+        "3": 0,
+        "4": 196,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300553",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.4283004887235378,
+      "cnn": 0.5321289081514435,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300068",
+      "asset": "hssd-train:102816627",
+      "environment": "room",
+      "off": 0.2060890400525262,
+      "cnn": 0.26702008833402896,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300279",
+      "asset": "procthor-train:ProcTHOR-Train-132",
+      "environment": "room",
+      "off": 0.38167128742008405,
+      "cnn": 0.4795359254266895,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-9300549",
+      "asset": "variant:forest-021",
+      "environment": "forest",
+      "off": 0.5987668284090364,
+      "cnn": 0.6744287329447602,
+      "events": 239,
+      "status_counts": {
+        "2": 40,
+        "3": 1,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-ro-9300243",
+      "asset": "hssd-val:107734056_175999839",
+      "environment": "room",
+      "off": 0.16774682142417163,
+      "cnn": 0.17040818992892237,
+      "events": 239,
+      "status_counts": {
+        "2": 60,
+        "3": 0,
+        "4": 179,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-h9500095",
+      "asset": "variant:warehouse-022",
+      "environment": "warehouse",
+      "off": 0.7188480079718547,
+      "cnn": 0.3731135872203108,
+      "events": 239,
+      "status_counts": {
+        "2": 42,
+        "3": 0,
+        "4": 197,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-h9500135",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.29650526277444467,
+      "cnn": 0.5646887006503056,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-wa-9300432",
+      "asset": "orig:Warehouse",
+      "environment": "warehouse",
+      "off": 0.28983889730452805,
+      "cnn": 0.5102952185854636,
+      "events": 239,
+      "status_counts": {
+        "2": 40,
+        "3": 0,
+        "4": 199,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    {
+      "flight": "s3v3va-fo-h9500131",
+      "asset": "variant:forest-022",
+      "environment": "forest",
+      "off": 0.547667355681274,
+      "cnn": 0.43956444712531134,
+      "events": 239,
+      "status_counts": {
+        "2": 41,
+        "3": 0,
+        "4": 198,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    }
+  ]
+}

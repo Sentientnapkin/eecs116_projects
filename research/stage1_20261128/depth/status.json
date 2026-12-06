@@ -1,0 +1,104 @@
+{
+  "status": "bounded_sparse_depth_measurement_attempt_failed_ate_gate_full_lookup_pending",
+  "updated_utc": "2026-11-28T06:00:00Z",
+  "baseline": {
+    "artifact": "/data/backups/rganapa/Sebastian/gen3/agents/anchors/builds/snace6e1/solution.wasm",
+    "sha256": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8"
+  },
+  "renderer": {
+    "gpu": 5,
+    "lock": "/tmp/stage1_20261128_gpu5.lock",
+    "cache": "research/stage1_20261128/s1depthbuilds/cache",
+    "episodes": [
+      "s3v3va-ro-9300005",
+      "s3v3va-wa-9300300",
+      "s3v3va-fo-9300452"
+    ],
+    "frames_per_episode": 20,
+    "resolution": [
+      160,
+      120
+    ],
+    "output_bytes": 2835295,
+    "valid_depth_fraction": {
+      "room": 1.0,
+      "warehouse": 1.0,
+      "forest": 0.9252786458
+    },
+    "units": "meters optical-axis z; inf invalid",
+    "frame_timing": "sharp mid-exposure at camera timestamp",
+    "depth_vs_prior_room_output_bit_identical": true
+  },
+  "prior_cache_audit": {
+    "path": "/data/backups/rganapa/Sebastian/gen3/research/overnight_20261127/depth",
+    "flights": 20,
+    "frames_per_flight": 20,
+    "train": 10,
+    "validation": 10,
+    "class_counts_per_split": {
+      "room": 4,
+      "warehouse": 3,
+      "forest": 3
+    },
+    "npz_bytes": 18627817,
+    "new_downloads": 0
+  },
+  "ate_sweep": "not_run",
+  "pending": [
+    "Replace baseline-centered sparse atlas with full-frame depth lookup at the current tracked reference pixel (bilinear only when valid and locally continuous)",
+    "Validate current-trajectory pixel/depth lookup and re-run OR=0/off exactness after transport changes",
+    "Re-run controlled independent error and shared scale arms only after all-class depth ATE gate passes",
+    "Do not start 24-flight render/screen before full-lookup label transport and cost are reviewed"
+  ],
+  "result_files": [
+    "research/stage1_20261128/depth/RESULTS.md",
+    "research/stage1_20261128/depth/reprojection_validation.json",
+    "research/stage1_20261128/depth/tracked_pixel_sampling.json"
+  ],
+  "continuation": {
+    "episode": "s3v3va-wa-9300300",
+    "full_flight_frames": 1200,
+    "resolution": [
+      320,
+      240
+    ],
+    "depth_only_output": "research/stage1_20261128/depth/out/s3v3va-wa-9300300_depth320.npz",
+    "compressed_bytes": 41599795,
+    "valid_depth_fraction": 1.0,
+    "trace_observations": 8811,
+    "valid_depth_at_actual_msckf_observation_pixels": 1.0,
+    "smooth_neighborhood_gate_fraction": 0.6474860969,
+    "depth_trace_wasm_sha256": "5d888d4d72f478d3620d50a78b64c689c8fb7019815fb9406d3defa32a0bac83",
+    "trace_only_active_off_ate_identity": {
+      "trace_ate": 0.8866927699066314,
+      "baseline_ate": 0.8866927699066314,
+      "exact": true
+    },
+    "or0_hash_gate": "1a169f28916acd813f86a7b526efb8e8b646b3dda73e48cba51b12845c69b1b8",
+    "or0_hash_matches_frozen_baseline": true,
+    "existing_fixed_clone_active_off_pilot_identity": "exact 1/1",
+    "files": [
+      "research/stage1_20261128/depth/track_depth_trace.txt",
+      "research/stage1_20261128/depth/track_depth_samples.csv",
+      "research/stage1_20261128/depth/track_depth_join_summary.json",
+      "research/stage1_20261128/depth/render_full_depth.py",
+      "research/stage1_20261128/depth/builds/r4_depth_trace.c",
+      "research/stage1_20261128/depth/builds/wasm_trace/solution.wasm"
+    ],
+    "measurement_update_added": false,
+    "ate_sweep": "not_run",
+    "blocker": "The evaluator passes RGB/IMU only; a renderer-depth input channel and covariance-aware feature QR row are required before a defensible filter update."
+  },
+  "screen3_renderer_measurement": {
+    "trace_status": "screen3_trace_status.json",
+    "depth_status": "depth_measurement_status.json",
+    "result_summary": "Finite10 sparse-atlas experiment regressed all three classes; warehouse/forest lookup overlap collapsed after state divergence. This is not an oracle ceiling conclusion.",
+    "or0_compileout_hash_identical": true,
+    "or1_off_hash_identical": true,
+    "active_off_identity_all_three_screen_flights": true,
+    "ate_gate_passed": false,
+    "24_flight_screen_started": false,
+    "no_training": true,
+    "no_new_downloads": true
+  }
+}

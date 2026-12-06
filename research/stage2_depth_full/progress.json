@@ -1,0 +1,33 @@
+{
+  "child_pid": null,
+  "data_processed": 9690,
+  "data_stage": "full",
+  "data_status": "data_ready",
+  "phase": "complete",
+  "pid": 2849632,
+  "status": "complete",
+  "test745_opened": false,
+  "train_count": 9682,
+  "training": {
+    "bootstrap": {
+      "epoch": 200,
+      "epochs_completed": 200,
+      "status": "complete",
+      "warmstart_from": null
+    },
+    "expanded": {
+      "epoch": 200,
+      "epochs_completed": 200,
+      "status": "complete",
+      "warmstart_from": "bootstrap"
+    },
+    "full": {
+      "epoch": 200,
+      "epochs_completed": 200,
+      "status": "complete",
+      "warmstart_from": "expanded"
+    }
+  },
+  "updated_utc": "2026-11-29T21:21:28.210683+00:00",
+  "val_count": 8
+}

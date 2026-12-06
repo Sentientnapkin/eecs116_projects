@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-28T06:24:37Z",
+  "inventory_status": "complete_at_scan_close",
+  "roots": [
+    "/data/backups/rganapa/Sebastian/gen",
+    "/data/backups/rganapa/Sebastian/gen3",
+    "/data/backups/rganapa/Sebastian/hf",
+    "/data/backups/rganapa/Sebastian/tmp",
+    "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128"
+  ],
+  "method": {
+    "size": "allocated blocks (st_blocks * 512), not apparent file length",
+    "symlinks": "never traversed; symlink inode allocation excluded",
+    "hardlinks": "deduplicated globally by (st_dev, st_ino) across all roots",
+    "partitioning": "one level below each explicit root entry; SQLite checkpoint per partition",
+    "file_contents": "not read; only directory entries and stat metadata inspected",
+    "completeness": "all currently observed partitions accounted, zero stat errors; removed paths remain conservatively counted",
+    "reproducibility": "python research/stage1_20261128/storage_inventory/inventory.py"
+  },
+  "classification_rules": {
+    "dataset_or_supervision": "path contains raw, scene, pool, archive, dataset, /hf/, /hub/, /xet/, supervision, or label",
+    "cache_or_temporary": "otherwise, path contains cache, /tmp, spool, or scratch",
+    "experiment_output_or_weight": "otherwise, path contains eval, run, out, logs, build, checkpoint, model, or weights",
+    "unknown_conservatively_counted": "all remaining paths; included in capacity-accounted total",
+    "capacity_accounting": "dataset_or_supervision + cache_or_temporary + unknown_conservatively_counted; recognizable experiment outputs/weights are excluded as non-dataset artifacts"
+  },
+  "counts": {
+    "allocated_bytes_all_roots": 597464907776,
+    "allocated_bytes_dataset_or_supervision": 141707329536,
+    "allocated_bytes_cache_or_temporary": 140934373376,
+    "allocated_bytes_experiment_output_or_weight": 264081047552,
+    "allocated_bytes_unknown_conservatively_counted": 50742157312,
+    "capacity_accounted_upper_bound_bytes": 333383860224,
+    "files_unique": 1944796,
+    "partitions_accounted": 36963,
+    "stat_errors": 0,
+    "unaccounted_current_partitions": 0
+  },
+  "limits": [
+    "The classifier is deliberately conservative for cache, temporary, and unknown paths, but it is path-based; allocations under recognizable output/build/eval paths are treated as non-dataset outputs.",
+    "The whole-root total is a mixed-contents occupancy figure, not dataset-only usage.",
+    "The inventory is a metadata snapshot and can become stale as processes write or remove files. Re-run before a materialization reservation if data changes materially.",
+    "No content hashing or byte-level identity check was performed; only hardlink identity is deduplicated."
+  ]
+}

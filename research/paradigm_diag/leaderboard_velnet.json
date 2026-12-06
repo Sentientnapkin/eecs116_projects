@@ -1,0 +1,14 @@
+{
+ "name": "velnet_traj_imu_f3_trajft",
+ "stage": "closed_loop",
+ "sensor_rmse": {
+  "unit": "m/s 3D val90 direct",
+  "overall": 0.354,
+  "A2recipe_base": 0.395,
+  "after_traj_ft": 0.376
+ },
+ "corr_vs_A2": "autocorr sum lag1-40: base 3.21, imuf3 3.67, traj-ft 2.58 (lag>=4 lower, lag1 higher)",
+ "closed_loop_val90_ate": "ctl A2 2 reps 0.480 (w 0.421); imuf3 s1 0.539; imuf3 traj-ft 0.565 (PS .7) / .586 (1.4) / .564 (2.0); ring-base A2 retrain 0.498",
+ "peak_fuel": "~18M sync scalar float",
+ "notes": "offline gain does not transfer; no val749 run; AR(1) state not run"
+}

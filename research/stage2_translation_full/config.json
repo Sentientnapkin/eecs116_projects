@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "output_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full",
+  "control_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full",
+  "python": "/data/backups/rganapa/Sebastian/venv-teacher/bin/python",
+  "capacity_gate": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage1_20261128/storage/capacity_gate.py",
+  "reservation_name": "translation_full_pipeline",
+  "reservation_bytes": 80000000000,
+  "data": {
+    "cache_root": "/data/backups/rganapa/Sebastian/gen3/agents/net/cache",
+    "output_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/data",
+    "metadata_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_full/metadata",
+    "expected_train_flights": 9682,
+    "expected_val_flights": 749,
+    "max_remote_bytes": 40000000000,
+    "max_per_archive_bytes": 8000000,
+    "max_materialized_bytes": 75000000000,
+    "capacity_reservation_name": "translation_full_pipeline",
+    "reservation_managed_by_orchestrator": true,
+    "reuse_pilot_dir": "/data/backups/rganapa/Sebastian/eecs116_projects/research/stage2_translation_pilot",
+    "retry_attempts": 5,
+    "retry_pause_seconds": 300
+  },
+  "training": {
+    "epochs": 200,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 116,
+    "device": "cuda",
+    "gpu_index": 7,
+    "workers": 4,
+    "shard_cache_size": 8,
+    "validate_every": 1,
+    "early_stopping": false,
+    "checkpoint_every_steps": 1000,
+    "log_every_steps": 100,
+    "model": "gyro_spatial",
+    "image_height": 48,
+    "image_width": 64,
+    "amp": true,
+    "gpu_min_free_mib": 40960,
+    "gpu_max_utilization_percent": 10,
+    "gpu_wait_seconds": 30
+  },
+  "evaluation": {
+    "validation_split": "all 749 development flights; not a final untouched benchmark",
+    "test745_accessed": false,
+    "scene_independence": "unknown; no unseen-scene claim",
+    "hidden_submission": false
+  },
+  "orchestration": {
+    "phase_retry_seconds": 300,
+    "max_consecutive_phase_failures": 3,
+    "gpu_lock": "/tmp/vio_translation_full_gpu7.lock"
+  }
+}

@@ -1,0 +1,619 @@
+[
+ {
+  "name": "probeA_llio_bodyframe_resmlp",
+  "stage": "probe_A",
+  "sensor_rmse": {
+   "unit": "m/s horizontal (gravity-perp), val90, best deployable-size-agnostic cfg W200 n1500 (1.0 s)",
+   "overall": 0.503,
+   "R": 0.351,
+   "F": 0.474,
+   "W": 0.613
+  },
+  "corr_vs_A2": {
+   "note": "A2 raw velocity not exported (no a2_profile.json); proxy = production post-A2 filter K5 (0.25 s) displacement error",
+   "pooled_component_corr": 0.00918962585492556,
+   "magnitude_corr": 0.08997644948493352,
+   "optimal_blend_rms_gain_pct": 13.480341651700712,
+   "imu_rms_m": 0.1399763971567154,
+   "prod_rms_m": 0.0823921723248682
+  },
+  "scaling": [
+   [
+    "W100 n384",
+    0.77
+   ],
+   [
+    "W100 n1500",
+    0.629
+   ],
+   [
+    "W200 n384",
+    0.626
+   ],
+   [
+    "W200 n1500",
+    0.503
+   ],
+   [
+    "W400 n1500",
+    0.425
+   ],
+   [
+    "W200 n1500 width64",
+    0.632
+   ]
+  ],
+  "projected_ate": null,
+  "closed_loop_val90_ate": null,
+  "peak_fuel": {
+   "W200_w384": 21343390,
+   "W100_w384": 18270397,
+   "W200_w64": 1502126,
+   "note": "single inference, wasmtime, random weights, own resmlp.c probe"
+  },
+  "notes": "Mahony tilt filter stands in for filter attitude; seeds W200n1500 0.503/0.501/0.503, n384 0.626/0.631/0.628. RMSE>0.5 for spec configs and 21M fuel/inference: closed loop skipped. Extra W400 (2.0 s) 0.425."
+ },
+ {
+  "name": "probeC_dfio_eskf_rollout",
+  "stage": "probe_C",
+  "sensor_rmse": {
+   "overall": 0.529,
+   "R": 0.369,
+   "F": 0.5,
+   "W": 0.645
+  },
+  "corr_vs_A2": null,
+  "scaling": [],
+  "projected_ate": null,
+  "closed_loop_val90_ate": null,
+  "peak_fuel": null,
+  "notes": "rollout err (m) val90 end-of-window, 10s/20s: dead-reckon 8.22/30.82; head standalone NLL (best R scale 16) 1.54/2.35; +NLL continued 1.61/2.43; rollout-supervised ESKF fine-tune 1.12/1.54 (R/F/W end 10s: 0.61/1.03/1.58). Oracle GT attitude+init state, head W200 trained on 1116 flights disjoint from the 384 rollout flights; single seed."
+ },
+ {
+  "name": "probeB_a2_plus_imu_window",
+  "stage": "probe_B",
+  "sensor_rmse": {
+   "unit": "m/s 3D-vector RMSE vs GT body velocity, val90 (82 flights, subset of 749-flight cache val), best causal IMU net @2000 flights",
+   "overall": 0.3788,
+   "R": 0.4064,
+   "F": 0.3649,
+   "W": 0.3713,
+   "a2_same_recipe_overall": 0.4054,
+   "noncausal_window_overall": 0.3624
+  },
+  "corr_vs_A2": "not run (A2 raw velocity not exported; a2_profile.json absent)",
+  "scaling": {
+   "a2_noimu": [
+    [
+     100,
+     0.4961
+    ],
+    [
+     500,
+     0.427
+    ],
+    [
+     2000,
+     0.4054
+    ]
+   ],
+   "imu_noncausal_window(-0.5s..+0.75s, future IMU)": [
+    [
+     100,
+     0.4532
+    ],
+    [
+     500,
+     0.3875
+    ],
+    [
+     2000,
+     0.3624
+    ]
+   ],
+   "imu_causal_window(-1.0s..+0.25s)": [
+    [
+     500,
+     0.402
+    ],
+    [
+     2000,
+     0.3788
+    ]
+   ],
+   "unit": "val90 vector RMSE m/s; val749 mean-error: noimu .420/.359/.342, noncausal .382/.324/.305, causal -/.337/.318"
+  },
+  "projected_ate": "crude: linear A2(0.405 RMSE->0.533) to oracle(0.17->0.348 va_4_0.10): causal gain -0.027 m/s ~ -0.02 m ATE (~-4%); oracle sigma sweep not available",
+  "closed_loop_val90_ate": "not run (causal gain 6.6-7.5% < 10% gate)",
+  "peak_fuel": "not run; net adds ~11k MAC (+1.4% of A2 802k)",
+  "notes": "Same recipe both arms (no KD, no old data, lockstep batches, seed 0, 40/80/120 ep). Non-causal -10..-12% RMSE is partly future IMU (offsets +2,+3 = 0.5-0.75 s after frame b) -> not deployable w/o 2-3 frame latency. Causal window gives -6.6..-7.5% at 2000 flights; slope flat-ish: gain 8.7% (100) -> 8-9% (500)-> 7.5% (2000). Note existing A2 vec already holds 50ms IMU means at a,b + preintegrated dv."
+ },
+ {
+  "name": "s1_oracle_vel_augment_20Hz_s0.03",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.03 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.14514600212886886,
+   "weighted": 0.12493307314687946,
+   "R": 0.0813157000804813,
+   "F": 0.2116308543190681,
+   "W": 0.12547003810748714,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_4Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.2710982037195827,
+   "weighted": 0.23420005201905097,
+   "R": 0.15457772466527195,
+   "F": 0.3558120105716412,
+   "W": 0.27183274817401876,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_10Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.20723725405078888,
+   "weighted": 0.1788062319662817,
+   "R": 0.11745507904708193,
+   "F": 0.2742569268674973,
+   "W": 0.20605784290346557,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_20Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.1782488493664494,
+   "weighted": 0.15268336681017142,
+   "R": 0.09751574655715048,
+   "F": 0.25040339467853634,
+   "W": 0.16529857944784837,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_10Hz_s0.1",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.1 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.27852315566380775,
+   "weighted": 0.2397334621397869,
+   "R": 0.15602938664058405,
+   "F": 0.36596927941269874,
+   "W": 0.2809057958652808,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_10Hz_s0.15",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.15 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.3365519811707411,
+   "weighted": 0.286944121155006,
+   "R": 0.17989558112105142,
+   "F": 0.4498912187458438,
+   "W": 0.3380941036320774,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_4Hz_s0.25",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.25 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.44247321921999655,
+   "weighted": 0.3747159246372754,
+   "R": 0.22850281527456126,
+   "F": 0.5642146714549603,
+   "W": 0.47764339654501875,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_augment_10Hz_s0.25",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.25 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.37130448869424887,
+   "weighted": 0.32099325725726846,
+   "R": 0.21242691573536346,
+   "F": 0.49520991589059926,
+   "W": 0.3639092816677478,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_20Hz_s0.03",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.03 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.13298375429182618,
+   "weighted": 0.11372635219863488,
+   "R": 0.07217090557648521,
+   "F": 0.17495304377312337,
+   "W": 0.1356105538684457,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_4Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.27172511806244126,
+   "weighted": 0.24070619547425998,
+   "R": 0.17377062567871093,
+   "F": 0.32602954069312245,
+   "W": 0.2892539898464957,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_10Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.22441916860245464,
+   "weighted": 0.1927802409409125,
+   "R": 0.12450676546074264,
+   "F": 0.3002311970648929,
+   "W": 0.22187623577727192,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_20Hz_s0.06",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.06 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.17486204974029423,
+   "weighted": 0.15548138900297767,
+   "R": 0.11365996320139983,
+   "F": 0.21461598299976398,
+   "W": 0.17998964660934705,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_10Hz_s0.1",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.1 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.2740469319165883,
+   "weighted": 0.23649823652639365,
+   "R": 0.15547210436860515,
+   "F": 0.35110805815330226,
+   "W": 0.283940679215062,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_10Hz_s0.15",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.15 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.3464814794575941,
+   "weighted": 0.2910547344384212,
+   "R": 0.17144965308125867,
+   "F": 0.4660647215460451,
+   "W": 0.35525491004512233,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_4Hz_s0.25",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.25 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.4642276063945273,
+   "weighted": 0.38794432156432435,
+   "R": 0.22333302272020228,
+   "F": 0.59276425992175,
+   "W": 0.512346980895143,
+   "reps": 3
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_vel_replace_10Hz_s0.25",
+  "stage": "stage1.1",
+  "sensor_rmse": "injected sigma 0.25 m/s per axis (white, zero latency, GT body vel)",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.39916645299197956,
+   "weighted": 0.34225367152513886,
+   "R": 0.2194418799387984,
+   "F": 0.4958704051950746,
+   "W": 0.4342605210278841,
+   "reps": 1
+  },
+  "peak_fuel": null,
+  "notes": "oracle (not buildable); A2 real: 0.437 m/s 3D RMSE, 0.24-0.28/axis, 2 Hz, 5-frame window"
+ },
+ {
+  "name": "s1_oracle_tracks_c_0.0",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.24697396658842277,
+   "weighted": 0.22614690742478366,
+   "R": 0.18120430607166765,
+   "F": 0.23140346324378436,
+   "W": 0.310775554312015,
+   "reps": 1
+  },
+  "peak_fuel": 3.988547,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_oracle_tracks_c_0.2",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.26500518458059924,
+   "weighted": 0.24703902395506133,
+   "R": 0.20826994049995323,
+   "F": 0.2666692374563961,
+   "W": 0.30494697736394283,
+   "reps": 1
+  },
+  "peak_fuel": 3.988547,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_oracle_tracks_c_0.5",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.33173807584041026,
+   "weighted": 0.2991521242055166,
+   "R": 0.22883507067758824,
+   "F": 0.32727297877525036,
+   "W": 0.4116653766916397,
+   "reps": 3
+  },
+  "peak_fuel": 4.023317333333333,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_oracle_tracks_c_0.5_drop3",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.39008654152287486,
+   "weighted": 0.3464320866156549,
+   "R": 0.25223036813165395,
+   "F": 0.42820240756101313,
+   "W": 0.4530652026382985,
+   "reps": 1
+  },
+  "peak_fuel": 3.988547,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_oracle_tracks_c_0.5_ps35",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.32916913101500417,
+   "weighted": 0.29208237182388774,
+   "R": 0.212053049358847,
+   "F": 0.3144230454461009,
+   "W": 0.429800343131756,
+   "reps": 1
+  },
+  "peak_fuel": 4.13176,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_oracle_tracks_c_1.0",
+  "stage": "stage1.2",
+  "sensor_rmse": "injected px noise from name; GT-reprojected coords",
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.49128188597699,
+   "weighted": 0.42469348850699973,
+   "R": 0.28100273607175774,
+   "F": 0.5318065869904381,
+   "W": 0.6049618948940455,
+   "reps": 1
+  },
+  "peak_fuel": 4.245295,
+  "notes": "oracle (not buildable); see oracle_tracks.json"
+ },
+ {
+  "name": "s1_a2_audit",
+  "stage": "stage1.3",
+  "sensor_rmse": {
+   "overall": 0.43560786752405534,
+   "R": 0.4613907061513185,
+   "F": 0.40117163706705067,
+   "W": 0.47674403617591105,
+   "unit": "m/s 3D body vel"
+  },
+  "corr_vs_A2": 1.0,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "mean": 0.5334,
+   "weighted": 0.453,
+   "R": 0.28,
+   "F": 0.7,
+   "W": 0.552
+  },
+  "peak_fuel": 4033000.0,
+  "notes": "see a2_profile.json; in-filter fuel 0.1205M/frame-avg... 120.5M per 1200-frame run (2.27M vs 2.17M mean/frame)"
+ },
+ {
+  "name": "1B.1_kf_consistency",
+  "stage": "stage1b",
+  "sensor_rmse": null,
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": null,
+  "peak_fuel": null,
+  "notes": "A2 off val90 NEES/dof: pos 4.5 (err 2.1x pred sigma), vel 2.3, tilt 1.8, yaw 9.6 (2.9x), ba 3.0, bg 2.0, joint 3.2; MSCKF NIS pooled m2/k 0.49 (visual rows conservative, states overconfident). Details stage1b/kf_consistency_diag1.txt"
+ },
+ {
+  "name": "1B.2_empirical_qr",
+  "stage": "stage1b",
+  "sensor_rmse": {
+   "unit": "px",
+   "MAD_sigma": 0.65,
+   "R": 0.79,
+   "F": 0.8,
+   "W": 0.44
+  },
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "A2off_base_3rep_plain": 0.5503,
+   "PIXEL_STD0.65_1run": 0.556,
+   "Q x1.5_1run": 0.564
+  },
+  "peak_fuel": 4.0,
+  "notes": "IMU white noise 0.2818/0.0701 and bias walks 0.001/0.0006 per sqrt(s) match config. KLT residual core 0.65px, kurtosis ~1000, 10.5% >2px. Empirical Q/R changes: noise-level."
+ },
+ {
+  "name": "1B.3_a2_off_pareto",
+  "stage": "stage1b",
+  "sensor_rmse": null,
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "fc2_A2periodic_off": 0.5761,
+   "fc2_net_fully_off": 1.357,
+   "net_off+oracle(vel,bias,tilt)": 0.5104,
+   "A2off+oracle(vel,bias,tilt)": 0.4643,
+   "A2on+oracle": 0.4786
+  },
+  "peak_fuel": 2.93,
+  "notes": "Peak fuel unchanged by A2 (VVP/startup dominated). Startup net removal: 1.36 m (tail failures, median ok). Oracle init ceiling ~0.46-0.48 plain (weighted 0.40)."
+ },
+ {
+  "name": "1B.4_msckf_ceiling",
+  "stage": "stage1b",
+  "sensor_rmse": null,
+  "corr_vs_A2": null,
+  "scaling": null,
+  "projected_ate": null,
+  "closed_loop_val90_ate": {
+   "FEJ_creation": 0.918,
+   "FEJ_first_use": 0.813,
+   "huber4_A2off_3rep": 0.5464,
+   "huber4_A2on_3rep": 0.5153,
+   "base_A2on_3rep": 0.5436,
+   "c6o8_A2on_3rep": 0.5336,
+   "c12o12": 0.618,
+   "c16o16": 0.602
+  },
+  "peak_fuel": 4.03,
+  "notes": "Chi2 gate never fires (Cauchy/INV_HUBER bit-identical). Huber A2on gain 5% not significant (CI 0.88-1.02) and gone on fc2 GOV_B 5e6. SLAM-hybrid not implemented."
+ }
+]

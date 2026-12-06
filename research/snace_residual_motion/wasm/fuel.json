@@ -1,0 +1,141 @@
+{
+  "dense_seeded_numpy_max_abs_error": 1.1641532182693481e-10,
+  "assumptions": {
+    "global_features": 31,
+    "track_features": 12,
+    "visual_global_input": 78,
+    "image_size": "2x32x32",
+    "track_mask": "all valid",
+    "weights": "seeded Gaussian, untrained"
+  },
+  "measurements": {
+    "prep": {
+      "max_fuel": 144,
+      "samples": [
+        144,
+        144,
+        144,
+        144,
+        144
+      ]
+    },
+    "dense": {
+      "max_fuel": 97629,
+      "samples": [
+        97629,
+        97629,
+        97629,
+        97629,
+        97629
+      ]
+    },
+    "mixture0": {
+      "max_fuel": 66834,
+      "samples": [
+        66834,
+        66834,
+        66834,
+        66834,
+        66834
+      ]
+    },
+    "mixture1": {
+      "max_fuel": 72447,
+      "samples": [
+        72447,
+        72447,
+        72447,
+        72447,
+        72447
+      ]
+    },
+    "adaptation": {
+      "max_fuel": 62333,
+      "samples": [
+        62333,
+        62333,
+        62333,
+        62333,
+        62333
+      ]
+    },
+    "set8": {
+      "max_fuel": 65520,
+      "samples": [
+        65520,
+        65520,
+        65520,
+        65520,
+        65520
+      ]
+    },
+    "set16": {
+      "max_fuel": 78432,
+      "samples": [
+        78432,
+        78432,
+        78432,
+        78432,
+        78432
+      ]
+    },
+    "set32": {
+      "max_fuel": 104256,
+      "samples": [
+        104256,
+        104256,
+        104256,
+        104256,
+        104256
+      ]
+    },
+    "set60": {
+      "max_fuel": 149448,
+      "samples": [
+        149448,
+        149448,
+        149448,
+        149448,
+        149448
+      ]
+    },
+    "gru": {
+      "max_fuel": 61229,
+      "samples": [
+        61229,
+        61229,
+        61225,
+        61225,
+        61225
+      ]
+    },
+    "temporal_conv": {
+      "max_fuel": 39269,
+      "samples": [
+        39269,
+        39269,
+        39269,
+        39269,
+        39269
+      ]
+    },
+    "image_model": {
+      "max_fuel": 1527621,
+      "samples": [
+        1527621,
+        1527621,
+        1527621,
+        1527621,
+        1527621
+      ]
+    }
+  },
+  "integrated_peak_frame_fuel": null,
+  "checkpoint_parity": {
+    "path": "/data/backups/rganapa/Sebastian/eecs116_projects/research/snace_residual_motion/pilot_runs_v2/smoke64/mlp/checkpoint.pt",
+    "global_features": 31,
+    "sha256": "1f931d6e85aba84e7b828c5edc36b6a1e9767088766e5eee8f65ce8b3129eb9e",
+    "max_abs_error": 1.1641532182693481e-10
+  },
+  "wasm_sha256": "2a3bd62a77655ac6761d8cad1d976c5bc5f218774c36fff609069989ba47b31c"
+}

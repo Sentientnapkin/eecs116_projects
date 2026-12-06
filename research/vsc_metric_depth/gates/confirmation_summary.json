@@ -1,0 +1,2767 @@
+{
+  "completed": 32,
+  "expected": 32,
+  "summary": {
+    "off": {
+      "mean_ate_m": 0.44846526758306193,
+      "median_ate_m": 0.3766364189216976,
+      "worst_ate_m": 1.2440728821522051,
+      "hard_top6_baseline_mean_ate_m": 0.9128014673595407,
+      "mean_delta_m": 0.0,
+      "paired_95_ci_m": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "degraded": 0,
+      "mean_fuel": 2197117.754765625,
+      "peak_fuel": 3835450,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.662716629011622,
+          "mean_delta_m": 0.0
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32478869681494066,
+          "mean_delta_m": 0.0
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.48156704769074443,
+          "mean_delta_m": 0.0
+        }
+      }
+    },
+    "delayed_all": {
+      "mean_ate_m": 0.4662093094531078,
+      "median_ate_m": 0.39012252493828625,
+      "worst_ate_m": 1.2230805367668904,
+      "hard_top6_baseline_mean_ate_m": 0.7905550320972449,
+      "mean_delta_m": 0.017744041870045885,
+      "paired_95_ci_m": [
+        -0.05155822780130934,
+        0.08540094859257065
+      ],
+      "improved": 15,
+      "degraded": 16,
+      "mean_fuel": 2198606.986979167,
+      "peak_fuel": 3943158,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.6412599885368806,
+          "mean_delta_m": -0.02145664047474126
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.33651206810641654,
+          "mean_delta_m": 0.011723371291475933
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.5505531130627174,
+          "mean_delta_m": 0.06898606537197297
+        }
+      }
+    },
+    "full_startup": {
+      "mean_ate_m": 0.46941261137302204,
+      "median_ate_m": 0.34856720731792584,
+      "worst_ate_m": 1.0778406038774515,
+      "hard_top6_baseline_mean_ate_m": 0.7395222836274794,
+      "mean_delta_m": 0.020947343789960153,
+      "paired_95_ci_m": [
+        -0.052376079409871046,
+        0.09862327599062568
+      ],
+      "improved": 16,
+      "degraded": 16,
+      "mean_fuel": 2201266.3382291663,
+      "peak_fuel": 3786489,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.7257441688906979,
+          "mean_delta_m": 0.06302753987907603
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32456988031601314,
+          "mean_delta_m": -0.0002188164989275045
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.5027665159693641,
+          "mean_delta_m": 0.0211994682786196
+        }
+      }
+    },
+    "geometry_gate": {
+      "mean_ate_m": 0.4290697469346284,
+      "median_ate_m": 0.34610319641820886,
+      "worst_ate_m": 1.2440728821522051,
+      "hard_top6_baseline_mean_ate_m": 0.8381332938523295,
+      "mean_delta_m": -0.01939552064843348,
+      "paired_95_ci_m": [
+        -0.047040881801322106,
+        0.000777598259844749
+      ],
+      "improved": 4,
+      "degraded": 1,
+      "mean_fuel": 2197661.862083333,
+      "peak_fuel": 3920056,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.5820241533785089,
+          "mean_delta_m": -0.08069247563311292
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32478869681494066,
+          "mean_delta_m": 0.0
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.4846774407301234,
+          "mean_delta_m": 0.003110393039378996
+        }
+      }
+    },
+    "image_warehouse": {
+      "mean_ate_m": 0.45068598889409933,
+      "median_ate_m": 0.3406780483226117,
+      "worst_ate_m": 1.2440728821522051,
+      "hard_top6_baseline_mean_ate_m": 0.9128014673595407,
+      "mean_delta_m": 0.002220721311037427,
+      "paired_95_ci_m": [
+        -0.02530421370973332,
+        0.03405437273799297
+      ],
+      "improved": 8,
+      "degraded": 4,
+      "mean_fuel": 2193988.312369792,
+      "peak_fuel": 3835450,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.662716629011622,
+          "mean_delta_m": 0.0
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.3186304052977057,
+          "mean_delta_m": -0.006158291517234946
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.5027665159693641,
+          "mean_delta_m": 0.0211994682786196
+        }
+      }
+    },
+    "image_open": {
+      "mean_ate_m": 0.4695220196224858,
+      "median_ate_m": 0.350366413434575,
+      "worst_ate_m": 1.2440728821522051,
+      "hard_top6_baseline_mean_ate_m": 0.7715731563861743,
+      "mean_delta_m": 0.021056752039423907,
+      "paired_95_ci_m": [
+        -0.049154928321709174,
+        0.09521690518768183
+      ],
+      "improved": 8,
+      "degraded": 8,
+      "mean_fuel": 2197096.4149479168,
+      "peak_fuel": 3835450,
+      "by_scene": {
+        "forest": {
+          "n": 8,
+          "mean_ate_m": 0.7257441688906979,
+          "mean_delta_m": 0.06302753987907603
+        },
+        "room": {
+          "n": 16,
+          "mean_ate_m": 0.32478869681494066,
+          "mean_delta_m": 0.0
+        },
+        "warehouse": {
+          "n": 8,
+          "mean_ate_m": 0.5027665159693641,
+          "mean_delta_m": 0.0211994682786196
+        }
+      }
+    }
+  },
+  "flights": [
+    {
+      "episode": "s3v3va-ro-9300068",
+      "cohort": {
+        "episode": "s3v3va-ro-9300068",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300068.zip",
+        "asset_key": "sha256:ac8519c937f2890c36abc315c5817a2e67a6e263b7e683877d60da1acddd6966",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 14,
+        "supported": 11,
+        "displacement_m": 0.3507656346530677,
+        "estimated_depth_m": 1.7352112986901276
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.2060890401515789,
+          "mean_fuel": 2191233.175,
+          "p95_fuel": 3100800.9,
+          "peak_fuel": 3616180
+        },
+        "delayed_all": {
+          "ate_m": 0.20026558874849268,
+          "mean_fuel": 2186410.12,
+          "p95_fuel": 3099495.4,
+          "peak_fuel": 3681580,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": -0.280284275864524,
+            "rms_log_error": 0.3353688677247084,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.2552401334623805,
+          "mean_fuel": 2204738.1375,
+          "p95_fuel": 3128697.8,
+          "peak_fuel": 3735719,
+          "depth_residual": {
+            "attempted_rows": 36,
+            "mean_log_error": -0.2161077983656173,
+            "rms_log_error": 0.31528977503550226,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.2060890401515789,
+          "mean_fuel": 2191233.175,
+          "p95_fuel": 3100800.9,
+          "peak_fuel": 3616180
+        },
+        "image_warehouse": {
+          "ate_m": 0.2060890401515789,
+          "mean_fuel": 2191233.175,
+          "p95_fuel": 3100800.9,
+          "peak_fuel": 3616180
+        },
+        "image_open": {
+          "ate_m": 0.2060890401515789,
+          "mean_fuel": 2191233.175,
+          "p95_fuel": 3100800.9,
+          "peak_fuel": 3616180
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300298",
+      "cohort": {
+        "episode": "s3v3va-ro-9300298",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300298.zip",
+        "asset_key": "sha256:be795eb390576168af2c735bce8b809d21abd688e78788b3ef5283ce5b0260c7",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 4,
+        "supported": 0,
+        "displacement_m": 0.058793759147311185,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3069217257943457,
+          "mean_fuel": 2206719.9691666667,
+          "p95_fuel": 3029185.55,
+          "peak_fuel": 3777103
+        },
+        "delayed_all": {
+          "ate_m": 0.27310834699043557,
+          "mean_fuel": 2218457.8266666667,
+          "p95_fuel": 3016722.1999999997,
+          "peak_fuel": 3653652,
+          "depth_residual": {
+            "attempted_rows": 12,
+            "mean_log_error": -0.09010493072491692,
+            "rms_log_error": 0.5372301479459661,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.28503481970979067,
+          "mean_fuel": 2210903.9766666666,
+          "p95_fuel": 3016617.1,
+          "peak_fuel": 3403968,
+          "depth_residual": {
+            "attempted_rows": 15,
+            "mean_log_error": -0.006089550390155381,
+            "rms_log_error": 0.5375367616817732,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.3069217257943457,
+          "mean_fuel": 2206719.9691666667,
+          "p95_fuel": 3029185.55,
+          "peak_fuel": 3777103
+        },
+        "image_warehouse": {
+          "ate_m": 0.28503481970979067,
+          "mean_fuel": 2210903.9766666666,
+          "p95_fuel": 3016617.1,
+          "peak_fuel": 3403968,
+          "depth_residual": {
+            "attempted_rows": 15,
+            "mean_log_error": -0.006089550390155381,
+            "rms_log_error": 0.5375367616817732,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "image_open": {
+          "ate_m": 0.3069217257943457,
+          "mean_fuel": 2206719.9691666667,
+          "p95_fuel": 3029185.55,
+          "peak_fuel": 3777103
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300191",
+      "cohort": {
+        "episode": "s3v3va-ro-9300191",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300191.zip",
+        "asset_key": "sha256:9c5208f3a5ae98bfb5996e25b54c26fd05fdead30dce88330855800368b617b8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 5,
+        "supported": 0,
+        "displacement_m": 0.6108944681648951,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.34545811786328445,
+          "mean_fuel": 2450550.5075,
+          "p95_fuel": 3158266.65,
+          "peak_fuel": 3551729
+        },
+        "delayed_all": {
+          "ate_m": 0.3186329796505996,
+          "mean_fuel": 2449959.4833333334,
+          "p95_fuel": 3184803.6999999997,
+          "peak_fuel": 3536662,
+          "depth_residual": {
+            "attempted_rows": 62,
+            "mean_log_error": -0.3491924679109715,
+            "rms_log_error": 0.5550470912944586,
+            "fraction_beyond_3sigma": 0.12903225806451613
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.34185970562998613,
+          "mean_fuel": 2464547.2241666666,
+          "p95_fuel": 3167652.85,
+          "peak_fuel": 3656518,
+          "depth_residual": {
+            "attempted_rows": 73,
+            "mean_log_error": -0.2617022580461168,
+            "rms_log_error": 0.4942022348282319,
+            "fraction_beyond_3sigma": 0.0821917808219178
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.34545811786328445,
+          "mean_fuel": 2450550.5075,
+          "p95_fuel": 3158266.65,
+          "peak_fuel": 3551729
+        },
+        "image_warehouse": {
+          "ate_m": 0.34545811786328445,
+          "mean_fuel": 2450550.5075,
+          "p95_fuel": 3158266.65,
+          "peak_fuel": 3551729
+        },
+        "image_open": {
+          "ate_m": 0.34545811786328445,
+          "mean_fuel": 2450550.5075,
+          "p95_fuel": 3158266.65,
+          "peak_fuel": 3551729
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300268",
+      "cohort": {
+        "episode": "s3v3va-ro-9300268",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300268.zip",
+        "asset_key": "sha256:022a8af155b8c67fd4efd54b1ca8334f79b53d315176e7e84ce9b47d66cd002d",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.02474771067133928,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.32603523663131245,
+          "mean_fuel": 1538000.3216666668,
+          "p95_fuel": 2893660.05,
+          "peak_fuel": 3523278
+        },
+        "delayed_all": {
+          "ate_m": 0.3635002352487882,
+          "mean_fuel": 1543920.4108333334,
+          "p95_fuel": 2864224.2999999993,
+          "peak_fuel": 3753495,
+          "depth_residual": {
+            "attempted_rows": 13,
+            "mean_log_error": -0.04077762313410779,
+            "rms_log_error": 0.46191400834858815,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.25786238104818315,
+          "mean_fuel": 1566309.7758333334,
+          "p95_fuel": 2863872.75,
+          "peak_fuel": 3698733,
+          "depth_residual": {
+            "attempted_rows": 33,
+            "mean_log_error": -0.28325767409307506,
+            "rms_log_error": 0.5522567711607447,
+            "fraction_beyond_3sigma": 0.09090909090909091
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.32603523663131245,
+          "mean_fuel": 1538000.3216666668,
+          "p95_fuel": 2893660.05,
+          "peak_fuel": 3523278
+        },
+        "image_warehouse": {
+          "ate_m": 0.32603523663131245,
+          "mean_fuel": 1538000.3216666668,
+          "p95_fuel": 2893660.05,
+          "peak_fuel": 3523278
+        },
+        "image_open": {
+          "ate_m": 0.32603523663131245,
+          "mean_fuel": 1538000.3216666668,
+          "p95_fuel": 2893660.05,
+          "peak_fuel": 3523278
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300168",
+      "cohort": {
+        "episode": "s3v3va-ro-9300168",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300168.zip",
+        "asset_key": "sha256:d365321a7d938facf85e3a22ec0c9bec89a2a5274c09ef6a0507b56c4b2bc296",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 72,
+        "supported": 9,
+        "displacement_m": 0.029642245897050088,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.27844623740145424,
+          "mean_fuel": 2560635.933333333,
+          "p95_fuel": 3291585.9499999997,
+          "peak_fuel": 3606406
+        },
+        "delayed_all": {
+          "ate_m": 0.23342856130006256,
+          "mean_fuel": 2564788.095,
+          "p95_fuel": 3335216.3,
+          "peak_fuel": 3704258,
+          "depth_residual": {
+            "attempted_rows": 48,
+            "mean_log_error": 0.08356971964902311,
+            "rms_log_error": 0.292563101105945,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.4189680055718288,
+          "mean_fuel": 2574651.9558333335,
+          "p95_fuel": 3307648.05,
+          "peak_fuel": 3654725,
+          "depth_residual": {
+            "attempted_rows": 84,
+            "mean_log_error": 0.07751584459811799,
+            "rms_log_error": 0.37629997773757135,
+            "fraction_beyond_3sigma": 0.023809523809523808
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.27844623740145424,
+          "mean_fuel": 2560635.933333333,
+          "p95_fuel": 3291585.9499999997,
+          "peak_fuel": 3606406
+        },
+        "image_warehouse": {
+          "ate_m": 0.27844623740145424,
+          "mean_fuel": 2560635.933333333,
+          "p95_fuel": 3291585.9499999997,
+          "peak_fuel": 3606406
+        },
+        "image_open": {
+          "ate_m": 0.27844623740145424,
+          "mean_fuel": 2560635.933333333,
+          "p95_fuel": 3291585.9499999997,
+          "peak_fuel": 3606406
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300243",
+      "cohort": {
+        "episode": "s3v3va-ro-9300243",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300243.zip",
+        "asset_key": "sha256:849eb17f34a7a1145c5353a9157b9b3c984b250c546513dc2d832c1e78216e9c",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 2,
+        "supported": 0,
+        "displacement_m": 0.631847780517,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.16774682143863465,
+          "mean_fuel": 2105792.7975,
+          "p95_fuel": 3085345.9,
+          "peak_fuel": 3708738
+        },
+        "delayed_all": {
+          "ate_m": 0.21043429170533823,
+          "mean_fuel": 2090946.795,
+          "p95_fuel": 3079378.2499999995,
+          "peak_fuel": 3661510,
+          "depth_residual": {
+            "attempted_rows": 55,
+            "mean_log_error": -0.0692020398421056,
+            "rms_log_error": 0.41275662270820246,
+            "fraction_beyond_3sigma": 0.03636363636363636
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.24080218205194473,
+          "mean_fuel": 2103211.5308333333,
+          "p95_fuel": 3084251.0999999996,
+          "peak_fuel": 3494106,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.006531898626953242,
+            "rms_log_error": 0.4087813878164466,
+            "fraction_beyond_3sigma": 0.0375
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.16774682143863465,
+          "mean_fuel": 2105792.7975,
+          "p95_fuel": 3085345.9,
+          "peak_fuel": 3708738
+        },
+        "image_warehouse": {
+          "ate_m": 0.24080218205194473,
+          "mean_fuel": 2103211.5308333333,
+          "p95_fuel": 3084251.0999999996,
+          "peak_fuel": 3494106,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.006531898626953242,
+            "rms_log_error": 0.4087813878164466,
+            "fraction_beyond_3sigma": 0.0375
+          }
+        },
+        "image_open": {
+          "ate_m": 0.16774682143863465,
+          "mean_fuel": 2105792.7975,
+          "p95_fuel": 3085345.9,
+          "peak_fuel": 3708738
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300086",
+      "cohort": {
+        "episode": "s3v3va-ro-9300086",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300086.zip",
+        "asset_key": "sha256:4863b0b2dc65e45987266d9b8a2045cba084796babd3aedbc7b420fa227da0a8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.6535294262577762,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3892548508119723,
+          "mean_fuel": 1613680.8833333333,
+          "p95_fuel": 2895417.3,
+          "peak_fuel": 3436336
+        },
+        "delayed_all": {
+          "ate_m": 0.37132805717428075,
+          "mean_fuel": 1626412.4883333333,
+          "p95_fuel": 2907392.55,
+          "peak_fuel": 3593314,
+          "depth_residual": {
+            "attempted_rows": 27,
+            "mean_log_error": -0.053150358342614605,
+            "rms_log_error": 0.6413076924744214,
+            "fraction_beyond_3sigma": 0.14814814814814814
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.33589797878193894,
+          "mean_fuel": 1606043.3683333334,
+          "p95_fuel": 2879848.3999999994,
+          "peak_fuel": 3269964,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.03120054123109561,
+            "rms_log_error": 0.6387628622897169,
+            "fraction_beyond_3sigma": 0.14285714285714285
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.3892548508119723,
+          "mean_fuel": 1613680.8833333333,
+          "p95_fuel": 2895417.3,
+          "peak_fuel": 3436336
+        },
+        "image_warehouse": {
+          "ate_m": 0.33589797878193894,
+          "mean_fuel": 1606043.3683333334,
+          "p95_fuel": 2879848.3999999994,
+          "peak_fuel": 3269964,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.03120054123109561,
+            "rms_log_error": 0.6387628622897169,
+            "fraction_beyond_3sigma": 0.14285714285714285
+          }
+        },
+        "image_open": {
+          "ate_m": 0.3892548508119723,
+          "mean_fuel": 1613680.8833333333,
+          "p95_fuel": 2895417.3,
+          "peak_fuel": 3436336
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300184",
+      "cohort": {
+        "episode": "s3v3va-ro-9300184",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300184.zip",
+        "asset_key": "sha256:0bcf1b3c43d81b7ce3902e6b9f6662057b21bbe702064655e9e390cda5ac9cca",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 5,
+        "supported": 0,
+        "displacement_m": 0.2193526940029088,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.21353313516009123,
+          "mean_fuel": 2155820.4633333334,
+          "p95_fuel": 3099165.9,
+          "peak_fuel": 3653137
+        },
+        "delayed_all": {
+          "ate_m": 0.24214107335650845,
+          "mean_fuel": 2151098.4125,
+          "p95_fuel": 3092487.75,
+          "peak_fuel": 3943158,
+          "depth_residual": {
+            "attempted_rows": 19,
+            "mean_log_error": 0.3894733513077159,
+            "rms_log_error": 0.6736781744609547,
+            "fraction_beyond_3sigma": 0.21052631578947367
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.18196113832238214,
+          "mean_fuel": 2167726.595,
+          "p95_fuel": 3095858.65,
+          "peak_fuel": 3730857,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": 0.5015416847447595,
+            "rms_log_error": 0.6897061349969184,
+            "fraction_beyond_3sigma": 0.1935483870967742
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.21353313516009123,
+          "mean_fuel": 2155820.4633333334,
+          "p95_fuel": 3099165.9,
+          "peak_fuel": 3653137
+        },
+        "image_warehouse": {
+          "ate_m": 0.21353313516009123,
+          "mean_fuel": 2155820.4633333334,
+          "p95_fuel": 3099165.9,
+          "peak_fuel": 3653137
+        },
+        "image_open": {
+          "ate_m": 0.21353313516009123,
+          "mean_fuel": 2155820.4633333334,
+          "p95_fuel": 3099165.9,
+          "peak_fuel": 3653137
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300169",
+      "cohort": {
+        "episode": "s3v3va-ro-9300169",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300169.zip",
+        "asset_key": "sha256:38d35c898b1cd62b80cfff2379ecb6a745b8cf5b3f0adf8d4e866c5ed2479c79",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 10,
+        "supported": 0,
+        "displacement_m": 0.4029612661957932,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.1527703250049665,
+          "mean_fuel": 1858618.0591666666,
+          "p95_fuel": 2978229.05,
+          "peak_fuel": 3708132
+        },
+        "delayed_all": {
+          "ate_m": 0.13963448889076813,
+          "mean_fuel": 1897985.415,
+          "p95_fuel": 2963800.35,
+          "peak_fuel": 3786369,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": 0.22576341134028288,
+            "rms_log_error": 0.2945065817571278,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.17907211032132173,
+          "mean_fuel": 1878774.015,
+          "p95_fuel": 2953713.8,
+          "peak_fuel": 3586299,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": 0.12401335955682412,
+            "rms_log_error": 0.24761013561477896,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.1527703250049665,
+          "mean_fuel": 1858618.0591666666,
+          "p95_fuel": 2978229.05,
+          "peak_fuel": 3708132
+        },
+        "image_warehouse": {
+          "ate_m": 0.1527703250049665,
+          "mean_fuel": 1858618.0591666666,
+          "p95_fuel": 2978229.05,
+          "peak_fuel": 3708132
+        },
+        "image_open": {
+          "ate_m": 0.1527703250049665,
+          "mean_fuel": 1858618.0591666666,
+          "p95_fuel": 2978229.05,
+          "peak_fuel": 3708132
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300095",
+      "cohort": {
+        "episode": "s3v3va-ro-9300095",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300095.zip",
+        "asset_key": "sha256:7d8741adca7dbfc05663ad419fb1c9eaca8a932d5c9d5fb317e5987854b3d06f",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 39,
+        "supported": 25,
+        "displacement_m": 0.37835056232574416,
+        "estimated_depth_m": 2.8034505167113313
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.12363846239886861,
+          "mean_fuel": 2634980.715,
+          "p95_fuel": 3282822.4,
+          "peak_fuel": 3835450
+        },
+        "delayed_all": {
+          "ate_m": 0.19174160822784322,
+          "mean_fuel": 2640622.5608333335,
+          "p95_fuel": 3301372.05,
+          "peak_fuel": 3760455,
+          "depth_residual": {
+            "attempted_rows": 54,
+            "mean_log_error": 0.10727048907969229,
+            "rms_log_error": 0.4278739043831253,
+            "fraction_beyond_3sigma": 0.05555555555555555
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.14124194816681962,
+          "mean_fuel": 2642393.129166667,
+          "p95_fuel": 3290676.3,
+          "peak_fuel": 3786489,
+          "depth_residual": {
+            "attempted_rows": 82,
+            "mean_log_error": 0.14265259204897257,
+            "rms_log_error": 0.4381473427224074,
+            "fraction_beyond_3sigma": 0.07317073170731707
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.12363846239886861,
+          "mean_fuel": 2634980.715,
+          "p95_fuel": 3282822.4,
+          "peak_fuel": 3835450
+        },
+        "image_warehouse": {
+          "ate_m": 0.12363846239886861,
+          "mean_fuel": 2634980.715,
+          "p95_fuel": 3282822.4,
+          "peak_fuel": 3835450
+        },
+        "image_open": {
+          "ate_m": 0.12363846239886861,
+          "mean_fuel": 2634980.715,
+          "p95_fuel": 3282822.4,
+          "peak_fuel": 3835450
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300129",
+      "cohort": {
+        "episode": "s3v3va-ro-9300129",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300129.zip",
+        "asset_key": "sha256:701ae4acdfa779662affb80ac61a42f1dacb31daf59af1b2bd908c63fcfb511f",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 11,
+        "supported": 0,
+        "displacement_m": 0.5206698234852267,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.15389588740685936,
+          "mean_fuel": 1810601.355,
+          "p95_fuel": 2871315.9499999997,
+          "peak_fuel": 3467045
+        },
+        "delayed_all": {
+          "ate_m": 0.14264415631537047,
+          "mean_fuel": 1781371.7516666667,
+          "p95_fuel": 2893095.15,
+          "peak_fuel": 3735222,
+          "depth_residual": {
+            "attempted_rows": 5,
+            "mean_log_error": 0.3543597947592449,
+            "rms_log_error": 0.46455687148667957,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.176361628565239,
+          "mean_fuel": 1811681.1808333334,
+          "p95_fuel": 2889574.15,
+          "peak_fuel": 3462550,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": 0.19557524871904575,
+            "rms_log_error": 0.29081328276808355,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.15389588740685936,
+          "mean_fuel": 1810601.355,
+          "p95_fuel": 2871315.9499999997,
+          "peak_fuel": 3467045
+        },
+        "image_warehouse": {
+          "ate_m": 0.15389588740685936,
+          "mean_fuel": 1810601.355,
+          "p95_fuel": 2871315.9499999997,
+          "peak_fuel": 3467045
+        },
+        "image_open": {
+          "ate_m": 0.15389588740685936,
+          "mean_fuel": 1810601.355,
+          "p95_fuel": 2871315.9499999997,
+          "peak_fuel": 3467045
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300262",
+      "cohort": {
+        "episode": "s3v3va-ro-9300262",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300262.zip",
+        "asset_key": "sha256:09249443c820bf777ab9fdc52282b7ae7e19b77dc0609bd3147d3867d64ccbf0",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 2,
+        "supported": 0,
+        "displacement_m": 0.1926301446165225,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.49026981622119237,
+          "mean_fuel": 1577793.8675,
+          "p95_fuel": 2934880.0499999993,
+          "peak_fuel": 3382869
+        },
+        "delayed_all": {
+          "ate_m": 0.49026981622119237,
+          "mean_fuel": 1578080.6341666668,
+          "p95_fuel": 2934880.0499999993,
+          "peak_fuel": 3382869,
+          "depth_residual": {
+            "attempted_rows": 0,
+            "mean_log_error": null,
+            "rms_log_error": null,
+            "fraction_beyond_3sigma": null
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.39392556944671153,
+          "mean_fuel": 1560136.2133333334,
+          "p95_fuel": 2938159.1999999997,
+          "peak_fuel": 3687207,
+          "depth_residual": {
+            "attempted_rows": 1,
+            "mean_log_error": -0.5608625055432789,
+            "rms_log_error": 0.5608625055432789,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.49026981622119237,
+          "mean_fuel": 1577793.8675,
+          "p95_fuel": 2934880.0499999993,
+          "peak_fuel": 3382869
+        },
+        "image_warehouse": {
+          "ate_m": 0.39392556944671153,
+          "mean_fuel": 1560136.2133333334,
+          "p95_fuel": 2938159.1999999997,
+          "peak_fuel": 3687207,
+          "depth_residual": {
+            "attempted_rows": 1,
+            "mean_log_error": -0.5608625055432789,
+            "rms_log_error": 0.5608625055432789,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "image_open": {
+          "ate_m": 0.49026981622119237,
+          "mean_fuel": 1577793.8675,
+          "p95_fuel": 2934880.0499999993,
+          "peak_fuel": 3382869
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300088",
+      "cohort": {
+        "episode": "s3v3va-ro-9300088",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300088.zip",
+        "asset_key": "sha256:2b12bc828ae3ecee41d5135862e5ea2bddf29edbbeddfd8859fd2fc0a6364ae8",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 12,
+        "supported": 0,
+        "displacement_m": 0.22494441958602662,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.15268087224286342,
+          "mean_fuel": 2475591.5633333335,
+          "p95_fuel": 3266951.5,
+          "peak_fuel": 3657744
+        },
+        "delayed_all": {
+          "ate_m": 0.2810503534227934,
+          "mean_fuel": 2497138.131666667,
+          "p95_fuel": 3217831.4499999997,
+          "peak_fuel": 3579679,
+          "depth_residual": {
+            "attempted_rows": 35,
+            "mean_log_error": 0.01228247154667083,
+            "rms_log_error": 0.5294666586792879,
+            "fraction_beyond_3sigma": 0.14285714285714285
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.14382845973861116,
+          "mean_fuel": 2491400.4766666666,
+          "p95_fuel": 3257122.9,
+          "peak_fuel": 3676507,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": -0.07718021702351778,
+            "rms_log_error": 0.4940683164913136,
+            "fraction_beyond_3sigma": 0.08
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.15268087224286342,
+          "mean_fuel": 2475591.5633333335,
+          "p95_fuel": 3266951.5,
+          "peak_fuel": 3657744
+        },
+        "image_warehouse": {
+          "ate_m": 0.15268087224286342,
+          "mean_fuel": 2475591.5633333335,
+          "p95_fuel": 3266951.5,
+          "peak_fuel": 3657744
+        },
+        "image_open": {
+          "ate_m": 0.15268087224286342,
+          "mean_fuel": 2475591.5633333335,
+          "p95_fuel": 3266951.5,
+          "peak_fuel": 3657744
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300259",
+      "cohort": {
+        "episode": "s3v3va-ro-9300259",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300259.zip",
+        "asset_key": "sha256:4a2d2018f46f1daafd8f54d0ac1a12a4a55c8f60cfed40ef43ee323124dcd552",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.01218947960196559,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 1.2440728821522051,
+          "mean_fuel": 1128372.9533333334,
+          "p95_fuel": 2267720.8,
+          "peak_fuel": 3360849
+        },
+        "delayed_all": {
+          "ate_m": 1.2230805367668904,
+          "mean_fuel": 1132630.0991666666,
+          "p95_fuel": 2285929.3,
+          "peak_fuel": 3412808,
+          "depth_residual": {
+            "attempted_rows": 16,
+            "mean_log_error": -0.4444219593706293,
+            "rms_log_error": 0.63947005948169,
+            "fraction_beyond_3sigma": 0.0625
+          }
+        },
+        "full_startup": {
+          "ate_m": 1.0517676456000353,
+          "mean_fuel": 1125879.3266666667,
+          "p95_fuel": 2311738.65,
+          "peak_fuel": 3652468,
+          "depth_residual": {
+            "attempted_rows": 28,
+            "mean_log_error": -0.19723255286870917,
+            "rms_log_error": 0.5759684631799027,
+            "fraction_beyond_3sigma": 0.07142857142857142
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 1.2440728821522051,
+          "mean_fuel": 1128372.9533333334,
+          "p95_fuel": 2267720.8,
+          "peak_fuel": 3360849
+        },
+        "image_warehouse": {
+          "ate_m": 1.2440728821522051,
+          "mean_fuel": 1128372.9533333334,
+          "p95_fuel": 2267720.8,
+          "peak_fuel": 3360849
+        },
+        "image_open": {
+          "ate_m": 1.2440728821522051,
+          "mean_fuel": 1128372.9533333334,
+          "p95_fuel": 2267720.8,
+          "peak_fuel": 3360849
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300252",
+      "cohort": {
+        "episode": "s3v3va-ro-9300252",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300252.zip",
+        "asset_key": "sha256:5533609b0c257d756c21f5553f6a42ed6be885b8d6361571a18a0141a0d827e6",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.09854325398349585,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.5284428720120179,
+          "mean_fuel": 1627978.1316666666,
+          "p95_fuel": 2955061.65,
+          "peak_fuel": 3772249
+        },
+        "delayed_all": {
+          "ate_m": 0.5578000706147374,
+          "mean_fuel": 1657507.6466666667,
+          "p95_fuel": 2971421.65,
+          "peak_fuel": 3521904,
+          "depth_residual": {
+            "attempted_rows": 3,
+            "mean_log_error": 0.5795454118894593,
+            "rms_log_error": 0.5880765432793603,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.5578000706147374,
+          "mean_fuel": 1657630.5466666666,
+          "p95_fuel": 2971421.65,
+          "peak_fuel": 3521904,
+          "depth_residual": {
+            "attempted_rows": 3,
+            "mean_log_error": 0.5795454118894593,
+            "rms_log_error": 0.5880765432793603,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.5284428720120179,
+          "mean_fuel": 1627978.1316666666,
+          "p95_fuel": 2955061.65,
+          "peak_fuel": 3772249
+        },
+        "image_warehouse": {
+          "ate_m": 0.5284428720120179,
+          "mean_fuel": 1627978.1316666666,
+          "p95_fuel": 2955061.65,
+          "peak_fuel": 3772249
+        },
+        "image_open": {
+          "ate_m": 0.5284428720120179,
+          "mean_fuel": 1627978.1316666666,
+          "p95_fuel": 2955061.65,
+          "peak_fuel": 3772249
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-ro-9300166",
+      "cohort": {
+        "episode": "s3v3va-ro-9300166",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-ro-9300166.zip",
+        "asset_key": "sha256:1106a7c73f639f79efe6934f8869654197a1db4c2bc09b8ccac76fe7fab470ec",
+        "scene": "room",
+        "stratum": "asset_disjoint",
+        "training_asset": false,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": false
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.013876594806319247,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.11736286634740296,
+          "mean_fuel": 2489379.8466666667,
+          "p95_fuel": 3186972.4499999997,
+          "peak_fuel": 3682152
+        },
+        "delayed_all": {
+          "ate_m": 0.14513292506856365,
+          "mean_fuel": 2498620.4366666665,
+          "p95_fuel": 3195568.1,
+          "peak_fuel": 3751638,
+          "depth_residual": {
+            "attempted_rows": 34,
+            "mean_log_error": -0.3286453813909605,
+            "rms_log_error": 0.5500166904370708,
+            "fraction_beyond_3sigma": 0.08823529411764706
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.23149430802429932,
+          "mean_fuel": 2493160.635,
+          "p95_fuel": 3185963.15,
+          "peak_fuel": 3614124,
+          "depth_residual": {
+            "attempted_rows": 79,
+            "mean_log_error": -0.2512816926537741,
+            "rms_log_error": 0.5142725225916507,
+            "fraction_beyond_3sigma": 0.08860759493670886
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.11736286634740296,
+          "mean_fuel": 2489379.8466666667,
+          "p95_fuel": 3186972.4499999997,
+          "peak_fuel": 3682152
+        },
+        "image_warehouse": {
+          "ate_m": 0.11736286634740296,
+          "mean_fuel": 2489379.8466666667,
+          "p95_fuel": 3186972.4499999997,
+          "peak_fuel": 3682152
+        },
+        "image_open": {
+          "ate_m": 0.11736286634740296,
+          "mean_fuel": 2489379.8466666667,
+          "p95_fuel": 3186972.4499999997,
+          "peak_fuel": 3682152
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-h9500006",
+      "cohort": {
+        "episode": "s3v3va-wa-h9500006",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-h9500006.zip",
+        "asset_key": "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": true,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 64,
+        "supported": 9,
+        "displacement_m": 0.043174996433301235,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.7006499302104872,
+          "mean_fuel": 2074459.0891666666,
+          "p95_fuel": 2903511.35,
+          "peak_fuel": 3386086
+        },
+        "delayed_all": {
+          "ate_m": 0.3580041400271051,
+          "mean_fuel": 2074228.7575,
+          "p95_fuel": 2884330.5999999996,
+          "peak_fuel": 3516845,
+          "depth_residual": {
+            "attempted_rows": 29,
+            "mean_log_error": -0.009359653683155285,
+            "rms_log_error": 0.6430700228934698,
+            "fraction_beyond_3sigma": 0.1724137931034483
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.5997373652657484,
+          "mean_fuel": 2099137.6366666667,
+          "p95_fuel": 2912758.2499999995,
+          "peak_fuel": 3677367,
+          "depth_residual": {
+            "attempted_rows": 72,
+            "mean_log_error": -0.05842722982307749,
+            "rms_log_error": 0.6325297212034001,
+            "fraction_beyond_3sigma": 0.16666666666666666
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.7006499302104872,
+          "mean_fuel": 2074459.0891666666,
+          "p95_fuel": 2903511.35,
+          "peak_fuel": 3386086
+        },
+        "image_warehouse": {
+          "ate_m": 0.5997373652657484,
+          "mean_fuel": 2099137.6366666667,
+          "p95_fuel": 2912758.2499999995,
+          "peak_fuel": 3677367,
+          "depth_residual": {
+            "attempted_rows": 72,
+            "mean_log_error": -0.05842722982307749,
+            "rms_log_error": 0.6325297212034001,
+            "fraction_beyond_3sigma": 0.16666666666666666
+          }
+        },
+        "image_open": {
+          "ate_m": 0.5997373652657484,
+          "mean_fuel": 2099137.6366666667,
+          "p95_fuel": 2912758.2499999995,
+          "peak_fuel": 3677367,
+          "depth_residual": {
+            "attempted_rows": 72,
+            "mean_log_error": -0.05842722982307749,
+            "rms_log_error": 0.6325297212034001,
+            "fraction_beyond_3sigma": 0.16666666666666666
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-9300365",
+      "cohort": {
+        "episode": "s3v3va-wa-9300365",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300365.zip",
+        "asset_key": "sha256:49321c7e8ff44eb4755ee721dc958f76ffc8249a03e8e0af812e3fb55b489444",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 40,
+        "supported": 36,
+        "displacement_m": 0.8060487064380968,
+        "estimated_depth_m": 10.005632158717038
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.379360584241968,
+          "mean_fuel": 2513441.859166667,
+          "p95_fuel": 3071810.8,
+          "peak_fuel": 3654991
+        },
+        "delayed_all": {
+          "ate_m": 0.33091499729298024,
+          "mean_fuel": 2520975.3766666665,
+          "p95_fuel": 3039634.5,
+          "peak_fuel": 3920056,
+          "depth_residual": {
+            "attempted_rows": 50,
+            "mean_log_error": -0.006940213178242458,
+            "rms_log_error": 0.21945659038840942,
+            "fraction_beyond_3sigma": 0.02
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.3165292960823577,
+          "mean_fuel": 2533669.6883333335,
+          "p95_fuel": 3074695.1999999997,
+          "peak_fuel": 3411781,
+          "depth_residual": {
+            "attempted_rows": 81,
+            "mean_log_error": 0.012830290616541562,
+            "rms_log_error": 0.15368356261751082,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.33091499729298024,
+          "mean_fuel": 2520975.3766666665,
+          "p95_fuel": 3039634.5,
+          "peak_fuel": 3920056,
+          "depth_residual": {
+            "attempted_rows": 50,
+            "mean_log_error": -0.006940213178242458,
+            "rms_log_error": 0.21945659038840942,
+            "fraction_beyond_3sigma": 0.02
+          }
+        },
+        "image_warehouse": {
+          "ate_m": 0.3165292960823577,
+          "mean_fuel": 2533669.6883333335,
+          "p95_fuel": 3074695.1999999997,
+          "peak_fuel": 3411781,
+          "depth_residual": {
+            "attempted_rows": 81,
+            "mean_log_error": 0.012830290616541562,
+            "rms_log_error": 0.15368356261751082,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "image_open": {
+          "ate_m": 0.3165292960823577,
+          "mean_fuel": 2533669.6883333335,
+          "p95_fuel": 3074695.1999999997,
+          "peak_fuel": 3411781,
+          "depth_residual": {
+            "attempted_rows": 81,
+            "mean_log_error": 0.012830290616541562,
+            "rms_log_error": 0.15368356261751082,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-9300433",
+      "cohort": {
+        "episode": "s3v3va-wa-9300433",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300433.zip",
+        "asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 43,
+        "supported": 31,
+        "displacement_m": 0.5132863149225212,
+        "estimated_depth_m": 11.632212840394423
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.600217260675259,
+          "mean_fuel": 2553772.2733333334,
+          "p95_fuel": 3086441.7,
+          "peak_fuel": 3394192
+        },
+        "delayed_all": {
+          "ate_m": 0.6735459919392788,
+          "mean_fuel": 2550479.035,
+          "p95_fuel": 3063703.35,
+          "peak_fuel": 3484465,
+          "depth_residual": {
+            "attempted_rows": 85,
+            "mean_log_error": 0.025604325034188993,
+            "rms_log_error": 0.13806436746737435,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.8332408758638632,
+          "mean_fuel": 2521759.444166667,
+          "p95_fuel": 3050073.25,
+          "peak_fuel": 3419759,
+          "depth_residual": {
+            "attempted_rows": 99,
+            "mean_log_error": 0.008590540173353166,
+            "rms_log_error": 0.16423037718420166,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.6735459919392788,
+          "mean_fuel": 2550479.035,
+          "p95_fuel": 3063703.35,
+          "peak_fuel": 3484465,
+          "depth_residual": {
+            "attempted_rows": 85,
+            "mean_log_error": 0.025604325034188993,
+            "rms_log_error": 0.13806436746737435,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "image_warehouse": {
+          "ate_m": 0.8332408758638632,
+          "mean_fuel": 2521759.444166667,
+          "p95_fuel": 3050073.25,
+          "peak_fuel": 3419759,
+          "depth_residual": {
+            "attempted_rows": 99,
+            "mean_log_error": 0.008590540173353166,
+            "rms_log_error": 0.16423037718420166,
+            "fraction_beyond_3sigma": 0.0
+          }
+        },
+        "image_open": {
+          "ate_m": 0.8332408758638632,
+          "mean_fuel": 2521759.444166667,
+          "p95_fuel": 3050073.25,
+          "peak_fuel": 3419759,
+          "depth_residual": {
+            "attempted_rows": 99,
+            "mean_log_error": 0.008590540173353166,
+            "rms_log_error": 0.16423037718420166,
+            "fraction_beyond_3sigma": 0.0
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-h9500008",
+      "cohort": {
+        "episode": "s3v3va-wa-h9500008",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-h9500008.zip",
+        "asset_key": "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": true,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 72,
+        "supported": 0,
+        "displacement_m": 0.028233594865742163,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.4642286338573459,
+          "mean_fuel": 2378586.89,
+          "p95_fuel": 2889941.55,
+          "peak_fuel": 3807940
+        },
+        "delayed_all": {
+          "ate_m": 0.663297768618727,
+          "mean_fuel": 2392553.6433333335,
+          "p95_fuel": 2946052.35,
+          "peak_fuel": 3504774,
+          "depth_residual": {
+            "attempted_rows": 42,
+            "mean_log_error": 0.22218064942234286,
+            "rms_log_error": 0.8596286317410846,
+            "fraction_beyond_3sigma": 0.23809523809523808
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.35527470900586555,
+          "mean_fuel": 2391257.7016666667,
+          "p95_fuel": 2931796.6,
+          "peak_fuel": 3693256,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.2782537325885384,
+            "rms_log_error": 0.9706431281447867,
+            "fraction_beyond_3sigma": 0.3333333333333333
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.4642286338573459,
+          "mean_fuel": 2378586.89,
+          "p95_fuel": 2889941.55,
+          "peak_fuel": 3807940
+        },
+        "image_warehouse": {
+          "ate_m": 0.35527470900586555,
+          "mean_fuel": 2391257.7016666667,
+          "p95_fuel": 2931796.6,
+          "peak_fuel": 3693256,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.2782537325885384,
+            "rms_log_error": 0.9706431281447867,
+            "fraction_beyond_3sigma": 0.3333333333333333
+          }
+        },
+        "image_open": {
+          "ate_m": 0.35527470900586555,
+          "mean_fuel": 2391257.7016666667,
+          "p95_fuel": 2931796.6,
+          "peak_fuel": 3693256,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.2782537325885384,
+            "rms_log_error": 0.9706431281447867,
+            "fraction_beyond_3sigma": 0.3333333333333333
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-h9500061",
+      "cohort": {
+        "episode": "s3v3va-wa-h9500061",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-h9500061.zip",
+        "asset_key": "sha256:49321c7e8ff44eb4755ee721dc958f76ffc8249a03e8e0af812e3fb55b489444",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 71,
+        "supported": 0,
+        "displacement_m": 0.02711587925592308,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.6841081693034985,
+          "mean_fuel": 2427062.745833333,
+          "p95_fuel": 2930814.4999999995,
+          "peak_fuel": 3241291
+        },
+        "delayed_all": {
+          "ate_m": 0.6085866391559435,
+          "mean_fuel": 2422291.924166667,
+          "p95_fuel": 2944698.9,
+          "peak_fuel": 3606930,
+          "depth_residual": {
+            "attempted_rows": 44,
+            "mean_log_error": 0.10283583515618315,
+            "rms_log_error": 0.6530096090747877,
+            "fraction_beyond_3sigma": 0.11363636363636363
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.6490009643554578,
+          "mean_fuel": 2398710.740833333,
+          "p95_fuel": 2890439.1,
+          "peak_fuel": 3503481,
+          "depth_residual": {
+            "attempted_rows": 69,
+            "mean_log_error": 0.15129775450070646,
+            "rms_log_error": 0.7026446503393474,
+            "fraction_beyond_3sigma": 0.11594202898550725
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.6841081693034985,
+          "mean_fuel": 2427062.745833333,
+          "p95_fuel": 2930814.4999999995,
+          "peak_fuel": 3241291
+        },
+        "image_warehouse": {
+          "ate_m": 0.6490009643554578,
+          "mean_fuel": 2398710.740833333,
+          "p95_fuel": 2890439.1,
+          "peak_fuel": 3503481,
+          "depth_residual": {
+            "attempted_rows": 69,
+            "mean_log_error": 0.15129775450070646,
+            "rms_log_error": 0.7026446503393474,
+            "fraction_beyond_3sigma": 0.11594202898550725
+          }
+        },
+        "image_open": {
+          "ate_m": 0.6490009643554578,
+          "mean_fuel": 2398710.740833333,
+          "p95_fuel": 2890439.1,
+          "peak_fuel": 3503481,
+          "depth_residual": {
+            "attempted_rows": 69,
+            "mean_log_error": 0.15129775450070646,
+            "rms_log_error": 0.7026446503393474,
+            "fraction_beyond_3sigma": 0.11594202898550725
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-h9500055",
+      "cohort": {
+        "episode": "s3v3va-wa-h9500055",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-h9500055.zip",
+        "asset_key": "sha256:178942a27c36e4aaecaadbd3bb287156df9f3f3029def011307fceafb8a5ff1e",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.02114786137182553,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.22079184280144348,
+          "mean_fuel": 2336742.640833333,
+          "p95_fuel": 2987658.4999999995,
+          "peak_fuel": 3615107
+        },
+        "delayed_all": {
+          "ate_m": 0.48231758761308746,
+          "mean_fuel": 2295802.5383333336,
+          "p95_fuel": 2918429.3,
+          "peak_fuel": 3620279,
+          "depth_residual": {
+            "attempted_rows": 30,
+            "mean_log_error": -0.16520403104067713,
+            "rms_log_error": 0.5596425645450314,
+            "fraction_beyond_3sigma": 0.1
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.2939983609064166,
+          "mean_fuel": 2298166.8141666665,
+          "p95_fuel": 2997028.25,
+          "peak_fuel": 3497948,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": -0.1486138735645591,
+            "rms_log_error": 0.5541459646331274,
+            "fraction_beyond_3sigma": 0.0967741935483871
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.22079184280144348,
+          "mean_fuel": 2336742.640833333,
+          "p95_fuel": 2987658.4999999995,
+          "peak_fuel": 3615107
+        },
+        "image_warehouse": {
+          "ate_m": 0.2939983609064166,
+          "mean_fuel": 2298166.8141666665,
+          "p95_fuel": 2997028.25,
+          "peak_fuel": 3497948,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": -0.1486138735645591,
+            "rms_log_error": 0.5541459646331274,
+            "fraction_beyond_3sigma": 0.0967741935483871
+          }
+        },
+        "image_open": {
+          "ate_m": 0.2939983609064166,
+          "mean_fuel": 2298166.8141666665,
+          "p95_fuel": 2997028.25,
+          "peak_fuel": 3497948,
+          "depth_residual": {
+            "attempted_rows": 31,
+            "mean_log_error": -0.1486138735645591,
+            "rms_log_error": 0.5541459646331274,
+            "fraction_beyond_3sigma": 0.0967741935483871
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-9300440",
+      "cohort": {
+        "episode": "s3v3va-wa-9300440",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-9300440.zip",
+        "asset_key": "sha256:93149f0fe773f38ea80d95ca1111dcda28ee7534e19d5eac74923487a0eb5db6",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": true,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 9,
+        "supported": 0,
+        "displacement_m": 0.7516550346261494,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.42926770683452625,
+          "mean_fuel": 2457255.4191666665,
+          "p95_fuel": 2988190.1,
+          "peak_fuel": 3556233
+        },
+        "delayed_all": {
+          "ate_m": 0.5174920690153647,
+          "mean_fuel": 2458177.5925,
+          "p95_fuel": 2992916.4499999997,
+          "peak_fuel": 3690241,
+          "depth_residual": {
+            "attempted_rows": 58,
+            "mean_log_error": -0.08356966680186755,
+            "rms_log_error": 0.2342298569687621,
+            "fraction_beyond_3sigma": 0.017241379310344827
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.2719929117727407,
+          "mean_fuel": 2445387.9183333335,
+          "p95_fuel": 2966814.1999999997,
+          "peak_fuel": 3546222,
+          "depth_residual": {
+            "attempted_rows": 98,
+            "mean_log_error": -0.04847947729376946,
+            "rms_log_error": 0.1960240912779584,
+            "fraction_beyond_3sigma": 0.01020408163265306
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.42926770683452625,
+          "mean_fuel": 2457255.4191666665,
+          "p95_fuel": 2988190.1,
+          "peak_fuel": 3556233
+        },
+        "image_warehouse": {
+          "ate_m": 0.2719929117727407,
+          "mean_fuel": 2445387.9183333335,
+          "p95_fuel": 2966814.1999999997,
+          "peak_fuel": 3546222,
+          "depth_residual": {
+            "attempted_rows": 98,
+            "mean_log_error": -0.04847947729376946,
+            "rms_log_error": 0.1960240912779584,
+            "fraction_beyond_3sigma": 0.01020408163265306
+          }
+        },
+        "image_open": {
+          "ate_m": 0.2719929117727407,
+          "mean_fuel": 2445387.9183333335,
+          "p95_fuel": 2966814.1999999997,
+          "peak_fuel": 3546222,
+          "depth_residual": {
+            "attempted_rows": 98,
+            "mean_log_error": -0.04847947729376946,
+            "rms_log_error": 0.1960240912779584,
+            "fraction_beyond_3sigma": 0.01020408163265306
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-wa-h9500037",
+      "cohort": {
+        "episode": "s3v3va-wa-h9500037",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-wa-h9500037.zip",
+        "asset_key": "sha256:49321c7e8ff44eb4755ee721dc958f76ffc8249a03e8e0af812e3fb55b489444",
+        "scene": "warehouse",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": true,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.013166910257437553,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.37391225360142716,
+          "mean_fuel": 2336714.2783333333,
+          "p95_fuel": 2948589.3,
+          "peak_fuel": 3668963
+        },
+        "delayed_all": {
+          "ate_m": 0.7702657108392523,
+          "mean_fuel": 2307837.1433333335,
+          "p95_fuel": 2922704.15,
+          "peak_fuel": 3668963,
+          "depth_residual": {
+            "attempted_rows": 19,
+            "mean_log_error": -0.15245850090705523,
+            "rms_log_error": 0.6045167865742783,
+            "fraction_beyond_3sigma": 0.10526315789473684
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.7023576445024623,
+          "mean_fuel": 2313495.5233333334,
+          "p95_fuel": 2941984.0,
+          "peak_fuel": 3718123,
+          "depth_residual": {
+            "attempted_rows": 47,
+            "mean_log_error": -0.05106359262926444,
+            "rms_log_error": 0.6589512870964994,
+            "fraction_beyond_3sigma": 0.14893617021276595
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.37391225360142716,
+          "mean_fuel": 2336714.2783333333,
+          "p95_fuel": 2948589.3,
+          "peak_fuel": 3668963
+        },
+        "image_warehouse": {
+          "ate_m": 0.7023576445024623,
+          "mean_fuel": 2313495.5233333334,
+          "p95_fuel": 2941984.0,
+          "peak_fuel": 3718123,
+          "depth_residual": {
+            "attempted_rows": 47,
+            "mean_log_error": -0.05106359262926444,
+            "rms_log_error": 0.6589512870964994,
+            "fraction_beyond_3sigma": 0.14893617021276595
+          }
+        },
+        "image_open": {
+          "ate_m": 0.7023576445024623,
+          "mean_fuel": 2313495.5233333334,
+          "p95_fuel": 2941984.0,
+          "peak_fuel": 3718123,
+          "depth_residual": {
+            "attempted_rows": 47,
+            "mean_log_error": -0.05106359262926444,
+            "rms_log_error": 0.6589512870964994,
+            "fraction_beyond_3sigma": 0.14893617021276595
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-9300481",
+      "cohort": {
+        "episode": "s3v3va-fo-9300481",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300481.zip",
+        "asset_key": "sha256:27220df597e3420826bda77ecbf15ad2a8bfb4b98960a747ba02bb8bc8c3a783",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 46,
+        "supported": 46,
+        "displacement_m": 0.5962073421050785,
+        "estimated_depth_m": 11.56069800150479
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.7305161195692248,
+          "mean_fuel": 2351104.3833333333,
+          "p95_fuel": 3097687.4999999995,
+          "peak_fuel": 3471863
+        },
+        "delayed_all": {
+          "ate_m": 0.4089169927022918,
+          "mean_fuel": 2362291.0241666664,
+          "p95_fuel": 3106554.35,
+          "peak_fuel": 3514857,
+          "depth_residual": {
+            "attempted_rows": 56,
+            "mean_log_error": -0.1375132125545706,
+            "rms_log_error": 0.5665692270825471,
+            "fraction_beyond_3sigma": 0.10714285714285714
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.3363276527633405,
+          "mean_fuel": 2382810.368333333,
+          "p95_fuel": 3113590.8499999996,
+          "peak_fuel": 3668191,
+          "depth_residual": {
+            "attempted_rows": 100,
+            "mean_log_error": -0.021557548652217103,
+            "rms_log_error": 0.588896532655662,
+            "fraction_beyond_3sigma": 0.11
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.4089169927022918,
+          "mean_fuel": 2362291.0241666664,
+          "p95_fuel": 3106554.35,
+          "peak_fuel": 3514857,
+          "depth_residual": {
+            "attempted_rows": 56,
+            "mean_log_error": -0.1375132125545706,
+            "rms_log_error": 0.5665692270825471,
+            "fraction_beyond_3sigma": 0.10714285714285714
+          }
+        },
+        "image_warehouse": {
+          "ate_m": 0.7305161195692248,
+          "mean_fuel": 2351104.3833333333,
+          "p95_fuel": 3097687.4999999995,
+          "peak_fuel": 3471863
+        },
+        "image_open": {
+          "ate_m": 0.3363276527633405,
+          "mean_fuel": 2382810.368333333,
+          "p95_fuel": 3113590.8499999996,
+          "peak_fuel": 3668191,
+          "depth_residual": {
+            "attempted_rows": 100,
+            "mean_log_error": -0.021557548652217103,
+            "rms_log_error": 0.588896532655662,
+            "fraction_beyond_3sigma": 0.11
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-h9500135",
+      "cohort": {
+        "episode": "s3v3va-fo-h9500135",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-h9500135.zip",
+        "asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 72,
+        "supported": 0,
+        "displacement_m": 0.03154260034560487,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.2965052626767437,
+          "mean_fuel": 2295242.4341666666,
+          "p95_fuel": 3088968.3,
+          "peak_fuel": 3434585
+        },
+        "delayed_all": {
+          "ate_m": 0.9070311044425003,
+          "mean_fuel": 2300778.8158333334,
+          "p95_fuel": 3120103.85,
+          "peak_fuel": 3443507,
+          "depth_residual": {
+            "attempted_rows": 51,
+            "mean_log_error": 0.06611180148160109,
+            "rms_log_error": 0.6386961695387934,
+            "fraction_beyond_3sigma": 0.13725490196078433
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.9355825438862416,
+          "mean_fuel": 2305207.2025,
+          "p95_fuel": 3105653.2,
+          "peak_fuel": 3620370,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.1935301412450474,
+            "rms_log_error": 0.6516698220901532,
+            "fraction_beyond_3sigma": 0.1375
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.2965052626767437,
+          "mean_fuel": 2295242.4341666666,
+          "p95_fuel": 3088968.3,
+          "peak_fuel": 3434585
+        },
+        "image_warehouse": {
+          "ate_m": 0.2965052626767437,
+          "mean_fuel": 2295242.4341666666,
+          "p95_fuel": 3088968.3,
+          "peak_fuel": 3434585
+        },
+        "image_open": {
+          "ate_m": 0.9355825438862416,
+          "mean_fuel": 2305207.2025,
+          "p95_fuel": 3105653.2,
+          "peak_fuel": 3620370,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.1935301412450474,
+            "rms_log_error": 0.6516698220901532,
+            "fraction_beyond_3sigma": 0.1375
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-9300578",
+      "cohort": {
+        "episode": "s3v3va-fo-9300578",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300578.zip",
+        "asset_key": "sha256:9d0c32f316c66352c3a10f6623428c182df60fab5b1dee15dc169ce181d98fd0",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": true,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.017235827229034096,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.8379433427844466,
+          "mean_fuel": 2432904.2716666665,
+          "p95_fuel": 3169042.35,
+          "peak_fuel": 3456639
+        },
+        "delayed_all": {
+          "ate_m": 0.8837817931518583,
+          "mean_fuel": 2427414.3741666665,
+          "p95_fuel": 3174753.4,
+          "peak_fuel": 3629174,
+          "depth_residual": {
+            "attempted_rows": 54,
+            "mean_log_error": -0.02318244521598503,
+            "rms_log_error": 0.6697897847472194,
+            "fraction_beyond_3sigma": 0.14814814814814814
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.8443441673618669,
+          "mean_fuel": 2419690.6,
+          "p95_fuel": 3195533.95,
+          "peak_fuel": 3644800,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.1486918082117282,
+            "rms_log_error": 0.7646354374461505,
+            "fraction_beyond_3sigma": 0.14666666666666667
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.8379433427844466,
+          "mean_fuel": 2432904.2716666665,
+          "p95_fuel": 3169042.35,
+          "peak_fuel": 3456639
+        },
+        "image_warehouse": {
+          "ate_m": 0.8379433427844466,
+          "mean_fuel": 2432904.2716666665,
+          "p95_fuel": 3169042.35,
+          "peak_fuel": 3456639
+        },
+        "image_open": {
+          "ate_m": 0.8443441673618669,
+          "mean_fuel": 2419690.6,
+          "p95_fuel": 3195533.95,
+          "peak_fuel": 3644800,
+          "depth_residual": {
+            "attempted_rows": 75,
+            "mean_log_error": 0.1486918082117282,
+            "rms_log_error": 0.7646354374461505,
+            "fraction_beyond_3sigma": 0.14666666666666667
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-h9500137",
+      "cohort": {
+        "episode": "s3v3va-fo-h9500137",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-h9500137.zip",
+        "asset_key": "sha256:27220df597e3420826bda77ecbf15ad2a8bfb4b98960a747ba02bb8bc8c3a783",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.010925741576404165,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.9156682365131145,
+          "mean_fuel": 2367430.8025,
+          "p95_fuel": 3110281.25,
+          "peak_fuel": 3527019
+        },
+        "delayed_all": {
+          "ate_m": 1.084306729560829,
+          "mean_fuel": 2369787.779166667,
+          "p95_fuel": 3104366.75,
+          "peak_fuel": 3598227,
+          "depth_residual": {
+            "attempted_rows": 48,
+            "mean_log_error": 0.14840037308685794,
+            "rms_log_error": 0.5952497927839187,
+            "fraction_beyond_3sigma": 0.125
+          }
+        },
+        "full_startup": {
+          "ate_m": 1.0778406038774515,
+          "mean_fuel": 2376569.214166667,
+          "p95_fuel": 3112899.4499999997,
+          "peak_fuel": 3514897,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.023223240102692402,
+            "rms_log_error": 0.5956731036344919,
+            "fraction_beyond_3sigma": 0.15
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.9156682365131145,
+          "mean_fuel": 2367430.8025,
+          "p95_fuel": 3110281.25,
+          "peak_fuel": 3527019
+        },
+        "image_warehouse": {
+          "ate_m": 0.9156682365131145,
+          "mean_fuel": 2367430.8025,
+          "p95_fuel": 3110281.25,
+          "peak_fuel": 3527019
+        },
+        "image_open": {
+          "ate_m": 1.0778406038774515,
+          "mean_fuel": 2376569.214166667,
+          "p95_fuel": 3112899.4499999997,
+          "peak_fuel": 3514897,
+          "depth_residual": {
+            "attempted_rows": 80,
+            "mean_log_error": 0.023223240102692402,
+            "rms_log_error": 0.5956731036344919,
+            "fraction_beyond_3sigma": 0.15
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-9300597",
+      "cohort": {
+        "episode": "s3v3va-fo-9300597",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300597.zip",
+        "asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 38,
+        "supported": 27,
+        "displacement_m": 0.654130621697809,
+        "estimated_depth_m": 8.633248550950993
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.4257435724380587,
+          "mean_fuel": 2292887.72,
+          "p95_fuel": 3078012.65,
+          "peak_fuel": 3728066
+        },
+        "delayed_all": {
+          "ate_m": 0.22821280841642372,
+          "mean_fuel": 2304394.964166667,
+          "p95_fuel": 3082994.4499999997,
+          "peak_fuel": 3437268,
+          "depth_residual": {
+            "attempted_rows": 49,
+            "mean_log_error": -0.23137591663308255,
+            "rms_log_error": 0.5983256533784628,
+            "fraction_beyond_3sigma": 0.10204081632653061
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.8723396828384626,
+          "mean_fuel": 2311216.845833333,
+          "p95_fuel": 3097080.25,
+          "peak_fuel": 3566924,
+          "depth_residual": {
+            "attempted_rows": 90,
+            "mean_log_error": -0.05711839147326139,
+            "rms_log_error": 0.4262578582609132,
+            "fraction_beyond_3sigma": 0.044444444444444446
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.22821280841642372,
+          "mean_fuel": 2304394.964166667,
+          "p95_fuel": 3082994.4499999997,
+          "peak_fuel": 3437268,
+          "depth_residual": {
+            "attempted_rows": 49,
+            "mean_log_error": -0.23137591663308255,
+            "rms_log_error": 0.5983256533784628,
+            "fraction_beyond_3sigma": 0.10204081632653061
+          }
+        },
+        "image_warehouse": {
+          "ate_m": 0.4257435724380587,
+          "mean_fuel": 2292887.72,
+          "p95_fuel": 3078012.65,
+          "peak_fuel": 3728066
+        },
+        "image_open": {
+          "ate_m": 0.8723396828384626,
+          "mean_fuel": 2311216.845833333,
+          "p95_fuel": 3097080.25,
+          "peak_fuel": 3566924,
+          "depth_residual": {
+            "attempted_rows": 90,
+            "mean_log_error": -0.05711839147326139,
+            "rms_log_error": 0.4262578582609132,
+            "fraction_beyond_3sigma": 0.044444444444444446
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-9300488",
+      "cohort": {
+        "episode": "s3v3va-fo-9300488",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300488.zip",
+        "asset_key": "sha256:9d0c32f316c66352c3a10f6623428c182df60fab5b1dee15dc169ce181d98fd0",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": true,
+        "model_selection_asset": false,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": true,
+        "tracked": 55,
+        "supported": 50,
+        "displacement_m": 0.6215819640569861,
+        "estimated_depth_m": 7.597207950610695
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.725695116041788,
+          "mean_fuel": 2511825.0108333332,
+          "p95_fuel": 3094516.6,
+          "peak_fuel": 3433932
+        },
+        "delayed_all": {
+          "ate_m": 0.5992852018654526,
+          "mean_fuel": 2502302.2808333333,
+          "p95_fuel": 3156969.9,
+          "peak_fuel": 3582171,
+          "depth_residual": {
+            "attempted_rows": 61,
+            "mean_log_error": -0.11719541588995189,
+            "rms_log_error": 0.6097600327377556,
+            "fraction_beyond_3sigma": 0.14754098360655737
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.6629273925890373,
+          "mean_fuel": 2508917.1533333333,
+          "p95_fuel": 3146340.05,
+          "peak_fuel": 3563891,
+          "depth_residual": {
+            "attempted_rows": 103,
+            "mean_log_error": -0.07497747086747579,
+            "rms_log_error": 0.6536168482139276,
+            "fraction_beyond_3sigma": 0.18446601941747573
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.5992852018654526,
+          "mean_fuel": 2502302.2808333333,
+          "p95_fuel": 3156969.9,
+          "peak_fuel": 3582171,
+          "depth_residual": {
+            "attempted_rows": 61,
+            "mean_log_error": -0.11719541588995189,
+            "rms_log_error": 0.6097600327377556,
+            "fraction_beyond_3sigma": 0.14754098360655737
+          }
+        },
+        "image_warehouse": {
+          "ate_m": 0.725695116041788,
+          "mean_fuel": 2511825.0108333332,
+          "p95_fuel": 3094516.6,
+          "peak_fuel": 3433932
+        },
+        "image_open": {
+          "ate_m": 0.6629273925890373,
+          "mean_fuel": 2508917.1533333333,
+          "p95_fuel": 3146340.05,
+          "peak_fuel": 3563891,
+          "depth_residual": {
+            "attempted_rows": 103,
+            "mean_log_error": -0.07497747086747579,
+            "rms_log_error": 0.6536168482139276,
+            "fraction_beyond_3sigma": 0.18446601941747573
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-h9500101",
+      "cohort": {
+        "episode": "s3v3va-fo-h9500101",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-h9500101.zip",
+        "asset_key": "sha256:27220df597e3420826bda77ecbf15ad2a8bfb4b98960a747ba02bb8bc8c3a783",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 72,
+        "supported": 1,
+        "displacement_m": 0.025385326988109004,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 1.0229131070964657,
+          "mean_fuel": 2237778.9316666666,
+          "p95_fuel": 3107669.7,
+          "peak_fuel": 3439987
+        },
+        "delayed_all": {
+          "ate_m": 0.5439589385361463,
+          "mean_fuel": 2233641.259166667,
+          "p95_fuel": 3094384.25,
+          "peak_fuel": 3486523,
+          "depth_residual": {
+            "attempted_rows": 47,
+            "mean_log_error": -0.07733455218099848,
+            "rms_log_error": 0.6946900837388905,
+            "fraction_beyond_3sigma": 0.1702127659574468
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.4639262395731451,
+          "mean_fuel": 2249528.779166667,
+          "p95_fuel": 3162626.0999999996,
+          "peak_fuel": 3640107,
+          "depth_residual": {
+            "attempted_rows": 95,
+            "mean_log_error": 0.05558737562100703,
+            "rms_log_error": 0.6654955092605798,
+            "fraction_beyond_3sigma": 0.1368421052631579
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 1.0229131070964657,
+          "mean_fuel": 2237778.9316666666,
+          "p95_fuel": 3107669.7,
+          "peak_fuel": 3439987
+        },
+        "image_warehouse": {
+          "ate_m": 1.0229131070964657,
+          "mean_fuel": 2237778.9316666666,
+          "p95_fuel": 3107669.7,
+          "peak_fuel": 3439987
+        },
+        "image_open": {
+          "ate_m": 0.4639262395731451,
+          "mean_fuel": 2249528.779166667,
+          "p95_fuel": 3162626.0999999996,
+          "peak_fuel": 3640107,
+          "depth_residual": {
+            "attempted_rows": 95,
+            "mean_log_error": 0.05558737562100703,
+            "rms_log_error": 0.6654955092605798,
+            "fraction_beyond_3sigma": 0.1368421052631579
+          }
+        }
+      }
+    },
+    {
+      "episode": "s3v3va-fo-9300581",
+      "cohort": {
+        "episode": "s3v3va-fo-9300581",
+        "path": "/data/backups/rganapa/Sebastian/gen3/out/keep/s3v3va-fo-9300581.zip",
+        "asset_key": "sha256:a3f108af53e6b34b2e55f1fcae588fab87513c67da0a2a64516ae20ef111ba10",
+        "scene": "forest",
+        "stratum": "flight_disjoint_only",
+        "training_asset": false,
+        "model_selection_asset": true,
+        "group": "confirm"
+      },
+      "image_decisions": {
+        "image_warehouse": false,
+        "image_open": true
+      },
+      "geometry": {
+        "enabled": false,
+        "tracked": 0,
+        "supported": 0,
+        "displacement_m": 0.017775198903671498,
+        "estimated_depth_m": null
+      },
+      "scores": {
+        "off": {
+          "ate_m": 0.3467482749731332,
+          "mean_fuel": 2314808.86,
+          "p95_fuel": 3101521.95,
+          "peak_fuel": 3448676
+        },
+        "delayed_all": {
+          "ate_m": 0.47458633961954283,
+          "mean_fuel": 2316516.7675,
+          "p95_fuel": 3089102.85,
+          "peak_fuel": 3652192,
+          "depth_residual": {
+            "attempted_rows": 53,
+            "mean_log_error": -0.11459178087963443,
+            "rms_log_error": 0.6681049970980618,
+            "fraction_beyond_3sigma": 0.20754716981132076
+          }
+        },
+        "full_startup": {
+          "ate_m": 0.6126650682360378,
+          "mean_fuel": 2325809.105,
+          "p95_fuel": 3120146.9,
+          "peak_fuel": 3652386,
+          "depth_residual": {
+            "attempted_rows": 83,
+            "mean_log_error": -0.13831973642375106,
+            "rms_log_error": 0.7792810481915508,
+            "fraction_beyond_3sigma": 0.26506024096385544
+          }
+        },
+        "geometry_gate": {
+          "ate_m": 0.3467482749731332,
+          "mean_fuel": 2314808.86,
+          "p95_fuel": 3101521.95,
+          "peak_fuel": 3448676
+        },
+        "image_warehouse": {
+          "ate_m": 0.3467482749731332,
+          "mean_fuel": 2314808.86,
+          "p95_fuel": 3101521.95,
+          "peak_fuel": 3448676
+        },
+        "image_open": {
+          "ate_m": 0.6126650682360378,
+          "mean_fuel": 2325809.105,
+          "p95_fuel": 3120146.9,
+          "peak_fuel": 3652386,
+          "depth_residual": {
+            "attempted_rows": 83,
+            "mean_log_error": -0.13831973642375106,
+            "rms_log_error": 0.7792810481915508,
+            "fraction_beyond_3sigma": 0.26506024096385544
+          }
+        }
+      }
+    }
+  ],
+  "fuel_scope": "WASM filter with residual counters, host inference excluded"
+}

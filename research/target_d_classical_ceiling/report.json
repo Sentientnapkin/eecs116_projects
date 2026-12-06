@@ -1,0 +1,150 @@
+{
+  "status": "complete",
+  "note": "SE(3) RPE with benchmark convention, 0.5s; startup is first 100 frames; wall time includes WASM decoding and harness; native runtime not measured",
+  "arms": {
+    "current_control": {
+      "rows": [
+        {
+          "id": "s3v3va-fo-9300457",
+          "ate_m": 0.5086919637464044,
+          "ate_first_5s_m": 0.14426502973879204,
+          "rpe_translation_0p5s_m": 0.18100972023326675,
+          "rpe_rotation_0p5s_rad": 0.010456123984300543,
+          "peak_fuel": 3276903
+        },
+        {
+          "id": "s3v3va-ro-9300005",
+          "ate_m": 0.3989597619425187,
+          "ate_first_5s_m": 0.8672634676196943,
+          "rpe_translation_0p5s_m": 0.2528445916346701,
+          "rpe_rotation_0p5s_rad": 0.014036755416980821,
+          "peak_fuel": 3181770
+        },
+        {
+          "id": "s3v3va-wa-9300305",
+          "ate_m": 0.25025099571466275,
+          "ate_first_5s_m": 0.4668754749195437,
+          "rpe_translation_0p5s_m": 0.10569337843057683,
+          "rpe_rotation_0p5s_rad": 0.009747859617497918,
+          "peak_fuel": 3129458
+        }
+      ],
+      "mean": {
+        "ate_m": 0.38596757380119523,
+        "ate_first_5s_m": 0.4928013240926767,
+        "rpe_translation_0p5s_m": 0.17984923009950457,
+        "rpe_rotation_0p5s_rad": 0.011413579672926428
+      },
+      "peak_fuel": 3276903,
+      "wall_s_per_frame_with_harness": 0.008364677507844236
+    },
+    "classical_control": {
+      "rows": [
+        {
+          "id": "s3v3va-fo-9300457",
+          "ate_m": 0.6362962162228282,
+          "ate_first_5s_m": 0.11446990127170169,
+          "rpe_translation_0p5s_m": 0.21350183486949031,
+          "rpe_rotation_0p5s_rad": 0.011019345154021804,
+          "peak_fuel": 3169427
+        },
+        {
+          "id": "s3v3va-ro-9300005",
+          "ate_m": 28.72461408329325,
+          "ate_first_5s_m": 1.5627972935342294,
+          "rpe_translation_0p5s_m": 1.054861969103719,
+          "rpe_rotation_0p5s_rad": 0.014475528968403477,
+          "peak_fuel": 2455439
+        },
+        {
+          "id": "s3v3va-wa-9300305",
+          "ate_m": 2.6875480752028373,
+          "ate_first_5s_m": 3.2513507536022543,
+          "rpe_translation_0p5s_m": 0.431804869830171,
+          "rpe_rotation_0p5s_rad": 0.013154350424973623,
+          "peak_fuel": 3359868
+        }
+      ],
+      "mean": {
+        "ate_m": 10.68281945823964,
+        "ate_first_5s_m": 1.642872649469395,
+        "rpe_translation_0p5s_m": 0.5667228912677935,
+        "rpe_rotation_0p5s_rad": 0.012883074849132967
+      },
+      "peak_fuel": 3359868,
+      "wall_s_per_frame_with_harness": 0.008239113606719507
+    },
+    "classical_wide": {
+      "rows": [
+        {
+          "id": "s3v3va-fo-9300457",
+          "ate_m": 0.8698939631543062,
+          "ate_first_5s_m": 0.22581316434957358,
+          "rpe_translation_0p5s_m": 0.1683368182016269,
+          "rpe_rotation_0p5s_rad": 0.01114384793026398,
+          "peak_fuel": 5835377
+        },
+        {
+          "id": "s3v3va-ro-9300005",
+          "ate_m": 12.556918613042578,
+          "ate_first_5s_m": 1.638973967738207,
+          "rpe_translation_0p5s_m": 1.5266339914044453,
+          "rpe_rotation_0p5s_rad": 0.02137851940412541,
+          "peak_fuel": 6612247
+        },
+        {
+          "id": "s3v3va-wa-9300305",
+          "ate_m": 20.391791125579278,
+          "ate_first_5s_m": 2.450053399065078,
+          "rpe_translation_0p5s_m": 2.28916586131383,
+          "rpe_rotation_0p5s_rad": 0.014391260476680354,
+          "peak_fuel": 5715497
+        }
+      ],
+      "mean": {
+        "ate_m": 11.272867900592054,
+        "ate_first_5s_m": 1.438280177050953,
+        "rpe_translation_0p5s_m": 1.3280455569733007,
+        "rpe_rotation_0p5s_rad": 0.015637875937023246
+      },
+      "peak_fuel": 6612247,
+      "wall_s_per_frame_with_harness": 0.008378013993302982
+    },
+    "learned_wide": {
+      "rows": [
+        {
+          "id": "s3v3va-fo-9300457",
+          "ate_m": 0.585502061109903,
+          "ate_first_5s_m": 0.18387524972117578,
+          "rpe_translation_0p5s_m": 0.1850132383303585,
+          "rpe_rotation_0p5s_rad": 0.011050537202097456,
+          "peak_fuel": 5824755
+        },
+        {
+          "id": "s3v3va-ro-9300005",
+          "ate_m": 0.4866495666785922,
+          "ate_first_5s_m": 0.8648635167570183,
+          "rpe_translation_0p5s_m": 0.2654899838752368,
+          "rpe_rotation_0p5s_rad": 0.01309407677560556,
+          "peak_fuel": 6636102
+        },
+        {
+          "id": "s3v3va-wa-9300305",
+          "ate_m": 0.42357667994306614,
+          "ate_first_5s_m": 0.4938554216928936,
+          "rpe_translation_0p5s_m": 0.1873373273611305,
+          "rpe_rotation_0p5s_rad": 0.010546829406896854,
+          "peak_fuel": 6215089
+        }
+      ],
+      "mean": {
+        "ate_m": 0.4985761025771871,
+        "ate_first_5s_m": 0.514198062723696,
+        "rpe_translation_0p5s_m": 0.21261351652224195,
+        "rpe_rotation_0p5s_rad": 0.01156381446153329
+      },
+      "peak_fuel": 6636102,
+      "wall_s_per_frame_with_harness": 0.008397487426797549
+    }
+  }
+}

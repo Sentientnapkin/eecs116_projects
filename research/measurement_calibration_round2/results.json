@@ -1,0 +1,135 @@
+{
+  "schema": "measurement-calibration-round2-results-v1",
+  "checkpoint_sha256": "daed81a6d935c2c198cee415b0aafe3c7c5a9f7ea76e148d942cedf2e5ce02c2",
+  "cal24": {
+    "flight_count": 24,
+    "rows_all_exact": 11448,
+    "k10_rows": 5712,
+    "k10_equal_flight_bias_m": [
+      0.029033114224212776,
+      -0.0033384674083524247,
+      -0.002177203393445631
+    ],
+    "k10_pooled_bias_m": [
+      0.029033114224212776,
+      -0.003338467408352425,
+      -0.0021772033934456324
+    ],
+    "k10_covariance_m2": [
+      [
+        0.04438541548182302,
+        0.005816717305586573,
+        -0.001782445401435617
+      ],
+      [
+        0.005816717305586573,
+        0.03468522623745818,
+        0.0011822990311800435
+      ],
+      [
+        -0.001782445401435617,
+        0.0011822990311800435,
+        0.029752647277618668
+      ]
+    ],
+    "k10_std_axes_m": [
+      0.21067846468451165,
+      0.1862397010238638,
+      0.17248955701032648
+    ],
+    "k10_residual_correlation": [
+      [
+        1.0,
+        0.14824691291700653,
+        -0.04904936688793491
+      ],
+      [
+        0.14824691291700653,
+        1.0,
+        0.03680377751744299
+      ],
+      [
+        -0.04904936688793491,
+        0.03680377751744299,
+        1.0
+      ]
+    ],
+    "nonoverlap_k10_adjacent_pairs": 5664,
+    "nonoverlap_k10_adjacent_component_corr": [
+      0.5272565428918904,
+      0.5937021382033485,
+      0.47303488078481787
+    ],
+    "predicted_speed_bins": [
+      {
+        "lo_m": 0.006272959168515941,
+        "hi_m": 0.4374664132975613,
+        "n": 1885,
+        "mean_error_m": 0.22222725139393923
+      },
+      {
+        "lo_m": 0.4374664132975613,
+        "hi_m": 0.6920593067075739,
+        "n": 1942,
+        "mean_error_m": 0.28750074183419333
+      },
+      {
+        "lo_m": 0.6920593067075739,
+        "hi_m": 1.3284695363692633,
+        "n": 1885,
+        "mean_error_m": 0.2762838196351406
+      }
+    ]
+  },
+  "cal24_fit_is_not_holdout": true,
+  "original24_fixed_eval": {
+    "raw": {
+      "pairs": 5712,
+      "mean_vector_error_m": [
+        0.02881013246439429,
+        0.0012517241106717442,
+        0.0010305932229314504
+      ],
+      "mean_endpoint_error_m": 0.2540510079765307,
+      "median_endpoint_error_m": 0.2106594673606199,
+      "rmse_vector_m": 0.31439516748425583
+    },
+    "debias_by_cal24_k10_pooled_vector": {
+      "pairs": 5712,
+      "mean_vector_error_m": [
+        -0.00022298175981816382,
+        0.004590191519023763,
+        0.003207796616375816
+      ],
+      "mean_endpoint_error_m": 0.2535581633973548,
+      "median_endpoint_error_m": 0.20858035165200667,
+      "rmse_vector_m": 0.31311831343339774
+    },
+    "covariance_only": {
+      "note": "same point predictions; covariance metadata alone cannot change endpoint errors without an audited downstream fusion intervention",
+      "covariance_m2": [
+        [
+          0.04438541548182302,
+          0.005816717305586573,
+          -0.001782445401435617
+        ],
+        [
+          0.005816717305586573,
+          0.03468522623745818,
+          0.0011822990311800435
+        ],
+        [
+          -0.001782445401435617,
+          0.0011822990311800435,
+          0.029752647277618668
+        ]
+      ]
+    }
+  },
+  "formula": "residual = prediction_body_m - label_gt_body_displacement_m; calibrated prediction = prediction - CAL24 K10 pooled residual mean; full covariance estimates centered K10 residuals",
+  "limitations": [
+    "CAL24 is one independent VAL flight sample per row cluster; calibration fit is descriptive, not holdout performance",
+    "non-overlapping K10 temporal correlation is pairwise adjacent events only",
+    "no fusion intervention run pending backend audit"
+  ]
+}

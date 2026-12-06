@@ -1,0 +1,18 @@
+# Matched-prior K5 shadow pilot
+
+The bounded warehouse clone-scheduled replay (`s3v3va-wa-9300313`) ran the actual production `dt_apply` at a saved prior before and after endpoint `vision`, then restored the nominal state, reference attitude, velocity clone, ordinary clones and covariance. It matches the translation-off ATE exactly (1.9615684488687928 m). This parity was essential: an initial restore that omitted the reference attitude and velocity clone changed the trajectory, and those earlier logs are invalid.
+
+Of 196 nonoverlapping clone-driven candidates, all 196 anchors remained present immediately before and immediately after vision. Before-vision placement is after IMU propagation, IMU pseudo-measurements, conditional tailcap priors, and `lc_step` if enabled; after-vision placement is immediately after `vision(frame)` and before any remaining `NET_SLICE` work. Production A2 remains enabled. Exact event counts are in `warehouse_two_complete.json`; the underlying 268982-byte stderr log is under `runs/.../scores/shadow-1534496c/.../stderr.txt`.
+
+For the first five pre-vision windows (all six arms accepted), mean relative error against interpolated body-frame displacement was 0.1313 m before, 0.0637 oracle, 0.0682 network, 0.1313 zero innovation, 0.2030 sign-reversed network, and 0.1828/0.1085 for opposite fixed magnitude-matched directions. The two directions are deterministic artificial controls, not a representative random distribution. Mean diagonal HK was [0.432, 0.424, 0.265]. The actual oracle posterior matched P-KHP within 1.12e-16 and current-position correction matched K times innovation within 1.3e-16 m. Posterior covariance was symmetric to displayed precision, and its minimum eigenvalue was -3.7e-17 (roundoff). Results and per-state gain blocks are in `warehouse_five_partial.json`; the source log reached the 1 MiB stderr cap after five pre-vision and four post-vision records, so its event totals are incomplete. The first five windows are early-flight and not representative of the flight distribution.
+
+The relative-error comparison uses truth-anchor-body label versus an estimated-anchor-body prediction. Anchor attitude error contributes to that discrepancy; this is not a perfect same-frame truth-error metric. Absolute position error, anchor-error transfer, subsequent trajectory effects, and truth attitude/bias consistency are not established here. The finite-difference/end-to-end covariance lifecycle and other flights still need investigation. No causal trajectory improvement is implied by an immediate relative-error reduction.
+
+Reproduce from the repository root after generating the schedule files:
+
+```sh
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /data/backups/rganapa/Sebastian/venv-teacher/bin/python research/translation_epoch74_vsc/k5_cycle/shadow/pilot.py --flight s3v3va-wa-9300313 --schedule
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /data/backups/rganapa/Sebastian/venv-teacher/bin/python research/translation_epoch74_vsc/k5_cycle/shadow/analyze.py research/translation_epoch74_vsc/k5_cycle/shadow/runs/s3v3va-wa-9300313-schedule/scores/shadow-1534496c/s3v3va-wa-9300313/report/logs/846b80014f8586f9362cb44d551b44db2033629d/stderr.txt
+```
+
+Current capture caps full covariance to two matched events per stage to fit the guest stderr limit. The five-window capture was produced with that cap set to five; its partial log is retained. JSON outputs include predicted covariance, innovation, innovation covariance, full block gains, HK and immediate corrections. Shadow interventions do not affect later observations, so they cannot measure subsequent effects. The gate is 11.345 and the isotropic factor variance is 0.0064 m².

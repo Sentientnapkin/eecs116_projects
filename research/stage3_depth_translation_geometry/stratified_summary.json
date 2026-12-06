@@ -1,0 +1,1127 @@
+{
+  "status": "complete",
+  "n_windows": 60,
+  "depth_stratum": "median valid non-edge optical-axis depth across labeled 128x96 frame; bins <5m, 5-15m, >=15m",
+  "blur_stratum": "sampled exposure duration from episode metadata; exposure proxy only (not a direct blur measurement)",
+  "trackability_stratum": "retained forward-backward-checked LK count; observed feature-track proxy",
+  "by_flight": {
+    "s3v3va-fo-9300479": {
+      "group": "forest",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 19,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 19,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 15,
+          "coverage": 0.75,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 1,
+            "ransac_no_consensus": 3,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.3594116787498781,
+            "mean": 0.39727671762520417
+          },
+          "direction_error_deg": {
+            "median": 8.050015770795556,
+            "mean": 22.465516134245586
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.7188233574997562,
+            "mean": 0.7945534352504083
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 15,
+          "coverage": 0.75,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 1,
+            "ransac_no_consensus": 3,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.30017507131103627,
+            "mean": 0.39553053816083633
+          },
+          "direction_error_deg": {
+            "median": 11.05250468426243,
+            "mean": 20.00871068054299
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.6003501426220725,
+            "mean": 0.7910610763216727
+          }
+        }
+      }
+    },
+    "s3v3va-ro-9300009": {
+      "group": "room",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 4,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 10,
+            "too_few_depth_tracks": 4,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.10733286286005664,
+            "mean": 0.16171198295875705
+          },
+          "direction_error_deg": {
+            "median": 5.884698120045107,
+            "mean": 9.440222285113197
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.21466572572011328,
+            "mean": 0.3234239659175141
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 4,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 10,
+            "too_few_depth_tracks": 4,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.12781141084541292,
+            "mean": 0.1771639311179174
+          },
+          "direction_error_deg": {
+            "median": 10.713041726819316,
+            "mean": 12.476886565387693
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.25562282169082584,
+            "mean": 0.3543278622358348
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 9,
+          "coverage": 0.45,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 7,
+            "too_few_depth_tracks": 4
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.13484242388938125,
+            "mean": 0.18369644286376474
+          },
+          "direction_error_deg": {
+            "median": 6.290421849214775,
+            "mean": 10.097014899536552
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2696848477787625,
+            "mean": 0.3673928857275295
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 9,
+          "coverage": 0.45,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 7,
+            "too_few_depth_tracks": 4
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.1438749355134067,
+            "mean": 0.20199428902354868
+          },
+          "direction_error_deg": {
+            "median": 9.835993763463446,
+            "mean": 12.750533351274738
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2877498710268134,
+            "mean": 0.40398857804709737
+          }
+        }
+      }
+    },
+    "s3v3va-wa-9300313": {
+      "group": "warehouse",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 3,
+          "coverage": 0.15,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 15,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.07458222818416237,
+            "mean": 0.11399946313504555
+          },
+          "direction_error_deg": {
+            "median": 5.8369213216772655,
+            "mean": 7.168149452449106
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.14916445636832473,
+            "mean": 0.2279989262700911
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 3,
+          "coverage": 0.15,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 15,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.090749579594932,
+            "mean": 0.09189606625129053
+          },
+          "direction_error_deg": {
+            "median": 7.100725351028375,
+            "mean": 6.705800720377887
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.181499159189864,
+            "mean": 0.18379213250258106
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 20,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.090419262653393,
+            "mean": 0.11302213665803637
+          },
+          "direction_error_deg": {
+            "median": 4.1438589130112895,
+            "mean": 8.113545674946941
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.180838525306786,
+            "mean": 0.22604427331607274
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 20,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.1266452262044082,
+            "mean": 0.16716641806907223
+          },
+          "direction_error_deg": {
+            "median": 9.36733046838935,
+            "mean": 12.96958738726111
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2532904524088164,
+            "mean": 0.33433283613814446
+          }
+        }
+      }
+    }
+  },
+  "by_depth_bin": {
+    "far_>=15m": {
+      "group": "far_>=15m",
+      "attempted": 1,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 1,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.20086452521494164,
+            "mean": 0.20086452521494164
+          },
+          "direction_error_deg": {
+            "median": 4.82307886442765,
+            "mean": 4.82307886442765
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.40172905042988327,
+            "mean": 0.40172905042988327
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 1,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.40357732307299543,
+            "mean": 0.40357732307299543
+          },
+          "direction_error_deg": {
+            "median": 12.811830553093028,
+            "mean": 12.811830553093028
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.8071546461459909,
+            "mean": 0.8071546461459909
+          }
+        }
+      }
+    },
+    "mid_5_to_15m": {
+      "group": "mid_5_to_15m",
+      "attempted": 17,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 2,
+          "coverage": 0.11764705882352941,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 4,
+            "ransac_no_consensus": 2,
+            "too_few_depth_tracks": 9
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.13370808061048714,
+            "mean": 0.13370808061048714
+          },
+          "direction_error_deg": {
+            "median": 7.833763517835027,
+            "mean": 7.833763517835027
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2674161612209743,
+            "mean": 0.2674161612209743
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 2,
+          "coverage": 0.11764705882352941,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 4,
+            "ransac_no_consensus": 2,
+            "too_few_depth_tracks": 9
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.08996583273790133,
+            "mean": 0.08996583273790133
+          },
+          "direction_error_deg": {
+            "median": 6.508338405052642,
+            "mean": 6.508338405052642
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.17993166547580267,
+            "mean": 0.17993166547580267
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 15,
+          "coverage": 0.8823529411764706,
+          "failure_status_counts": {
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.11655992570245688,
+            "mean": 0.22596965553003318
+          },
+          "direction_error_deg": {
+            "median": 4.4420774991795495,
+            "mean": 9.808196545063693
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.23311985140491376,
+            "mean": 0.45193931106006635
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 15,
+          "coverage": 0.8823529411764706,
+          "failure_status_counts": {
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.15665856428944072,
+            "mean": 0.28090258657836265
+          },
+          "direction_error_deg": {
+            "median": 10.408017339735181,
+            "mean": 14.228995488385078
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.31331712857888144,
+            "mean": 0.5618051731567253
+          }
+        }
+      }
+    },
+    "near_<5m": {
+      "group": "near_<5m",
+      "attempted": 42,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 5,
+          "coverage": 0.11904761904761904,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 25,
+            "too_few_depth_tracks": 10,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.07458222818416237,
+            "mean": 0.1442860320038381
+          },
+          "direction_error_deg": {
+            "median": 5.8369213216772655,
+            "mean": 8.719562092426012
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.14916445636832473,
+            "mean": 0.2885720640076762
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 5,
+          "coverage": 0.11904761904761904,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 25,
+            "too_few_depth_tracks": 10,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.09575653327806892,
+            "mean": 0.16088245154994768
+          },
+          "direction_error_deg": {
+            "median": 7.8330192926878315,
+            "mean": 11.401654322515828
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.19151306655613784,
+            "mean": 0.32176490309989536
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 28,
+          "coverage": 0.6666666666666666,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 8,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 5
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.13703752195909444,
+            "mean": 0.2243732901838297
+          },
+          "direction_error_deg": {
+            "median": 6.670510223790654,
+            "mean": 15.649312948859585
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2740750439181889,
+            "mean": 0.4487465803676594
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 28,
+          "coverage": 0.6666666666666666,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 8,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 5
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.1398535164706721,
+            "mean": 0.23132567547348185
+          },
+          "direction_error_deg": {
+            "median": 9.104355673455366,
+            "mean": 16.001087329856087
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2797070329413442,
+            "mean": 0.4626513509469637
+          }
+        }
+      }
+    }
+  },
+  "by_exposure_blur_proxy": {
+    "long_>40ms": {
+      "group": "long_>40ms",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 4,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 10,
+            "too_few_depth_tracks": 4,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.10733286286005664,
+            "mean": 0.16171198295875705
+          },
+          "direction_error_deg": {
+            "median": 5.884698120045107,
+            "mean": 9.440222285113197
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.21466572572011328,
+            "mean": 0.3234239659175141
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 4,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 10,
+            "too_few_depth_tracks": 4,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.12781141084541292,
+            "mean": 0.1771639311179174
+          },
+          "direction_error_deg": {
+            "median": 10.713041726819316,
+            "mean": 12.476886565387693
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.25562282169082584,
+            "mean": 0.3543278622358348
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 9,
+          "coverage": 0.45,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 7,
+            "too_few_depth_tracks": 4
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.13484242388938125,
+            "mean": 0.18369644286376474
+          },
+          "direction_error_deg": {
+            "median": 6.290421849214775,
+            "mean": 10.097014899536552
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2696848477787625,
+            "mean": 0.3673928857275295
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 9,
+          "coverage": 0.45,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 7,
+            "too_few_depth_tracks": 4
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.1438749355134067,
+            "mean": 0.20199428902354868
+          },
+          "direction_error_deg": {
+            "median": 9.835993763463446,
+            "mean": 12.750533351274738
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2877498710268134,
+            "mean": 0.40398857804709737
+          }
+        }
+      }
+    },
+    "medium_10_to_40ms": {
+      "group": "medium_10_to_40ms",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 19,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 0,
+          "coverage": 0.0,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 19,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": null,
+            "mean": null
+          },
+          "direction_error_deg": {
+            "median": null,
+            "mean": null
+          },
+          "speed_equiv_error_mps": {
+            "median": null,
+            "mean": null
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 15,
+          "coverage": 0.75,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 1,
+            "ransac_no_consensus": 3,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.3594116787498781,
+            "mean": 0.39727671762520417
+          },
+          "direction_error_deg": {
+            "median": 8.050015770795556,
+            "mean": 22.465516134245586
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.7188233574997562,
+            "mean": 0.7945534352504083
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 15,
+          "coverage": 0.75,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 1,
+            "ransac_no_consensus": 3,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.30017507131103627,
+            "mean": 0.39553053816083633
+          },
+          "direction_error_deg": {
+            "median": 11.05250468426243,
+            "mean": 20.00871068054299
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.6003501426220725,
+            "mean": 0.7910610763216727
+          }
+        }
+      }
+    },
+    "short_<=10ms": {
+      "group": "short_<=10ms",
+      "attempted": 20,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 3,
+          "coverage": 0.15,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 15,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.07458222818416237,
+            "mean": 0.11399946313504555
+          },
+          "direction_error_deg": {
+            "median": 5.8369213216772655,
+            "mean": 7.168149452449106
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.14916445636832473,
+            "mean": 0.2279989262700911
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 3,
+          "coverage": 0.15,
+          "failure_status_counts": {
+            "too_few_depth_tracks": 15,
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.090749579594932,
+            "mean": 0.09189606625129053
+          },
+          "direction_error_deg": {
+            "median": 7.100725351028375,
+            "mean": 6.705800720377887
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.181499159189864,
+            "mean": 0.18379213250258106
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 20,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.090419262653393,
+            "mean": 0.11302213665803637
+          },
+          "direction_error_deg": {
+            "median": 4.1438589130112895,
+            "mean": 8.113545674946941
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.180838525306786,
+            "mean": 0.22604427331607274
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 20,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.1266452262044082,
+            "mean": 0.16716641806907223
+          },
+          "direction_error_deg": {
+            "median": 9.36733046838935,
+            "mean": 12.96958738726111
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2532904524088164,
+            "mean": 0.33433283613814446
+          }
+        }
+      }
+    }
+  },
+  "by_lk_trackability": {
+    "high_>40": {
+      "group": "high_>40",
+      "attempted": 10,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 2,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 6,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.13370808061048714,
+            "mean": 0.13370808061048714
+          },
+          "direction_error_deg": {
+            "median": 7.833763517835027,
+            "mean": 7.833763517835027
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2674161612209743,
+            "mean": 0.2674161612209743
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 2,
+          "coverage": 0.2,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 6,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 1
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.08996583273790133,
+            "mean": 0.08996583273790133
+          },
+          "direction_error_deg": {
+            "median": 6.508338405052642,
+            "mean": 6.508338405052642
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.17993166547580267,
+            "mean": 0.17993166547580267
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 10,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.16732444206321684,
+            "mean": 0.28715033095535686
+          },
+          "direction_error_deg": {
+            "median": 5.787927802886852,
+            "mean": 8.944826785344468
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.3346488841264337,
+            "mean": 0.5743006619107137
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 10,
+          "coverage": 1.0,
+          "failure_status_counts": {},
+          "endpoint_norm_error_m": {
+            "median": 0.1490609127504937,
+            "mean": 0.30234373806564585
+          },
+          "direction_error_deg": {
+            "median": 7.866895188615908,
+            "mean": 9.021680010856468
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.2981218255009874,
+            "mean": 0.6046874761312917
+          }
+        }
+      }
+    },
+    "low_<=10": {
+      "group": "low_<=10",
+      "attempted": 18,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 1,
+          "coverage": 0.05555555555555555,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 14,
+            "too_few_depth_tracks": 3
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.3928362712242417,
+            "mean": 0.3928362712242417
+          },
+          "direction_error_deg": {
+            "median": 24.4577147404444,
+            "mean": 24.4577147404444
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.7856725424484834,
+            "mean": 0.7856725424484834
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 1,
+          "coverage": 0.05555555555555555,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 14,
+            "too_few_depth_tracks": 3
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.39629935555191975,
+            "mean": 0.39629935555191975
+          },
+          "direction_error_deg": {
+            "median": 24.425655487589722,
+            "mean": 24.425655487589722
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.7925987111038395,
+            "mean": 0.7925987111038395
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 4,
+          "coverage": 0.2222222222222222,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 8,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 5
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.19812496459779277,
+            "mean": 0.2418304543481286
+          },
+          "direction_error_deg": {
+            "median": 23.773296732040095,
+            "mean": 19.61459668535334
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.39624992919558555,
+            "mean": 0.4836609086962572
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 4,
+          "coverage": 0.2222222222222222,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 8,
+            "ransac_no_consensus": 1,
+            "too_few_depth_tracks": 5
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.1992940167073344,
+            "mean": 0.25068542354100853
+          },
+          "direction_error_deg": {
+            "median": 24.512637192109942,
+            "mean": 21.1908028396752
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.3985880334146688,
+            "mean": 0.5013708470820171
+          }
+        }
+      }
+    },
+    "medium_11_to_40": {
+      "group": "medium_11_to_40",
+      "attempted": 32,
+      "arms": {
+        "gt_depth_gt_rotation": {
+          "success": 4,
+          "coverage": 0.125,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 9,
+            "too_few_depth_tracks": 16,
+            "ransac_no_consensus": 3
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.06167409296498746,
+            "mean": 0.08214847219873722
+          },
+          "direction_error_deg": {
+            "median": 4.44972153501689,
+            "mean": 4.785023930421414
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.12334818592997492,
+            "mean": 0.16429694439747444
+          }
+        },
+        "gt_depth_gyro_rotation": {
+          "success": 4,
+          "coverage": 0.125,
+          "failure_status_counts": {
+            "no_valid_depth_tracks": 9,
+            "too_few_depth_tracks": 16,
+            "ransac_no_consensus": 3
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.08510439357762209,
+            "mean": 0.10202822554945469
+          },
+          "direction_error_deg": {
+            "median": 7.466872321858103,
+            "mean": 8.145654031247355
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.17020878715524418,
+            "mean": 0.20405645109890938
+          }
+        },
+        "learned_depth_gt_rotation": {
+          "success": 30,
+          "coverage": 0.9375,
+          "failure_status_counts": {
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.12570117479591908,
+            "mean": 0.2011345452122196
+          },
+          "direction_error_deg": {
+            "median": 5.885612449501179,
+            "mean": 14.074004500453116
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.25140234959183816,
+            "mean": 0.4022690904244392
+          }
+        },
+        "learned_depth_gyro_rotation": {
+          "success": 30,
+          "coverage": 0.9375,
+          "failure_status_counts": {
+            "ransac_no_consensus": 2
+          },
+          "endpoint_norm_error_m": {
+            "median": 0.1502667499014237,
+            "mean": 0.2356018653395145
+          },
+          "direction_error_deg": {
+            "median": 10.444249223862938,
+            "mean": 16.643239888252474
+          },
+          "speed_equiv_error_mps": {
+            "median": 0.3005334998028474,
+            "mean": 0.471203730679029
+          }
+        }
+      }
+    }
+  },
+  "overall": {
+    "group": "all",
+    "attempted": 60,
+    "arms": {
+      "gt_depth_gt_rotation": {
+        "success": 7,
+        "coverage": 0.11666666666666667,
+        "failure_status_counts": {
+          "no_valid_depth_tracks": 29,
+          "too_few_depth_tracks": 20,
+          "ransac_no_consensus": 4
+        },
+        "endpoint_norm_error_m": {
+          "median": 0.07458222818416237,
+          "mean": 0.1412637601771664
+        },
+        "direction_error_deg": {
+          "median": 5.8369213216772655,
+          "mean": 8.466476785400015
+        },
+        "speed_equiv_error_mps": {
+          "median": 0.14916445636832473,
+          "mean": 0.2825275203543328
+        }
+      },
+      "gt_depth_gyro_rotation": {
+        "success": 7,
+        "coverage": 0.11666666666666667,
+        "failure_status_counts": {
+          "no_valid_depth_tracks": 29,
+          "too_few_depth_tracks": 20,
+          "ransac_no_consensus": 4
+        },
+        "endpoint_norm_error_m": {
+          "median": 0.090749579594932,
+          "mean": 0.14062056046079158
+        },
+        "direction_error_deg": {
+          "median": 7.170655385754348,
+          "mean": 10.003564060383491
+        },
+        "speed_equiv_error_mps": {
+          "median": 0.181499159189864,
+          "mean": 0.28124112092158315
+        }
+      },
+      "learned_depth_gt_rotation": {
+        "success": 44,
+        "coverage": 0.7333333333333333,
+        "failure_status_counts": {
+          "no_valid_depth_tracks": 8,
+          "ransac_no_consensus": 3,
+          "too_few_depth_tracks": 5
+        },
+        "endpoint_norm_error_m": {
+          "median": 0.1356533908652286,
+          "mean": 0.22438321552983345
+        },
+        "direction_error_deg": {
+          "median": 6.067383635276416,
+          "mean": 13.411972491101169
+        },
+        "speed_equiv_error_mps": {
+          "median": 0.2713067817304572,
+          "mean": 0.4487664310596669
+        }
+      },
+      "learned_depth_gyro_rotation": {
+        "success": 44,
+        "coverage": 0.7333333333333333,
+        "failure_status_counts": {
+          "no_valid_depth_tracks": 8,
+          "ransac_no_consensus": 3,
+          "too_few_depth_tracks": 5
+        },
+        "endpoint_norm_error_m": {
+          "median": 0.1502667499014237,
+          "mean": 0.2521417053410437
+        },
+        "direction_error_deg": {
+          "median": 10.122005551599313,
+          "mean": 15.324482002609994
+        },
+        "speed_equiv_error_mps": {
+          "median": 0.3005334998028474,
+          "mean": 0.5042834106820874
+        }
+      }
+    }
+  }
+}

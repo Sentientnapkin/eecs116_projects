@@ -1,0 +1,107 @@
+{
+  "audit_utc": "2026-11-28T21:23:30Z",
+  "workspace_head": "26e46304",
+  "scope": "read-only health/recovery audit; no process or source changes",
+  "translation_full": {
+    "status": "running",
+    "supervisor_pid": 2734491,
+    "worker_pid": 2734746,
+    "proc_cmdline_verified": true,
+    "phase": "translation data materialization",
+    "reported_processed": {
+      "train": 2004,
+      "val": 0
+    },
+    "latest_log_position": {
+      "train": 2005,
+      "total": 9682
+    },
+    "targets": {
+      "train": 9682,
+      "val": 749
+    },
+    "retryable_failures": 0,
+    "dataset_bytes": 5979195046,
+    "reservation": {
+      "name": "translation_full_pipeline",
+      "bytes": 80000000000
+    },
+    "resumability": "source implements atomic per-flight output and resumable cache/manifest processing; live run healthy, no action indicated",
+    "eta": {
+      "remaining_flights": 8426,
+      "rate_basis": "2005 completed since supervisor start at 17:32:59 UTC; ~3h50m elapsed",
+      "estimated_hours_at_average_rate": 16.1,
+      "confidence": "rough; rate may change by split/network conditions"
+    }
+  },
+  "depth_full": {
+    "status": "waiting_for_translation_data",
+    "pid": 2849632,
+    "proc_cmdline_verified": true,
+    "completed": {
+      "bootstrap_epochs": 200,
+      "expanded_epochs": 200,
+      "expanded_best_validation_abs_rel": 0.28167009353637695
+    },
+    "data": {
+      "expanded_train": 512,
+      "validation": 8,
+      "bytes": 225100614
+    },
+    "reservation": {
+      "name": "depth_full_pipeline",
+      "bytes": 40000000000
+    },
+    "resume_or_wait": "legitimate wait: supervisor requires full translation data; staged data/training checkpoints and phase gates support restart recovery if needed",
+    "action": "none; do not restart"
+  },
+  "translation_intermediate": {
+    "status": "finished",
+    "training_epochs": 200,
+    "best_validation_metric_m": 0.19050894025713205,
+    "process": "none expected; training/export/fusion completed",
+    "val_export_rows": 11448,
+    "local_fusion": "complete"
+  },
+  "depth_feature_proxy": {
+    "status": "launched",
+    "pid": 2883828,
+    "proc_cmdline_verified": true,
+    "action": "leave alive"
+  },
+  "dense_depth_evaluation": {
+    "status": "waiting",
+    "pid": 2859273,
+    "proc_cmdline_verified": true,
+    "completed_stages": [
+      "bootstrap",
+      "expanded"
+    ],
+    "action": "leave alive; waits on future full stage"
+  },
+  "storage": {
+    "cap_bytes": 600000000000,
+    "known_occupied_bytes": 333383860224,
+    "reservation_bytes": 124100000000,
+    "safety_headroom_bytes": 20000000000,
+    "new_pipeline_data_dirs_bytes": {
+      "translation_full": 5979195046,
+      "depth_full": 225100614
+    },
+    "reservations_cover_observed_data_dirs": "Observed new pipeline data directories are below their existing 80GB/40GB pipeline reservations; capacity gate includes full reservation total.",
+    "unaccounted_growth": "not detected in inspected new pipeline data directories; these are below their existing pipeline reservations",
+    "nominal_unreserved_after_known_and_reservations_bytes": 142516139776,
+    "capacity_gate_check": "OK",
+    "audit_complete": true,
+    "audit_snapshot_utc": "2026-11-28T06:24:37Z",
+    "audit_method": "allocated st_blocks*512; no symlink traversal; global dev+ino hardlink dedup; stat_errors=0",
+    "audit_scope": "listed gen, gen3, hf, tmp and stage1_20261128 roots; path-classified conservative upper bound includes cache/temp and unknown allocations; recognizable experiment outputs/weights excluded",
+    "unaccounted_current_partitions_at_snapshot": 0,
+    "point_in_time_caveat": "Inventory was complete for its listed roots at snapshot time; refresh after subsequent materialization or output growth.",
+    "usable_after_required_20gb_safety_headroom_bytes": 122516139776,
+    "evidence_file": "capacity_check_evidence.txt"
+  },
+  "failures": [],
+  "recovery_actions": [],
+  "deletion_or_restart": "none"
+}

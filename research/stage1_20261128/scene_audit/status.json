@@ -1,0 +1,25 @@
+{
+  "status": "complete_metadata_only_scene_identity_unresolved",
+  "completed_utc": "2026-11-28",
+  "scope": "episode membership, exact flight overlap, local scene metadata availability",
+  "tests_or_model_evaluation": "none",
+  "protected_test745_inspected": false,
+  "frozen_primary_manifests_modified": false,
+  "trainall4_rows": 9682,
+  "screen_rows": 24,
+  "confirmation_rows": 24,
+  "screen_confirmation_exact_flight_overlap": 0,
+  "screen_train_exact_flight_overlap": 0,
+  "confirmation_train_exact_flight_overlap": 0,
+  "twin24_train_exact_flight_overlap": 23,
+  "twin120_train_exact_flight_overlap": 103,
+  "verified_scene_keys": 0,
+  "verified_scene_heldout_validation_rows": 0,
+  "candidate_supplementary_manifest_coverage": 0,
+  "limitations": [
+    "Screen/confirmation scene overlap cannot be quantified from available local metadata.",
+    "The referenced netv2lists validation directory is absent.",
+    "No RGB/video/archive contents were read."
+  ],
+  "artifacts": ["audit.py", "membership_receipts.json", "candidate_scene_heldout.json", "RESULTS.md"]
+}

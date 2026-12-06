@@ -1,0 +1,100 @@
+{
+  "status": "complete",
+  "stage": "full",
+  "ids": [
+    "s3v3va-wa-9300313",
+    "s3v3va-ro-9300009",
+    "s3v3va-fo-9300479"
+  ],
+  "frames_per_episode": 1200,
+  "split": "local VAL; used for depth model selection",
+  "started_unix": 1795985900.2480934,
+  "episodes": [
+    {
+      "id": "s3v3va-wa-9300313",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check_full/s3v3va-wa-9300313/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 1.5783869880350645,
+          "peak_fuel": 2920880
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 1.7752479233372898,
+          "peak_fuel": 2946689
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 112,
+        "queued": 112,
+        "accepted": 112,
+        "gate_rejected": 0,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    },
+    {
+      "id": "s3v3va-ro-9300009",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check_full/s3v3va-ro-9300009/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.7990655000943365,
+          "peak_fuel": 2821730
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.7668659427627001,
+          "peak_fuel": 2830092
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 42,
+        "queued": 42,
+        "accepted": 42,
+        "gate_rejected": 0,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    },
+    {
+      "id": "s3v3va-fo-9300479",
+      "result": "/data/backups/rganapa/Sebastian/eecs116_projects/research/depth_translation_playback/release_check_full/s3v3va-fo-9300479/result.json",
+      "arm_scores": {
+        "off": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.40675713268771674,
+          "peak_fuel": 3047321
+        },
+        "on": {
+          "finite_states": 1200,
+          "frames": 1200,
+          "ate_m": 0.7179689553906545,
+          "peak_fuel": 3062874
+        }
+      },
+      "counts": {
+        "runtime_windows": 119,
+        "runtime_valid": 89,
+        "queued": 89,
+        "accepted": 88,
+        "gate_rejected": 1,
+        "missing_clone": 0,
+        "missed_endpoint": 0,
+        "queue_failed": 0
+      }
+    }
+  ],
+  "checkpoint_sha256": "5ba1d551cbabf7a8fa38eaeab8520cce28e36aa68f8762ae48ee1ccb34a845fc",
+  "finished_unix": 1795987356.5618522
+}

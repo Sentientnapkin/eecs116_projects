@@ -1,0 +1,126 @@
+{
+  "scope": "diagnostic-only exact SO(3) right-error covariance reset on cached relative-displacement measurement updates; no promotion",
+  "control_source": "oracle_control_summary.json; same exact 119-event / flight controls reused",
+  "reset_on": {
+    "0p35": {
+      "flights": {
+        "s3v3va-fo-9300553": {
+          "reset_off_m": 0.8896511265546102,
+          "reset_on_m": 0.8745464513474148,
+          "control_m": 0.6525306319988196,
+          "reset_off_delta_vs_control_m": 0.23712049455579065,
+          "reset_on_delta_vs_control_m": 0.22201581934859527,
+          "reset_change_m": -0.015104675207195384,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-ro-9300205": {
+          "reset_off_m": 0.2568763815916098,
+          "reset_on_m": 0.2902314108917419,
+          "control_m": 0.36780758789547136,
+          "reset_off_delta_vs_control_m": -0.11093120630386155,
+          "reset_on_delta_vs_control_m": -0.07757617700372943,
+          "reset_change_m": 0.03335502930013212,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-wa-h9500095": {
+          "reset_off_m": 0.449711637768869,
+          "reset_on_m": 0.3308289995052662,
+          "control_m": 0.3294767381385143,
+          "reset_off_delta_vs_control_m": 0.12023489963035472,
+          "reset_on_delta_vs_control_m": 0.0013522613667518724,
+          "reset_change_m": -0.11888263826360285,
+          "events": 119,
+          "skips": 0
+        }
+      },
+      "mean_reset_off_m": 0.5320797153050297,
+      "mean_reset_on_m": 0.4985356205814743,
+      "mean_control_m": 0.44993831934426837,
+      "mean_change_m": -0.03354409472355537
+    },
+    "0p02": {
+      "flights": {
+        "s3v3va-fo-9300553": {
+          "reset_off_m": 0.1138884783397702,
+          "reset_on_m": 0.1269674406047894,
+          "control_m": 0.6525306319988196,
+          "reset_off_delta_vs_control_m": -0.5386421536590493,
+          "reset_on_delta_vs_control_m": -0.5255631913940302,
+          "reset_change_m": 0.0130789622650192,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-ro-9300205": {
+          "reset_off_m": 0.18711023274623087,
+          "reset_on_m": 0.1815234758427595,
+          "control_m": 0.36780758789547136,
+          "reset_off_delta_vs_control_m": -0.18069735514924049,
+          "reset_on_delta_vs_control_m": -0.18628411205271186,
+          "reset_change_m": -0.005586756903471379,
+          "events": 119,
+          "skips": 0
+        },
+        "s3v3va-wa-h9500095": {
+          "reset_off_m": 0.14872797514298827,
+          "reset_on_m": 0.14495801556885443,
+          "control_m": 0.3294767381385143,
+          "reset_off_delta_vs_control_m": -0.18074876299552603,
+          "reset_on_delta_vs_control_m": -0.18451872256965987,
+          "reset_change_m": -0.003769959574133841,
+          "events": 119,
+          "skips": 0
+        }
+      },
+      "mean_reset_off_m": 0.14990889540966312,
+      "mean_reset_on_m": 0.1511496440054678,
+      "mean_control_m": 0.44993831934426837,
+      "mean_change_m": 0.00124074859580466
+    }
+  },
+  "angle_logs": {
+    "0p35/s3v3va-wa-h9500095": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 9.45283731e-05,
+      "rms_vector_angle_rad_max": 0.00063585197,
+      "max_single_attitude_angle_rad_median": 4.68931221e-05,
+      "max_single_attitude_angle_rad_max": 0.000294604239
+    },
+    "0p35/s3v3va-ro-9300205": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 0.000139547775,
+      "rms_vector_angle_rad_max": 0.321893369,
+      "max_single_attitude_angle_rad_median": 6.88832181e-05,
+      "max_single_attitude_angle_rad_max": 0.144215418
+    },
+    "0p35/s3v3va-fo-9300553": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 0.00032809992,
+      "rms_vector_angle_rad_max": 0.122742413,
+      "max_single_attitude_angle_rad_median": 0.00015585703,
+      "max_single_attitude_angle_rad_max": 0.054993959
+    },
+    "0p02/s3v3va-ro-9300205": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 0.00462428221,
+      "rms_vector_angle_rad_max": 0.621149978,
+      "max_single_attitude_angle_rad_median": 0.00242439067,
+      "max_single_attitude_angle_rad_max": 0.279017507
+    },
+    "0p02/s3v3va-wa-h9500095": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 0.00309160356,
+      "rms_vector_angle_rad_max": 0.0125234329,
+      "max_single_attitude_angle_rad_median": 0.00170831186,
+      "max_single_attitude_angle_rad_max": 0.00690737146
+    },
+    "0p02/s3v3va-fo-9300553": {
+      "count": 119,
+      "rms_vector_angle_rad_median": 0.00426591066,
+      "rms_vector_angle_rad_max": 0.288717747,
+      "max_single_attitude_angle_rad_median": 0.00225337521,
+      "max_single_attitude_angle_rad_max": 0.129350902
+    }
+  }
+}
