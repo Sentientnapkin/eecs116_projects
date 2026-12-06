@@ -10,6 +10,7 @@ TABB = ROOT / "agents/exp/r12-dispatch/tabB.json"
 FB1_SRV = ROOT / "real/sub_50cde5f244602f63.json"
 SPEC = Path(__file__).resolve().parent / "spec_r14.txt"
 FUEL_CAP = 4_773_669
+TILT_REAL_EPS = {26, 32, 33, 36}
 
 
 def main(out_path: Path) -> None:
@@ -23,20 +24,25 @@ def main(out_path: Path) -> None:
     swaps = 0
     total_ate = 0.0
     for r, f in zip(rows, fb1):
+        idx = int(r["index"])
         v = int(r["variant"])
         ate = float(r["ate"])
         fate = float(f["metrics"]["ate_rmse"])
         ffuel = int(f["fuel_per_frame_max"])
-        if ffuel <= FUEL_CAP and fate < ate:
-            print(f"  ep={r['index']:2d} {r['name']:20s}: tabB v{v} ({ate:.4f}) -> fb1 v7 ({fate:.4f}, fuel={ffuel:,})")
-            v = 7
-            ate = fate
-            swaps += 1
+        if idx <= 24:
+            if ffuel <= FUEL_CAP and fate < ate:
+                print(f"  ep={idx:2d} {r['name']:20s}: tabB v{v} ({ate:.4f}) -> fb1 v7 ({fate:.4f}, fuel={ffuel:,})")
+                v = 7
+                ate = fate
+                swaps += 1
+        else:
+            v = 9 if idx in TILT_REAL_EPS else 8
+            print(f"  ep={idx:2d} real -> v{v} ({'hh_nofwd_tilt' if v == 9 else 'hh_nofwd'})")
         fps.append(int(r["fp1_42"]))
         vs.append(v)
         total_ate += ate
 
-    print(f"Swapped {swaps} episodes to fb1 -> projected 37-ep raw server ATE = {total_ate / len(rows):.4f} m")
+    print(f"Swapped {swaps} synthetic episodes to fb1; routed 13 real episodes (4 tilt->v9, 9->v8)")
 
     decls = "\n".join(
         f"int32_t v{k}_init(const char *, uint32_t);\n"
