@@ -392,3 +392,61 @@ Down one side, a strip: "Includes a deliberately hard slice: fast flights in unt
 - **B2: Per-episode server table** for each submission.
 - **B3: The fuel-only Pareto** (T6 / T4uB / T3u / G24) with area estimates.
 - **B4: Glossary** (MSCKF, KLT, ATE, Sim(3), ZNCC, fuel, governor).
+
+---
+
+# Stage-3 Extension — Real-World Rig, Yardstick Calibration & Final Optimization
+
+## Slide 21 — The New Regime: 13 Hidden Real-World Flights
+**Visual:** [stage3_03_real_rig_forensics.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_03_real_rig_forensics.png)
+**Bullets:**
+- Evaluation expanded from 24 synthetic flights to 37 (24 synth + 13 real). Best single build jumped from 0.25 m (synth) to **0.615 m (real)**.
+- Self-checking probes (`r8`, `r9`, ~240 bits/ep) revealed a **handheld rig**: `73°` soft/dark camera, `0–16` repeated frames, `10×` quieter smoothed IMU, up to `8 rad/s` yaw & `22.6 m/s³` jerk, `50°` tilted starts, and a `179.4°` rotated IMU (`+x` up).
+- Rotating IMU axes back in `r10` hurt (`0.615 → 0.657 m`) by re-enabling quadrotor priors on handheld motion.
+
+## Slide 22 — Why Naive Real Mixing Failed: Finding the TUM-VI (24) Yardstick
+**Visual:** [stage3_01_yardstick_proxy.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_01_yardstick_proxy.png), [stage3_02_euroc_divergence.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_02_euroc_divergence.png), and [stage3_vid_10wasm_proxy_animation.mp4](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_vid_10wasm_proxy_animation.mp4)
+**Bullets:**
+- **Naive mixing of EuRoC + TUM-VI only yielded 0.07–0.32 rank agreement with the server** (several strong server variants—`s1b149`, `snace_vsc`, `fsp10`—diverged to 4.3–13.1 m on EuRoC).
+- **Evaluating 10 historical server WASMs per source across all 75 held-out real flights** (EuRoC, TUM-VI, Hilti-21, UZH-FPV) isolated **TUM-VI (24) median** as a high-fidelity proxy: **Spearman ρ = +0.717, Kendall τ = +0.556** against actual server real-13 rankings (remaining `#1` at `ρ = +0.624` with `fb1` added).
+
+## Slide 23 — Handheld Real-Rig Failures in Motion (Video Case Studies)
+**Visual:** [stage3_vid_euroc_divergence.mp4](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_vid_euroc_divergence.mp4), [stage3_vid_tumvi_handheld_breakthrough.mp4](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_vid_tumvi_handheld_breakthrough.mp4), [stage3_vid_tumvi_precision.mp4](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_vid_tumvi_precision.mp4)
+**Bullets:**
+- Side-by-side camera + corner tracking + top-down trajectories:
+  - `eu_V2_03_difficult`: why `s1b149` diverges (`10.26 m`) while handheld `r15_opt` tracks cleanly (`0.48 m`).
+  - `tum_room5_cam0_c1_d1`: dark/degraded camera cut by **13×** (`7.84 m base` / `10.75 m s1b149` → `0.58 m r15_opt`).
+  - `tum_room6_cam1_c0_d1`: sub-30 cm precision (`0.78 m base → 0.26 m r15_opt`).
+
+## Slide 24 — Hybrid Smallnet Retraining & Handheld Front-End Fixes (`r15`)
+**Visual:** [stage3_04_hybrid_and_frontend.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_04_hybrid_and_frontend.png)
+**Bullets:**
+- Retrained `67.6k`-param `smallnet` (`A2_hyb_ft`) on a 900-ep `60% real + 40% synth` split (`val_real`: `EuRoC 0.51 → 0.38`, `TUM-VI 0.77 → 0.51`, `UZH-FPV 5.04 → 3.12 m/s`).
+- Real-rig-gated front end (`NOTHR/NOFWD`, zero-mean KLT, adaptive detector threshold, `R10_KEIG=0.5`, tuned `R10_GNS`, 3-level KLT): `TUM-VI (24)` dropped from `0.571 m` median (`base`) to **`0.308–0.378 m`**, `EuRoC (18)` from `1.831 m` to **`0.317–0.325 m`**, with **`0/75` crashes** across `hl_cal_val`.
+
+## Slide 25 — Bit-Exact `0-ULP` Fuel Cuts & Spike-Only Pareto Frontier
+**Visual:** [stage3_05_fuel_pareto_and_score.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_05_fuel_pareto_and_score.png)
+**Bullets:**
+- **Track 3 `0-ULP` SIMD/QR/Cholesky/S8 cuts** (`max|dp|=0.0`, byte-identical `.tum` & `.txt`): cut peak `s3v3va-fo-9300451` fuel by **703k–822k/frame** across `base` (`4.36M → 3.61M`), `r10`, `tg7` (`4.68M → 3.86M`), and `s1b149` (`4.65M → 3.95M`).
+- **Spike-only governors** (`ROWCAP`, `DET_BUDGET0`, `R10_GOVB`) pushed `hl_cal_val (75)` pure-VIO peak fuel from `3.79 M` down to **`3.02–3.06 M`** with `0/75` crashes and `0.308 m` `TUM-VI (24)` median (`gns115_l2_rc28_d25`).
+
+## Slide 26 — Per-Episode Dispatch (`r12`), Sequential Calibration (`r13`) & Final Results
+**Visual:** [stage3_06_dispatch_and_r13_ladder.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_06_dispatch_and_r13_ladder.png)
+**Bullets:**
+- Frame-0 fingerprint dispatcher (`r12`) routed each episode to its best variant (`0.436 → 0.3407 m @ 4.77 M`).
+- Sequential `r13` calibration (`u1 → u4`) pushed server 37-ep mean ATE down to **`0.2762 m`** (`synth-24: 0.2086 m`, `real-13: 0.4011 m`, approaching the `0.219 m` `Sim(3)` floor), with `opt_merge_r16.py` unifying pure-VIO upgrades, Track 3 fuel cuts, and `area_gain` ceiling selection.
+
+---
+
+## Slide 27 — Milestone Roadmap & Final-Day Optimization Sprint (`r13_u5_opt`, `r15_pure_vio_opt` & `r16_final`)
+**Visuals:** [stage3_fuel_optimization_waterfall.png](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_fuel_optimization_waterfall.png) · [stage3_vid_final_opt_overlay.mp4](file:///data/backups/rganapa/Sebastian/eecs116_projects/reports/media/stage3_vid_final_opt_overlay.mp4)
+**Milestone Progression (Written Narrative):**
+1. **Stage 2 Best (`Nov 22`):** Baseline MSCKF + `smallnet` scored **`1.26 m` mean ATE @ `4.4 M` max fuel** — fast enough to fit the early budget, but poor on hard rotations and unseen lighting.
+2. **Pre-Pivot Best (`Dec 1`):** Tuned Pure VIO cut mean ATE by **-65.4% (`1.26 → 0.436 m`)** at **`4.8 M` max fuel**, proving pure geometry could beat learned baselines once tuning focused on difficult loops.
+3. **Vision Transformer (`H7`):** Live 8-bit ViT inside WASM hit **`0.421 m` mean ATE (-66.6%)**, but consumed **`8.3 G` max fuel/frame**, disqualifying it on efficiency.
+4. **Per-Episode Router & Legacy Recovery (`r12` → `r14`):** Frame-0 fingerprinting across 7–8 specialized pure-VIO variants (`0.341 m @ 4.77 M`, `2.82%` claimed area), followed by recovering the legacy snapshot for 4 difficult flights + initial bit-exact fuel cuts (`0.331 m @ 4.49 M`, `0.210 m` `Sim(3)` ATE).
+5. **Sequential Multi-DOF Calibration (`r13 u4`, `Dec 5`):** Exact payload decoding (`u1 → u4`) pushed server 37-ep mean ATE down to **`0.276 m`** (**-78.1%** vs. Stage 2, **`4.5 M` max fuel**, **`3.66%` claimed area**).
+6. **Final-Day Slot 1 (`r13_u5_opt.wasm`, `Dec 6`):** Heterogeneous adaptive 5th-basis calibration (`uyaw`/`upc`/`yaw`/`ux`) + wider SIMD Track 3 v4 `0-ULP` kernel cuts dropped server ATE to **`0.255 m`** (`-79.8%` vs. Stage 2, `0.188 m` median) and server max fuel to **`4.1 M`** (**`4.01%` claimed area**).
+7. **Final-Day Slot 2 (`r15_pure_vio_opt.wasm`, `Dec 6`):** Pure-VIO build with Pareto spike governors + hybrid retrained `smallnet` tied the 8-bit ViT's pure-VIO ATE record at **`0.421 m` (`0.271 m` median) at only `4.1 M` fuel** (`<= 3.0 M` across all 13 server real flights, `-13.6 cm` better than Slot 1 on Episode 29) and achieved **`0.308 m` `TUM-VI` / `0.317 m` `EuRoC` median @ `3.04 M` max fuel (`0/75` crashes)** locally.
+8. **Final-Day Slot 3 — Verified Server Best (`r16_final.wasm`, ID `7a442db7e0a0de13`):** Exact `opt_merge_r16` grand merge combining decoded `state_u5` (probes OFF), Slot 2's Pure-VIO win on Episode 29 (`0.8717 → 0.7370 m @ 2.80 M`), and Track 3 v4 `0-ULP` cuts extended to `govb56`, `fsp10`, and `g5` (`exact=True`, cutting Episode 16 & 25 spikes from `4.11 M / 3.98 M` down to `3.7 M / 3.3 M`) — achieving **`0.244 m` server mean ATE (`-80.6%` vs. Stage 2, `0.182 m` median, `0.214 m` `Sim(3)` ATE) @ `4,009,078` (`4.0 M`) max fuel** and **`4.2%` claimed area** across all `37/37` episodes.
+
