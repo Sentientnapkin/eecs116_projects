@@ -450,3 +450,46 @@ Down one side, a strip: "Includes a deliberately hard slice: fast flights in unt
 7. **Final-Day Slot 2 (`r15_pure_vio_opt.wasm`, `Dec 6`):** Pure-VIO build with Pareto spike governors + hybrid retrained `smallnet` tied the 8-bit ViT's pure-VIO ATE record at **`0.421 m` (`0.271 m` median) at only `4.1 M` fuel** (`<= 3.0 M` across all 13 server real flights, `-13.6 cm` better than Slot 1 on Episode 29) and achieved **`0.308 m` `TUM-VI` / `0.317 m` `EuRoC` median @ `3.04 M` max fuel (`0/75` crashes)** locally.
 8. **Final-Day Slot 3 — Verified Server Best (`r16_final.wasm`, ID `7a442db7e0a0de13`):** Exact `opt_merge_r16` grand merge combining decoded `state_u5` (probes OFF), Slot 2's Pure-VIO win on Episode 29 (`0.8717 → 0.7370 m @ 2.80 M`), and Track 3 v4 `0-ULP` cuts extended to `govb56`, `fsp10`, and `g5` (`exact=True`, cutting Episode 16 & 25 spikes from `4.11 M / 3.98 M` down to `3.7 M / 3.3 M`) — achieving **`0.244 m` server mean ATE (`-80.6%` vs. Stage 2, `0.182 m` median, `0.214 m` `Sim(3)` ATE) @ `4,009,078` (`4.0 M`) max fuel** and **`4.2%` claimed area** across all `37/37` episodes.
 
+---
+
+## Slide 28 — Live Vision Transformer in WASM (`H7`: 8-Bit `Track-On-R` with `DINOv3 ViT-S+`)
+**Motivation (The Dec 1 High-Compute Pivot):**
+- Right after **`Dec 1` (`fc2_ta0_g38d100`, `0.436 m @ 4.77 M`)**, we temporarily lifted the `5 M` fuel ceiling (`<= 128 MiB` binary, `<= 10–15 G` step fuel) to test whether modern Vision Transformer point trackers could break the yaw-drift & low-texture accuracy floor when paired with our classical MSCKF.
+
+**Architecture & Port Engineering (`H3` → `H4` → `H7`):**
+- **Model (`Track-On-R`, `52.1 M` params):** Frozen `DINOv3 ViT-S+` adapter backbone + FPN + spatial/query/memory attention + reranking & prediction heads, running strictly causal online point tracking (`tk.c`, pure C + WASM `SIMD128`).
+- **Resolution & Quantization Scaling:** Full `384×512` PyTorch took `96.1 GMAC/KF`. Downscaling to `128×160` (`40` queries, `72` memory slots, `EXT_SNAP=1` 10 Hz keyframes) dropped cost to `21.2 GMAC` and improved 3-rep local `pool61` ATE from `0.4808 m → 0.4414 m` (`-3.9 cm`, with `-13` to `-17 cm` on hard yaw-drift Forest flights `w13`).
+- **`H4` WASM SIMD128 Kernel Findings:** Switching from FP32 SIMD (`2.56 fuel/MAC`) to **INT8 `dot_i16x8` (`1.11 fuel/MAC`, `2.3×` cheaper)** made a ViT executable inside WASM (`#embed` per-channel quantized `tki8_128x160.bin` → **`50.69 MiB` / `53.15 MB` `.wasm`**).
+- **Live Runtime Configuration (`trackonr_pol30pd.wasm`):** Grafted cohort tracking (`TRK_NMAX=30`, `TRK_SLOTS=72`, `TRK_S=2` 10 Hz stride, `POL_JUMP=25` px jump guard) onto `sf80` Pure VIO and **time-sliced inference across `TRK_D=2` consecutive frames** to halve per-frame fuel spikes.
+
+**Measured Results & Why Classical Efficiency Won:**
+- **Server (`52111c0e06448e16`, Dec 3, `"seb lower ATE"`):** **`0.421 m` mean ATE** across `37/37` completed flights (`0.293 m` on 24 synthetic flights; **`0.657 m`** on 13 real flights; **`0.230 m` `Sim(3)` ATE**) — beating Pre-Pivot Best (`0.436 m`), at **`8.33 G` (`8,333,553,057`) max fuel/frame** (`7.72 G` median peak, `5.51 G` mean fuel/frame, `248–639 ms` median wall/frame).
+- **Local `pool61` (`3` reps):** Live INT8 `pol30pd` scored `0.500–0.515 m` (`Rooms 0.228–0.234 m`, `Forest 0.653–0.676 m`, `0` divergences).
+- **Takeaway:** Proved a `52.1 M`-param INT8 Vision Transformer can run end-to-end inside deterministic WASM, **but** cost **`~2,000×` more fuel than Pure VIO** (`8.33 G` vs `4.0–4.1 M`), generalized worse on the `13` unseen handheld real flights (`0.657 m`), and was later matched on ATE (`0.421 m`) at `4.1 M` fuel by `r15_pure_vio_opt.wasm` and beaten decisively by `r16_final.wasm` (`0.244 m @ 4.0 M`).
+
+---
+
+## Slide 29 — Complete R&D Catalog: Explored Ideas & Unshipped Research Tracks
+Many promising visual-inertial, neural, and geometric ideas were built, benchmarked locally (on `pool61`, `val90`, `val749`, and `TUM-VI`), and **stopped cleanly when gates failed** or simpler solutions beat them on the Pareto frontier:
+
+1. **Other High-Compute SOTA Tracks (`H1–H6`, `M1`):**
+   - **DPVO & Live INT8 `DPVO-C` (`H1` / `M1-Y` / `H6`):** Stock DPVO + gyro init injected as an orientation sensor (`M1-Y`) cut 3-rep `pool61` ATE **`0.481 → 0.380 m`** offline (`-19%` Rooms, `-37%` `w13`, `-24%` `rest26`). Ported to pure-C INT8 (`c3`: `320×240`, `~1.7k` vs `38k` stock edges, `17.8 MB` WASM), native C INT8 hit `0.466 m`, **but** live sliced WASM (`lc3d`) regressed to **`0.488 m`** vs `0.481 m` baseline at multi-Gfuel (`up to 6.07 G`); standalone DPVO+IMU EKF (`M1`) also failed (`w13 -39%`, `rest26 +72%`).
+   - **Dense Flow & Matching Backends (`H2`, `C0`):** Benchmarked `UFM`, `RoMa`, `MASt3R`, `JamMa`, `WAFT`, `FlowSeek`, `MEMFOF`, and `AllTracker` tracks; every external flow/match tracker regressed `sf80` by **`+0.19 m` (`UFM`) to `+1.3 m` (`MEMFOF`)**, while open-source `ORB-SLAM3` (`C0`) failed on `16/22` Rooms & `23/26` `rest26` (`DBA-Fusion` diverged to `-115 m`).
+   - **Inertial Bias & Velocity Nets (`H5`):** Tested `LBDU-VIO` noise/bias dynamics and trained an `AirIO` (`2×64` GRU) body-velocity net; dataset analysis confirmed zero rotor drag (`k ≈ 0`), `t_d = -0.01 ± 0.03 ms` sync, and exact white IMU noise (leaving only `-7.6%` Frame-30 oracle headroom).
+
+2. **Direct, Structural & Alternative Geometry (`dso_orient`, `po_msckf`, `p4`, `f2–f4`, `structural_pipelines`):**
+   - **`DSO-Orient` (`dso_orient`):** Numpy sparse direct photometric BA hit `0.46°` `w13` yaw error with GT positions, **but** diverged on `30–40%` of flights and drifted to `2.55°` (`ATE 1.560 m`) using filter translations (`~10 M/frame`).
+   - **Manhattan World & Structural Correction (`po_msckf` Track B, `structural_pipelines`):** Offline `LSD` Manhattan VP priors cut `Rooms -14%` & `Warehouse -6%` in replay, **but** live edge-pixel Manhattan C detectors (`bM1/bM2`) scored `-0.7% / -0.3% / +2.8%` at `8.26 M` peak fuel (plus `structural_pipelines` built 4 C++17 `seed217` WASM variants).
+   - **Infinity Points (`p4_infpt`) & Epipolar Flow (`f3_flow`):** Pure-rotation updates from un-triangulated tracks trimmed `w13 -4.4%` at the cost of `rest26 +10%`; depth-free epipolar normals (`f3`) carried `0.38×` less precision than the MSCKF state.
+   - **Planes (`f2_planes`), Fixed-Lag GN Smoother (`f4_super`), & Per-Track Info (`SUPER`):** Extracted room planes had `4–5 cm` noise (no ATE gain); an 8-KF fixed-lag GN smoother (`f4`) scored **`1.45–1.50 m` vs `0.669 m` EKF**; extra per-track stats explained `<1%` residual variance (`0.452 → 0.453 m`).
+
+3. **Learned Front-Ends, Relocalizers & Consistency (`e1`, `e2`, `k1`, `l1`, `l2`, `vsc_metric_depth`, `translation`, `g1`, `PLAN_v2`):**
+   - **Metric-Depth CNN (`vsc_metric_depth`, `submission_gated_depth`):** Cut a 24-flight local proxy (`0.651 → 0.582 m`), **but regressed an unseen 32-flight confirmation panel (`0.448 → 0.463 m`, Rooms unchanged `0.325 m`)**.
+   - **Direct Translation CNN (`translation_epoch74_vsc`, `stage2_translation_*`):** `683 k`-param CNN reached `0.0681 m` (`0.25 s`) offline error, **but** displacement-net closed-loop builds suffered huge fuel/server regression (`Slide 19`) and stayed closed (`PLAN_v2`).
+   - **Learned Feature Trackers (`e2_embed_track`, `k1_kltnet`):** `1–1.4 M MAC` embeddings (`E2`) and `KLTNet-lite` (`~135 M MACs/frame`, `>25×` budget) topped out at `+19%` Forest/WH survival with `+0%` on Rooms — confirming track deaths come from occlusion/viewpoint limits.
+   - **Tiny Gyro-Correction CNN (`l1_yaw_cnn`, `427 k–3 M` MACs):** Fixed synthetic `±3°` drift, **but was `2–3×` worse than raw gyro** on real residuals (`0.57°` vs `0.18°` RMS yaw error over `k=15–30`).
+   - **Learned Room Relocalization (`e1_embed_reloc`, `l2_direct_reloc`):** `240 k`-MAC descriptor CNN (`R@4 0.81`) lost to filter-pose nearest-4 retrieval (`R@4 0.977`); `PixLoc-lite` direct alignment (`l2`) yielded only **`-0.98 cm` on Rooms** (`~-0.3 cm` overall, `<1 cm` gate).
+   - **Tilt Relaxation (`g1_goats_init`) & Startup/Trust Guards (`startup_room`, `adaptive_trust`):** `MOVE_TILT_STD=0.30` passed `pool61` (`-2.2 cm`) and `tune72` (`-2.9 cm`), **but failed the smooth-basin check on `val240`**; startup/trust sweeps stayed inside Monte Carlo chaos noise (`±0.02 m`).
+   - **Closed Infrastructure List (`PLAN_v2`):** `RIEKF`, `FEJ/OC`, Huber/Cauchy, green-channel KLT, grid bucketing (`P2E`), frozen out-of-state landmarks (`P3`), `TA_MODE=3` (caused server Forest spikes `1.05 / 0.925 m`), plus `D1/D3/D4` (learned gain / uncertainty / end-to-end VIO).
+
+
