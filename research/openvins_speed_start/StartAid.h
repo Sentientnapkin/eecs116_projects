@@ -15,6 +15,7 @@ struct StartAid {
   bool in_flight = false;
   // Velocity of the IMU in its own axes at this image time, and its standard deviation per axis. False: none for this image.
   std::function<bool(double time, Eigen::Vector3d &v, Eigen::Vector3d &sigma)> speed;
+  double speed_weight = 1; // of the speed in the closed-form step, on top of its sigma
   // Scale-less depth (Merrill et al., RSS 2023, eq. 26) at a raw pixel of the image taken at this time. False: none.
   std::function<bool(double time, double u, double v, double &depth)> depth;
   static StartAid &get() {

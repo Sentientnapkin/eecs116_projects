@@ -22,6 +22,9 @@ ap.add_argument("--size", nargs=2, default=["376", "240"])
 ap.add_argument("--tag", default="main")
 ap.add_argument("--bias", default="")
 ap.add_argument("--iterations", default="")
+ap.add_argument("--features", default="")
+ap.add_argument("--weight", default="")
+ap.add_argument("--sigma", default="")
 a = ap.parse_args()
 sys.path.insert(0, str(a.repo / "bench"))
 import bench  # noqa: E402
@@ -37,7 +40,7 @@ def one(job):
         return 0
     out.parent.mkdir(parents=True, exist_ok=True)
     env = {k: v for k, v in os.environ.items() if not k.startswith("START_")} | {
-        "BENCH_FLIGHT": str(bench.DATA / flight), "START_WINDOW": str(window), "START_BIAS": bias, "START_ITERATIONS": a.iterations, "OMP_NUM_THREADS": "1"}
+        "BENCH_FLIGHT": str(bench.DATA / flight), "START_WINDOW": str(window), "START_BIAS": bias, "START_ITERATIONS": a.iterations, "START_FEATURES": a.features, "START_WEIGHT": a.weight, "START_SIGMA": a.sigma, "OMP_NUM_THREADS": "1"}
     if version == "depth":
         env["START_DEPTH"] = str(a.work / "depth" / flight)
     elif version != "own":

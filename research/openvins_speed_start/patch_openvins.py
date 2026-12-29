@@ -96,7 +96,7 @@ change(SRC / "dynamic/DynamicInitializer.cpp", [
   if (have_speed) {
     auto cpi = map_camera_cpi_I0toIi.at(newest_cam_time);
     const double focal = params.camera_intrinsics.begin()->second->get_value()(0);
-    const Eigen::Matrix3d W = (3.0 * params.sigma_pix / focal * speed_sigma.cwiseInverse()).asDiagonal();
+    const Eigen::Matrix3d W = (aid.speed_weight * 3.0 * params.sigma_pix / focal * speed_sigma.cwiseInverse()).asDiagonal();
     A.conservativeResize(index_meas + 3, Eigen::NoChange);
     b.conservativeResize(index_meas + 3);
     A.bottomRows(3).setZero();
@@ -110,8 +110,10 @@ change(SRC / "dynamic/DynamicInitializer.cpp", [
       const Eigen::MatrixXd S1 = As.leftCols(5), S2 = As.rightCols(3);
       const Eigen::MatrixXd inv = (S1.transpose() * S1).ldlt().solve(S1.transpose());
       const Eigen::MatrixXd T = S2.transpose() - S2.transpose() * S1 * inv;
-      const Eigen::Matrix3d Ds = T * S2;
-      const Eigen::Vector3d ds = T * bs;
+      Eigen::Matrix3d Ds = T * S2;
+      Eigen::Vector3d ds = T * bs;
+      const double unit = std::cbrt(std::abs(Ds.determinant()));
+      Ds /= unit, ds /= unit;
       Eigen::MatrixXd Dd = Ds, dd = ds;
       Eigen::Matrix<double, 7, 1> c = InitializerHelper::compute_dongsi_coeff(Dd, dd, params.gravity_mag);
       Eigen::Matrix<double, 6, 6> M = Eigen::Matrix<double, 6, 6>::Zero();
@@ -193,6 +195,10 @@ change(SRC / "dynamic/DynamicInitializer.cpp", [
   }
   auto rT3 = boost::posix_time::microsec_clock::local_time();
 """),
+    # The gravity (D - l I)^-1 d does not change when D, d and l are scaled together, but with D in its raw units (metres, seconds to the 4th
+    # power) the rank test below refuses almost every window of 0.3 s. For every version, version 1 included.
+    ("  Eigen::MatrixXd d = Temp * b;\n",
+     "  Eigen::MatrixXd d = Temp * b;\n  const double unit = std::cbrt(std::abs(Eigen::Matrix3d(D).determinant()));\n  D /= unit;\n  d /= unit;\n"),
     ("  x_hat.block(0, 0, size_feature * num_features + 3, 1) = state_feat_vel;\n  x_hat.block(size_feature * num_features + 3, 0, 3, 1) = state_grav;\n"
      "  Eigen::Vector3d v_I0inI0 = x_hat.block(size_feature * num_features + 0, 0, 3, 1);",
      "  x_hat.block(0, 0, idx_vel + 3, 1) = state_feat_vel;\n  x_hat.block(idx_vel + 3, 0, 3, 1) = state_grav;\n"

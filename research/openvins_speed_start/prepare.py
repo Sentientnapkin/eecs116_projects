@@ -2,7 +2,7 @@
 """Writes what each version is told, for whole flights, to <work>/speeds and <work>/depth.
 
     python3 prepare.py speeds <work> <vio_research> <A2_kd .pt>     tables "t_ns,vx,vy,vz,sx,sy,sz": IMU velocity in IMU axes at every image
-    python3 prepare.py depth  <work> <vio_research> <MiDaS folder>  inverse depth of the images in the first 3 s of every start (see README.md)
+    python3 prepare.py depth  <work> <vio_research> <MiDaS folder>  inverse depth of the images in the first 3 s of every start (V2_03: 10 s, it starts late)
 """
 import sys
 import types
@@ -140,7 +140,7 @@ def depth():
         out = WORK / "depth" / flight
         out.mkdir(parents=True, exist_ok=True)
         starts = bench.moving_starts(flight, args)
-        todo = [i for i in range(len(t)) if ((t[i] >= starts - .001) & (t[i] < starts + 3.1)).any() and not (out / f"{ns[i] // 1000}.png").exists()]
+        todo = [i for i in range(len(t)) if ((t[i] >= starts - .001) & (t[i] < starts + (10 if flight == 'V2_03_difficult' else 3.1))).any() and not (out / f"{ns[i] // 1000}.png").exists()]
         for k in range(0, len(todo), 16):
             x = np.stack([cv2.resize(small(folder, names[i]), (256, 160), interpolation=cv2.INTER_AREA) for i in todo[k:k + 16]]) / 255.0
             x = (x[:, None] - np.array([.485, .456, .406])[:, None, None]) / np.array([.229, .224, .225])[:, None, None]

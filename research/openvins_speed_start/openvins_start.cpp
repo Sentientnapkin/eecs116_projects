@@ -1,12 +1,15 @@
 // OpenVINS started in mid-flight, with or without something that tells it its speed or the shape of the scene. Settings come from the environment:
 //   START_WINDOW   seconds of the start-up window                    START_SPEEDS  table "t_ns,vx,vy,vz,sx,sy,sz": IMU velocity in its own axes, and sigma
 //   START_ITERATIONS  most rounds of the refinement, 50 in OpenVINS
+//   START_FEATURES  a start needs 3/4 of this many points              START_WEIGHT  of the speed in the closed-form step
+//   START_SIGMA     factor on the speed's sigma, in both steps
 //   START_BIAS     "gx,gy,gz,ax,ay,az", the assumed IMU biases       START_DEPTH   folder with <t_ns>.png, 16 bit, MiDaS inverse depth of whole images
 // Everything else is openvins.cpp of VIO_research with 75 features at the start and 5 poses, as in Merrill et al. (RSS 2023).
 #include "estimator.h"
 
 #include <cstdlib>
 #include <fstream>
+#include <iostream>
 #include <map>
 #include <sstream>
 
@@ -56,6 +59,8 @@ public:
     init.init_dyn_min_deg = 0;       // their 10 degrees are for a window of 2 s
     init.init_dyn_mle_max_time = 60; // not the wall clock but the 50 iterations end it, so the result does not depend on the computer
     init.init_dyn_mle_max_threads = 1;
+    if (!setting("START_FEATURES").empty())
+      init.init_max_features = std::stoi(setting("START_FEATURES"));
     if (!setting("START_ITERATIONS").empty())
       init.init_dyn_mle_max_iter = std::stoi(setting("START_ITERATIONS"));
     if (!setting("START_BIAS").empty()) {
@@ -65,6 +70,8 @@ public:
     }
     auto &aid = ov_init::StartAid::get();
     aid.in_flight = true;
+    if (!setting("START_WEIGHT").empty())
+      aid.speed_weight = std::stod(setting("START_WEIGHT"));
     if (!setting("START_SPEEDS").empty()) {
       std::ifstream f(setting("START_SPEEDS"));
       for (std::string line; std::getline(f, line);)
@@ -77,6 +84,8 @@ public:
           return false;
         v << s->second[0], s->second[1], s->second[2];
         sigma << s->second[3], s->second[4], s->second[5];
+        if (!setting("START_SIGMA").empty())
+          sigma *= std::stod(setting("START_SIGMA"));
         return true;
       };
     }
@@ -92,8 +101,10 @@ public:
             cv::normalize(depth, depth, 1, 2, cv::NORM_MINMAX); // eq. 26
           }
         }
-        if (depth.empty())
-          throw std::runtime_error("no depth for image " + std::to_string(ns));
+        if (depth.empty()) { // more than 3 s after the first image: too late to count as a quick start
+          std::cerr << "no depth for image " << ns << "\n";
+          return false;
+        }
         cv::Mat at;
         cv::getRectSubPix(depth, {1, 1}, cv::Point2f((u + 0.5) * depth.cols / camera.width - 0.5, (v + 0.5) * depth.rows / camera.height - 0.5), at);
         d = 1 / at.at<float>(0, 0);
@@ -128,9 +139,10 @@ public:
     m.images = {cv::Mat(image.height, image.width, CV_8UC1, const_cast<uint8_t *>(image.data)).clone()};
     m.masks = {cv::Mat::zeros(image.height, image.width, CV_8UC1)};
     vio->feed_measurement_camera(m);
-    if (!vio->initialized())
-      return false;
+    // initialized() waits for the first camera update, 5 images after the start; the state exists as soon as the start succeeds
     const auto state = vio->get_state();
+    if (state->_timestamp <= 0)
+      return false;
     pose.t = state->_timestamp + state->_calib_dt_CAMtoIMU->value()(0);
     Eigen::Map<Eigen::Vector3d>(pose.p) = state->_imu->pos();
     Eigen::Map<Eigen::Vector4d>(pose.q) = state->_imu->quat();
