@@ -80,7 +80,7 @@ Median speed error in the first estimate, m/s, 376x240: `own` 0.17 at 0.3 s and 
   images: at 0.3 and 0.5 s together 31 won and 15 lost against `own`. On full-size images that was gone: 25 won, 23 lost. Only one of
   its six comparisons with `own` is below p = 0.05 (0.5 s, small images, p = 0.035), which is what chance can give.
 - `noisy` at 0.3 m/s is not clearly better than `own` or `zero` at 376x240. By the rule fixed above, a network of today's accuracy is
-  unlikely to help this start much. With 0.1 m/s it was better (p = 0.007 and 0.02), with 0.2 m/s it was in between (p = 0.05 and 0.15).
+  unlikely to help this start much. (On full-size images it won at 0.5 s, p = 0.03, but not at 0.3 s.) With 0.1 m/s it was better (p = 0.007 and 0.02), with 0.2 m/s it was in between (p = 0.05 and 0.15).
 - `depth` was worse than `own` everywhere. That is our own version of the paper's method, not the authors' code.
 
 **Limits**
