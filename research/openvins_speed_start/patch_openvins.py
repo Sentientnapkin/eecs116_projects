@@ -104,8 +104,8 @@ change(SRC / "dynamic/DynamicInitializer.cpp", [
     A.block(index_meas, idx_vel + 3, 3, 3) = -cpi->DT * W * cpi->R_k2tau;
     b.tail(3) = W * (speed_v - cpi->R_k2tau * cpi->beta_tau);
   }
-  // Algorithm 1 of the paper: 4 features in 3 views, repeated; the paper gives no thresholds, so 3 pixels, 60 % of the sightings, 200 rounds
-  if (aid.depth) {
+  // Algorithm 1 of the paper: 4 features in 3 views, repeated; the paper gives no thresholds; 200 rounds
+  if (aid.depth && aid.depth_gate > 0) {
     auto solve = [&](const Eigen::MatrixXd &As, const Eigen::VectorXd &bs, Eigen::VectorXd &x) {
       const Eigen::MatrixXd S1 = As.leftCols(5), S2 = As.rightCols(3);
       const Eigen::MatrixXd inv = (S1.transpose() * S1).ldlt().solve(S1.transpose());
@@ -172,9 +172,9 @@ change(SRC / "dynamic/DynamicInitializer.cpp", [
         continue;
       rows.clear();
       for (int r = 0; r < M; r++)
-        if (pixels(r, x) < 3)
+        if (pixels(r, x) < aid.depth_gate)
           rows.push_back(r);
-      if ((int)rows.size() < 0.6 * M)
+      if ((int)rows.size() < aid.depth_share * M)
         continue;
       stack(rows, As, bs);
       if (!solve(As, bs, x) || x(0) <= 0)

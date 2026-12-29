@@ -109,6 +109,8 @@ def speeds():
         save("cnn", flight, ns, v, sigma)
         save("zero", flight, ns, np.zeros_like(v), 1.0)
         save("noisy", flight, ns, truth + np.random.default_rng(number).normal(0, .3, v.shape), .3)
+        for size in (.1, .2):
+            save(f"noisy{size}", flight, ns, truth + np.random.default_rng([number, int(size * 10)]).normal(0, size, v.shape), size)
         save("exact", flight, ns, truth, .02)
 
 

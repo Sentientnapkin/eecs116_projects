@@ -34,3 +34,21 @@ speed (below 0.3 m/s for 0.5 s), runs off by more than 1 m/s.
 - only `exact` better: a much more accurate network would be needed.
 - `cnn` close to `zero`: the CNN's information is not used, only the damping of a prior.
 - The benefit should shrink as the window grows.
+
+**Settings, chosen on the five tuning flights before the held-out run.** The same for all versions unless noted.
+
+| setting | value | what the tuning flights said (good runs of 100, window 0.3 s / 0.5 s) |
+|---|---|---|
+| most refinement rounds | 300 (OpenVINS: 50) | `own` 65 / 69 against 59 / 70 with 50; no time limit, because computing time is not the question here |
+| points needed for a start | 15 (setting 20) | `own` 65 / 67; 55 / 74 with 50; 65 / 69 with 75: no clear difference |
+| trust in the start | the start's own covariance for speed and accelerometer bias | at 0.3 s `own` 79, against 65 with OpenVINS's factor of 100 and 75 with 10; `cnn` 75, 67, 78 |
+| weight of the speed in the closed form | 1 | `cnn` 68 / 70, 67 / 71, 65 / 69 for 1, 10, 100; `zero` best with 1 |
+| sigma of the speed | as given | `cnn` 67 / 71, and 53 / 68 with twice the sigma |
+| depth: RANSAC | off | 68 / 75 without, 58 / 75 and 58 / 79 with (1 and 3 pixels). The paper uses it but gives no thresholds |
+
+Changes to OpenVINS that apply to version 1 too: it is told that the drone is flying, so it does not look for a standstill; at least 3
+sightings per point (it asks for none below 1 s); the closed form is computed in scaled units, because its rank test otherwise refuses
+nearly every window of 0.3 s; and the estimate counts from the moment the start succeeds, not from the first camera update 0.25 s later.
+
+**Added before the held-out run:** `noisy0.1` and `noisy0.2`, the true speed with 0.1 and 0.2 m/s error, to see how accurate a network
+would have to be.

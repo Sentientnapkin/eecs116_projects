@@ -18,6 +18,7 @@ struct StartAid {
   double speed_weight = 1; // of the speed in the closed-form step, on top of its sigma
   // Scale-less depth (Merrill et al., RSS 2023, eq. 26) at a raw pixel of the image taken at this time. False: none.
   std::function<bool(double time, double u, double v, double &depth)> depth;
+  double depth_gate = 3, depth_share = 0.6; // RANSAC: largest error in pixels, smallest share of sightings that agree; gate 0 is no RANSAC
   static StartAid &get() {
     static StartAid aid;
     return aid;

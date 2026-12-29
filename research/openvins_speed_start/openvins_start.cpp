@@ -2,6 +2,8 @@
 //   START_WINDOW   seconds of the start-up window                    START_SPEEDS  table "t_ns,vx,vy,vz,sx,sy,sz": IMU velocity in its own axes, and sigma
 //   START_ITERATIONS  most rounds of the refinement, 50 in OpenVINS
 //   START_FEATURES  a start needs 3/4 of this many points              START_WEIGHT  of the speed in the closed-form step
+//   START_INFLATE   factor on the variance of speed and accelerometer bias after the start, 100 in OpenVINS
+//   START_GATE      "pixels,share" of the RANSAC with depth
 //   START_SIGMA     factor on the speed's sigma, in both steps
 //   START_BIAS     "gx,gy,gz,ax,ay,az", the assumed IMU biases       START_DEPTH   folder with <t_ns>.png, 16 bit, MiDaS inverse depth of whole images
 // Everything else is openvins.cpp of VIO_research with 75 features at the start and 5 poses, as in Merrill et al. (RSS 2023).
@@ -59,6 +61,8 @@ public:
     init.init_dyn_min_deg = 0;       // their 10 degrees are for a window of 2 s
     init.init_dyn_mle_max_time = 60; // not the wall clock but the 50 iterations end it, so the result does not depend on the computer
     init.init_dyn_mle_max_threads = 1;
+    if (!setting("START_INFLATE").empty()) // OpenVINS distrusts the speed and the accelerometer bias of a start by a factor of 100
+      init.init_dyn_inflation_velocity = init.init_dyn_inflation_bias_accel = std::stod(setting("START_INFLATE"));
     if (!setting("START_FEATURES").empty())
       init.init_max_features = std::stoi(setting("START_FEATURES"));
     if (!setting("START_ITERATIONS").empty())
@@ -88,6 +92,10 @@ public:
           sigma *= std::stod(setting("START_SIGMA"));
         return true;
       };
+    }
+    if (!setting("START_GATE").empty()) {
+      aid.depth_gate = numbers(setting("START_GATE")).at(0);
+      aid.depth_share = numbers(setting("START_GATE")).at(1);
     }
     if (!setting("START_DEPTH").empty())
       aid.depth = [this, camera](double t, double u, double v, double &d) {
