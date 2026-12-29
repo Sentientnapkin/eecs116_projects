@@ -52,3 +52,68 @@ nearly every window of 0.3 s; and the estimate counts from the moment the start 
 
 **Added before the held-out run:** `noisy0.1` and `noisy0.2`, the true speed with 0.1 and 0.2 m/s error, to see how accurate a network
 would have to be.
+
+## Results (measured here, 120 starts on six held-out flights, run once)
+
+Good runs of 120, 376x240 images:
+
+| window | 1 own | 2 zero | 3 cnn | 4 noisy, 0.3 m/s | noisy, 0.2 | noisy, 0.1 | 5 exact | 6 depth |
+|---|---|---|---|---|---|---|---|---|
+| 0.3 s | 97 | 93 | 104 | 102 | 108 | 111 | 117 | 78 |
+| 0.5 s | 106 | 110 | 115 | 109 | 112 | 115 | 118 | 83 |
+| 1 s | 110 | 109 | 113 | 113 | | | 119 | 102 |
+| 2 s | 113 | 110 | 112 | 113 | | | 118 | 95 |
+
+Good runs of 120, 752x480 images (the CNN still sees its small ones):
+
+| window | 1 own | 3 cnn | 4 noisy, 0.3 m/s | 5 exact | 6 depth |
+|---|---|---|---|---|---|
+| 0.3 s | 104 | 100 | 109 | 120 | 78 |
+| 0.5 s | 103 | 109 | 113 | 119 | 96 |
+
+Median speed error in the first estimate, m/s, 376x240: `own` 0.17 at 0.3 s and 0.14 at 0.5 s; `cnn` 0.27 and 0.22; `noisy` 0.22 and 0.16;
+`exact` 0.00. All columns are in `results/heldout.md`, single runs in `results/*.json`.
+
+**What it says**
+- `exact` clearly wins at 0.3 and 0.5 s (p below 0.002 in all four comparisons). The way the speed is fed in works, and a good speed is worth having.
+- `cnn` does not start sooner and its typical speed is worse than OpenVINS's own. It turned some bad starts into good ones on small
+  images: at 0.3 and 0.5 s together 31 won and 15 lost against `own`. On full-size images that was gone: 25 won, 23 lost. Only one of
+  its six comparisons with `own` is below p = 0.05 (0.5 s, small images, p = 0.035), which is what chance can give.
+- `noisy` at 0.3 m/s is not clearly better than `own` or `zero` at 376x240. By the rule fixed above, a network of today's accuracy is
+  unlikely to help this start much. With 0.1 m/s it was better (p = 0.007 and 0.02), with 0.2 m/s it was in between (p = 0.05 and 0.15).
+- `depth` was worse than `own` everywhere. That is our own version of the paper's method, not the authors' code.
+
+**Limits**
+- The CNN is `A2_kd`, trained in simulation only, 0.31 to 0.45 m/s error per axis on EuRoC. The better `taught` weights were not at hand.
+- EuRoC only, a benchmark that this project has used many times. The 0.3 and 0.5 s runs share their starts, so sums over both are not independent.
+- `noisy` draws a new error for every image. A network's errors last longer, but one start uses one speed, so this hardly matters here.
+- IMU biases are assumed zero for all versions, though EuRoC's gyroscope is off by about 0.08 rad/s.
+- The depth version returns the true speed when the depth is perfect (`test_start.cpp`). With MiDaS's real depth it does not help here.
+  The paper reports a gain with its own window handling, keyframes and RANSAC thresholds, which it does not give in full.
+- Computing time was not compared.
+
+## Repeat
+
+EuRoC in `<vio_research>/bench/data`, OpenVINS 6948812 in `/opt/open_vins` (see VIO_research's Dockerfile), then
+
+```bash
+python3 patch_openvins.py /opt/open_vins   # then build and install OpenVINS
+```
+
+```bash
+cmake -S . -B build -DVIO_RESEARCH=<vio_research> && cmake --build build && build/test_start
+```
+
+```bash
+python3 prepare.py speeds <work> <vio_research> A2_kd.pt   # weights: velnet/import_weights.py on r13-errfit/src_t3/r10.c
+```
+
+```bash
+python3 prepare.py depth <work> <vio_research> <work>/midas   # MiDaS v3_1 code there, midas_v21_small_256 as <work>/ext/midas_small.pt
+```
+
+```bash
+python3 run.py <work> <vio_research> build/run_start --set held-out && python3 score.py <work> <vio_research> --set held-out
+```
+
+Python needs torch, opencv, pyyaml and geffnet. The tuning rows with weight 10 (`cnn` 75 and 78 with less inflation) used `--weight 10`.
